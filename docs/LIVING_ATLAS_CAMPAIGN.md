@@ -1,10 +1,10 @@
 # Living Atlas campaign — Packet 12
 
-**Campaign state:** REVIEW_PENDING
-**Implementation branch:** `campaign/living-atlas-review`
-**Baseline commit:** `3e6ef52`
-**Acceptance state:** external decision pending. See measurement and device gaps below.
-**Publication:** the maintainer subsequently authorized completion, merge/push to main, and live-site verification. Production publication follows verification and independent acceptance. Draft PR #13 has a hosted review build at `c855595`.
+**Campaign state:** DEPLOYED
+**Implementation branch:** `campaign/living-atlas-review` (merged via PR #13, deleted after production verification)
+**Baseline commit:** `3e6ef52` (integrated onto `main` at `e82e1c7`)
+**Acceptance state:** Accepted, squash-merged to `main` at `ef45e36ad7d539ab9c7eab7af27f9b75d07bfdd9` (PR #13), and verified live on `https://charted-currents.com/` (Cloudflare Pages deployment `1a825ba4-4f00-42bd-b805-9a7d544c9687`, `main` CI run `47169573854`).
+**Publication:** Live on `https://charted-currents.com/` as of 2026-12-03 with corpus `0.7.0` unchanged. Physical-device timing and audible assistive-technology observations remain recorded follow-up items below.
 
 This is the durable product, implementation, and acceptance brief for the Living Atlas campaign. The machine-readable packet contract is [living-atlas.json](packets/living-atlas.json). The [runtime and display review](LIVING_ATLAS_RUNTIME_REVIEW.md) records evidence and additional probes. The whole campaign is one implementation packet; its milestones are sequencing aids, not separately accepted packets. Implementation may reach self-verification and review pending. A human maintainer or independent reviewer makes the final acceptance decision.
 
