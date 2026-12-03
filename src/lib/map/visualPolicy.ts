@@ -46,6 +46,14 @@ export const BASEMAP_VISUAL_POLICY = {
     orientationLabels: 0.48,
     waterLabels: 0.78,
   },
+  coastline: {
+    haloWidthPx: 4.5,
+    haloColor: "#709da3",
+    haloOpacity: 0.25,
+    inkWidthPx: 1.2,
+    inkColor: "#627b76",
+    inkOpacity: 0.70,
+  },
   waterLabel: {
     font: "Noto Sans Regular",
     letterSpacing: 0.24,

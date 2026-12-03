@@ -202,7 +202,7 @@ const hasMollLayer = Boolean(
           </div>
 
           <p class="map-layer-control__epistemic-note">
-            18th-century chart aligned to modern coordinates via affine transformation. Not observed ground truth.
+            18th-century chart aligned via affine transformation; historical and modern coastlines will not align perfectly. Not observed ground truth.
           </p>
 
           <button
@@ -225,7 +225,7 @@ const hasMollLayer = Boolean(
   import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
   import type { PublishedPortFeatureCollection, PublishedRouteFeatureCollection, Selection } from "../../lib/domain/types";
   import { loadPublishedPorts, loadPublishedRoutes } from "../../lib/data/loadPublished";
-  import { transformBasemapStyle } from "../../lib/map/applyVisualPolicy";
+  import { applyCoastlineLayers, syncPeriodMapComparisonStyling, transformBasemapStyle } from "../../lib/map/applyVisualPolicy";
   import { syncCoordinateGrid } from "../../lib/map/graticule";
   import { INITIAL_MAP_STYLE_URL, INITIAL_MAP_VIEW, MAP_VIEWS, globeOrientationZoom } from "../../lib/map/config";
   import { revealSelection, selectionCoordinates, visibleMapPadding } from "../../lib/map/cameraPolicy";
@@ -431,6 +431,8 @@ const hasMollLayer = Boolean(
       map.once("style.load", () => {
         if (!map || lifecycle.signal.aborted) return;
         const readyMap = map;
+        applyCoastlineLayers(readyMap);
+        syncPeriodMapComparisonStyling(readyMap, periodMapVisible());
         viewNavigation = startViewNavigation(readyMap, { cancelSelectionCamera: cancelCamera, onMode: applyDisplayMode });
         const syncGrid = () => syncCoordinateGrid(readyMap, periodMapVisible());
         syncGrid();
@@ -1041,6 +1043,7 @@ const hasMollLayer = Boolean(
       const state = visibilityCheckbox?.checked ? periodMapState : "idle";
       syncComparisonControls();
       syncCoordinateGrid(m, visible);
+      syncPeriodMapComparisonStyling(m, visible);
       if (m.getLayer(BASEMAP_WATER_LABEL_LAYER_ID)) {
         m.setLayoutProperty(BASEMAP_WATER_LABEL_LAYER_ID, "visibility", visible ? "none" : "visible");
       }
