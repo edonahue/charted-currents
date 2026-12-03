@@ -1,0 +1,51 @@
+{
+  "packet": 13,
+  "title": "Phase 2 Kickoff: Crespo Multi-Port Expansion, Place-Alias Authority & Ship-Resolution Rubric",
+  "status": "review_pending",
+  "base_commit": "a5c6cf0",
+  "working_branch": "packet13-crespo-phase2",
+  "objective": "Formalize the multilingual Place-Alias Authority Table and deterministic Ship-Resolution Evidence Rubric & Contradiction Engine, and expand reviewed CrespoDynCoopNet coverage across Veracruz, Portobelo, Cartagena de Indias, La Habana, and Spanish Santo Domingo while preserving strict homonym and provenance boundaries.",
+  "acceptance": [
+    {
+      "id": "P13-A01",
+      "requirement": "Place-Alias Authority Table (data/mapping/place_aliases.yml) resolves canonical places by source-native ID and NFKD-folded multilingual aliases while blocking explicit homonym exclusions (Cartagena Murcia 218, broken FK Alajar 217, Santo Domingo La Rioja 859, Cabo de Corrientes 1657, and French Saint-Domingue vs Spanish Santo Domingo).",
+      "proof_class": "structural",
+      "required_command": "python3 -m unittest tests/test_place_aliases.py"
+    },
+    {
+      "id": "P13-A02",
+      "requirement": "Ship-Resolution Evidence Rubric (docs/SHIP_RESOLUTION_RUBRIC.md and data/pipeline/resolution/ship_rubric.py) evaluates discriminators, flags deterministic contradictions, generates Class D resolution dossiers, and never auto-merges or upgrades name-only matches to documented identity.",
+      "proof_class": "structural",
+      "required_command": "python3 -m unittest tests/test_ship_resolution_rubric.py"
+    },
+    {
+      "id": "P13-A03",
+      "requirement": "10 new high-evidence CrespoDynCoopNet TODOSNAVIOS records across Veracruz (990), Portobelo (751), Cartagena de Indias (219), La Habana (498), and Santo Domingo (858) are extracted from the pinned MDB into committed derived fixtures, reviewed with Class D dossiers (keeping homonymous San Juan Bautista 1650 and 1661 distinct), and deterministically compiled into public/data/ (corpus 0.8.0, 32 places: 22 mapped, 10 unmapped).",
+      "proof_class": "source",
+      "required_command": "npm run data:audit-places && npm run data:build && npm run data:validate && npm run data:test && npm run data:test-negative"
+    },
+    {
+      "id": "P13-A04",
+      "requirement": "Full application build, interaction/cartographic suites, behavioral assertions, 7-viewport accessibility/layout audit, native navigation, and native spatial reviews pass with zero regressions and zero workstation path leaks.",
+      "proof_class": "behavioral",
+      "required_command": "npm run preflight && npm run test:interaction && npm run test:cartographic && npm run verify && npm run review:behavioral && npm run review:quality:full && npm run review:navigation && npm run review:spatial"
+    }
+  ],
+  "required_commands": [
+    "npm run preflight",
+    "npm run data:verify-crespo-acquisition",
+    "npm run data:audit-places",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:quality:full",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run packet:report"
+  ]
+}

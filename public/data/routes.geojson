@@ -159,6 +159,60 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_cadiz_place_cartagena",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -75.5144,
+            10.391
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_cartagena",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_cartagena",
+        "origin_name": "Cádiz",
+        "destination_name": "Cartagena",
+        "route_group_id": "route_group_place_cadiz_place_cartagena",
+        "constituent_vessel_ids": [
+          "ship_san_ignacio_y_san_francisco_javier_1729"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_6931_cadiz_cartagena"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_6931_dep",
+          "ast_crespo_6931_arr",
+          "ast_crespo_6931_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1729
+        ],
+        "associated_record_year": 1729,
+        "temporal_extent": {
+          "start_year": 1729,
+          "end_year": 1729,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cádiz and Cartagena."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_cadiz_place_havana",
       "geometry": {
         "type": "LineString",
@@ -183,12 +237,14 @@
         "constituent_vessel_ids": [
           "ship_nuestra_senora_de_la_estrella_1684",
           "ship_remedios_y_animas_1695",
-          "ship_jesus_nazareno_guadalupe_1706"
+          "ship_jesus_nazareno_guadalupe_1706",
+          "ship_nuestra_senora_del_rosario_y_san_antonio_1673"
         ],
         "constituent_route_ids": [
           "route_crespo_6156_cadiz_havana",
           "route_crespo_6587_cadiz_havana",
-          "route_crespo_6627_cadiz_havana"
+          "route_crespo_6627_cadiz_havana",
+          "route_crespo_6431_cadiz_havana"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_6156_dep",
@@ -199,20 +255,24 @@
           "ast_crespo_6587_fuente",
           "ast_crespo_6627_dep",
           "ast_crespo_6627_arr",
-          "ast_crespo_6627_fuente"
+          "ast_crespo_6627_fuente",
+          "ast_crespo_6431_dep",
+          "ast_crespo_6431_arr",
+          "ast_crespo_6431_fuente"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
-        "record_count": 3,
+        "record_count": 4,
         "member_years": [
+          1673,
           1684,
           1695,
           1706
         ],
-        "associated_record_year": 1684,
+        "associated_record_year": 1673,
         "temporal_extent": {
-          "start_year": 1684,
+          "start_year": 1673,
           "end_year": 1706,
           "temporal_basis": "historical_record"
         },
@@ -220,7 +280,175 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Cádiz and Havana."
+        "notes": "Aggregated display edge for 4 documented transatlantic vessel voyages between Cádiz and Havana."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_cadiz_place_portobelo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -79.6548,
+            9.5553
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_portobelo",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_portobelo",
+        "origin_name": "Cádiz",
+        "destination_name": "Portobelo",
+        "route_group_id": "route_group_place_cadiz_place_portobelo",
+        "constituent_vessel_ids": [
+          "ship_nuestra_senora_del_rosario_y_san_miguel_1678"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_6100_cadiz_portobelo"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_6100_dep",
+          "ast_crespo_6100_arr",
+          "ast_crespo_6100_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1678
+        ],
+        "associated_record_year": 1678,
+        "temporal_extent": {
+          "start_year": 1678,
+          "end_year": 1678,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cádiz and Portobelo."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_cadiz_place_santo_domingo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -69.8833,
+            18.4764
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_santo_domingo",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_santo_domingo",
+        "origin_name": "Cádiz",
+        "destination_name": "Santo Domingo",
+        "route_group_id": "route_group_place_cadiz_place_santo_domingo",
+        "constituent_vessel_ids": [
+          "ship_san_juan_bautista_1650",
+          "ship_santo_cristo_de_zalamea_1674"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_5921_cadiz_santo_domingo",
+          "route_crespo_6087_cadiz_santo_domingo"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_5921_dep",
+          "ast_crespo_5921_arr",
+          "ast_crespo_5921_fuente",
+          "ast_crespo_6087_dep",
+          "ast_crespo_6087_arr",
+          "ast_crespo_6087_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 2,
+        "member_years": [
+          1650,
+          1674
+        ],
+        "associated_record_year": 1650,
+        "temporal_extent": {
+          "start_year": 1650,
+          "end_year": 1674,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Cádiz and Santo Domingo."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_cadiz_place_veracruz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -96.1342,
+            19.1738
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_veracruz",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_veracruz",
+        "origin_name": "Cádiz",
+        "destination_name": "Veracruz",
+        "route_group_id": "route_group_place_cadiz_place_veracruz",
+        "constituent_vessel_ids": [
+          "ship_nuestra_senora_de_la_buenadicha_1721"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_2841_cadiz_veracruz"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_2841_dep",
+          "ast_crespo_2841_arr",
+          "ast_crespo_2841_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1721
+        ],
+        "associated_record_year": 1721,
+        "temporal_extent": {
+          "start_year": 1721,
+          "end_year": 1721,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cádiz and Veracruz."
       }
     },
     {
@@ -273,6 +501,60 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cartagena and Marseille."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_cartagena_place_portobelo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.5144,
+            10.391
+          ],
+          [
+            -79.6548,
+            9.5553
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cartagena_place_portobelo",
+        "origin_place_id": "place_cartagena",
+        "destination_place_id": "place_portobelo",
+        "origin_name": "Cartagena",
+        "destination_name": "Portobelo",
+        "route_group_id": "route_group_place_cartagena_place_portobelo",
+        "constituent_vessel_ids": [
+          "ship_san_juan_bautista_1661"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_7113_cartagena_portobelo"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7113_dep",
+          "ast_crespo_7113_arr",
+          "ast_crespo_7113_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1661
+        ],
+        "associated_record_year": 1661,
+        "temporal_extent": {
+          "start_year": 1661,
+          "end_year": 1661,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cartagena and Portobelo."
       }
     },
     {
@@ -650,6 +932,114 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_portobelo_place_cadiz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -79.6548,
+            9.5553
+          ],
+          [
+            -6.2886,
+            36.5298
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_portobelo_place_cadiz",
+        "origin_place_id": "place_portobelo",
+        "destination_place_id": "place_cadiz",
+        "origin_name": "Portobelo",
+        "destination_name": "Cádiz",
+        "route_group_id": "route_group_place_portobelo_place_cadiz",
+        "constituent_vessel_ids": [
+          "ship_senora_santa_ana_y_san_anton_1678"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_6949_portobelo_cadiz"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_6949_dep",
+          "ast_crespo_6949_arr",
+          "ast_crespo_6949_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1678
+        ],
+        "associated_record_year": 1678,
+        "temporal_extent": {
+          "start_year": 1678,
+          "end_year": 1678,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Portobelo and Cádiz."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_puerto_rico_place_havana",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -66.1057,
+            18.4655
+          ],
+          [
+            -82.3666,
+            23.1136
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_puerto_rico_place_havana",
+        "origin_place_id": "place_puerto_rico",
+        "destination_place_id": "place_havana",
+        "origin_name": "Puerto Rico",
+        "destination_name": "Havana",
+        "route_group_id": "route_group_place_puerto_rico_place_havana",
+        "constituent_vessel_ids": [
+          "ship_el_santo_cristo_del_buen_viaje_1675"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_7488_puerto_rico_havana"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7488_dep",
+          "ast_crespo_7488_arr",
+          "ast_crespo_7488_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1675
+        ],
+        "associated_record_year": 1675,
+        "temporal_extent": {
+          "start_year": 1675,
+          "end_year": 1675,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Puerto Rico and Havana."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_south_carolina_place_biddeford",
       "geometry": {
         "type": "LineString",
@@ -857,6 +1247,60 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Venezuela and Sevilla."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_veracruz_place_cadiz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -96.1342,
+            19.1738
+          ],
+          [
+            -6.2886,
+            36.5298
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_veracruz_place_cadiz",
+        "origin_place_id": "place_veracruz",
+        "destination_place_id": "place_cadiz",
+        "origin_name": "Veracruz",
+        "destination_name": "Cádiz",
+        "route_group_id": "route_group_place_veracruz_place_cadiz",
+        "constituent_vessel_ids": [
+          "ship_santa_rosa_maria_americana_1686"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_6951_veracruz_cadiz"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_6951_dep",
+          "ast_crespo_6951_arr",
+          "ast_crespo_6951_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1686
+        ],
+        "associated_record_year": 1686,
+        "temporal_extent": {
+          "start_year": 1686,
+          "end_year": 1686,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Veracruz and Cádiz."
       }
     }
   ],
@@ -1331,6 +1775,246 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": ""
+    },
+    {
+      "id": "route_crespo_2841_cadiz_veracruz",
+      "vessel_id": "ship_nuestra_senora_de_la_buenadicha_1721",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_veracruz",
+      "date_display": "1721 Carrera de Indias register (Cádiz → Veracruz)",
+      "associated_record_year": 1721,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_2841_dep",
+        "ast_crespo_2841_arr",
+        "ast_crespo_2841_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Veracruz voyage register from AGI CONTRATACION,2918, N.4, R.2 in Crespo 2841."
+    },
+    {
+      "id": "route_crespo_6951_veracruz_cadiz",
+      "vessel_id": "ship_santa_rosa_maria_americana_1686",
+      "origin_place_id": "place_veracruz",
+      "destination_place_id": "place_cadiz",
+      "date_display": "1686 Carrera de Indias register (Veracruz → Cádiz)",
+      "associated_record_year": 1686,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6951_dep",
+        "ast_crespo_6951_arr",
+        "ast_crespo_6951_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Veracruz → Cádiz voyage register from AGI CONTRATACION, 2915, N.4, R.2 in Crespo 6951."
+    },
+    {
+      "id": "route_crespo_6100_cadiz_portobelo",
+      "vessel_id": "ship_nuestra_senora_del_rosario_y_san_miguel_1678",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_portobelo",
+      "date_display": "1678 Carrera de Indias register (Cádiz → Portobelo)",
+      "associated_record_year": 1678,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6100_dep",
+        "ast_crespo_6100_arr",
+        "ast_crespo_6100_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Portobelo voyage register from AGI CONTRATACION, 1231, N. 1 in Crespo 6100."
+    },
+    {
+      "id": "route_crespo_6949_portobelo_cadiz",
+      "vessel_id": "ship_senora_santa_ana_y_san_anton_1678",
+      "origin_place_id": "place_portobelo",
+      "destination_place_id": "place_cadiz",
+      "date_display": "1678 Carrera de Indias register (Portobelo → Cádiz)",
+      "associated_record_year": 1678,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6949_dep",
+        "ast_crespo_6949_arr",
+        "ast_crespo_6949_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Portobelo → Cádiz voyage register from AGI CONTRATACION, 2915, N.2,R.4, r.1 in Crespo 6949."
+    },
+    {
+      "id": "route_crespo_6931_cadiz_cartagena",
+      "vessel_id": "ship_san_ignacio_y_san_francisco_javier_1729",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_cartagena",
+      "date_display": "1729 Carrera de Indias register (Cádiz → Cartagena de Indias)",
+      "associated_record_year": 1729,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6931_dep",
+        "ast_crespo_6931_arr",
+        "ast_crespo_6931_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Cartagena de Indias voyage register from AGI CONTRATACION, 1622, N.6, R.1 in Crespo 6931."
+    },
+    {
+      "id": "route_crespo_7113_cartagena_portobelo",
+      "vessel_id": "ship_san_juan_bautista_1661",
+      "origin_place_id": "place_cartagena",
+      "destination_place_id": "place_portobelo",
+      "date_display": "1661 slave-trade voyage record (Cartagena de Indias → Portobelo)",
+      "associated_record_year": 1661,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7113_dep",
+        "ast_crespo_7113_arr",
+        "ast_crespo_7113_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Dutch-chartered forced-migration / slave-trade voyage ('Barco Negrero' in Crespo) documented in AGI Indiferente General 1668 and AGS Estado 8397, fols. 93-94; not a commercial Carrera de Indias fleet register."
+    },
+    {
+      "id": "route_crespo_6431_cadiz_havana",
+      "vessel_id": "ship_nuestra_senora_del_rosario_y_san_antonio_1673",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_havana",
+      "date_display": "1673 Carrera de Indias register (Cádiz → La Habana)",
+      "associated_record_year": 1673,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6431_dep",
+        "ast_crespo_6431_arr",
+        "ast_crespo_6431_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → La Habana voyage register from AGI CONTRATACION, 1222, N. 12 in Crespo 6431."
+    },
+    {
+      "id": "route_crespo_7488_puerto_rico_havana",
+      "vessel_id": "ship_el_santo_cristo_del_buen_viaje_1675",
+      "origin_place_id": "place_puerto_rico",
+      "destination_place_id": "place_havana",
+      "date_display": "1675 Carrera de Indias register (Puerto Rico → La Habana)",
+      "associated_record_year": 1675,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7488_dep",
+        "ast_crespo_7488_arr",
+        "ast_crespo_7488_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Puerto Rico → La Habana voyage register from AGI CONTRATACION, 1227, N.10 in Crespo 7488."
+    },
+    {
+      "id": "route_crespo_5921_cadiz_santo_domingo",
+      "vessel_id": "ship_san_juan_bautista_1650",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_santo_domingo",
+      "date_display": "1650 Carrera de Indias register (Cádiz → Santo Domingo)",
+      "associated_record_year": 1650,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_5921_dep",
+        "ast_crespo_5921_arr",
+        "ast_crespo_5921_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Santo Domingo voyage register from AGI CONTRATACION, 1197, N.8 in Crespo 5921."
+    },
+    {
+      "id": "route_crespo_6087_cadiz_santo_domingo",
+      "vessel_id": "ship_santo_cristo_de_zalamea_1674",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_santo_domingo",
+      "date_display": "1674–1675 Carrera de Indias register (Cádiz → Santo Domingo)",
+      "associated_record_year": 1674,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6087_dep",
+        "ast_crespo_6087_arr",
+        "ast_crespo_6087_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Santo Domingo voyage register from AGI CONTRATACION, 1225, N.1 in Crespo 6087."
     }
   ]
 }

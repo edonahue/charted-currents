@@ -5,9 +5,9 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "ed105dc97b59a98f98a9079e8484f4f14b9c7078e2608794777bd213449a10af",
-  "total_places_audited": 29,
-  "mapped_places_count": 19,
+  "mapping_file_sha256": "a9903b73aec7175ae0b0f3e63b654308aa5da970e56e9ba10863b6222b61e045",
+  "total_places_audited": 32,
+  "mapped_places_count": 22,
   "unmapped_places_count": 10,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
@@ -222,6 +222,39 @@
       "geographic_precision": "port_town",
       "source_qa_status": "SOURCE_LABEL_VERIFIED",
       "editorial_resolution_status": "accepted_by_external_review"
+    },
+    {
+      "canonical_place_id": "place_veracruz",
+      "canonical_name": "Veracruz",
+      "status": "mapped",
+      "crespo_lugar_id": 990,
+      "declared_source_label": "Veracruz",
+      "raw_table_label": "Veracruz",
+      "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "packet13_review_pending"
+    },
+    {
+      "canonical_place_id": "place_portobelo",
+      "canonical_name": "Portobelo",
+      "status": "mapped",
+      "crespo_lugar_id": 751,
+      "declared_source_label": "Portobelo",
+      "raw_table_label": "Portobelo",
+      "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "packet13_review_pending"
+    },
+    {
+      "canonical_place_id": "place_santo_domingo",
+      "canonical_name": "Santo Domingo",
+      "status": "mapped",
+      "crespo_lugar_id": 858,
+      "declared_source_label": "Santo Domingo",
+      "raw_table_label": "Santo Domingo",
+      "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "packet13_review_pending"
     },
     {
       "canonical_place_id": "place_st_domingo",

@@ -839,6 +839,84 @@
         ],
         "notes": "Recorded vicinity of prize capture for La Provincia de Zeelanda (1700) by Spanish corsair Manuel Duarte."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_veracruz",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.1342,
+          19.1738
+        ]
+      },
+      "properties": {
+        "id": "place_veracruz",
+        "canonical_name": "Veracruz",
+        "raw_source_name": "Veracruz",
+        "endonym": null,
+        "attestations": [],
+        "region": "New Spain",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "source_assertion_ids": [
+          "ast_crespo_2841_arr",
+          "ast_crespo_6951_dep"
+        ],
+        "notes": "Principal New Spain fleet terminal in Carrera de Indias registers (Crespo LUGARES 990)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_portobelo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6548,
+          9.5553
+        ]
+      },
+      "properties": {
+        "id": "place_portobelo",
+        "canonical_name": "Portobelo",
+        "raw_source_name": "Portobelo",
+        "endonym": null,
+        "attestations": [],
+        "region": "Spanish Main",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "source_assertion_ids": [
+          "ast_crespo_6100_arr",
+          "ast_crespo_6949_dep"
+        ],
+        "notes": "Isthmian Tierra Firme fleet terminal recorded in Carrera de Indias registers (Crespo LUGARES 751)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_santo_domingo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.8833,
+          18.4764
+        ]
+      },
+      "properties": {
+        "id": "place_santo_domingo",
+        "canonical_name": "Santo Domingo",
+        "raw_source_name": "Santo Domingo",
+        "endonym": null,
+        "attestations": [],
+        "region": "Greater Antilles",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "source_assertion_ids": [
+          "ast_crespo_5921_arr",
+          "ast_crespo_6087_arr"
+        ],
+        "notes": "Spanish colonial port and Audiencia seat on Hispaniola (Crespo LUGARES 858); kept distinct from French Saint-Domingue (place_st_domingo)."
+      }
     }
   ]
 }

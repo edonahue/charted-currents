@@ -2363,6 +2363,96 @@
       "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e120-094f-e053-09f0900ae341",
       "mets_manifest_url": "https://service.archief.nl/gaf/api/mets/v1/6de4c794-c8b3-4712-8f8a-cd510c8c86bd",
       "scan_count": 7
+    },
+    {
+      "id": "sr_crespo_navio_2841",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "2841",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION,2918, N.4, R.2"
+    },
+    {
+      "id": "sr_crespo_navio_6951",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "6951",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 2915, N.4, R.2"
+    },
+    {
+      "id": "sr_crespo_navio_6100",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "6100",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1231, N. 1"
+    },
+    {
+      "id": "sr_crespo_navio_6949",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "6949",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 2915, N.2,R.4, r.1"
+    },
+    {
+      "id": "sr_crespo_navio_6931",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "6931",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1622, N.6, R.1"
+    },
+    {
+      "id": "sr_crespo_navio_7113",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "7113",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "INDIFERENTE GENERAL, 1668 ; A.G.S.: Estado 8397, fols. 93-94"
+    },
+    {
+      "id": "sr_crespo_navio_6431",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "6431",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1222, N. 12"
+    },
+    {
+      "id": "sr_crespo_navio_7488",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "7488",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1227, N.10"
+    },
+    {
+      "id": "sr_crespo_navio_5921",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "5921",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1197, N.8"
+    },
+    {
+      "id": "sr_crespo_navio_6087",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "database_voyage_record",
+      "native_identifier": "6087",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1225, N.1"
     }
   ],
   "assertions": [
@@ -12760,6 +12850,396 @@
       "year": 1666,
       "date_as_recorded": "1666",
       "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_2841_name",
+      "source_record_id": "sr_crespo_navio_2841",
+      "field": "vessel_name",
+      "raw_value": "Nuestra Señora de la Buenadicha"
+    },
+    {
+      "id": "ast_crespo_2841_ton",
+      "source_record_id": "sr_crespo_navio_2841",
+      "field": "tonnage",
+      "raw_value": "116, 2/5"
+    },
+    {
+      "id": "ast_crespo_2841_year",
+      "source_record_id": "sr_crespo_navio_2841",
+      "field": "year",
+      "raw_value": "1721"
+    },
+    {
+      "id": "ast_crespo_2841_master",
+      "source_record_id": "sr_crespo_navio_2841",
+      "field": "master",
+      "raw_value": "Domingo de Eguía"
+    },
+    {
+      "id": "ast_crespo_2841_dep",
+      "source_record_id": "sr_crespo_navio_2841",
+      "field": "departure_port",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_2841_arr",
+      "source_record_id": "sr_crespo_navio_2841",
+      "field": "arrival_port",
+      "raw_value": "Veracruz"
+    },
+    {
+      "id": "ast_crespo_2841_fuente",
+      "source_record_id": "sr_crespo_navio_2841",
+      "field": "fuente",
+      "raw_value": "A.G.I. CONTRATACION,2918, N.4, R.2 ; Cádiz y el Atlántico& /García-Baquero G., A. Vol. 2, p. 14 ;A.G.I.: CONTRATACION, 2902B, LII, 317v"
+    },
+    {
+      "id": "ast_crespo_6951_name",
+      "source_record_id": "sr_crespo_navio_6951",
+      "field": "vessel_name",
+      "raw_value": "Santa Rosa María Americana"
+    },
+    {
+      "id": "ast_crespo_6951_year",
+      "source_record_id": "sr_crespo_navio_6951",
+      "field": "year",
+      "raw_value": "1686"
+    },
+    {
+      "id": "ast_crespo_6951_master",
+      "source_record_id": "sr_crespo_navio_6951",
+      "field": "master",
+      "raw_value": "Pedro Toscano"
+    },
+    {
+      "id": "ast_crespo_6951_dep",
+      "source_record_id": "sr_crespo_navio_6951",
+      "field": "departure_port",
+      "raw_value": "Veracruz"
+    },
+    {
+      "id": "ast_crespo_6951_arr",
+      "source_record_id": "sr_crespo_navio_6951",
+      "field": "arrival_port",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_6951_fuente",
+      "source_record_id": "sr_crespo_navio_6951",
+      "field": "fuente",
+      "raw_value": "A.G.I.: CONTRATACION, 2915, N.4, R.2"
+    },
+    {
+      "id": "ast_crespo_6100_name",
+      "source_record_id": "sr_crespo_navio_6100",
+      "field": "vessel_name",
+      "raw_value": "Nuestra Señora del rosario y San Miguel"
+    },
+    {
+      "id": "ast_crespo_6100_ton",
+      "source_record_id": "sr_crespo_navio_6100",
+      "field": "tonnage",
+      "raw_value": "99"
+    },
+    {
+      "id": "ast_crespo_6100_year",
+      "source_record_id": "sr_crespo_navio_6100",
+      "field": "year",
+      "raw_value": "1678"
+    },
+    {
+      "id": "ast_crespo_6100_master",
+      "source_record_id": "sr_crespo_navio_6100",
+      "field": "master",
+      "raw_value": "Juan Antonio de Esqueda y Osorio"
+    },
+    {
+      "id": "ast_crespo_6100_dep",
+      "source_record_id": "sr_crespo_navio_6100",
+      "field": "departure_port",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_6100_arr",
+      "source_record_id": "sr_crespo_navio_6100",
+      "field": "arrival_port",
+      "raw_value": "Portobelo"
+    },
+    {
+      "id": "ast_crespo_6100_fuente",
+      "source_record_id": "sr_crespo_navio_6100",
+      "field": "fuente",
+      "raw_value": "A.G.I.: CONTRATACION, 1231, N. 1"
+    },
+    {
+      "id": "ast_crespo_6949_name",
+      "source_record_id": "sr_crespo_navio_6949",
+      "field": "vessel_name",
+      "raw_value": "Señora Santa Ana y San Antón"
+    },
+    {
+      "id": "ast_crespo_6949_year",
+      "source_record_id": "sr_crespo_navio_6949",
+      "field": "year",
+      "raw_value": "1678"
+    },
+    {
+      "id": "ast_crespo_6949_master",
+      "source_record_id": "sr_crespo_navio_6949",
+      "field": "master",
+      "raw_value": "Jácome Damiano Rodríguez"
+    },
+    {
+      "id": "ast_crespo_6949_dep",
+      "source_record_id": "sr_crespo_navio_6949",
+      "field": "departure_port",
+      "raw_value": "Portobelo"
+    },
+    {
+      "id": "ast_crespo_6949_arr",
+      "source_record_id": "sr_crespo_navio_6949",
+      "field": "arrival_port",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_6949_fuente",
+      "source_record_id": "sr_crespo_navio_6949",
+      "field": "fuente",
+      "raw_value": "A.G.I.: CONTRATACION, 2915, N.2,R.4, r.1"
+    },
+    {
+      "id": "ast_crespo_6931_name",
+      "source_record_id": "sr_crespo_navio_6931",
+      "field": "vessel_name",
+      "raw_value": "San Ignacio y San Francisco Javier"
+    },
+    {
+      "id": "ast_crespo_6931_year",
+      "source_record_id": "sr_crespo_navio_6931",
+      "field": "year",
+      "raw_value": "1729"
+    },
+    {
+      "id": "ast_crespo_6931_master",
+      "source_record_id": "sr_crespo_navio_6931",
+      "field": "master",
+      "raw_value": "Juan Bautista Zamorategui"
+    },
+    {
+      "id": "ast_crespo_6931_dep",
+      "source_record_id": "sr_crespo_navio_6931",
+      "field": "departure_port",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_6931_arr",
+      "source_record_id": "sr_crespo_navio_6931",
+      "field": "arrival_port",
+      "raw_value": "Cartagena de Indias"
+    },
+    {
+      "id": "ast_crespo_6931_fuente",
+      "source_record_id": "sr_crespo_navio_6931",
+      "field": "fuente",
+      "raw_value": "A.G.I.: CONTRATACION, 1622, N.6, R.1 ; A.G.I.: CONTRATATCION, 2902B, 327r"
+    },
+    {
+      "id": "ast_crespo_7113_name",
+      "source_record_id": "sr_crespo_navio_7113",
+      "field": "vessel_name",
+      "raw_value": "San Juan Bautista"
+    },
+    {
+      "id": "ast_crespo_7113_year",
+      "source_record_id": "sr_crespo_navio_7113",
+      "field": "year",
+      "raw_value": "1661"
+    },
+    {
+      "id": "ast_crespo_7113_dep",
+      "source_record_id": "sr_crespo_navio_7113",
+      "field": "departure_port",
+      "raw_value": "Cartagena de Indias"
+    },
+    {
+      "id": "ast_crespo_7113_arr",
+      "source_record_id": "sr_crespo_navio_7113",
+      "field": "arrival_port",
+      "raw_value": "Portobelo"
+    },
+    {
+      "id": "ast_crespo_7113_fuente",
+      "source_record_id": "sr_crespo_navio_7113",
+      "field": "fuente",
+      "raw_value": "A.G.I.: INDIFERENTE GENERAL, 1668 ; A.G.S.: Estado 8397, fols. 93-94"
+    },
+    {
+      "id": "ast_crespo_6431_name",
+      "source_record_id": "sr_crespo_navio_6431",
+      "field": "vessel_name",
+      "raw_value": "Nuestra Señora del Rosario y San Antonio"
+    },
+    {
+      "id": "ast_crespo_6431_ton",
+      "source_record_id": "sr_crespo_navio_6431",
+      "field": "tonnage",
+      "raw_value": "290"
+    },
+    {
+      "id": "ast_crespo_6431_year",
+      "source_record_id": "sr_crespo_navio_6431",
+      "field": "year",
+      "raw_value": "1673"
+    },
+    {
+      "id": "ast_crespo_6431_master",
+      "source_record_id": "sr_crespo_navio_6431",
+      "field": "master",
+      "raw_value": "Juan de inciarte"
+    },
+    {
+      "id": "ast_crespo_6431_dep",
+      "source_record_id": "sr_crespo_navio_6431",
+      "field": "departure_port",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_6431_arr",
+      "source_record_id": "sr_crespo_navio_6431",
+      "field": "arrival_port",
+      "raw_value": "La Habana"
+    },
+    {
+      "id": "ast_crespo_6431_fuente",
+      "source_record_id": "sr_crespo_navio_6431",
+      "field": "fuente",
+      "raw_value": "A.G.I.: CONTRATACION, 1222, N. 12"
+    },
+    {
+      "id": "ast_crespo_7488_name",
+      "source_record_id": "sr_crespo_navio_7488",
+      "field": "vessel_name",
+      "raw_value": "El Santo Cristo del Buen Viaje"
+    },
+    {
+      "id": "ast_crespo_7488_ton",
+      "source_record_id": "sr_crespo_navio_7488",
+      "field": "tonnage",
+      "raw_value": "180"
+    },
+    {
+      "id": "ast_crespo_7488_year",
+      "source_record_id": "sr_crespo_navio_7488",
+      "field": "year",
+      "raw_value": "1675"
+    },
+    {
+      "id": "ast_crespo_7488_master",
+      "source_record_id": "sr_crespo_navio_7488",
+      "field": "master",
+      "raw_value": "Antonio Navarro"
+    },
+    {
+      "id": "ast_crespo_7488_dep",
+      "source_record_id": "sr_crespo_navio_7488",
+      "field": "departure_port",
+      "raw_value": "Puerto Rico"
+    },
+    {
+      "id": "ast_crespo_7488_arr",
+      "source_record_id": "sr_crespo_navio_7488",
+      "field": "arrival_port",
+      "raw_value": "La Habana"
+    },
+    {
+      "id": "ast_crespo_7488_fuente",
+      "source_record_id": "sr_crespo_navio_7488",
+      "field": "fuente",
+      "raw_value": "A.G.I.: CONTRATACION, 1227, N.10"
+    },
+    {
+      "id": "ast_crespo_5921_name",
+      "source_record_id": "sr_crespo_navio_5921",
+      "field": "vessel_name",
+      "raw_value": "San Juan Bautista"
+    },
+    {
+      "id": "ast_crespo_5921_ton",
+      "source_record_id": "sr_crespo_navio_5921",
+      "field": "tonnage",
+      "raw_value": "240"
+    },
+    {
+      "id": "ast_crespo_5921_year",
+      "source_record_id": "sr_crespo_navio_5921",
+      "field": "year",
+      "raw_value": "1650"
+    },
+    {
+      "id": "ast_crespo_5921_master",
+      "source_record_id": "sr_crespo_navio_5921",
+      "field": "master",
+      "raw_value": "Fernando de Olivares Castillejo"
+    },
+    {
+      "id": "ast_crespo_5921_dep",
+      "source_record_id": "sr_crespo_navio_5921",
+      "field": "departure_port",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_5921_arr",
+      "source_record_id": "sr_crespo_navio_5921",
+      "field": "arrival_port",
+      "raw_value": "Santo Domingo"
+    },
+    {
+      "id": "ast_crespo_5921_fuente",
+      "source_record_id": "sr_crespo_navio_5921",
+      "field": "fuente",
+      "raw_value": "A.G.I.: CONTRATACION, 1197, N.8"
+    },
+    {
+      "id": "ast_crespo_6087_name",
+      "source_record_id": "sr_crespo_navio_6087",
+      "field": "vessel_name",
+      "raw_value": "Santo Cristo de Zalamea y Nuestra Señora de Altagracia"
+    },
+    {
+      "id": "ast_crespo_6087_ton",
+      "source_record_id": "sr_crespo_navio_6087",
+      "field": "tonnage",
+      "raw_value": "192"
+    },
+    {
+      "id": "ast_crespo_6087_year",
+      "source_record_id": "sr_crespo_navio_6087",
+      "field": "year",
+      "raw_value": "1674-1675"
+    },
+    {
+      "id": "ast_crespo_6087_master",
+      "source_record_id": "sr_crespo_navio_6087",
+      "field": "master",
+      "raw_value": "Martín de Echevarría Zornoza"
+    },
+    {
+      "id": "ast_crespo_6087_dep",
+      "source_record_id": "sr_crespo_navio_6087",
+      "field": "departure_port",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_6087_arr",
+      "source_record_id": "sr_crespo_navio_6087",
+      "field": "arrival_port",
+      "raw_value": "Santo Domingo"
+    },
+    {
+      "id": "ast_crespo_6087_fuente",
+      "source_record_id": "sr_crespo_navio_6087",
+      "field": "fuente",
+      "raw_value": "A.G.I.: CONTRATACION, 1225, N.1"
     }
   ]
 }

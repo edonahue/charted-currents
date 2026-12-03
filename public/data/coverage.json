@@ -38,17 +38,27 @@
       "description": "TODOSNAVIOS table scope derived via automated profiler (CSIC ODC-DbCL)."
     },
     "project_reviewed_sample": {
-      "start_year": 1684,
-      "end_year": 1706,
+      "start_year": 1650,
+      "end_year": 1729,
       "sample_type": "discrete_carrera_records",
       "discrete_years": [
+        1650,
+        1661,
+        1673,
+        1674,
+        1675,
+        1678,
         1684,
+        1686,
         1694,
         1695,
-        1706
+        1700,
+        1706,
+        1721,
+        1729
       ],
-      "record_count": 4,
-      "caveat": "Discrete reviewed Carrera de Indias registers calling at Havana and transatlantic routes (1684, 1694, 1695, 1706)."
+      "record_count": 16,
+      "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 16 records); non-continuous sample."
     }
   }
 ]

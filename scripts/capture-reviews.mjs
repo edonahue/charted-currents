@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(29)"),
-      `Locator browser shows current published places count of 29 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(32)"),
+      `Locator browser shows current published places count of 32 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -1237,8 +1237,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(cadizHavanaCheck?.result?.value?.title === "Cádiz → Havana", "Cádiz → Havana route selected in inspector");
-    assert(cadizHavanaCheck?.result?.value?.subtitle?.includes("3 documented vessel voyages"), "Cádiz → Havana route subtitle indicates 3 documented vessel voyages in corpus");
-    assert(cadizHavanaCheck?.result?.value?.rowCount === 3, "Cádiz → Havana route lists all 3 constituent voyages (1684, 1695, 1706)");
+    assert(cadizHavanaCheck?.result?.value?.subtitle?.includes("4 documented vessel voyages"), "Cádiz → Havana route subtitle indicates 4 documented vessel voyages in corpus");
+    assert(cadizHavanaCheck?.result?.value?.rowCount === 4, "Cádiz → Havana route lists all 4 constituent voyages (1673, 1684, 1695, 1706)");
 
     // Test dynamic filter subtitle update on multi-period edge
     await send("Runtime.evaluate", {
@@ -1257,7 +1257,7 @@ async function runReviewSuite() {
       })()`,
       returnByValue: true,
     });
-    assert(cadizFilteredCheck?.result?.value?.subtitle?.includes("2 of 3 documented voyages in current period focus"), "Cádiz → Havana subtitle dynamically evaluates active constituent count (2 of 3) under 1684–1695 period focus");
+    assert(cadizFilteredCheck?.result?.value?.subtitle?.includes("2 of 4 documented voyages in current period focus"), "Cádiz → Havana subtitle dynamically evaluates active constituent count (2 of 4) under 1684–1695 period focus");
     assert(cadizFilteredCheck?.result?.value?.hasOutOfPeriodBadge, "1706 voyage correctly displays 'Outside Focus' badge under 1684–1695 period focus");
 
     // Capture Cádiz -> Havana route screenshot

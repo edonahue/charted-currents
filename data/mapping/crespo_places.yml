@@ -11,7 +11,7 @@
 version: "1.0.0"
 source_dataset: "Crespo DynCoopNet (CSIC ODC-DbCL)"
 source_table: "raw_lugares"
-review_status: "accepted_by_external_review"
+review_status: "packet13_review_pending"
 
 mappings:
   - canonical_place_id: "place_cadiz"
@@ -185,6 +185,33 @@ mappings:
     rationale: "Direct reviewed toponym resolution: canonical 'Port Mahon, Minorca' ↔ Crespo 'Port Mahon' LUGARES 749."
     editorial_review: "accepted_by_external_review"
 
+  - canonical_place_id: "place_veracruz"
+    canonical_name: "Veracruz"
+    status: "mapped"
+    crespo_lugar_id: 990
+    crespo_source_label: "Veracruz"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution (Packet 13): canonical 'Veracruz' ↔ Crespo 'Veracruz' LUGARES 990."
+    editorial_review: "packet13_review_pending"
+
+  - canonical_place_id: "place_portobelo"
+    canonical_name: "Portobelo"
+    status: "mapped"
+    crespo_lugar_id: 751
+    crespo_source_label: "Portobelo"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution (Packet 13): canonical 'Portobelo' ↔ Crespo 'Portobelo' LUGARES 751."
+    editorial_review: "packet13_review_pending"
+
+  - canonical_place_id: "place_santo_domingo"
+    canonical_name: "Santo Domingo"
+    status: "mapped"
+    crespo_lugar_id: 858
+    crespo_source_label: "Santo Domingo"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution (Packet 13): Spanish colonial 'Santo Domingo' ↔ Crespo 'Santo Domingo' LUGARES 858; excludes LUGARES 859 'Santo Domingo (La Rioja)' and remains strictly distinct from French 'Saint-Domingue (Hispaniola)' (place_st_domingo)."
+    editorial_review: "packet13_review_pending"
+
   # Unmapped places lacking established Crespo LUGARES resolution
   - canonical_place_id: "place_st_domingo"
     canonical_name: "Saint-Domingue (Hispaniola)"
@@ -192,7 +219,7 @@ mappings:
     crespo_lugar_id: null
     crespo_source_label: null
     geographic_precision: "colony_or_island"
-    rationale: "No reviewed Crespo LUGARES resolution established; potential collision between French Saint-Domingue and Spanish colonial Santo Domingo (LUGARES 858) requires source-specific historical reconciliation."
+    rationale: "No reviewed Crespo LUGARES resolution established for French Saint-Domingue; Spanish colonial Santo Domingo (LUGARES 858) is tracked separately as place_santo_domingo to prevent imperial/toponym conflation."
     editorial_review: "accepted_by_external_review"
 
   - canonical_place_id: "place_port_royal"

@@ -84,6 +84,7 @@ def audit_mappings():
         lugar_id = m.get("crespo_lugar_id")
         declared_label = m.get("crespo_source_label")
         precision = m.get("geographic_precision")
+        editorial_review = m.get("editorial_review", "unresolved")
 
         # Check duplicate canonical places
         if can_id in seen_canonical_ids:
@@ -105,7 +106,7 @@ def audit_mappings():
                 "raw_table_label": None,
                 "geographic_precision": precision,
                 "source_qa_status": "EXPLICIT_UNMAPPED",
-                "editorial_resolution_status": "accepted_by_external_review"
+                "editorial_resolution_status": editorial_review
             })
         elif status == "mapped":
             mapped_count += 1
@@ -162,7 +163,7 @@ def audit_mappings():
                         "raw_table_label": raw_label,
                         "geographic_precision": precision,
                         "source_qa_status": "SOURCE_LABEL_VERIFIED",
-                        "editorial_resolution_status": "accepted_by_external_review"
+                        "editorial_resolution_status": editorial_review
                     })
         else:
             sys.stderr.write(f"Error: Invalid mapping status '{status}' for place '{can_id}'. Must be 'mapped' or 'unmapped'.\n")

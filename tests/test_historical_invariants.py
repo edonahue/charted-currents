@@ -190,13 +190,13 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 22 verified vessels (18 baseline + 3 Packet 6 + 1 Packet 9) and 21 archival routes across 16 display edges."""
+        """Corpus must contain exactly 32 verified vessels (22 prior + 10 Packet 13) and 31 archival routes across 24 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 22, f"Expected 22 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 32, f"Expected 32 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
-        self.assertEqual(len(archival_routes), 21, f"Expected 21 archival routes, found {len(archival_routes)}")
+        self.assertEqual(len(archival_routes), 31, f"Expected 31 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
-        self.assertEqual(len(display_edges), 16, f"Expected 16 display edges, found {len(display_edges)}")
+        self.assertEqual(len(display_edges), 24, f"Expected 24 display edges, found {len(display_edges)}")
 
     def test_packet6_recorded_goods_invariants(self):
         """Packet 6 Recorded Goods occurrences must preserve exact counts, provenance, and ethical boundaries."""
@@ -262,7 +262,7 @@ class TestHistoricalInvariants(unittest.TestCase):
             props = feature["properties"]
             self.assertIn("associated_record_year", props)
             self.assertIsInstance(props["associated_record_year"], int)
-            self.assertTrue(1680 <= props["associated_record_year"] <= 1715)
+            self.assertTrue(1650 <= props["associated_record_year"] <= 1730)
             self.assertIn(props["temporal_extent"]["temporal_basis"], ["capture_record", "historical_record"])
             self.assertIn("record_count", props)
             self.assertIsInstance(props["record_count"], int)
@@ -285,10 +285,10 @@ class TestHistoricalInvariants(unittest.TestCase):
 
         self.assertIn("display_edge_place_cadiz_place_havana", edges_by_id)
         ch = edges_by_id["display_edge_place_cadiz_place_havana"]
-        self.assertEqual(ch["record_count"], 3)
-        self.assertEqual(len(ch["constituent_vessel_ids"]), 3)
-        self.assertEqual(len(ch["constituent_route_ids"]), 3)
-        self.assertEqual(ch["member_years"], [1684, 1695, 1706])
+        self.assertEqual(ch["record_count"], 4)
+        self.assertEqual(len(ch["constituent_vessel_ids"]), 4)
+        self.assertEqual(len(ch["constituent_route_ids"]), 4)
+        self.assertEqual(ch["member_years"], [1673, 1684, 1695, 1706])
 
     def test_crespo_garrote_recurring_master_depth(self):
         """Garrote entity resolution must maintain evidence chain, probable_match state, and member occurrence years."""

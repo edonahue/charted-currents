@@ -804,6 +804,317 @@
         "ast_na_391_master",
         "ast_na_391_year"
       ]
+    },
+    {
+      "id": "occ_crespo_2841",
+      "source_record_id": "sr_crespo_navio_2841",
+      "record_context": "voyage_register",
+      "raw_name": "Nuestra Señora de la Buenadicha",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora de la Buenadicha",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_2841",
+          "normalized_search_key": "nuestra senora de la buenadicha"
+        },
+        {
+          "raw_name": "La Ninfa",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "historical_variant",
+          "source_record_id": "sr_crespo_navio_2841",
+          "normalized_search_key": "la ninfa"
+        }
+      ],
+      "recorded_year": 1721,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Veracruz",
+      "archival_register_reference": "AGI CONTRATACION,2918, N.4, R.2",
+      "assertion_ids": [
+        "ast_crespo_2841_name",
+        "ast_crespo_2841_ton",
+        "ast_crespo_2841_year",
+        "ast_crespo_2841_master",
+        "ast_crespo_2841_dep",
+        "ast_crespo_2841_arr",
+        "ast_crespo_2841_fuente"
+      ],
+      "raw_tonnage": "116, 2/5",
+      "recorded_master": "Domingo de Eguía"
+    },
+    {
+      "id": "occ_crespo_6951",
+      "source_record_id": "sr_crespo_navio_6951",
+      "record_context": "voyage_register",
+      "raw_name": "Santa Rosa María Americana",
+      "attestations": [
+        {
+          "raw_name": "Santa Rosa María Americana",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6951",
+          "normalized_search_key": "santa rosa maria americana"
+        }
+      ],
+      "recorded_year": 1686,
+      "recorded_voyage_origin": "Veracruz",
+      "recorded_voyage_destination": "Cádiz",
+      "archival_register_reference": "AGI CONTRATACION, 2915, N.4, R.2",
+      "assertion_ids": [
+        "ast_crespo_6951_name",
+        "ast_crespo_6951_year",
+        "ast_crespo_6951_master",
+        "ast_crespo_6951_dep",
+        "ast_crespo_6951_arr",
+        "ast_crespo_6951_fuente"
+      ],
+      "recorded_master": "Pedro Toscano"
+    },
+    {
+      "id": "occ_crespo_6100",
+      "source_record_id": "sr_crespo_navio_6100",
+      "record_context": "voyage_register",
+      "raw_name": "Nuestra Señora del rosario y San Miguel",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora del rosario y San Miguel",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6100",
+          "normalized_search_key": "nuestra senora del rosario y san miguel"
+        }
+      ],
+      "recorded_year": 1678,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Portobelo",
+      "archival_register_reference": "AGI CONTRATACION, 1231, N. 1",
+      "assertion_ids": [
+        "ast_crespo_6100_name",
+        "ast_crespo_6100_ton",
+        "ast_crespo_6100_year",
+        "ast_crespo_6100_master",
+        "ast_crespo_6100_dep",
+        "ast_crespo_6100_arr",
+        "ast_crespo_6100_fuente"
+      ],
+      "raw_tonnage": "99",
+      "recorded_master": "Juan Antonio de Esqueda y Osorio",
+      "fleet_convoy_display": "Galeones de 1678 (1678)"
+    },
+    {
+      "id": "occ_crespo_6949",
+      "source_record_id": "sr_crespo_navio_6949",
+      "record_context": "voyage_register",
+      "raw_name": "Señora Santa Ana y San Antón",
+      "attestations": [
+        {
+          "raw_name": "Señora Santa Ana y San Antón",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6949",
+          "normalized_search_key": "senora santa ana y san anton"
+        }
+      ],
+      "recorded_year": 1678,
+      "recorded_voyage_origin": "Portobelo",
+      "recorded_voyage_destination": "Cádiz",
+      "archival_register_reference": "AGI CONTRATACION, 2915, N.2,R.4, r.1",
+      "assertion_ids": [
+        "ast_crespo_6949_name",
+        "ast_crespo_6949_year",
+        "ast_crespo_6949_master",
+        "ast_crespo_6949_dep",
+        "ast_crespo_6949_arr",
+        "ast_crespo_6949_fuente"
+      ],
+      "recorded_master": "Jácome Damiano Rodríguez"
+    },
+    {
+      "id": "occ_crespo_6931",
+      "source_record_id": "sr_crespo_navio_6931",
+      "record_context": "voyage_register",
+      "raw_name": "San Ignacio y San Francisco Javier",
+      "attestations": [
+        {
+          "raw_name": "San Ignacio y San Francisco Javier",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6931",
+          "normalized_search_key": "san ignacio y san francisco javier"
+        }
+      ],
+      "recorded_year": 1729,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Cartagena de Indias",
+      "archival_register_reference": "AGI CONTRATACION, 1622, N.6, R.1",
+      "assertion_ids": [
+        "ast_crespo_6931_name",
+        "ast_crespo_6931_year",
+        "ast_crespo_6931_master",
+        "ast_crespo_6931_dep",
+        "ast_crespo_6931_arr",
+        "ast_crespo_6931_fuente"
+      ],
+      "recorded_master": "Juan Bautista Zamorategui"
+    },
+    {
+      "id": "occ_crespo_7113",
+      "source_record_id": "sr_crespo_navio_7113",
+      "record_context": "slave_trade_voyage_record",
+      "raw_name": "San Juan Bautista",
+      "attestations": [
+        {
+          "raw_name": "San Juan Bautista",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7113",
+          "normalized_search_key": "san juan bautista"
+        }
+      ],
+      "recorded_year": 1661,
+      "recorded_voyage_origin": "Cartagena de Indias",
+      "recorded_voyage_destination": "Portobelo",
+      "archival_register_reference": "AGI Indiferente General 1668 ; AGS Estado 8397, fols. 93-94",
+      "assertion_ids": [
+        "ast_crespo_7113_name",
+        "ast_crespo_7113_year",
+        "ast_crespo_7113_dep",
+        "ast_crespo_7113_arr",
+        "ast_crespo_7113_fuente"
+      ]
+    },
+    {
+      "id": "occ_crespo_6431",
+      "source_record_id": "sr_crespo_navio_6431",
+      "record_context": "voyage_register",
+      "raw_name": "Nuestra Señora del Rosario y San Antonio",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora del Rosario y San Antonio",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6431",
+          "normalized_search_key": "nuestra senora del rosario y san antonio"
+        }
+      ],
+      "recorded_year": 1673,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "La Habana",
+      "archival_register_reference": "AGI CONTRATACION, 1222, N. 12",
+      "assertion_ids": [
+        "ast_crespo_6431_name",
+        "ast_crespo_6431_ton",
+        "ast_crespo_6431_year",
+        "ast_crespo_6431_master",
+        "ast_crespo_6431_dep",
+        "ast_crespo_6431_arr",
+        "ast_crespo_6431_fuente"
+      ],
+      "raw_tonnage": "290",
+      "recorded_master": "Juan de inciarte",
+      "fleet_convoy_display": "Flota de 1673 (1673)"
+    },
+    {
+      "id": "occ_crespo_7488",
+      "source_record_id": "sr_crespo_navio_7488",
+      "record_context": "voyage_register",
+      "raw_name": "El Santo Cristo del Buen Viaje",
+      "attestations": [
+        {
+          "raw_name": "El Santo Cristo del Buen Viaje",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7488",
+          "normalized_search_key": "el santo cristo del buen viaje"
+        }
+      ],
+      "recorded_year": 1675,
+      "recorded_voyage_origin": "Puerto Rico",
+      "recorded_voyage_destination": "La Habana",
+      "archival_register_reference": "AGI CONTRATACION, 1227, N.10",
+      "assertion_ids": [
+        "ast_crespo_7488_name",
+        "ast_crespo_7488_ton",
+        "ast_crespo_7488_year",
+        "ast_crespo_7488_master",
+        "ast_crespo_7488_dep",
+        "ast_crespo_7488_arr",
+        "ast_crespo_7488_fuente"
+      ],
+      "raw_tonnage": "180",
+      "recorded_master": "Antonio Navarro",
+      "fleet_convoy_display": "Flota de 1664 (1675)"
+    },
+    {
+      "id": "occ_crespo_5921",
+      "source_record_id": "sr_crespo_navio_5921",
+      "record_context": "voyage_register",
+      "raw_name": "San Juan Bautista",
+      "attestations": [
+        {
+          "raw_name": "San Juan Bautista",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_5921",
+          "normalized_search_key": "san juan bautista"
+        }
+      ],
+      "recorded_year": 1650,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Santo Domingo",
+      "archival_register_reference": "AGI CONTRATACION, 1197, N.8",
+      "assertion_ids": [
+        "ast_crespo_5921_name",
+        "ast_crespo_5921_ton",
+        "ast_crespo_5921_year",
+        "ast_crespo_5921_master",
+        "ast_crespo_5921_dep",
+        "ast_crespo_5921_arr",
+        "ast_crespo_5921_fuente"
+      ],
+      "raw_tonnage": "240",
+      "recorded_master": "Fernando de Olivares Castillejo"
+    },
+    {
+      "id": "occ_crespo_6087",
+      "source_record_id": "sr_crespo_navio_6087",
+      "record_context": "voyage_register",
+      "raw_name": "Santo Cristo de Zalamea y Nuestra Señora de Altagracia",
+      "attestations": [
+        {
+          "raw_name": "Santo Cristo de Zalamea y Nuestra Señora de Altagracia",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6087",
+          "normalized_search_key": "santo cristo de zalamea y nuestra senora de altagracia"
+        }
+      ],
+      "recorded_year": 1674,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Santo Domingo",
+      "archival_register_reference": "AGI CONTRATACION, 1225, N.1",
+      "assertion_ids": [
+        "ast_crespo_6087_name",
+        "ast_crespo_6087_ton",
+        "ast_crespo_6087_year",
+        "ast_crespo_6087_master",
+        "ast_crespo_6087_dep",
+        "ast_crespo_6087_arr",
+        "ast_crespo_6087_fuente"
+      ],
+      "raw_tonnage": "192",
+      "recorded_master": "Martín de Echevarría Zornoza"
     }
   ],
   "crew_occurrences": [
@@ -5304,6 +5615,242 @@
       "capture_display": "High Court of Admiralty prize papers (1666, HCA 32-11.380 / 11.391)",
       "master_display": "Antonio de Witte",
       "register_display": "NL-HaNA 2.22.24, inv. nr. HCA 32-11.380 / 11.391"
+    },
+    {
+      "id": "ship_nuestra_senora_de_la_buenadicha_1721",
+      "canonical_name": "Nuestra Señora de la Buenadicha",
+      "disambiguation_display": "1721 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora de la Buenadicha",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_2841",
+          "normalized_search_key": "nuestra senora de la buenadicha"
+        },
+        {
+          "raw_name": "La Ninfa",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "historical_variant",
+          "source_record_id": "sr_crespo_navio_2841",
+          "normalized_search_key": "la ninfa"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_2841"
+      ],
+      "voyage_display": "1721 voyage from Cádiz to Veracruz",
+      "register_display": "Registered in AGI CONTRATACION,2918, N.4, R.2",
+      "reported_burden_display": "Recorded tonnage: 116, 2/5",
+      "master_display": "Master: Domingo de Eguía"
+    },
+    {
+      "id": "ship_santa_rosa_maria_americana_1686",
+      "canonical_name": "Santa Rosa María Americana",
+      "disambiguation_display": "1686 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "Santa Rosa María Americana",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6951",
+          "normalized_search_key": "santa rosa maria americana"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6951"
+      ],
+      "voyage_display": "1686 voyage from Veracruz to Cádiz",
+      "register_display": "Registered in AGI CONTRATACION, 2915, N.4, R.2",
+      "master_display": "Master: Pedro Toscano"
+    },
+    {
+      "id": "ship_nuestra_senora_del_rosario_y_san_miguel_1678",
+      "canonical_name": "Nuestra Señora del rosario y San Miguel",
+      "disambiguation_display": "1678 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora del rosario y San Miguel",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6100",
+          "normalized_search_key": "nuestra senora del rosario y san miguel"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6100"
+      ],
+      "voyage_display": "1678 voyage from Cádiz to Portobelo",
+      "register_display": "Registered in AGI CONTRATACION, 1231, N. 1",
+      "reported_burden_display": "Recorded tonnage: 99",
+      "master_display": "Master: Juan Antonio de Esqueda y Osorio",
+      "fleet_display": "Galeones de 1678 (1678)"
+    },
+    {
+      "id": "ship_senora_santa_ana_y_san_anton_1678",
+      "canonical_name": "Señora Santa Ana y San Antón",
+      "disambiguation_display": "1678 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "Señora Santa Ana y San Antón",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6949",
+          "normalized_search_key": "senora santa ana y san anton"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6949"
+      ],
+      "voyage_display": "1678 voyage from Portobelo to Cádiz",
+      "register_display": "Registered in AGI CONTRATACION, 2915, N.2,R.4, r.1",
+      "master_display": "Master: Jácome Damiano Rodríguez"
+    },
+    {
+      "id": "ship_san_ignacio_y_san_francisco_javier_1729",
+      "canonical_name": "San Ignacio y San Francisco Javier",
+      "disambiguation_display": "1729 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "San Ignacio y San Francisco Javier",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6931",
+          "normalized_search_key": "san ignacio y san francisco javier"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6931"
+      ],
+      "voyage_display": "1729 voyage from Cádiz to Cartagena",
+      "register_display": "Registered in AGI CONTRATACION, 1622, N.6, R.1",
+      "master_display": "Master: Juan Bautista Zamorategui"
+    },
+    {
+      "id": "ship_san_juan_bautista_1661",
+      "canonical_name": "San Juan Bautista",
+      "disambiguation_display": "1661 Slave-Trade Record (AGI/AGS)",
+      "attestations": [
+        {
+          "raw_name": "San Juan Bautista",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7113",
+          "normalized_search_key": "san juan bautista"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_7113"
+      ],
+      "voyage_display": "1661 voyage from Cartagena to Portobelo",
+      "register_display": "Cited in AGI Indiferente General 1668 & AGS Estado 8397"
+    },
+    {
+      "id": "ship_nuestra_senora_del_rosario_y_san_antonio_1673",
+      "canonical_name": "Nuestra Señora del Rosario y San Antonio",
+      "disambiguation_display": "1673 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora del Rosario y San Antonio",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6431",
+          "normalized_search_key": "nuestra senora del rosario y san antonio"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6431"
+      ],
+      "voyage_display": "1673 voyage from Cádiz to Havana",
+      "register_display": "Registered in AGI CONTRATACION, 1222, N. 12",
+      "reported_burden_display": "Recorded tonnage: 290",
+      "master_display": "Master: Juan de inciarte",
+      "fleet_display": "Flota de 1673 (1673)"
+    },
+    {
+      "id": "ship_el_santo_cristo_del_buen_viaje_1675",
+      "canonical_name": "El Santo Cristo del Buen Viaje",
+      "disambiguation_display": "1675 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "El Santo Cristo del Buen Viaje",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7488",
+          "normalized_search_key": "el santo cristo del buen viaje"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_7488"
+      ],
+      "voyage_display": "1675 voyage from Puerto Rico to Havana",
+      "register_display": "Registered in AGI CONTRATACION, 1227, N.10",
+      "reported_burden_display": "Recorded tonnage: 180",
+      "master_display": "Master: Antonio Navarro",
+      "fleet_display": "Flota de 1664 (1675)"
+    },
+    {
+      "id": "ship_san_juan_bautista_1650",
+      "canonical_name": "San Juan Bautista",
+      "disambiguation_display": "1650 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "San Juan Bautista",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_5921",
+          "normalized_search_key": "san juan bautista"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_5921"
+      ],
+      "voyage_display": "1650 voyage from Cádiz to Santo Domingo",
+      "register_display": "Registered in AGI CONTRATACION, 1197, N.8",
+      "reported_burden_display": "Recorded tonnage: 240",
+      "master_display": "Master: Fernando de Olivares Castillejo"
+    },
+    {
+      "id": "ship_santo_cristo_de_zalamea_1674",
+      "canonical_name": "Santo Cristo de Zalamea y Nuestra Señora de Altagracia",
+      "disambiguation_display": "1674–1675 Carrera Register",
+      "attestations": [
+        {
+          "raw_name": "Santo Cristo de Zalamea y Nuestra Señora de Altagracia",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6087",
+          "normalized_search_key": "santo cristo de zalamea y nuestra senora de altagracia"
+        }
+      ],
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6087"
+      ],
+      "voyage_display": "1674–1675 voyage from Cádiz to Santo Domingo",
+      "register_display": "Registered in AGI CONTRATACION, 1225, N.1",
+      "reported_burden_display": "Recorded tonnage: 192",
+      "master_display": "Master: Martín de Echevarría Zornoza"
     }
   ],
   "persons": [
@@ -5739,6 +6286,131 @@
         "ast_na_391_master",
         "ast_na_391_year",
         "ast_na_391_ship_name"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_2841",
+      "target_entity_id": "ship_nuestra_senora_de_la_buenadicha_1721",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_2841_name",
+        "ast_crespo_2841_ton",
+        "ast_crespo_2841_year",
+        "ast_crespo_2841_master",
+        "ast_crespo_2841_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6951",
+      "target_entity_id": "ship_santa_rosa_maria_americana_1686",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_6951_name",
+        "ast_crespo_6951_year",
+        "ast_crespo_6951_master",
+        "ast_crespo_6951_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6100",
+      "target_entity_id": "ship_nuestra_senora_del_rosario_y_san_miguel_1678",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_6100_name",
+        "ast_crespo_6100_ton",
+        "ast_crespo_6100_year",
+        "ast_crespo_6100_master",
+        "ast_crespo_6100_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6949",
+      "target_entity_id": "ship_senora_santa_ana_y_san_anton_1678",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_6949_name",
+        "ast_crespo_6949_year",
+        "ast_crespo_6949_master",
+        "ast_crespo_6949_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6931",
+      "target_entity_id": "ship_san_ignacio_y_san_francisco_javier_1729",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_6931_name",
+        "ast_crespo_6931_year",
+        "ast_crespo_6931_master",
+        "ast_crespo_6931_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_7113",
+      "target_entity_id": "ship_san_juan_bautista_1661",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_7113_name",
+        "ast_crespo_7113_year",
+        "ast_crespo_7113_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6431",
+      "target_entity_id": "ship_nuestra_senora_del_rosario_y_san_antonio_1673",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_6431_name",
+        "ast_crespo_6431_ton",
+        "ast_crespo_6431_year",
+        "ast_crespo_6431_master",
+        "ast_crespo_6431_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_7488",
+      "target_entity_id": "ship_el_santo_cristo_del_buen_viaje_1675",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_7488_name",
+        "ast_crespo_7488_ton",
+        "ast_crespo_7488_year",
+        "ast_crespo_7488_master",
+        "ast_crespo_7488_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_5921",
+      "target_entity_id": "ship_san_juan_bautista_1650",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_5921_name",
+        "ast_crespo_5921_ton",
+        "ast_crespo_5921_year",
+        "ast_crespo_5921_master",
+        "ast_crespo_5921_fuente"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6087",
+      "target_entity_id": "ship_santo_cristo_de_zalamea_1674",
+      "resolution_state": "documented_identity",
+      "resolver": "human_editor_review",
+      "evidence_assertions": [
+        "ast_crespo_6087_name",
+        "ast_crespo_6087_ton",
+        "ast_crespo_6087_year",
+        "ast_crespo_6087_master",
+        "ast_crespo_6087_fuente"
       ]
     }
   ],
@@ -6334,6 +7006,57 @@
           "normalized_search_key": "puerto rico"
         }
       ]
+    },
+    {
+      "id": "place_veracruz",
+      "canonical_name": "Veracruz",
+      "raw_source_name": "Veracruz",
+      "region": "New Spain",
+      "geographic_precision": "port_city",
+      "coordinates": [
+        -96.1342,
+        19.1738
+      ],
+      "geometry_provenance": "modern_navigation_reference_coordinate",
+      "notes": "Principal New Spain fleet terminal in Carrera de Indias registers (Crespo LUGARES 990).",
+      "source_assertion_ids": [
+        "ast_crespo_2841_arr",
+        "ast_crespo_6951_dep"
+      ]
+    },
+    {
+      "id": "place_portobelo",
+      "canonical_name": "Portobelo",
+      "raw_source_name": "Portobelo",
+      "region": "Spanish Main",
+      "geographic_precision": "port_city",
+      "coordinates": [
+        -79.6548,
+        9.5553
+      ],
+      "geometry_provenance": "modern_navigation_reference_coordinate",
+      "notes": "Isthmian Tierra Firme fleet terminal recorded in Carrera de Indias registers (Crespo LUGARES 751).",
+      "source_assertion_ids": [
+        "ast_crespo_6100_arr",
+        "ast_crespo_6949_dep"
+      ]
+    },
+    {
+      "id": "place_santo_domingo",
+      "canonical_name": "Santo Domingo",
+      "raw_source_name": "Santo Domingo",
+      "region": "Greater Antilles",
+      "geographic_precision": "port_city",
+      "coordinates": [
+        -69.8833,
+        18.4764
+      ],
+      "geometry_provenance": "modern_navigation_reference_coordinate",
+      "notes": "Spanish colonial port and Audiencia seat on Hispaniola (Crespo LUGARES 858); kept distinct from French Saint-Domingue (place_st_domingo).",
+      "source_assertion_ids": [
+        "ast_crespo_5921_arr",
+        "ast_crespo_6087_arr"
+      ]
     }
   ],
   "routes": [
@@ -6807,6 +7530,246 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": ""
+    },
+    {
+      "id": "route_crespo_2841_cadiz_veracruz",
+      "vessel_id": "ship_nuestra_senora_de_la_buenadicha_1721",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_veracruz",
+      "date_display": "1721 Carrera de Indias register (Cádiz → Veracruz)",
+      "associated_record_year": 1721,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_2841_dep",
+        "ast_crespo_2841_arr",
+        "ast_crespo_2841_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Veracruz voyage register from AGI CONTRATACION,2918, N.4, R.2 in Crespo 2841."
+    },
+    {
+      "id": "route_crespo_6951_veracruz_cadiz",
+      "vessel_id": "ship_santa_rosa_maria_americana_1686",
+      "origin_place_id": "place_veracruz",
+      "destination_place_id": "place_cadiz",
+      "date_display": "1686 Carrera de Indias register (Veracruz → Cádiz)",
+      "associated_record_year": 1686,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6951_dep",
+        "ast_crespo_6951_arr",
+        "ast_crespo_6951_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Veracruz → Cádiz voyage register from AGI CONTRATACION, 2915, N.4, R.2 in Crespo 6951."
+    },
+    {
+      "id": "route_crespo_6100_cadiz_portobelo",
+      "vessel_id": "ship_nuestra_senora_del_rosario_y_san_miguel_1678",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_portobelo",
+      "date_display": "1678 Carrera de Indias register (Cádiz → Portobelo)",
+      "associated_record_year": 1678,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6100_dep",
+        "ast_crespo_6100_arr",
+        "ast_crespo_6100_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Portobelo voyage register from AGI CONTRATACION, 1231, N. 1 in Crespo 6100."
+    },
+    {
+      "id": "route_crespo_6949_portobelo_cadiz",
+      "vessel_id": "ship_senora_santa_ana_y_san_anton_1678",
+      "origin_place_id": "place_portobelo",
+      "destination_place_id": "place_cadiz",
+      "date_display": "1678 Carrera de Indias register (Portobelo → Cádiz)",
+      "associated_record_year": 1678,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6949_dep",
+        "ast_crespo_6949_arr",
+        "ast_crespo_6949_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Portobelo → Cádiz voyage register from AGI CONTRATACION, 2915, N.2,R.4, r.1 in Crespo 6949."
+    },
+    {
+      "id": "route_crespo_6931_cadiz_cartagena",
+      "vessel_id": "ship_san_ignacio_y_san_francisco_javier_1729",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_cartagena",
+      "date_display": "1729 Carrera de Indias register (Cádiz → Cartagena de Indias)",
+      "associated_record_year": 1729,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6931_dep",
+        "ast_crespo_6931_arr",
+        "ast_crespo_6931_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Cartagena de Indias voyage register from AGI CONTRATACION, 1622, N.6, R.1 in Crespo 6931."
+    },
+    {
+      "id": "route_crespo_7113_cartagena_portobelo",
+      "vessel_id": "ship_san_juan_bautista_1661",
+      "origin_place_id": "place_cartagena",
+      "destination_place_id": "place_portobelo",
+      "date_display": "1661 slave-trade voyage record (Cartagena de Indias → Portobelo)",
+      "associated_record_year": 1661,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7113_dep",
+        "ast_crespo_7113_arr",
+        "ast_crespo_7113_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Dutch-chartered forced-migration / slave-trade voyage ('Barco Negrero' in Crespo) documented in AGI Indiferente General 1668 and AGS Estado 8397, fols. 93-94; not a commercial Carrera de Indias fleet register."
+    },
+    {
+      "id": "route_crespo_6431_cadiz_havana",
+      "vessel_id": "ship_nuestra_senora_del_rosario_y_san_antonio_1673",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_havana",
+      "date_display": "1673 Carrera de Indias register (Cádiz → La Habana)",
+      "associated_record_year": 1673,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6431_dep",
+        "ast_crespo_6431_arr",
+        "ast_crespo_6431_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → La Habana voyage register from AGI CONTRATACION, 1222, N. 12 in Crespo 6431."
+    },
+    {
+      "id": "route_crespo_7488_puerto_rico_havana",
+      "vessel_id": "ship_el_santo_cristo_del_buen_viaje_1675",
+      "origin_place_id": "place_puerto_rico",
+      "destination_place_id": "place_havana",
+      "date_display": "1675 Carrera de Indias register (Puerto Rico → La Habana)",
+      "associated_record_year": 1675,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7488_dep",
+        "ast_crespo_7488_arr",
+        "ast_crespo_7488_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Puerto Rico → La Habana voyage register from AGI CONTRATACION, 1227, N.10 in Crespo 7488."
+    },
+    {
+      "id": "route_crespo_5921_cadiz_santo_domingo",
+      "vessel_id": "ship_san_juan_bautista_1650",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_santo_domingo",
+      "date_display": "1650 Carrera de Indias register (Cádiz → Santo Domingo)",
+      "associated_record_year": 1650,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_5921_dep",
+        "ast_crespo_5921_arr",
+        "ast_crespo_5921_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Santo Domingo voyage register from AGI CONTRATACION, 1197, N.8 in Crespo 5921."
+    },
+    {
+      "id": "route_crespo_6087_cadiz_santo_domingo",
+      "vessel_id": "ship_santo_cristo_de_zalamea_1674",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_santo_domingo",
+      "date_display": "1674–1675 Carrera de Indias register (Cádiz → Santo Domingo)",
+      "associated_record_year": 1674,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6087_dep",
+        "ast_crespo_6087_arr",
+        "ast_crespo_6087_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Santo Domingo voyage register from AGI CONTRATACION, 1225, N.1 in Crespo 6087."
     }
   ],
   "visuals": [
@@ -6930,17 +7893,27 @@
         "description": "TODOSNAVIOS table scope derived via automated profiler (CSIC ODC-DbCL)."
       },
       "project_reviewed_sample": {
-        "start_year": 1684,
-        "end_year": 1706,
+        "start_year": 1650,
+        "end_year": 1729,
         "sample_type": "discrete_carrera_records",
         "discrete_years": [
+          1650,
+          1661,
+          1673,
+          1674,
+          1675,
+          1678,
           1684,
+          1686,
           1694,
           1695,
-          1706
+          1700,
+          1706,
+          1721,
+          1729
         ],
-        "record_count": 4,
-        "caveat": "Discrete reviewed Carrera de Indias registers calling at Havana and transatlantic routes (1684, 1694, 1695, 1706)."
+        "record_count": 16,
+        "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 16 records); non-continuous sample."
       }
     }
   ]
