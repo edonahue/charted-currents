@@ -1,8 +1,8 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
-  corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1666–1712)
-  version: 0.7.0
-  reviewed_at: '2026-09-04'
+  corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
+  version: 0.8.0
+  reviewed_at: '2026-12-03'
   review_status: reviewed_for_publication
 sources:
 - id: src_imlm_ukda_852135
@@ -14,9 +14,10 @@ sources:
   rights_posture: open_access_no_registration_required
   public_use_basis: maintainer_approved_small_derived_factual_publication
   attribution_required: true
-  credit_line: Van Lottum, Jelle. The international maritime labour market in Europe, relational database 1650-1815. UK Data
-    Service SN 852135
-  notes: Directly accessed research dataset; bulk mirroring is outside approved Packet 3 use.
+  credit_line: Van Lottum, Jelle. The international maritime labour market in Europe,
+    relational database 1650-1815. UK Data Service SN 852135
+  notes: Directly accessed research dataset; bulk mirroring is outside approved Packet
+    3 use.
 - id: src_tna_hca_32
   title: 'High Court of Admiralty: Prize Court Papers'
   creator: High Court of Admiralty
@@ -27,7 +28,11 @@ sources:
   public_use_basis: open_public_domain
   attribution_required: true
   credit_line: The National Archives, Kew
-  notes: Primary legal repository holding original prize manuscripts and papers seized by English privateers and naval vessels. Cited upstream by IMLM (UK Data Service SN 852135) and held in photographic duplicate custody / digital surrogate format by Nationaal Archief, Den Haag (Archive 2.22.24). Physical manuscripts at Kew were not independently examined by Charted Currents.
+  notes: Primary legal repository holding original prize manuscripts and papers seized
+    by English privateers and naval vessels. Cited upstream by IMLM (UK Data Service
+    SN 852135) and held in photographic duplicate custody / digital surrogate format
+    by Nationaal Archief, Den Haag (Archive 2.22.24). Physical manuscripts at Kew
+    were not independently examined by Charted Currents.
 - id: src_csp_colonial_vol22
   title: 'Calendar of State Papers, Colonial: America and West Indies, Volume 22 (1704–1705)'
   creator: Cecil Headlam (ed.) / HMSO
@@ -37,8 +42,14 @@ sources:
   rights_posture: public_domain
   public_use_basis: open_public_domain_published_calendar
   attribution_required: true
-  credit_line: 'Calendar of State Papers, Colonial Series, America and West Indies, Vol. 22 (1704–1705), ed. Cecil Headlam (London: HMSO, 1916)'
-  notes: Published archival calendar entries (Item 1352, 23 Sept 1705, Merchants trading to Jamaica petition to Queen Anne; Item 1361, 5 Oct 1705, Council of Trade and Plantations to Secretary Robert Harley) relating to the privateering capture, petition concerning the Queen's one-eighth share, and naval recapture of the ship Richard and Sarah. Digital content inspected via British History Online. Physical manuscript volumes cited upstream.
+  credit_line: 'Calendar of State Papers, Colonial Series, America and West Indies,
+    Vol. 22 (1704–1705), ed. Cecil Headlam (London: HMSO, 1916)'
+  notes: Published archival calendar entries (Item 1352, 23 Sept 1705, Merchants trading
+    to Jamaica petition to Queen Anne; Item 1361, 5 Oct 1705, Council of Trade and
+    Plantations to Secretary Robert Harley) relating to the privateering capture,
+    petition concerning the Queen's one-eighth share, and naval recapture of the ship
+    Richard and Sarah. Digital content inspected via British History Online. Physical
+    manuscript volumes cited upstream.
 - id: src_tna_co_137
   title: 'Board of Trade: Jamaica, Original Correspondence'
   creator: Colonial Office / Board of Trade
@@ -49,7 +60,9 @@ sources:
   public_use_basis: open_public_domain
   attribution_required: true
   credit_line: The National Archives, Kew (CO 137)
-  notes: Board of Trade original correspondence for Jamaica. CO 137/7, Nos. 12, 12.i is cited upstream in CSP Colonial Vol. 22, Item 1352. Physical manuscript at Kew was not independently inspected by Charted Currents.
+  notes: Board of Trade original correspondence for Jamaica. CO 137/7, Nos. 12, 12.i
+    is cited upstream in CSP Colonial Vol. 22, Item 1352. Physical manuscript at Kew
+    was not independently inspected by Charted Currents.
 - id: src_tna_co_138
   title: 'Board of Trade: Jamaica, Original Correspondence and Entry Books'
   creator: Colonial Office / Board of Trade
@@ -60,7 +73,9 @@ sources:
   public_use_basis: open_public_domain
   attribution_required: true
   credit_line: The National Archives, Kew (CO 138)
-  notes: Board of Trade entry books and correspondence for Jamaica. CO 138/11, pp. 415–419 is cited upstream in CSP Colonial Vol. 22, Items 1352 and 1361. Physical manuscript at Kew was not independently inspected by Charted Currents.
+  notes: Board of Trade entry books and correspondence for Jamaica. CO 138/11, pp.
+    415–419 is cited upstream in CSP Colonial Vol. 22, Items 1352 and 1361. Physical
+    manuscript at Kew was not independently inspected by Charted Currents.
 - id: src_royal_society_el_l5_117
   title: Letter, from T L [to the Royal Society]
   creator: T L
@@ -71,11 +86,13 @@ sources:
   public_use_basis: open_public_domain
   attribution_required: true
   credit_line: The Royal Society Archives (EL/L5/117)
-  notes: Contemporary manuscript letter dated 27 June 1692 containing eyewitness observations of the Port Royal earthquake.
+  notes: Contemporary manuscript letter dated 27 June 1692 containing eyewitness observations
+    of the Port Royal earthquake.
 - id: src_royal_society_phil_trans_1694
-  title: 'A Full Account of the Late Dreadful Earthquake at Port-Royal in Jamaica: Written in Two Letters by the Minister
-    of That Place'
-  creator: Philosophical Transactions of the Royal Society of London / Rev. Edmund Heath
+  title: 'A Full Account of the Late Dreadful Earthquake at Port-Royal in Jamaica:
+    Written in Two Letters by the Minister of That Place'
+  creator: Philosophical Transactions of the Royal Society of London / Rev. Edmund
+    Heath
   holding_institution: The Royal Society, London
   stable_identifier: Phil. Trans. Vol. 18, No. 209 (1694), pp. 83-100
   item_url: https://doi.org/10.1098/rstl.1694.0017
@@ -83,9 +100,11 @@ sources:
   public_use_basis: open_public_domain
   attribution_required: true
   credit_line: Philosophical Transactions of the Royal Society, Vol. 18 (1694)
-  notes: 'Published contemporary letters on the 7 June 1692 earthquake printed in London (DOI: 10.1098/rstl.1694.0017).'
+  notes: 'Published contemporary letters on the 7 June 1692 earthquake printed in
+    London (DOI: 10.1098/rstl.1694.0017).'
 - id: src_loc_g4960_1684
-  title: 'A new & exact mapp of the island of Jamaica : with ye true and iust scituation of ye severall townes & churches'
+  title: 'A new & exact mapp of the island of Jamaica : with ye true and iust scituation
+    of ye severall townes & churches'
   creator: Charles Bochart & Humphrey Knollis; published by Philip Lea, London
   holding_institution: Library of Congress, Geography and Map Division
   stable_identifier: G4960 1684 .B6 / g4960.ct008911
@@ -94,9 +113,13 @@ sources:
   public_use_basis: open_public_domain
   attribution_required: true
   credit_line: Library of Congress, Geography and Map Division
-  notes: Engraved map created [1684?]; no known copyright restrictions in digitized collection.
+  notes: Engraved map created [1684?]; no known copyright restrictions in digitized
+    collection.
 - id: src_loc_g4390_1715
-  title: 'A map of the West-Indies or the islands of America in the North Sea; with ye adjacent countries; explaning [sic] what belongs to Spain, England, France, Holland, &c. also ye trade winds, and ye several tracts made by ye galeons and flota from place to place'
+  title: A map of the West-Indies or the islands of America in the North Sea; with
+    ye adjacent countries; explaning [sic] what belongs to Spain, England, France,
+    Holland, &c. also ye trade winds, and ye several tracts made by ye galeons and
+    flota from place to place
   creator: Herman Moll
   publisher: Thomas Bowles; John Bowles
   holding_institution: Library of Congress Geography and Map Division
@@ -106,7 +129,9 @@ sources:
   public_use_basis: open_public_domain
   attribution_required: true
   credit_line: Library of Congress, Geography and Map Division
-  notes: 'Engraved regional chart of the Greater Caribbean, trade winds, and Spanish fleet tracks, [1715?]. Imprint: Printed for Tho: Bowles in St. Pauls Church Yard and Iohn Bowles at the Black Horse in Cornhill.'
+  notes: 'Engraved regional chart of the Greater Caribbean, trade winds, and Spanish
+    fleet tracks, [1715?]. Imprint: Printed for Tho: Bowles in St. Pauls Church Yard
+    and Iohn Bowles at the Black Horse in Cornhill.'
 - id: src_crespo_dyncoopnet
   title: CrespoDynCoopNet DATA Collections / CrespoDATABASEAtlanticTrade
   creator: Crespo Solana, Ana (CSIC)
@@ -116,9 +141,10 @@ sources:
   rights_posture: open_data_commons_dbcl
   public_use_basis: maintainer_approved_small_derived_factual_publication
   attribution_required: true
-  credit_line: Crespo Solana, Ana. CrespoDynCoopNet DATA Collections. Digital.CSIC, doi:10.20350/digitalCSIC/212 (ODC-DbCL)
-  notes: Directly accessed research database on Spanish Atlantic trade networks. Upstream archival citations reference the
-    Archivo General de Indias.
+  credit_line: Crespo Solana, Ana. CrespoDynCoopNet DATA Collections. Digital.CSIC,
+    doi:10.20350/digitalCSIC/212 (ODC-DbCL)
+  notes: Directly accessed research database on Spanish Atlantic trade networks. Upstream
+    archival citations reference the Archivo General de Indias.
 - id: src_pares_agi
   title: Archivo General de Indias (Sevilla) — Registros de Ida de Navíos
   creator: Casa de la Contratación de las Indias
@@ -128,10 +154,13 @@ sources:
   rights_posture: public_domain
   public_use_basis: open_public_domain_spanish_state_archives
   attribution_required: true
-  credit_line: Ministerio de Cultura / Archivo General de Indias / Portal de Archivos Españoles (PARES)
-  notes: Upstream Spanish archival holding preserving Casa de la Contratación fleet registers and dispatch records.
+  credit_line: Ministerio de Cultura / Archivo General de Indias / Portal de Archivos
+    Españoles (PARES)
+  notes: Upstream Spanish archival holding preserving Casa de la Contratación fleet
+    registers and dispatch records.
 - id: src_na_2_22_24_sailing_letters
-  title: 'Inventaris van het archief van de High Court of Admiralty: Prize Papers (Sailing Letters), ca. 1564-1830'
+  title: 'Inventaris van het archief van de High Court of Admiralty: Prize Papers
+    (Sailing Letters), ca. 1564-1830'
   creator: Nationaal Archief, Den Haag / High Court of Admiralty
   holding_institution: Nationaal Archief, Den Haag
   stable_identifier: NL-HaNA 2.22.24
@@ -139,8 +168,13 @@ sources:
   rights_posture: open_access_no_registration_required
   public_use_basis: open_metadata_and_persistent_handle_surrogates
   attribution_required: true
-  credit_line: 'Nationaal Archief, Den Haag / The National Archives, Kew, Archive 2.22.24 (High Court of Admiralty: Prize Papers / Sailing Letters)'
-  notes: Digital photographic duplicate collection and finding aid created by Nationaal Archief in cooperation with The National Archives (UK). EAD finding aid metadata is CC0; digital scans carry an institutional non-commercial use restriction and are accessed via persistent handle rather than hosted. Underlying manuscripts are 17th-century High Court of Admiralty records seized in prize causes.
+  credit_line: 'Nationaal Archief, Den Haag / The National Archives, Kew, Archive
+    2.22.24 (High Court of Admiralty: Prize Papers / Sailing Letters)'
+  notes: Digital photographic duplicate collection and finding aid created by Nationaal
+    Archief in cooperation with The National Archives (UK). EAD finding aid metadata
+    is CC0; digital scans carry an institutional non-commercial use restriction and
+    are accessed via persistent handle rather than hosted. Underlying manuscripts
+    are 17th-century High Court of Admiralty records seized in prize causes.
 source_records:
 - id: sr_csp_colonial_v22_1352
   source_id: src_csp_colonial_vol22
@@ -493,22 +527,25 @@ source_records:
   record_type: dataset_fleet_record
   native_identifier: '141'
   inspection_state: dataset_record_inspected
-  source_citation: A.G.I.:CONTRATACION,1240 ; Incroyables gazettes et fabuleux& /Morineau, M. p. 280
+  source_citation: A.G.I.:CONTRATACION,1240 ; Incroyables gazettes et fabuleux& /Morineau,
+    M. p. 280
 - id: sr_crespo_flota_168
   source_id: src_crespo_dyncoopnet
   record_type: dataset_fleet_record
   native_identifier: '168'
   inspection_state: dataset_record_inspected
-  source_citation: 'A.G.I.: Contratación, 1253 ; 1254 ; 1255 ; Memorias históricas& /Antúnez y Acevedo, R. Apéndice VII ;
-    Los instrumentos del comercio colonial& /Carrasco González, Mª.G. p. 101, 102 ;  Incroyables gazettes et fabuleux& /Morineau,
+  source_citation: 'A.G.I.: Contratación, 1253 ; 1254 ; 1255 ; Memorias históricas&
+    /Antúnez y Acevedo, R. Apéndice VII ; Los instrumentos del comercio colonial&
+    /Carrasco González, Mª.G. p. 101, 102 ;  Incroyables gazettes et fabuleux& /Morineau,
     M. p. 236, 282'
 - id: sr_crespo_flota_4
   source_id: src_crespo_dyncoopnet
   record_type: dataset_fleet_record
   native_identifier: '4'
   inspection_state: dataset_record_inspected
-  source_citation: 'Política Española y Comercio Colonial. / Walker, G. p. 281 ; A.G.I.: Contratación, 1267 ; Memorias históricas&
-    / Antúnez y Acevedo, R. Apendice VII ;  El Tesoro del San José: Muerte en el mar durante la Guerra de Sucesión española./Rahn
+  source_citation: 'Política Española y Comercio Colonial. / Walker, G. p. 281 ; A.G.I.:
+    Contratación, 1267 ; Memorias históricas& / Antúnez y Acevedo, R. Apendice VII
+    ;  El Tesoro del San José: Muerte en el mar durante la Guerra de Sucesión española./Rahn
     Phillips, C. p.112, 162'
 - id: sr_pares_contratacion_1266_n5
   source_id: src_pares_agi
@@ -706,7 +743,8 @@ source_records:
   record_type: dataset_voyage_record
   native_identifier: '4501'
   inspection_state: dataset_record_inspected
-  source_citation: El contrabando holandés en el Caribe…/Arauz Monfante, C.A. Tomo I p. 49
+  source_citation: El contrabando holandés en el Caribe…/Arauz Monfante, C.A. Tomo
+    I p. 49
 - id: sr_crespo_merc_487
   source_id: src_crespo_dyncoopnet
   record_type: dataset_merchandise_record
@@ -1847,6 +1885,77 @@ source_records:
   persistent_handle: http://hdl.handle.net/10648/aa19a57e-e120-094f-e053-09f0900ae341
   mets_manifest_url: https://service.archief.nl/gaf/api/mets/v1/6de4c794-c8b3-4712-8f8a-cd510c8c86bd
   scan_count: 7
+- id: sr_crespo_navio_2841
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '2841'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION,2918, N.4, R.2
+- id: sr_crespo_navio_6951
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '6951'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 2915, N.4, R.2
+- id: sr_crespo_navio_6100
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '6100'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 1231, N. 1
+- id: sr_crespo_navio_6949
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '6949'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 2915, N.2,R.4, r.1
+- id: sr_crespo_navio_6931
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '6931'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 1622, N.6, R.1
+- id: sr_crespo_navio_7113
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '7113'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: 'INDIFERENTE GENERAL, 1668 ; A.G.S.: Estado 8397, fols.
+    93-94'
+- id: sr_crespo_navio_6431
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '6431'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 1222, N. 12
+- id: sr_crespo_navio_7488
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '7488'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 1227, N.10
+- id: sr_crespo_navio_5921
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '5921'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 1197, N.8
+- id: sr_crespo_navio_6087
+  source_id: src_crespo_dyncoopnet
+  record_type: database_voyage_record
+  native_identifier: '6087'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 1225, N.1
 assertions:
 - id: ast_2052_name
   source_record_id: sr_imlm_ship_2052
@@ -1886,47 +1995,54 @@ assertions:
 - id: ast_rs_battle_engagement
   source_record_id: sr_csp_colonial_v22_1361
   field: battle_engagement
-  raw_value: "The ship had 20 guns and 30 men (9 of which refused to fight). The rest maintained a fight of six hours with a French privateer of 20 guns and 166 men etc."
+  raw_value: The ship had 20 guns and 30 men (9 of which refused to fight). The rest
+    maintained a fight of six hours with a French privateer of 20 guns and 166 men
+    etc.
   risk_class: A
 - id: ast_rs_crew_resistance
   source_record_id: sr_csp_colonial_v22_1361
   field: crew_resistance
-  raw_value: "The ship had 20 guns and 30 men (9 of which refused to fight). The rest maintained a fight of six hours"
+  raw_value: The ship had 20 guns and 30 men (9 of which refused to fight). The rest
+    maintained a fight of six hours
   risk_class: A
 - id: ast_rs_plunder_cargo
   source_record_id: sr_csp_colonial_v22_1361
   field: plunder_cargo
-  raw_value: "The ship is disabled and the privateer took the most valuable part of the cargo out of her."
+  raw_value: The ship is disabled and the privateer took the most valuable part of
+    the cargo out of her.
   risk_class: A
 - id: ast_rs_jamaica_petition
   source_record_id: sr_csp_colonial_v22_1361
   field: jamaica_petition
-  raw_value: "Petitioners have also suffered heavily in Jamaica by extraordinary accidents of fire and earthquakes. They are fit objects for H.M. grace etc."
+  raw_value: Petitioners have also suffered heavily in Jamaica by extraordinary accidents
+    of fire and earthquakes. They are fit objects for H.M. grace etc.
   risk_class: A
 - id: ast_rs_report_date
   source_record_id: sr_csp_colonial_v22_1361
   field: report_date
-  raw_value: "Whitehall, Oct. 5, 1705"
+  raw_value: Whitehall, Oct. 5, 1705
   risk_class: A
 - id: ast_rs_upstream_co
   source_record_id: sr_csp_colonial_v22_1361
   field: upstream_archive_reference
-  raw_value: "C.O. 138, 11. pp. 417-419"
+  raw_value: C.O. 138, 11. pp. 417-419
   risk_class: A
 - id: ast_rs_recapture
   source_record_id: sr_csp_colonial_v22_1352
   field: vessel_recapture
-  raw_value: "captured by a French privateer and recaptured by H.M.S. Rochester"
+  raw_value: captured by a French privateer and recaptured by H.M.S. Rochester
   risk_class: A
 - id: ast_rs_salvage_petition
   source_record_id: sr_csp_colonial_v22_1352
   field: salvage_petition
-  raw_value: "Merchants trading to Jamaica to the Queen. Pray H.M. to give them her 1/8th part of their ship Richard and Sarah, captured by a French privateer and recaptured by H.M.S. Rochester. 43 Signatures."
+  raw_value: Merchants trading to Jamaica to the Queen. Pray H.M. to give them her
+    1/8th part of their ship Richard and Sarah, captured by a French privateer and
+    recaptured by H.M.S. Rochester. 43 Signatures.
   risk_class: A
 - id: ast_rs_1352_date
   source_record_id: sr_csp_colonial_v22_1352
   field: petition_date
-  raw_value: "Subscribed, Windsor, Sept. 23, 1705"
+  raw_value: Subscribed, Windsor, Sept. 23, 1705
   risk_class: A
 - id: ast_crew_5035
   source_record_id: sr_imlm_crew_5035
@@ -2656,7 +2772,8 @@ assertions:
 - id: ast_loc_map_title
   source_record_id: sr_loc_ct008911
   field: map_title
-  raw_title: 'A new & exact mapp of the island of Jamaica : with ye true and iust scituation of ye severall townes & churches'
+  raw_title: 'A new & exact mapp of the island of Jamaica : with ye true and iust
+    scituation of ye severall townes & churches'
 - id: ast_loc_map_date
   source_record_id: sr_loc_ct008911
   field: map_date
@@ -2667,18 +2784,23 @@ assertions:
   source_record_id: sr_loc_ct008911
   field: cartographic_place_label
   raw_value: Port Royall
-  notes: Port Royal depicted and labeled on the 1684 Bochart & Knollis map of Jamaica (ct008911).
+  notes: Port Royal depicted and labeled on the 1684 Bochart & Knollis map of Jamaica
+    (ct008911).
 - id: ast_loc_moll_map_title
   source_record_id: sr_loc_ct003986
   field: map_title
-  raw_title: 'A map of the West-Indies or the islands of America in the North Sea; with ye adjacent countries; explaning [sic] what belongs to Spain, England, France, Holland, &c. also ye trade winds, and ye several tracts made by ye galeons and flota from place to place'
+  raw_title: A map of the West-Indies or the islands of America in the North Sea;
+    with ye adjacent countries; explaning [sic] what belongs to Spain, England, France,
+    Holland, &c. also ye trade winds, and ye several tracts made by ye galeons and
+    flota from place to place
 - id: ast_loc_moll_map_date
   source_record_id: sr_loc_ct003986
   field: map_date
   year_recorded: 1715
   date_display: '[1715?]'
   is_uncertain: true
-  notes: Catalogued by Library of Congress as [1715?]. Imprint records publication by Thomas Bowles and John Bowles in London.
+  notes: Catalogued by Library of Congress as [1715?]. Imprint records publication
+    by Thomas Bowles and John Bowles in London.
 - id: ast_loc_moll_map_trade_winds
   source_record_id: sr_loc_ct003986
   field: cartographic_feature_inscription
@@ -2688,18 +2810,23 @@ assertions:
   source_record_id: sr_loc_ct003986
   field: cartographic_feature_inscription
   raw_value: and ye several tracts made by ye galeons and flota from place to place
-  notes: Engraved sailing tracks labeled for the galleons and flota across the Caribbean and through the Florida Strait.
+  notes: Engraved sailing tracks labeled for the galleons and flota across the Caribbean
+    and through the Florida Strait.
 - id: ast_loc_moll_georeference
   source_record_id: sr_loc_ct003986
   field: georeference_alignment
   source_assertion_id: ast_loc_moll_map_title
   risk_class: F
   epistemic_class: F
-  derived_value: "EPSG:3857 affine (order 1) spatial alignment across 13 historical ground control points on main chart field"
+  derived_value: EPSG:3857 affine (order 1) spatial alignment across 13 historical
+    ground control points on main chart field
   derivation_method: gdalwarp_affine_order_1
   rmse_in_sample_km: 79.57
   rmse_loocv_km: 107.68
-  notes: "Project-constructed spatial alignment. First-order affine transform fitted against 13 recognizable coastal and harbor features on the main chart field. The five catalogued harbor insets inside the neatline are excluded via alpha transparency, while Bermuda is preserved in the continuous main chart."
+  notes: Project-constructed spatial alignment. First-order affine transform fitted
+    against 13 recognizable coastal and harbor features on the main chart field. The
+    five catalogued harbor insets inside the neatline are excluded via alpha transparency,
+    while Bermuda is preserved in the continuous main chart.
 - id: ast_crespo_6156_name
   source_record_id: sr_crespo_navio_6156
   field: vessel_name
@@ -3151,9 +3278,10 @@ assertions:
 - id: ast_crespo_4493_goods_summary
   source_record_id: sr_crespo_navio_4493
   field: MERCANCIA (VER ANEXO EN TODOS)
-  raw_value: 36000 libras de palo de Campeche ; 8768 libras de cacao y 7 vat y 1 zurron de cacao ; 26 canastas, 1 caja, 4
-    vat y 18 rollos de tabaco ; 1958  piezas y 12 paquetes de cuero ; 58055 libras de azúcar ; 47 balas de algodón ; 22 pipas
-    y 15 vat.  de limón ; 2 vat. De rocú ; 6 vat. De gengibre
+  raw_value: 36000 libras de palo de Campeche ; 8768 libras de cacao y 7 vat y 1 zurron
+    de cacao ; 26 canastas, 1 caja, 4 vat y 18 rollos de tabaco ; 1958  piezas y 12
+    paquetes de cuero ; 58055 libras de azúcar ; 47 balas de algodón ; 22 pipas y
+    15 vat.  de limón ; 2 vat. De rocú ; 6 vat. De gengibre
   risk_class: A
 - id: ast_crespo_4501_name
   source_record_id: sr_crespo_navio_4501
@@ -3183,13 +3311,14 @@ assertions:
 - id: ast_crespo_4501_fuente
   source_record_id: sr_crespo_navio_4501
   field: FUENTE
-  raw_value: El contrabando holandés en el Caribe…/Arauz Monfante, C.A. Tomo I p. 49
+  raw_value: El contrabando holandés en el Caribe…/Arauz Monfante, C.A. Tomo I p.
+    49
   risk_class: A
 - id: ast_crespo_4501_goods_summary
   source_record_id: sr_crespo_navio_4501
   field: MERCANCIA (VER ANEXO EN TODOS)
-  raw_value: Corambre ; Palo de Brasil ; cacao ; tabaco de Barinas ; añil ; cobre ; conchas de carey ; cascaras  de naranja
-    ; monedas de plata españoles
+  raw_value: Corambre ; Palo de Brasil ; cacao ; tabaco de Barinas ; añil ; cobre
+    ; conchas de carey ; cascaras  de naranja ; monedas de plata españoles
   risk_class: A
 - id: ast_crespo_4501_goods_value
   source_record_id: sr_crespo_navio_4501
@@ -9506,7 +9635,8 @@ assertions:
 - id: ast_na_380_title
   source_record_id: sr_na_hca32_11_380
   field: archival_finding_aid_title
-  raw_value: 'Schip Nostra Seniora Concepcion y St Joseph van Cadiz onder leiding van Antonio de Witte; 1666'
+  raw_value: Schip Nostra Seniora Concepcion y St Joseph van Cadiz onder leiding van
+    Antonio de Witte; 1666
   risk_class: A
 - id: ast_na_380_ship_name
   source_record_id: sr_na_hca32_11_380
@@ -9542,7 +9672,8 @@ assertions:
 - id: ast_na_391_title
   source_record_id: sr_na_hca32_11_391
   field: archival_finding_aid_title
-  raw_value: 'Schip Nostra Seniora Concepcion y St Joseph onder leiding van Antonio de Witte; 1666'
+  raw_value: Schip Nostra Seniora Concepcion y St Joseph onder leiding van Antonio
+    de Witte; 1666
   risk_class: A
 - id: ast_na_391_ship_name
   source_record_id: sr_na_hca32_11_391
@@ -9562,6 +9693,268 @@ assertions:
   year: 1666
   date_as_recorded: '1666'
   risk_class: A
+- id: ast_crespo_2841_name
+  source_record_id: sr_crespo_navio_2841
+  field: vessel_name
+  raw_value: Nuestra Señora de la Buenadicha
+- id: ast_crespo_2841_ton
+  source_record_id: sr_crespo_navio_2841
+  field: tonnage
+  raw_value: 116, 2/5
+- id: ast_crespo_2841_year
+  source_record_id: sr_crespo_navio_2841
+  field: year
+  raw_value: '1721'
+- id: ast_crespo_2841_master
+  source_record_id: sr_crespo_navio_2841
+  field: master
+  raw_value: Domingo de Eguía
+- id: ast_crespo_2841_dep
+  source_record_id: sr_crespo_navio_2841
+  field: departure_port
+  raw_value: Cádiz
+- id: ast_crespo_2841_arr
+  source_record_id: sr_crespo_navio_2841
+  field: arrival_port
+  raw_value: Veracruz
+- id: ast_crespo_2841_fuente
+  source_record_id: sr_crespo_navio_2841
+  field: fuente
+  raw_value: 'A.G.I. CONTRATACION,2918, N.4, R.2 ; Cádiz y el Atlántico& /García-Baquero
+    G., A. Vol. 2, p. 14 ;A.G.I.: CONTRATACION, 2902B, LII, 317v'
+- id: ast_crespo_6951_name
+  source_record_id: sr_crespo_navio_6951
+  field: vessel_name
+  raw_value: Santa Rosa María Americana
+- id: ast_crespo_6951_year
+  source_record_id: sr_crespo_navio_6951
+  field: year
+  raw_value: '1686'
+- id: ast_crespo_6951_master
+  source_record_id: sr_crespo_navio_6951
+  field: master
+  raw_value: Pedro Toscano
+- id: ast_crespo_6951_dep
+  source_record_id: sr_crespo_navio_6951
+  field: departure_port
+  raw_value: Veracruz
+- id: ast_crespo_6951_arr
+  source_record_id: sr_crespo_navio_6951
+  field: arrival_port
+  raw_value: Cádiz
+- id: ast_crespo_6951_fuente
+  source_record_id: sr_crespo_navio_6951
+  field: fuente
+  raw_value: 'A.G.I.: CONTRATACION, 2915, N.4, R.2'
+- id: ast_crespo_6100_name
+  source_record_id: sr_crespo_navio_6100
+  field: vessel_name
+  raw_value: Nuestra Señora del rosario y San Miguel
+- id: ast_crespo_6100_ton
+  source_record_id: sr_crespo_navio_6100
+  field: tonnage
+  raw_value: '99'
+- id: ast_crespo_6100_year
+  source_record_id: sr_crespo_navio_6100
+  field: year
+  raw_value: '1678'
+- id: ast_crespo_6100_master
+  source_record_id: sr_crespo_navio_6100
+  field: master
+  raw_value: Juan Antonio de Esqueda y Osorio
+- id: ast_crespo_6100_dep
+  source_record_id: sr_crespo_navio_6100
+  field: departure_port
+  raw_value: Cádiz
+- id: ast_crespo_6100_arr
+  source_record_id: sr_crespo_navio_6100
+  field: arrival_port
+  raw_value: Portobelo
+- id: ast_crespo_6100_fuente
+  source_record_id: sr_crespo_navio_6100
+  field: fuente
+  raw_value: 'A.G.I.: CONTRATACION, 1231, N. 1'
+- id: ast_crespo_6949_name
+  source_record_id: sr_crespo_navio_6949
+  field: vessel_name
+  raw_value: Señora Santa Ana y San Antón
+- id: ast_crespo_6949_year
+  source_record_id: sr_crespo_navio_6949
+  field: year
+  raw_value: '1678'
+- id: ast_crespo_6949_master
+  source_record_id: sr_crespo_navio_6949
+  field: master
+  raw_value: Jácome Damiano Rodríguez
+- id: ast_crespo_6949_dep
+  source_record_id: sr_crespo_navio_6949
+  field: departure_port
+  raw_value: Portobelo
+- id: ast_crespo_6949_arr
+  source_record_id: sr_crespo_navio_6949
+  field: arrival_port
+  raw_value: Cádiz
+- id: ast_crespo_6949_fuente
+  source_record_id: sr_crespo_navio_6949
+  field: fuente
+  raw_value: 'A.G.I.: CONTRATACION, 2915, N.2,R.4, r.1'
+- id: ast_crespo_6931_name
+  source_record_id: sr_crespo_navio_6931
+  field: vessel_name
+  raw_value: San Ignacio y San Francisco Javier
+- id: ast_crespo_6931_year
+  source_record_id: sr_crespo_navio_6931
+  field: year
+  raw_value: '1729'
+- id: ast_crespo_6931_master
+  source_record_id: sr_crespo_navio_6931
+  field: master
+  raw_value: Juan Bautista Zamorategui
+- id: ast_crespo_6931_dep
+  source_record_id: sr_crespo_navio_6931
+  field: departure_port
+  raw_value: Cádiz
+- id: ast_crespo_6931_arr
+  source_record_id: sr_crespo_navio_6931
+  field: arrival_port
+  raw_value: Cartagena de Indias
+- id: ast_crespo_6931_fuente
+  source_record_id: sr_crespo_navio_6931
+  field: fuente
+  raw_value: 'A.G.I.: CONTRATACION, 1622, N.6, R.1 ; A.G.I.: CONTRATATCION, 2902B,
+    327r'
+- id: ast_crespo_7113_name
+  source_record_id: sr_crespo_navio_7113
+  field: vessel_name
+  raw_value: San Juan Bautista
+- id: ast_crespo_7113_year
+  source_record_id: sr_crespo_navio_7113
+  field: year
+  raw_value: '1661'
+- id: ast_crespo_7113_dep
+  source_record_id: sr_crespo_navio_7113
+  field: departure_port
+  raw_value: Cartagena de Indias
+- id: ast_crespo_7113_arr
+  source_record_id: sr_crespo_navio_7113
+  field: arrival_port
+  raw_value: Portobelo
+- id: ast_crespo_7113_fuente
+  source_record_id: sr_crespo_navio_7113
+  field: fuente
+  raw_value: 'A.G.I.: INDIFERENTE GENERAL, 1668 ; A.G.S.: Estado 8397, fols. 93-94'
+- id: ast_crespo_6431_name
+  source_record_id: sr_crespo_navio_6431
+  field: vessel_name
+  raw_value: Nuestra Señora del Rosario y San Antonio
+- id: ast_crespo_6431_ton
+  source_record_id: sr_crespo_navio_6431
+  field: tonnage
+  raw_value: '290'
+- id: ast_crespo_6431_year
+  source_record_id: sr_crespo_navio_6431
+  field: year
+  raw_value: '1673'
+- id: ast_crespo_6431_master
+  source_record_id: sr_crespo_navio_6431
+  field: master
+  raw_value: Juan de inciarte
+- id: ast_crespo_6431_dep
+  source_record_id: sr_crespo_navio_6431
+  field: departure_port
+  raw_value: Cádiz
+- id: ast_crespo_6431_arr
+  source_record_id: sr_crespo_navio_6431
+  field: arrival_port
+  raw_value: La Habana
+- id: ast_crespo_6431_fuente
+  source_record_id: sr_crespo_navio_6431
+  field: fuente
+  raw_value: 'A.G.I.: CONTRATACION, 1222, N. 12'
+- id: ast_crespo_7488_name
+  source_record_id: sr_crespo_navio_7488
+  field: vessel_name
+  raw_value: El Santo Cristo del Buen Viaje
+- id: ast_crespo_7488_ton
+  source_record_id: sr_crespo_navio_7488
+  field: tonnage
+  raw_value: '180'
+- id: ast_crespo_7488_year
+  source_record_id: sr_crespo_navio_7488
+  field: year
+  raw_value: '1675'
+- id: ast_crespo_7488_master
+  source_record_id: sr_crespo_navio_7488
+  field: master
+  raw_value: Antonio Navarro
+- id: ast_crespo_7488_dep
+  source_record_id: sr_crespo_navio_7488
+  field: departure_port
+  raw_value: Puerto Rico
+- id: ast_crespo_7488_arr
+  source_record_id: sr_crespo_navio_7488
+  field: arrival_port
+  raw_value: La Habana
+- id: ast_crespo_7488_fuente
+  source_record_id: sr_crespo_navio_7488
+  field: fuente
+  raw_value: 'A.G.I.: CONTRATACION, 1227, N.10'
+- id: ast_crespo_5921_name
+  source_record_id: sr_crespo_navio_5921
+  field: vessel_name
+  raw_value: San Juan Bautista
+- id: ast_crespo_5921_ton
+  source_record_id: sr_crespo_navio_5921
+  field: tonnage
+  raw_value: '240'
+- id: ast_crespo_5921_year
+  source_record_id: sr_crespo_navio_5921
+  field: year
+  raw_value: '1650'
+- id: ast_crespo_5921_master
+  source_record_id: sr_crespo_navio_5921
+  field: master
+  raw_value: Fernando de Olivares Castillejo
+- id: ast_crespo_5921_dep
+  source_record_id: sr_crespo_navio_5921
+  field: departure_port
+  raw_value: Cádiz
+- id: ast_crespo_5921_arr
+  source_record_id: sr_crespo_navio_5921
+  field: arrival_port
+  raw_value: Santo Domingo
+- id: ast_crespo_5921_fuente
+  source_record_id: sr_crespo_navio_5921
+  field: fuente
+  raw_value: 'A.G.I.: CONTRATACION, 1197, N.8'
+- id: ast_crespo_6087_name
+  source_record_id: sr_crespo_navio_6087
+  field: vessel_name
+  raw_value: Santo Cristo de Zalamea y Nuestra Señora de Altagracia
+- id: ast_crespo_6087_ton
+  source_record_id: sr_crespo_navio_6087
+  field: tonnage
+  raw_value: '192'
+- id: ast_crespo_6087_year
+  source_record_id: sr_crespo_navio_6087
+  field: year
+  raw_value: 1674-1675
+- id: ast_crespo_6087_master
+  source_record_id: sr_crespo_navio_6087
+  field: master
+  raw_value: Martín de Echevarría Zornoza
+- id: ast_crespo_6087_dep
+  source_record_id: sr_crespo_navio_6087
+  field: departure_port
+  raw_value: Cádiz
+- id: ast_crespo_6087_arr
+  source_record_id: sr_crespo_navio_6087
+  field: arrival_port
+  raw_value: Santo Domingo
+- id: ast_crespo_6087_fuente
+  source_record_id: sr_crespo_navio_6087
+  field: fuente
+  raw_value: 'A.G.I.: CONTRATACION, 1225, N.1'
 places:
 - id: place_jamaica
   canonical_name: Jamaica
@@ -9572,7 +9965,8 @@ places:
   - -77.2975
   - 18.1096
   geometry_provenance: modern_generalized_navigation_reference
-  notes: Island centroid reference. Represents the colony/island recorded in transatlantic voyage origins (IMLM 2052, 2228).
+  notes: Island centroid reference. Represents the colony/island recorded in transatlantic
+    voyage origins (IMLM 2052, 2228).
   source_assertion_ids:
   - ast_2052_voyage
   - ast_2228_voyage
@@ -9586,7 +9980,8 @@ places:
   - -76.84062
   - 17.93738
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: Harbor settlement recorded on the 1684 Bochart & Knollis chart ('Port Royall') and in 1692 earthquake correspondence.
+  notes: Harbor settlement recorded on the 1684 Bochart & Knollis chart ('Port Royall')
+    and in 1692 earthquake correspondence.
   source_assertion_ids:
   - ast_loc_map_port_royal
   - ast_eq_location
@@ -9600,7 +9995,8 @@ places:
   - -0.1278
   - 51.5074
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: Port of London destination recorded across 5 transatlantic voyage records (IMLM 2052, 2228, 2154, 2106, 2098).
+  notes: Port of London destination recorded across 5 transatlantic voyage records
+    (IMLM 2052, 2228, 2154, 2106, 2098).
   source_assertion_ids:
   - ast_2052_voyage
   - ast_2228_voyage
@@ -9616,7 +10012,8 @@ places:
   - -2.5879
   - 51.4545
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: English port recorded as voyage destination and vessel homeport in IMLM 2155, 2144, and 1511.
+  notes: English port recorded as voyage destination and vessel homeport in IMLM 2155,
+    2144, and 1511.
   source_assertion_ids:
   - ast_2155_voyage
   - ast_2144_voyage
@@ -9642,7 +10039,8 @@ places:
   - -4.1427
   - 50.3755
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: Devon port recorded as capture/arrival location across 12 prize records in the corpus.
+  notes: Devon port recorded as capture/arrival location across 12 prize records in
+    the corpus.
   source_assertion_ids:
   - ast_2228_capture
   - ast_2154_capture
@@ -9665,7 +10063,8 @@ places:
   - -59.5432
   - 13.1939
   geometry_provenance: modern_generalized_navigation_reference
-  notes: Island and colonial reference recorded in voyage records for IMLM Ship 2154 and 1511.
+  notes: Island and colonial reference recorded in voyage records for IMLM Ship 2154
+    and 1511.
   source_assertion_ids:
   - ast_2154_voyage
   - ast_1511_voyage
@@ -9678,7 +10077,8 @@ places:
   - -61.7964
   - 17.0608
   geometry_provenance: modern_generalized_navigation_reference
-  notes: Leeward Islands colonial reference recorded as voyage origin for IMLM Ship 2155.
+  notes: Leeward Islands colonial reference recorded as voyage origin for IMLM Ship
+    2155.
   source_assertion_ids:
   - ast_2155_voyage
 - id: place_nevis
@@ -9726,7 +10126,8 @@ places:
   - -69.9312
   - 18.4861
   geometry_provenance: modern_generalized_navigation_reference
-  notes: Caribbean colonial reference recorded as voyage origin for IMLM Ship 1245 and 1993.
+  notes: Caribbean colonial reference recorded as voyage origin for IMLM Ship 1245
+    and 1993.
   source_assertion_ids:
   - ast_1245_voyage
   - ast_1993_voyage
@@ -9739,7 +10140,8 @@ places:
   - -61.0242
   - 14.6415
   geometry_provenance: modern_generalized_navigation_reference
-  notes: French West Indies island reference recorded in voyage records for IMLM Ship 1516 and 1278.
+  notes: French West Indies island reference recorded in voyage records for IMLM Ship
+    1516 and 1278.
   source_assertion_ids:
   - ast_1516_voyage
   - ast_1278_voyage
@@ -9752,8 +10154,8 @@ places:
   - -82.3666
   - 23.1136
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: Havana appears in the reviewed Carrera voyage records, the 1684 Bochart & Knollis chart, and as prize departure port
-    in IMLM 1582.
+  notes: Havana appears in the reviewed Carrera voyage records, the 1684 Bochart &
+    Knollis chart, and as prize departure port in IMLM 1582.
   source_assertion_ids:
   - ast_crespo_6156_arr
   - ast_1582_voyage
@@ -9818,7 +10220,8 @@ places:
   - -1.1511
   - 46.1603
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: French Atlantic port recorded as voyage destination for IMLM 1245, 1993, and 1516.
+  notes: French Atlantic port recorded as voyage destination for IMLM 1245, 1993,
+    and 1516.
   source_assertion_ids:
   - ast_1245_voyage
   - ast_1993_voyage
@@ -9900,7 +10303,8 @@ places:
   - -6.2886
   - 36.5298
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: Primary transatlantic departure port for Spanish Carrera de Indias fleets calling at Havana.
+  notes: Primary transatlantic departure port for Spanish Carrera de Indias fleets
+    calling at Havana.
   source_assertion_ids:
   - ast_crespo_6156_dep
   - ast_crespo_6587_dep
@@ -9917,8 +10321,8 @@ places:
   - -68.9333
   - 12.1167
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: Southern Caribbean island recorded as departure territory for West Indische Gally (1706) and La Provincia de Zeelanda
-    (1700).
+  notes: Southern Caribbean island recorded as departure territory for West Indische
+    Gally (1706) and La Provincia de Zeelanda (1700).
   source_assertion_ids:
   - ast_crespo_4493_dep
   - ast_crespo_4501_dep
@@ -9945,8 +10349,8 @@ places:
   - 4.9041
   - 52.3676
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: European destination port recorded in the Crespo dataset for West Indische Gally (1706) and La Provincia de Zeelanda
-    (1700).
+  notes: European destination port recorded in the Crespo dataset for West Indische
+    Gally (1706) and La Provincia de Zeelanda (1700).
   source_assertion_ids:
   - ast_crespo_4493_arr
   - ast_crespo_4501_arr
@@ -9967,8 +10371,8 @@ places:
   - -5.9845
   - 37.3891
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: Spanish river port recorded with query notation ('Sevilla ?') as intended arrival destination for Nuestra Señora
-    de la Estrella (1694).
+  notes: Spanish river port recorded with query notation ('Sevilla ?') as intended
+    arrival destination for Nuestra Señora de la Estrella (1694).
   source_assertion_ids:
   - ast_crespo_5890_arr
   attestations:
@@ -9988,8 +10392,9 @@ places:
   - -66.9036
   - 10.4806
   geometry_provenance: modern_generalized_navigation_reference
-  notes: Province of Venezuela recorded as departure territory for the cacao voyage of Nuestra Señora de la Estrella (1694).
-    The source row identifies the territory as 'Venezuela' without specifying a specific embarkation port.
+  notes: Province of Venezuela recorded as departure territory for the cacao voyage
+    of Nuestra Señora de la Estrella (1694). The source row identifies the territory
+    as 'Venezuela' without specifying a specific embarkation port.
   source_assertion_ids:
   - ast_crespo_5890_dep
   attestations:
@@ -10009,7 +10414,8 @@ places:
   - -66.1057
   - 18.4655
   geometry_provenance: modern_navigation_reference_coordinate
-  notes: Recorded vicinity of prize capture for La Provincia de Zeelanda (1700) by Spanish corsair Manuel Duarte.
+  notes: Recorded vicinity of prize capture for La Provincia de Zeelanda (1700) by
+    Spanish corsair Manuel Duarte.
   source_assertion_ids:
   - ast_crespo_4501_capture
   attestations:
@@ -10019,6 +10425,48 @@ places:
     attestation_relationship: source_transcription
     source_record_id: sr_crespo_navio_4501
     normalized_search_key: puerto rico
+- id: place_veracruz
+  canonical_name: Veracruz
+  raw_source_name: Veracruz
+  region: New Spain
+  geographic_precision: port_city
+  coordinates:
+  - -96.1342
+  - 19.1738
+  geometry_provenance: modern_navigation_reference_coordinate
+  notes: Principal New Spain fleet terminal in Carrera de Indias registers (Crespo
+    LUGARES 990).
+  source_assertion_ids:
+  - ast_crespo_2841_arr
+  - ast_crespo_6951_dep
+- id: place_portobelo
+  canonical_name: Portobelo
+  raw_source_name: Portobelo
+  region: Spanish Main
+  geographic_precision: port_city
+  coordinates:
+  - -79.6548
+  - 9.5553
+  geometry_provenance: modern_navigation_reference_coordinate
+  notes: Isthmian Tierra Firme fleet terminal recorded in Carrera de Indias registers
+    (Crespo LUGARES 751).
+  source_assertion_ids:
+  - ast_crespo_6100_arr
+  - ast_crespo_6949_dep
+- id: place_santo_domingo
+  canonical_name: Santo Domingo
+  raw_source_name: Santo Domingo
+  region: Greater Antilles
+  geographic_precision: port_city
+  coordinates:
+  - -69.8833
+  - 18.4764
+  geometry_provenance: modern_navigation_reference_coordinate
+  notes: Spanish colonial port and Audiencia seat on Hispaniola (Crespo LUGARES 858);
+    kept distinct from French Saint-Domingue (place_st_domingo).
+  source_assertion_ids:
+  - ast_crespo_5921_arr
+  - ast_crespo_6087_arr
 ship_occurrences:
 - id: occ_ship_imlm_2052
   source_record_id: sr_imlm_ship_2052
@@ -10334,7 +10782,8 @@ ship_occurrences:
     fleet_destination: Tierra Firme
     year: 1684
     project_derived_linked_navio_row_count: 25
-    source_citation: A.G.I.:CONTRATACION,1240 ; Incroyables gazettes et fabuleux& /Morineau, M. p. 280
+    source_citation: A.G.I.:CONTRATACION,1240 ; Incroyables gazettes et fabuleux&
+      /Morineau, M. p. 280
   fleet_convoy_display: Galeones a Tierra Firme (1684)
   archival_register_reference: AGI CONTRATACION 1240, N.6
   assertion_ids:
@@ -10376,9 +10825,10 @@ ship_occurrences:
     fleet_destination: Nueva España
     year: 1695
     project_derived_linked_navio_row_count: 24
-    source_citation: 'A.G.I.: Contratación, 1253 ; 1254 ; 1255 ; Memorias históricas& /Antúnez y Acevedo, R. Apéndice VII
-      ; Los instrumentos del comercio colonial& /Carrasco González, Mª.G. p. 101, 102 ;  Incroyables gazettes et fabuleux&
-      /Morineau, M. p. 236, 282'
+    source_citation: 'A.G.I.: Contratación, 1253 ; 1254 ; 1255 ; Memorias históricas&
+      /Antúnez y Acevedo, R. Apéndice VII ; Los instrumentos del comercio colonial&
+      /Carrasco González, Mª.G. p. 101, 102 ;  Incroyables gazettes et fabuleux& /Morineau,
+      M. p. 236, 282'
   fleet_convoy_display: Flota a Nueva España (1695)
   archival_register_reference: AGI CONTRATACION 1255, N.7
   assertion_ids:
@@ -10421,9 +10871,10 @@ ship_occurrences:
     fleet_destination: Nueva España
     year: 1706
     project_derived_linked_navio_row_count: 14
-    source_citation: 'Política Española y Comercio Colonial. / Walker, G. p. 281 ; A.G.I.: Contratación, 1267 ; Memorias históricas&
-      / Antúnez y Acevedo, R. Apendice VII ;  El Tesoro del San José: Muerte en el mar durante la Guerra de Sucesión española./Rahn
-      Phillips, C. p.112, 162'
+    source_citation: 'Política Española y Comercio Colonial. / Walker, G. p. 281 ;
+      A.G.I.: Contratación, 1267 ; Memorias históricas& / Antúnez y Acevedo, R. Apendice
+      VII ;  El Tesoro del San José: Muerte en el mar durante la Guerra de Sucesión
+      española./Rahn Phillips, C. p.112, 162'
   fleet_convoy_display: Flota a Nueva España (1706)
   archival_register_reference: AGI CONTRATACION 1266, N.5
   assertion_ids:
@@ -10596,8 +11047,9 @@ ship_occurrences:
   recorded_voyage_destination: Amsterdam
   recorded_year: 1706
   recorded_master: Pieter Bleck
-  recorded_goods_summary: 36000 libras de palo de Campeche ; 8768 libras de cacao y 7 vat y 1 zurron de cacao ; 26 canastas,
-    1 caja, 4 vat y 18 rollos de tabaco ; 1958  piezas y 12 paquetes de cuero ; 58055 libras de azúcar ; 47 balas de algodón
+  recorded_goods_summary: 36000 libras de palo de Campeche ; 8768 libras de cacao
+    y 7 vat y 1 zurron de cacao ; 26 canastas, 1 caja, 4 vat y 18 rollos de tabaco
+    ; 1958  piezas y 12 paquetes de cuero ; 58055 libras de azúcar ; 47 balas de algodón
     ; 22 pipas y 15 vat.  de limón ; 2 vat. De rocú ; 6 vat. De gengibre
   recorded_goods_value_text: null
   goods_occurrence_ids:
@@ -10644,8 +11096,8 @@ ship_occurrences:
   recorded_voyage_destination: Amsterdam
   recorded_year: 1700
   recorded_master: Juan Ban
-  recorded_goods_summary: Corambre ; Palo de Brasil ; cacao ; tabaco de Barinas ; añil ; cobre ; conchas de carey ; cascaras  de
-    naranja ; monedas de plata españoles
+  recorded_goods_summary: Corambre ; Palo de Brasil ; cacao ; tabaco de Barinas ;
+    añil ; cobre ; conchas de carey ; cascaras  de naranja ; monedas de plata españoles
   recorded_goods_value_text: 10491 pesos y 2 reales de valor total
   goods_occurrence_ids:
   - occ_goods_crespo_487
@@ -10729,6 +11181,256 @@ ship_occurrences:
   - ast_na_391_ship_name
   - ast_na_391_master
   - ast_na_391_year
+- id: occ_crespo_2841
+  source_record_id: sr_crespo_navio_2841
+  record_context: voyage_register
+  raw_name: Nuestra Señora de la Buenadicha
+  attestations: &id001
+  - raw_name: Nuestra Señora de la Buenadicha
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_2841
+    normalized_search_key: nuestra senora de la buenadicha
+  - raw_name: La Ninfa
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: historical_variant
+    source_record_id: sr_crespo_navio_2841
+    normalized_search_key: la ninfa
+  recorded_year: 1721
+  recorded_voyage_origin: Cádiz
+  recorded_voyage_destination: Veracruz
+  archival_register_reference: AGI CONTRATACION,2918, N.4, R.2
+  assertion_ids:
+  - ast_crespo_2841_name
+  - ast_crespo_2841_ton
+  - ast_crespo_2841_year
+  - ast_crespo_2841_master
+  - ast_crespo_2841_dep
+  - ast_crespo_2841_arr
+  - ast_crespo_2841_fuente
+  raw_tonnage: 116, 2/5
+  recorded_master: Domingo de Eguía
+- id: occ_crespo_6951
+  source_record_id: sr_crespo_navio_6951
+  record_context: voyage_register
+  raw_name: Santa Rosa María Americana
+  attestations: &id002
+  - raw_name: Santa Rosa María Americana
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6951
+    normalized_search_key: santa rosa maria americana
+  recorded_year: 1686
+  recorded_voyage_origin: Veracruz
+  recorded_voyage_destination: Cádiz
+  archival_register_reference: AGI CONTRATACION, 2915, N.4, R.2
+  assertion_ids:
+  - ast_crespo_6951_name
+  - ast_crespo_6951_year
+  - ast_crespo_6951_master
+  - ast_crespo_6951_dep
+  - ast_crespo_6951_arr
+  - ast_crespo_6951_fuente
+  recorded_master: Pedro Toscano
+- id: occ_crespo_6100
+  source_record_id: sr_crespo_navio_6100
+  record_context: voyage_register
+  raw_name: Nuestra Señora del rosario y San Miguel
+  attestations: &id003
+  - raw_name: Nuestra Señora del rosario y San Miguel
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6100
+    normalized_search_key: nuestra senora del rosario y san miguel
+  recorded_year: 1678
+  recorded_voyage_origin: Cádiz
+  recorded_voyage_destination: Portobelo
+  archival_register_reference: AGI CONTRATACION, 1231, N. 1
+  assertion_ids:
+  - ast_crespo_6100_name
+  - ast_crespo_6100_ton
+  - ast_crespo_6100_year
+  - ast_crespo_6100_master
+  - ast_crespo_6100_dep
+  - ast_crespo_6100_arr
+  - ast_crespo_6100_fuente
+  raw_tonnage: '99'
+  recorded_master: Juan Antonio de Esqueda y Osorio
+  fleet_convoy_display: Galeones de 1678 (1678)
+- id: occ_crespo_6949
+  source_record_id: sr_crespo_navio_6949
+  record_context: voyage_register
+  raw_name: Señora Santa Ana y San Antón
+  attestations: &id004
+  - raw_name: Señora Santa Ana y San Antón
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6949
+    normalized_search_key: senora santa ana y san anton
+  recorded_year: 1678
+  recorded_voyage_origin: Portobelo
+  recorded_voyage_destination: Cádiz
+  archival_register_reference: AGI CONTRATACION, 2915, N.2,R.4, r.1
+  assertion_ids:
+  - ast_crespo_6949_name
+  - ast_crespo_6949_year
+  - ast_crespo_6949_master
+  - ast_crespo_6949_dep
+  - ast_crespo_6949_arr
+  - ast_crespo_6949_fuente
+  recorded_master: Jácome Damiano Rodríguez
+- id: occ_crespo_6931
+  source_record_id: sr_crespo_navio_6931
+  record_context: voyage_register
+  raw_name: San Ignacio y San Francisco Javier
+  attestations: &id005
+  - raw_name: San Ignacio y San Francisco Javier
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6931
+    normalized_search_key: san ignacio y san francisco javier
+  recorded_year: 1729
+  recorded_voyage_origin: Cádiz
+  recorded_voyage_destination: Cartagena de Indias
+  archival_register_reference: AGI CONTRATACION, 1622, N.6, R.1
+  assertion_ids:
+  - ast_crespo_6931_name
+  - ast_crespo_6931_year
+  - ast_crespo_6931_master
+  - ast_crespo_6931_dep
+  - ast_crespo_6931_arr
+  - ast_crespo_6931_fuente
+  recorded_master: Juan Bautista Zamorategui
+- id: occ_crespo_7113
+  source_record_id: sr_crespo_navio_7113
+  record_context: slave_trade_voyage_record
+  raw_name: San Juan Bautista
+  attestations: &id006
+  - raw_name: San Juan Bautista
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_7113
+    normalized_search_key: san juan bautista
+  recorded_year: 1661
+  recorded_voyage_origin: Cartagena de Indias
+  recorded_voyage_destination: Portobelo
+  archival_register_reference: AGI Indiferente General 1668 ; AGS Estado 8397, fols.
+    93-94
+  assertion_ids:
+  - ast_crespo_7113_name
+  - ast_crespo_7113_year
+  - ast_crespo_7113_dep
+  - ast_crespo_7113_arr
+  - ast_crespo_7113_fuente
+- id: occ_crespo_6431
+  source_record_id: sr_crespo_navio_6431
+  record_context: voyage_register
+  raw_name: Nuestra Señora del Rosario y San Antonio
+  attestations: &id007
+  - raw_name: Nuestra Señora del Rosario y San Antonio
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6431
+    normalized_search_key: nuestra senora del rosario y san antonio
+  recorded_year: 1673
+  recorded_voyage_origin: Cádiz
+  recorded_voyage_destination: La Habana
+  archival_register_reference: AGI CONTRATACION, 1222, N. 12
+  assertion_ids:
+  - ast_crespo_6431_name
+  - ast_crespo_6431_ton
+  - ast_crespo_6431_year
+  - ast_crespo_6431_master
+  - ast_crespo_6431_dep
+  - ast_crespo_6431_arr
+  - ast_crespo_6431_fuente
+  raw_tonnage: '290'
+  recorded_master: Juan de inciarte
+  fleet_convoy_display: Flota de 1673 (1673)
+- id: occ_crespo_7488
+  source_record_id: sr_crespo_navio_7488
+  record_context: voyage_register
+  raw_name: El Santo Cristo del Buen Viaje
+  attestations: &id008
+  - raw_name: El Santo Cristo del Buen Viaje
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_7488
+    normalized_search_key: el santo cristo del buen viaje
+  recorded_year: 1675
+  recorded_voyage_origin: Puerto Rico
+  recorded_voyage_destination: La Habana
+  archival_register_reference: AGI CONTRATACION, 1227, N.10
+  assertion_ids:
+  - ast_crespo_7488_name
+  - ast_crespo_7488_ton
+  - ast_crespo_7488_year
+  - ast_crespo_7488_master
+  - ast_crespo_7488_dep
+  - ast_crespo_7488_arr
+  - ast_crespo_7488_fuente
+  raw_tonnage: '180'
+  recorded_master: Antonio Navarro
+  fleet_convoy_display: Flota de 1664 (1675)
+- id: occ_crespo_5921
+  source_record_id: sr_crespo_navio_5921
+  record_context: voyage_register
+  raw_name: San Juan Bautista
+  attestations: &id009
+  - raw_name: San Juan Bautista
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_5921
+    normalized_search_key: san juan bautista
+  recorded_year: 1650
+  recorded_voyage_origin: Cádiz
+  recorded_voyage_destination: Santo Domingo
+  archival_register_reference: AGI CONTRATACION, 1197, N.8
+  assertion_ids:
+  - ast_crespo_5921_name
+  - ast_crespo_5921_ton
+  - ast_crespo_5921_year
+  - ast_crespo_5921_master
+  - ast_crespo_5921_dep
+  - ast_crespo_5921_arr
+  - ast_crespo_5921_fuente
+  raw_tonnage: '240'
+  recorded_master: Fernando de Olivares Castillejo
+- id: occ_crespo_6087
+  source_record_id: sr_crespo_navio_6087
+  record_context: voyage_register
+  raw_name: Santo Cristo de Zalamea y Nuestra Señora de Altagracia
+  attestations: &id010
+  - raw_name: Santo Cristo de Zalamea y Nuestra Señora de Altagracia
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6087
+    normalized_search_key: santo cristo de zalamea y nuestra senora de altagracia
+  recorded_year: 1674
+  recorded_voyage_origin: Cádiz
+  recorded_voyage_destination: Santo Domingo
+  archival_register_reference: AGI CONTRATACION, 1225, N.1
+  assertion_ids:
+  - ast_crespo_6087_name
+  - ast_crespo_6087_ton
+  - ast_crespo_6087_year
+  - ast_crespo_6087_master
+  - ast_crespo_6087_dep
+  - ast_crespo_6087_arr
+  - ast_crespo_6087_fuente
+  raw_tonnage: '192'
+  recorded_master: Martín de Echevarría Zornoza
 person_occurrences:
 - id: occ_person_crespo_6627_master
   source_record_id: sr_crespo_navio_6627
@@ -11138,11 +11840,16 @@ ships:
   capture_display: Dartmouth, Devon (May 1705)
   privateering_engagement:
     cross_archive_resolution_state: probable_match
-    cross_archive_note: The CSP calendar entries are a strong but not directly docket-linked match to this HCA/IMLM vessel.
-    engagement_display: Engaged for six hours by a French privateer (20 guns, 166 men); disabled, plundered, and recaptured by HMS Rochester
-    resistance_display: 9 of 30 mariners refused to fight; the rest maintained a 6-hour defense
-    plunder_display: The ship was disabled; the privateer took the most valuable part of the cargo.
-    petition_display: Petitioners asked Queen Anne to give them the Crown's one-eighth share of the ship, citing heavy losses in Jamaica by fire and earthquakes
+    cross_archive_note: The CSP calendar entries are a strong but not directly docket-linked
+      match to this HCA/IMLM vessel.
+    engagement_display: Engaged for six hours by a French privateer (20 guns, 166
+      men); disabled, plundered, and recaptured by HMS Rochester
+    resistance_display: 9 of 30 mariners refused to fight; the rest maintained a 6-hour
+      defense
+    plunder_display: The ship was disabled; the privateer took the most valuable part
+      of the cargo.
+    petition_display: Petitioners asked Queen Anne to give them the Crown's one-eighth
+      share of the ship, citing heavy losses in Jamaica by fire and earthquakes
     report_date: '1705-10-05'
     calendar_ref: CSP Colonial Vol. 22, Items 1352 & 1361
     upstream_ref: TNA CO 138/11, pp. 417–419; CO 137/7, Nos. 12, 12.i
@@ -11355,7 +12062,8 @@ ships:
   master_display: 'Master: Bartolomé Antonio Garrote'
   fleet_display: Flota a Nueva España (1706)
   voyage_display: 1706 voyage from Cádiz to Havana
-  register_display: Registered in AGI CONTRATACION 1266, N.5 (PARES catalogue record located)
+  register_display: Registered in AGI CONTRATACION 1266, N.5 (PARES catalogue record
+    located)
 - id: ship_crespo_5890
   canonical_name: Nuestra Señora de la Estrella (1694)
   evidence_state: documented
@@ -11378,8 +12086,9 @@ ships:
   master_display: Pieter Bleck
   fleet_display: Barco Holandés
   capture_display: null
-  goods_summary_display: 36000 libras de palo de Campeche ; 8768 libras de cacao y 7 vat y 1 zurron de cacao ; 26 canastas,
-    1 caja, 4 vat y 18 rollos de tabaco ; 1958  piezas y 12 paquetes de cuero ; 58055 libras de azúcar ; 47 balas de algodón
+  goods_summary_display: 36000 libras de palo de Campeche ; 8768 libras de cacao y
+    7 vat y 1 zurron de cacao ; 26 canastas, 1 caja, 4 vat y 18 rollos de tabaco ;
+    1958  piezas y 12 paquetes de cuero ; 58055 libras de azúcar ; 47 balas de algodón
     ; 22 pipas y 15 vat.  de limón ; 2 vat. De rocú ; 6 vat. De gengibre
   goods_value_display: null
 - id: ship_crespo_4501
@@ -11391,9 +12100,10 @@ ships:
   voyage_display: Curaçao → Amsterdam (1700)
   master_display: Juan Ban
   fleet_display: Barco Holandés
-  capture_display: Captured in the vicinity of Puerto Rico by corsair Manuel Duarte (1700)
-  goods_summary_display: Corambre ; Palo de Brasil ; cacao ; tabaco de Barinas ; añil ; cobre ; conchas de carey ; cascaras  de
-    naranja ; monedas de plata españoles
+  capture_display: Captured in the vicinity of Puerto Rico by corsair Manuel Duarte
+    (1700)
+  goods_summary_display: Corambre ; Palo de Brasil ; cacao ; tabaco de Barinas ; añil
+    ; cobre ; conchas de carey ; cascaras  de naranja ; monedas de plata españoles
   goods_value_display: 10491 pesos y 2 reales de valor total
 - id: ship_nostra_seniora_concepcion_1666
   canonical_name: Nostra Seniora Concepcion y St Joseph
@@ -11403,10 +12113,118 @@ ships:
   - occ_ship_nostra_seniora_380
   - occ_ship_nostra_seniora_391
   reported_burden_display: Burden unrecorded in Dutch inventory
-  voyage_display: "Recorded origin: Cádiz · Destination unrecorded (1666)"
-  capture_display: "High Court of Admiralty prize papers (1666, HCA 32-11.380 / 11.391)"
+  voyage_display: 'Recorded origin: Cádiz · Destination unrecorded (1666)'
+  capture_display: High Court of Admiralty prize papers (1666, HCA 32-11.380 / 11.391)
   master_display: Antonio de Witte
   register_display: NL-HaNA 2.22.24, inv. nr. HCA 32-11.380 / 11.391
+- id: ship_nuestra_senora_de_la_buenadicha_1721
+  canonical_name: Nuestra Señora de la Buenadicha
+  disambiguation_display: 1721 Carrera Register
+  attestations: *id001
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_2841
+  voyage_display: 1721 voyage from Cádiz to Veracruz
+  register_display: Registered in AGI CONTRATACION,2918, N.4, R.2
+  reported_burden_display: 'Recorded tonnage: 116, 2/5'
+  master_display: 'Master: Domingo de Eguía'
+- id: ship_santa_rosa_maria_americana_1686
+  canonical_name: Santa Rosa María Americana
+  disambiguation_display: 1686 Carrera Register
+  attestations: *id002
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_6951
+  voyage_display: 1686 voyage from Veracruz to Cádiz
+  register_display: Registered in AGI CONTRATACION, 2915, N.4, R.2
+  master_display: 'Master: Pedro Toscano'
+- id: ship_nuestra_senora_del_rosario_y_san_miguel_1678
+  canonical_name: Nuestra Señora del rosario y San Miguel
+  disambiguation_display: 1678 Carrera Register
+  attestations: *id003
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_6100
+  voyage_display: 1678 voyage from Cádiz to Portobelo
+  register_display: Registered in AGI CONTRATACION, 1231, N. 1
+  reported_burden_display: 'Recorded tonnage: 99'
+  master_display: 'Master: Juan Antonio de Esqueda y Osorio'
+  fleet_display: Galeones de 1678 (1678)
+- id: ship_senora_santa_ana_y_san_anton_1678
+  canonical_name: Señora Santa Ana y San Antón
+  disambiguation_display: 1678 Carrera Register
+  attestations: *id004
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_6949
+  voyage_display: 1678 voyage from Portobelo to Cádiz
+  register_display: Registered in AGI CONTRATACION, 2915, N.2,R.4, r.1
+  master_display: 'Master: Jácome Damiano Rodríguez'
+- id: ship_san_ignacio_y_san_francisco_javier_1729
+  canonical_name: San Ignacio y San Francisco Javier
+  disambiguation_display: 1729 Carrera Register
+  attestations: *id005
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_6931
+  voyage_display: 1729 voyage from Cádiz to Cartagena
+  register_display: Registered in AGI CONTRATACION, 1622, N.6, R.1
+  master_display: 'Master: Juan Bautista Zamorategui'
+- id: ship_san_juan_bautista_1661
+  canonical_name: San Juan Bautista
+  disambiguation_display: 1661 Slave-Trade Record (AGI/AGS)
+  attestations: *id006
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_7113
+  voyage_display: 1661 voyage from Cartagena to Portobelo
+  register_display: Cited in AGI Indiferente General 1668 & AGS Estado 8397
+- id: ship_nuestra_senora_del_rosario_y_san_antonio_1673
+  canonical_name: Nuestra Señora del Rosario y San Antonio
+  disambiguation_display: 1673 Carrera Register
+  attestations: *id007
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_6431
+  voyage_display: 1673 voyage from Cádiz to Havana
+  register_display: Registered in AGI CONTRATACION, 1222, N. 12
+  reported_burden_display: 'Recorded tonnage: 290'
+  master_display: 'Master: Juan de inciarte'
+  fleet_display: Flota de 1673 (1673)
+- id: ship_el_santo_cristo_del_buen_viaje_1675
+  canonical_name: El Santo Cristo del Buen Viaje
+  disambiguation_display: 1675 Carrera Register
+  attestations: *id008
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_7488
+  voyage_display: 1675 voyage from Puerto Rico to Havana
+  register_display: Registered in AGI CONTRATACION, 1227, N.10
+  reported_burden_display: 'Recorded tonnage: 180'
+  master_display: 'Master: Antonio Navarro'
+  fleet_display: Flota de 1664 (1675)
+- id: ship_san_juan_bautista_1650
+  canonical_name: San Juan Bautista
+  disambiguation_display: 1650 Carrera Register
+  attestations: *id009
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_5921
+  voyage_display: 1650 voyage from Cádiz to Santo Domingo
+  register_display: Registered in AGI CONTRATACION, 1197, N.8
+  reported_burden_display: 'Recorded tonnage: 240'
+  master_display: 'Master: Fernando de Olivares Castillejo'
+- id: ship_santo_cristo_de_zalamea_1674
+  canonical_name: Santo Cristo de Zalamea y Nuestra Señora de Altagracia
+  disambiguation_display: 1674–1675 Carrera Register
+  attestations: *id010
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_6087
+  voyage_display: 1674–1675 voyage from Cádiz to Santo Domingo
+  register_display: Registered in AGI CONTRATACION, 1225, N.1
+  reported_burden_display: 'Recorded tonnage: 192'
+  master_display: 'Master: Martín de Echevarría Zornoza'
 persons:
 - id: person_bartolome_antonio_garrote
   canonical_name: Bartolomé Antonio Garrote
@@ -11448,8 +12266,9 @@ persons:
     attestation_relationship: source_transcription
     source_record_id: sr_crespo_navio_6890
     normalized_search_key: bartolome antonio de garrote
-  notes: Probable recurring Carrera master across 4 Crespo voyage records departing Andalusian ports between 1688 and 1706.
-    Upstream agent ID 11357 in PRUEBAAGENTES conflates this master with Francisco Antonio Garrote (1684) and is discounted.
+  notes: Probable recurring Carrera master across 4 Crespo voyage records departing
+    Andalusian ports between 1688 and 1706. Upstream agent ID 11357 in PRUEBAAGENTES
+    conflates this master with Francisco Antonio Garrote (1684) and is discounted.
 - id: person_antonio_de_witte_1666
   canonical_name: Antonio de Witte
   raw_source_name: Antonio de Witte
@@ -11477,7 +12296,9 @@ persons:
     attestation_relationship: source_transcription
     source_record_id: sr_na_hca32_11_380
     normalized_search_key: antonio de witte
-  notes: Master of the Nostra Seniora Concepcion y St Joseph (1666). Recorded in two separate Prize Papers inventory entries (HCA 32-11.380 and 11.391); probable match representing the same master.
+  notes: Master of the Nostra Seniora Concepcion y St Joseph (1666). Recorded in two
+    separate Prize Papers inventory entries (HCA 32-11.380 and 11.391); probable match
+    representing the same master.
 entity_resolution_edges:
 - occurrence_id: occ_ship_imlm_2052
   target_entity_id: ship_richard_and_sarah_1705
@@ -11725,6 +12546,101 @@ entity_resolution_edges:
   - ast_na_391_master
   - ast_na_391_year
   - ast_na_391_ship_name
+- occurrence_id: occ_crespo_2841
+  target_entity_id: ship_nuestra_senora_de_la_buenadicha_1721
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_2841_name
+  - ast_crespo_2841_ton
+  - ast_crespo_2841_year
+  - ast_crespo_2841_master
+  - ast_crespo_2841_fuente
+- occurrence_id: occ_crespo_6951
+  target_entity_id: ship_santa_rosa_maria_americana_1686
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_6951_name
+  - ast_crespo_6951_year
+  - ast_crespo_6951_master
+  - ast_crespo_6951_fuente
+- occurrence_id: occ_crespo_6100
+  target_entity_id: ship_nuestra_senora_del_rosario_y_san_miguel_1678
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_6100_name
+  - ast_crespo_6100_ton
+  - ast_crespo_6100_year
+  - ast_crespo_6100_master
+  - ast_crespo_6100_fuente
+- occurrence_id: occ_crespo_6949
+  target_entity_id: ship_senora_santa_ana_y_san_anton_1678
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_6949_name
+  - ast_crespo_6949_year
+  - ast_crespo_6949_master
+  - ast_crespo_6949_fuente
+- occurrence_id: occ_crespo_6931
+  target_entity_id: ship_san_ignacio_y_san_francisco_javier_1729
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_6931_name
+  - ast_crespo_6931_year
+  - ast_crespo_6931_master
+  - ast_crespo_6931_fuente
+- occurrence_id: occ_crespo_7113
+  target_entity_id: ship_san_juan_bautista_1661
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_7113_name
+  - ast_crespo_7113_year
+  - ast_crespo_7113_fuente
+- occurrence_id: occ_crespo_6431
+  target_entity_id: ship_nuestra_senora_del_rosario_y_san_antonio_1673
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_6431_name
+  - ast_crespo_6431_ton
+  - ast_crespo_6431_year
+  - ast_crespo_6431_master
+  - ast_crespo_6431_fuente
+- occurrence_id: occ_crespo_7488
+  target_entity_id: ship_el_santo_cristo_del_buen_viaje_1675
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_7488_name
+  - ast_crespo_7488_ton
+  - ast_crespo_7488_year
+  - ast_crespo_7488_master
+  - ast_crespo_7488_fuente
+- occurrence_id: occ_crespo_5921
+  target_entity_id: ship_san_juan_bautista_1650
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_5921_name
+  - ast_crespo_5921_ton
+  - ast_crespo_5921_year
+  - ast_crespo_5921_master
+  - ast_crespo_5921_fuente
+- occurrence_id: occ_crespo_6087
+  target_entity_id: ship_santo_cristo_de_zalamea_1674
+  resolution_state: documented_identity
+  resolver: human_editor_review
+  evidence_assertions:
+  - ast_crespo_6087_name
+  - ast_crespo_6087_ton
+  - ast_crespo_6087_year
+  - ast_crespo_6087_master
+  - ast_crespo_6087_fuente
 routes:
 - id: route_richard_and_sarah_1705
   vessel_id: ship_richard_and_sarah_1705
@@ -11735,7 +12651,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Jamaica → London voyage relationship from IMLM 2052; rendered line is schematic.
+  notes: Documented Jamaica → London voyage relationship from IMLM 2052; rendered
+    line is schematic.
   source_assertion_ids:
   - ast_2052_voyage
 - id: route_william_1702
@@ -11747,7 +12664,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Jamaica → London voyage relationship from IMLM 2228; rendered line is schematic.
+  notes: Documented Jamaica → London voyage relationship from IMLM 2228; rendered
+    line is schematic.
   source_assertion_ids:
   - ast_2228_voyage
 - id: route_sarah_galley_1703
@@ -11759,7 +12677,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Barbados → London voyage relationship from IMLM 2154; rendered line is schematic.
+  notes: Documented Barbados → London voyage relationship from IMLM 2154; rendered
+    line is schematic.
   source_assertion_ids:
   - ast_2154_voyage
 - id: route_stapleton_1703
@@ -11771,7 +12690,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Antigua → Bristol voyage relationship from IMLM 2155; rendered line is schematic.
+  notes: Documented Antigua → Bristol voyage relationship from IMLM 2155; rendered
+    line is schematic.
   source_assertion_ids:
   - ast_2155_voyage
 - id: route_thomas_and_john_1702
@@ -11783,7 +12703,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Nevis → Bristol voyage relationship from IMLM 2144; rendered line is schematic.
+  notes: Documented Nevis → Bristol voyage relationship from IMLM 2144; rendered line
+    is schematic.
   source_assertion_ids:
   - ast_2144_voyage
 - id: route_samuel_1704
@@ -11795,7 +12716,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented St Christopher → London voyage relationship from IMLM 2106; rendered line is schematic.
+  notes: Documented St Christopher → London voyage relationship from IMLM 2106; rendered
+    line is schematic.
   source_assertion_ids:
   - ast_2106_voyage
 - id: route_success_of_boston_1704
@@ -11807,7 +12729,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Montserrat → London voyage relationship from IMLM 2098; rendered line is schematic.
+  notes: Documented Montserrat → London voyage relationship from IMLM 2098; rendered
+    line is schematic.
   source_assertion_ids:
   - ast_2098_voyage
 - id: route_john_and_susanna_1705
@@ -11819,7 +12742,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Bristol → Barbados outward voyage relationship from IMLM 1511; rendered line is schematic.
+  notes: Documented Bristol → Barbados outward voyage relationship from IMLM 1511;
+    rendered line is schematic.
   source_assertion_ids:
   - ast_1511_voyage
 - id: route_st_francis_de_rochelle_1709
@@ -11831,7 +12755,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Saint-Domingue → La Rochelle voyage relationship from IMLM 1245; rendered line is schematic.
+  notes: Documented Saint-Domingue → La Rochelle voyage relationship from IMLM 1245;
+    rendered line is schematic.
   source_assertion_ids:
   - ast_1245_voyage
 - id: route_st_peter_galley_1711
@@ -11843,7 +12768,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Saint-Domingue → La Rochelle voyage relationship from IMLM 1993; rendered line is schematic.
+  notes: Documented Saint-Domingue → La Rochelle voyage relationship from IMLM 1993;
+    rendered line is schematic.
   source_assertion_ids:
   - ast_1993_voyage
 - id: route_john_and_james_1705
@@ -11855,7 +12781,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Martinique → La Rochelle voyage relationship from IMLM 1516; rendered line is schematic.
+  notes: Documented Martinique → La Rochelle voyage relationship from IMLM 1516; rendered
+    line is schematic.
   source_assertion_ids:
   - ast_1516_voyage
 - id: route_francis_ameriquain_1710
@@ -11867,7 +12794,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Nantes → Martinique outward voyage relationship from IMLM 1278; rendered line is schematic.
+  notes: Documented Nantes → Martinique outward voyage relationship from IMLM 1278;
+    rendered line is schematic.
   source_assertion_ids:
   - ast_1278_voyage
 - id: route_st_john_baptiste_augustine_1712
@@ -11879,7 +12807,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Havana → St Augustine regional voyage relationship from IMLM 1582; rendered line is schematic.
+  notes: Documented Havana → St Augustine regional voyage relationship from IMLM 1582;
+    rendered line is schematic.
   source_assertion_ids:
   - ast_1582_voyage
 - id: route_st_patrick_and_st_paul_1709
@@ -11891,7 +12820,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented Cartagena → Marseille voyage relationship from IMLM 1964; rendered line is schematic.
+  notes: Documented Cartagena → Marseille voyage relationship from IMLM 1964; rendered
+    line is schematic.
   source_assertion_ids:
   - ast_1964_voyage
 - id: route_port_royal_biddeford_1709
@@ -11903,7 +12833,8 @@ routes:
   evidence_state: documented
   is_track_observed: false
   geometry_provenance: project visualization between resolved endpoint references
-  notes: Documented South Carolina → Bideford voyage relationship from IMLM 1982; rendered line is schematic.
+  notes: Documented South Carolina → Bideford voyage relationship from IMLM 1982;
+    rendered line is schematic.
   source_assertion_ids:
   - ast_1982_voyage
 - id: route_crespo_6156_cadiz_havana
@@ -11920,7 +12851,8 @@ routes:
   - ast_crespo_6156_dep
   - ast_crespo_6156_arr
   - ast_crespo_6156_fuente
-  notes: Documented Cádiz → La Habana voyage register from AGI Contratación 1240, N.6 in Crespo 6156.
+  notes: Documented Cádiz → La Habana voyage register from AGI Contratación 1240,
+    N.6 in Crespo 6156.
 - id: route_crespo_6587_cadiz_havana
   vessel_id: ship_remedios_y_animas_1695
   origin_place_id: place_cadiz
@@ -11935,7 +12867,8 @@ routes:
   - ast_crespo_6587_dep
   - ast_crespo_6587_arr
   - ast_crespo_6587_fuente
-  notes: Documented Cádiz → La Habana voyage register from AGI Contratación 1255, N.7 in Crespo 6587.
+  notes: Documented Cádiz → La Habana voyage register from AGI Contratación 1255,
+    N.7 in Crespo 6587.
 - id: route_crespo_6627_cadiz_havana
   vessel_id: ship_jesus_nazareno_guadalupe_1706
   origin_place_id: place_cadiz
@@ -11950,7 +12883,8 @@ routes:
   - ast_crespo_6627_dep
   - ast_crespo_6627_arr
   - ast_crespo_6627_fuente
-  notes: Documented Cádiz → La Habana voyage register from AGI Contratación 1266, N.5 in Crespo 6627.
+  notes: Documented Cádiz → La Habana voyage register from AGI Contratación 1266,
+    N.5 in Crespo 6627.
 - id: route_crespo_5890
   origin_place_id: place_venezuela
   destination_place_id: place_seville
@@ -11981,6 +12915,167 @@ routes:
   source_assertion_ids:
   - ast_crespo_4501_dep
   - ast_crespo_4501_arr
+- id: route_crespo_2841_cadiz_veracruz
+  vessel_id: ship_nuestra_senora_de_la_buenadicha_1721
+  origin_place_id: place_cadiz
+  destination_place_id: place_veracruz
+  date_display: 1721 Carrera de Indias register (Cádiz → Veracruz)
+  year: 1721
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_2841_dep
+  - ast_crespo_2841_arr
+  - ast_crespo_2841_fuente
+  notes: Documented Cádiz → Veracruz voyage register from AGI CONTRATACION,2918, N.4,
+    R.2 in Crespo 2841.
+- id: route_crespo_6951_veracruz_cadiz
+  vessel_id: ship_santa_rosa_maria_americana_1686
+  origin_place_id: place_veracruz
+  destination_place_id: place_cadiz
+  date_display: 1686 Carrera de Indias register (Veracruz → Cádiz)
+  year: 1686
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_6951_dep
+  - ast_crespo_6951_arr
+  - ast_crespo_6951_fuente
+  notes: Documented Veracruz → Cádiz voyage register from AGI CONTRATACION, 2915,
+    N.4, R.2 in Crespo 6951.
+- id: route_crespo_6100_cadiz_portobelo
+  vessel_id: ship_nuestra_senora_del_rosario_y_san_miguel_1678
+  origin_place_id: place_cadiz
+  destination_place_id: place_portobelo
+  date_display: 1678 Carrera de Indias register (Cádiz → Portobelo)
+  year: 1678
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_6100_dep
+  - ast_crespo_6100_arr
+  - ast_crespo_6100_fuente
+  notes: Documented Cádiz → Portobelo voyage register from AGI CONTRATACION, 1231,
+    N. 1 in Crespo 6100.
+- id: route_crespo_6949_portobelo_cadiz
+  vessel_id: ship_senora_santa_ana_y_san_anton_1678
+  origin_place_id: place_portobelo
+  destination_place_id: place_cadiz
+  date_display: 1678 Carrera de Indias register (Portobelo → Cádiz)
+  year: 1678
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_6949_dep
+  - ast_crespo_6949_arr
+  - ast_crespo_6949_fuente
+  notes: Documented Portobelo → Cádiz voyage register from AGI CONTRATACION, 2915,
+    N.2,R.4, r.1 in Crespo 6949.
+- id: route_crespo_6931_cadiz_cartagena
+  vessel_id: ship_san_ignacio_y_san_francisco_javier_1729
+  origin_place_id: place_cadiz
+  destination_place_id: place_cartagena
+  date_display: 1729 Carrera de Indias register (Cádiz → Cartagena de Indias)
+  year: 1729
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_6931_dep
+  - ast_crespo_6931_arr
+  - ast_crespo_6931_fuente
+  notes: Documented Cádiz → Cartagena de Indias voyage register from AGI CONTRATACION,
+    1622, N.6, R.1 in Crespo 6931.
+- id: route_crespo_7113_cartagena_portobelo
+  vessel_id: ship_san_juan_bautista_1661
+  origin_place_id: place_cartagena
+  destination_place_id: place_portobelo
+  date_display: 1661 slave-trade voyage record (Cartagena de Indias → Portobelo)
+  year: 1661
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_7113_dep
+  - ast_crespo_7113_arr
+  - ast_crespo_7113_fuente
+  notes: Dutch-chartered forced-migration / slave-trade voyage ('Barco Negrero' in
+    Crespo) documented in AGI Indiferente General 1668 and AGS Estado 8397, fols.
+    93-94; not a commercial Carrera de Indias fleet register.
+- id: route_crespo_6431_cadiz_havana
+  vessel_id: ship_nuestra_senora_del_rosario_y_san_antonio_1673
+  origin_place_id: place_cadiz
+  destination_place_id: place_havana
+  date_display: 1673 Carrera de Indias register (Cádiz → La Habana)
+  year: 1673
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_6431_dep
+  - ast_crespo_6431_arr
+  - ast_crespo_6431_fuente
+  notes: Documented Cádiz → La Habana voyage register from AGI CONTRATACION, 1222,
+    N. 12 in Crespo 6431.
+- id: route_crespo_7488_puerto_rico_havana
+  vessel_id: ship_el_santo_cristo_del_buen_viaje_1675
+  origin_place_id: place_puerto_rico
+  destination_place_id: place_havana
+  date_display: 1675 Carrera de Indias register (Puerto Rico → La Habana)
+  year: 1675
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_7488_dep
+  - ast_crespo_7488_arr
+  - ast_crespo_7488_fuente
+  notes: Documented Puerto Rico → La Habana voyage register from AGI CONTRATACION,
+    1227, N.10 in Crespo 7488.
+- id: route_crespo_5921_cadiz_santo_domingo
+  vessel_id: ship_san_juan_bautista_1650
+  origin_place_id: place_cadiz
+  destination_place_id: place_santo_domingo
+  date_display: 1650 Carrera de Indias register (Cádiz → Santo Domingo)
+  year: 1650
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_5921_dep
+  - ast_crespo_5921_arr
+  - ast_crespo_5921_fuente
+  notes: Documented Cádiz → Santo Domingo voyage register from AGI CONTRATACION, 1197,
+    N.8 in Crespo 5921.
+- id: route_crespo_6087_cadiz_santo_domingo
+  vessel_id: ship_santo_cristo_de_zalamea_1674
+  origin_place_id: place_cadiz
+  destination_place_id: place_santo_domingo
+  date_display: 1674–1675 Carrera de Indias register (Cádiz → Santo Domingo)
+  year: 1674
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_6087_dep
+  - ast_crespo_6087_arr
+  - ast_crespo_6087_fuente
+  notes: Documented Cádiz → Santo Domingo voyage register from AGI CONTRATACION, 1225,
+    N.1 in Crespo 6087.
 events:
 - id: event_port_royal_earthquake_1692
   title: The Port Royal Earthquake of 1692
@@ -11989,8 +13084,9 @@ events:
   place_id: place_port_royal
   kind: environmental
   evidence_state: contextual
-  summary: On 7 June 1692 (Julian / Old Style), an earthquake struck Port Royal, Jamaica, as recorded in eyewitness accounts
-    transmitted to the Royal Society (Archives EL/L5/117; Phil. Trans. Vol. 18, No. 209, 1694).
+  summary: On 7 June 1692 (Julian / Old Style), an earthquake struck Port Royal, Jamaica,
+    as recorded in eyewitness accounts transmitted to the Royal Society (Archives
+    EL/L5/117; Phil. Trans. Vol. 18, No. 209, 1694).
   sources:
   - src_royal_society_phil_trans_1694
   - src_royal_society_el_l5_117
@@ -12001,12 +13097,18 @@ events:
   - ast_eq_letter_tl
 - id: event_capture_richard_and_sarah_1705
   title: Recorded Capture Record of the Richard & Sarah — Dartmouth
-  date: '1705-05'
+  date: 1705-05
   place_id: place_dartmouth
   vessel_id: ship_richard_and_sarah_1705
   kind: capture
   evidence_state: documented
-  summary: The IMLM dataset, citing HCA 32/80 upstream, records Dartmouth, Devon as the vessel's capture location in May 1705. Separately, CSP Colonial Items 1352 and 1361 record the French-privateer capture/engagement, plunder, and recapture by HMS Rochester; the inspected calendar entries do not record the geographic location of that engagement/recapture. Petitioners subsequently asked Queen Anne to give them the Crown's one-eighth share of the ship, citing extraordinary losses in Jamaica by fire and earthquakes.
+  summary: The IMLM dataset, citing HCA 32/80 upstream, records Dartmouth, Devon as
+    the vessel's capture location in May 1705. Separately, CSP Colonial Items 1352
+    and 1361 record the French-privateer capture/engagement, plunder, and recapture
+    by HMS Rochester; the inspected calendar entries do not record the geographic
+    location of that engagement/recapture. Petitioners subsequently asked Queen Anne
+    to give them the Crown's one-eighth share of the ship, citing extraordinary losses
+    in Jamaica by fire and earthquakes.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12029,8 +13131,9 @@ events:
   vessel_id: ship_william_1702
   kind: capture
   evidence_state: documented
-  summary: The 60-ton English-built vessel William, on a recorded voyage from Jamaica to London with muster at Jamaica, was
-    taken at Plymouth, Devon in September 1702 and recorded in High Court of Admiralty Prize Papers.
+  summary: The 60-ton English-built vessel William, on a recorded voyage from Jamaica
+    to London with muster at Jamaica, was taken at Plymouth, Devon in September 1702
+    and recorded in High Court of Admiralty Prize Papers.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12044,8 +13147,8 @@ events:
   vessel_id: ship_sarah_galley_1703
   kind: capture
   evidence_state: documented
-  summary: The vessel Sarah Galley of London (owned in Virginia), on a voyage from Barbados to London, was taken at Plymouth,
-    Devon in May 1703.
+  summary: The vessel Sarah Galley of London (owned in Virginia), on a voyage from
+    Barbados to London, was taken at Plymouth, Devon in May 1703.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12059,7 +13162,8 @@ events:
   vessel_id: ship_stapleton_1703
   kind: capture
   evidence_state: documented
-  summary: The Bristol-owned vessel Stapleton, on a voyage from Antigua to Bristol, was taken at Plymouth, Devon in June 1703.
+  summary: The Bristol-owned vessel Stapleton, on a voyage from Antigua to Bristol,
+    was taken at Plymouth, Devon in June 1703.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12073,8 +13177,8 @@ events:
   vessel_id: ship_thomas_and_john_1702
   kind: capture
   evidence_state: documented
-  summary: The 80-ton Bristol-built vessel Thomas & John of Bristoll, on a voyage from the Island of Nevis to Bristol, was
-    taken at Plymouth, Devon in August 1702.
+  summary: The 80-ton Bristol-built vessel Thomas & John of Bristoll, on a voyage
+    from the Island of Nevis to Bristol, was taken at Plymouth, Devon in August 1702.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12088,8 +13192,8 @@ events:
   vessel_id: ship_samuel_1704
   kind: capture
   evidence_state: documented
-  summary: The 70-ton English-built vessel Samuel of London, on a voyage from St Christopher to London, was taken at Plymouth,
-    Devon in August 1704.
+  summary: The 70-ton English-built vessel Samuel of London, on a voyage from St Christopher
+    to London, was taken at Plymouth, Devon in August 1704.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12103,8 +13207,8 @@ events:
   vessel_id: ship_success_of_boston_1704
   kind: capture
   evidence_state: documented
-  summary: The 45-ton New England-built vessel Success of Boston, on a voyage from Montserrat to London, was taken at Guernsey
-    in September 1704.
+  summary: The 45-ton New England-built vessel Success of Boston, on a voyage from
+    Montserrat to London, was taken at Guernsey in September 1704.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12118,8 +13222,8 @@ events:
   vessel_id: ship_john_and_susanna_1705
   kind: capture
   evidence_state: documented
-  summary: The Bristol-owned vessel John & Susanna of Bristoll, outward bound from Bristol to Barbados, was taken at Plymouth,
-    Devon in June 1705.
+  summary: The Bristol-owned vessel John & Susanna of Bristoll, outward bound from
+    Bristol to Barbados, was taken at Plymouth, Devon in June 1705.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12133,8 +13237,8 @@ events:
   vessel_id: ship_st_francis_de_rochelle_1709
   kind: capture
   evidence_state: documented
-  summary: The 75-ton vessel St Francis de Rochelle, on a voyage from Saint-Domingue to La Rochelle, was taken and brought
-    to Plymouth in December 1709.
+  summary: The 75-ton vessel St Francis de Rochelle, on a voyage from Saint-Domingue
+    to La Rochelle, was taken and brought to Plymouth in December 1709.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12148,8 +13252,8 @@ events:
   vessel_id: ship_st_peter_galley_1711
   kind: capture
   evidence_state: documented
-  summary: The 120-ton vessel St Peter Galley, on a voyage from Saint-Domingue to La Rochelle, was taken at Plymouth, Devon
-    in March 1711.
+  summary: The 120-ton vessel St Peter Galley, on a voyage from Saint-Domingue to
+    La Rochelle, was taken at Plymouth, Devon in March 1711.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12163,8 +13267,8 @@ events:
   vessel_id: ship_john_and_james_1705
   kind: capture
   evidence_state: documented
-  summary: The 90-ton Boston-built vessel John & James de Rochell, on a voyage from Martinique to La Rochelle, was taken at
-    Plymouth, Devon in April 1705.
+  summary: The 90-ton Boston-built vessel John & James de Rochell, on a voyage from
+    Martinique to La Rochelle, was taken at Plymouth, Devon in April 1705.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12178,8 +13282,8 @@ events:
   vessel_id: ship_francis_ameriquain_1710
   kind: capture
   evidence_state: documented
-  summary: The 90-ton vessel Francis Ameriquain de Nantes, outward bound from Nantes to Martinique, was taken at Plymouth
-    in October 1710.
+  summary: The 90-ton vessel Francis Ameriquain de Nantes, outward bound from Nantes
+    to Martinique, was taken at Plymouth in October 1710.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12193,8 +13297,9 @@ events:
   vessel_id: ship_st_john_baptiste_augustine_1712
   kind: capture
   evidence_state: documented
-  summary: The 25-ton Spanish coastal vessel St John Baptiste of St Augustine, on a voyage from Havana to St Augustine, Florida,
-    was taken and brought to Plymouth in June 1712.
+  summary: The 25-ton Spanish coastal vessel St John Baptiste of St Augustine, on
+    a voyage from Havana to St Augustine, Florida, was taken and brought to Plymouth
+    in June 1712.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12208,8 +13313,9 @@ events:
   vessel_id: ship_st_patrick_and_st_paul_1709
   kind: capture
   evidence_state: documented
-  summary: The 250-ton New England-built vessel St Patrick & St Paul, on a voyage from Cartagena (Spanish Main) to Marseille,
-    was taken at Port Mahon, Minorca in August 1709.
+  summary: The 250-ton New England-built vessel St Patrick & St Paul, on a voyage
+    from Cartagena (Spanish Main) to Marseille, was taken at Port Mahon, Minorca in
+    August 1709.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12223,8 +13329,8 @@ events:
   vessel_id: ship_port_royal_biddeford_1709
   kind: capture
   evidence_state: documented
-  summary: The 40-ton vessel Port Royal of Biddeford, on a voyage from South Carolina to Bideford, Devon, was taken at Plymouth
-    in June 1709.
+  summary: The 40-ton vessel Port Royal of Biddeford, on a voyage from South Carolina
+    to Bideford, Devon, was taken at Plymouth in June 1709.
   sources:
   - src_imlm_ukda_852135
   - src_tna_hca_32
@@ -12233,7 +13339,8 @@ events:
   - ast_1982_upstream_hca
 visuals:
 - id: visual_bochart_knollis_jamaica_1684
-  title: 'A new & exact mapp of the island of Jamaica : with ye true and iust scituation of ye severall townes & churches'
+  title: 'A new & exact mapp of the island of Jamaica : with ye true and iust scituation
+    of ye severall townes & churches'
   creators:
   - Charles Bochart
   - Humphrey Knollis
@@ -12254,7 +13361,10 @@ visuals:
   - ast_loc_map_date
   - ast_loc_map_port_royal
 - id: visual_moll_west_indies_1715
-  title: 'A map of the West-Indies or the islands of America in the North Sea; with ye adjacent countries; explaning [sic] what belongs to Spain, England, France, Holland, &c. also ye trade winds, and ye several tracts made by ye galeons and flota from place to place'
+  title: A map of the West-Indies or the islands of America in the North Sea; with
+    ye adjacent countries; explaning [sic] what belongs to Spain, England, France,
+    Holland, &c. also ye trade winds, and ye several tracts made by ye galeons and
+    flota from place to place
   creators:
   - Herman Moll
   - Thomas Bowles (Publisher)
@@ -12273,16 +13383,29 @@ visuals:
   rectified_asset_path: assets/visuals/moll-west-indies-1715-rectified.webp
   georeference:
     coordinates:
-    - [-103.504252, 34.004028]
-    - [-54.900389, 34.004028]
-    - [-54.900389, 9.146624]
-    - [-103.504252, 9.146624]
+    - - -103.504252
+      - 34.004028
+    - - -54.900389
+      - 34.004028
+    - - -54.900389
+      - 9.146624
+    - - -103.504252
+      - 9.146624
     projection: EPSG:3857
     method: gdalwarp_affine_order_1
     gcp_count: 13
     rmse_in_sample_km: 79.57
     rmse_loocv_km: 107.68
-    epistemic_disclaimer: Modern georeferenced alignment of Herman Moll's engraved chart ([1715?]) using an affine (order 1) transformation across 13 historical coastal and harbor ground control points on the main chart field. The gross visual misalignment of earlier derivatives was dominated by erroneous GCP placement and nonlinear over-warping; residual disagreement after correction reflects legitimate historical cartographic distortion, feature ambiguity, generalization, and the chart's engraved linear cylindrical graticule. The five catalogued harbor and city inset panels inside the neatline are excluded from the geographic coordinate frame via alpha transparency, while Bermuda is preserved as continuous main-chart geography.
+    epistemic_disclaimer: Modern georeferenced alignment of Herman Moll's engraved
+      chart ([1715?]) using an affine (order 1) transformation across 13 historical
+      coastal and harbor ground control points on the main chart field. The gross
+      visual misalignment of earlier derivatives was dominated by erroneous GCP placement
+      and nonlinear over-warping; residual disagreement after correction reflects
+      legitimate historical cartographic distortion, feature ambiguity, generalization,
+      and the chart's engraved linear cylindrical graticule. The five catalogued harbor
+      and city inset panels inside the neatline are excluded from the geographic coordinate
+      frame via alpha transparency, while Bermuda is preserved as continuous main-chart
+      geography.
   assertion_ids:
   - ast_loc_moll_map_title
   - ast_loc_moll_map_date
@@ -12296,7 +13419,8 @@ source_coverages:
   source_declared_scope:
     start_year: 1650
     end_year: 1815
-    description: Relational database 1650-1815 compiled from High Court of Admiralty prize records.
+    description: Relational database 1650-1815 compiled from High Court of Admiralty
+      prize records.
   local_database_scope:
     start_year: 1702
     end_year: 1712
@@ -12314,23 +13438,35 @@ source_coverages:
   source_declared_scope:
     start_year: 1648
     end_year: 1778
-    description: DynCoopNet Atlantic Trade dataset compiled from Archivo General de Indias registers.
+    description: DynCoopNet Atlantic Trade dataset compiled from Archivo General de
+      Indias registers.
   local_database_scope:
     start_year: 1609
     end_year: 1787
     record_count: 13767
     description: TODOSNAVIOS table scope derived via automated profiler (CSIC ODC-DbCL).
   project_reviewed_sample:
-    start_year: 1684
-    end_year: 1706
+    start_year: 1650
+    end_year: 1729
     sample_type: discrete_carrera_records
     discrete_years:
+    - 1650
+    - 1661
+    - 1673
+    - 1674
+    - 1675
+    - 1678
     - 1684
+    - 1686
     - 1694
     - 1695
+    - 1700
     - 1706
-    record_count: 4
-    caveat: Discrete reviewed Carrera de Indias registers calling at Havana and transatlantic routes (1684, 1694, 1695, 1706).
+    - 1721
+    - 1729
+    record_count: 16
+    caveat: Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic
+      and Caribbean ports (1650–1729, 16 records); non-continuous sample.
 goods_occurrences:
 - id: occ_goods_crespo_487
   source_record_id: sr_crespo_merc_487

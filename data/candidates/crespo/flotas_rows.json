@@ -15,6 +15,40 @@
     "_project_derived_linked_navio_row_count": 14
   },
   {
+    "ID": 127,
+    "ORIGEN1": 195,
+    "FLOTA": "Galeones a Tierra Firme (Juan Echeverri)",
+    "ORIGEN": "Cádiz",
+    "DESTINO": "Tierra Firme",
+    "FECHA": "1650",
+    "FUENTE O DOCUMENTO": "A.G.I.: Contratación, 1197",
+    "_derived_commander_name": "Juan Echeverri",
+    "_project_derived_linked_navio_row_count": 15
+  },
+  {
+    "ID": 138,
+    "ORIGEN1": 195,
+    "FLOTA": "Galones a Tierra Fime (Diego de Ibarra)",
+    "ORIGEN": "Cádiz",
+    "DESTINO": "Tierra Firme",
+    "FECHA": "1674-1675",
+    "FUENTE O DOCUMENTO": "A.G.I.: Contratación, 1225 ; 1226",
+    "_derived_commander_name": "Diego de Ibarra",
+    "_project_derived_linked_navio_row_count": 12
+  },
+  {
+    "ID": 139,
+    "ORIGEN1": 195,
+    "ID FLOTA TOTAL": "Galeones de 1678",
+    "FLOTA": "Galeones a tierra Firme (Enrique Enríquez Guzmán)",
+    "ORIGEN": "Cádiz",
+    "DESTINO": "Tierra Firme",
+    "FECHA": "1678",
+    "FUENTE O DOCUMENTO": "A.G.I.: Contratacion, 1231; 1232; 1233 ; Incroyables gazettes et fabuleux& /Morineau, M. p. 280",
+    "_derived_commander_name": "Enrique Enríquez Guzmán",
+    "_project_derived_linked_navio_row_count": 29
+  },
+  {
     "ID": 141,
     "ORIGEN1": 195,
     "ID FLOTA TOTAL": "Galeones de 1684",
@@ -25,6 +59,32 @@
     "FUENTE O DOCUMENTO": "A.G.I.:CONTRATACION,1240 ; Incroyables gazettes et fabuleux& /Morineau, M. p. 280",
     "_derived_commander_name": "Gonzalo Chacón Medina y Salazar",
     "_project_derived_linked_navio_row_count": 25
+  },
+  {
+    "ID": 153,
+    "ORIGEN1": 195,
+    "DESTINO2": 195,
+    "ID FLOTA TOTAL": "Flota de 1664",
+    "FLOTA": "Flota o Azogues a Nueva España (Francisco Martínez de Granada)",
+    "ORIGEN": "Cádiz",
+    "DESTINO": "Nueva España",
+    "FECHA": "1664",
+    "NOTAS": "Dependiendo de la fuente es Flota (A.G.I.: Contratación, 1208) o Azogues (Memorias históricas& /Antúnez y Acevedo, R. Apendice VII)",
+    "FUENTE O DOCUMENTO": "A.G.I.: Contratación, 1208 ; Memorias históricas& /Antúnez y Acevedo, R. Apendice VII",
+    "_derived_commander_name": "Francisco Martínez de Granada",
+    "_project_derived_linked_navio_row_count": 4
+  },
+  {
+    "ID": 159,
+    "ORIGEN1": 195,
+    "ID FLOTA TOTAL": "Flota de 1673",
+    "FLOTA": "Flota a Nueva España (Pedro Corbet o Corbetta)",
+    "ORIGEN": "Cádiz",
+    "DESTINO": "Nueva España",
+    "FECHA": "1672-1673",
+    "FUENTE O DOCUMENTO": "A.G.I.: Contratación, 1222 ; 1223 ; 1224 ; Incroyables gazettes et fabuleux& /Morineau, M. p. 280",
+    "_derived_commander_name": "Pedro Corbet o Corbetta",
+    "_project_derived_linked_navio_row_count": 24
   },
   {
     "ID": 168,
@@ -41,10 +101,50 @@
     "_project_derived_linked_navio_row_count": 24
   },
   {
+    "ID": 174,
+    "DESTINO1": 0,
+    "FLOTA": "Registro Suelto",
+    "_derived_commander_name": null,
+    "_project_derived_linked_navio_row_count": 455
+  },
+  {
+    "ID": 183,
+    "DESTINO1": 0,
+    "FLOTA": "Registro Negrero (Bargo Negrero)",
+    "_derived_commander_name": "Bargo Negrero",
+    "_project_derived_linked_navio_row_count": 15
+  },
+  {
     "ID": 189,
     "DESTINO1": 0,
     "FLOTA": "Barco Holandés",
     "_derived_commander_name": null,
     "_project_derived_linked_navio_row_count": 2221
+  },
+  {
+    "ID": 203,
+    "ORIGEN1": 195,
+    "FLOTA": "Naos Sueltas - Portobelo",
+    "ORIGEN": "Cádiz",
+    "DESTINO": "Portobelo",
+    "_derived_commander_name": null,
+    "_project_derived_linked_navio_row_count": 2
+  },
+  {
+    "ID": 204,
+    "ORIGEN1": 195,
+    "FLOTA": "Naos Sueltas - Nueva España",
+    "ORIGEN": "Cádiz",
+    "DESTINO": "Nueva España",
+    "_derived_commander_name": null,
+    "_project_derived_linked_navio_row_count": 110
+  },
+  {
+    "ID": 206,
+    "DESTINO1": 0,
+    "FLOTA": "Aviso del Consulado",
+    "FUENTE O DOCUMENTO": "A.G.I.: CONTRATACION, 2902B, L.II, 317v",
+    "_derived_commander_name": null,
+    "_project_derived_linked_navio_row_count": 193
   }
 ]

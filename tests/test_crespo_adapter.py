@@ -12,20 +12,18 @@ from data.pipeline.adapters.crespo_adapter import CrespoAdapter
 class TestCrespoAdapter(unittest.TestCase):
     def test_load_and_transform_candidates(self):
         candidates = CrespoAdapter.load_and_transform_candidates()
-        self.assertEqual(len(candidates), 11, "Should transform 11 source rows from candidate fixture")
+        self.assertEqual(len(candidates), 21, "Should transform 21 source rows from candidate fixture (11 prior + 10 Packet 13)")
 
         ids = [c["candidate_id"] for c in candidates]
-        self.assertIn("occ_crespo_6156", ids)
-        self.assertIn("occ_crespo_6177", ids)
-        self.assertIn("occ_crespo_6587", ids)
-        self.assertIn("occ_crespo_6627", ids)
-        self.assertIn("occ_crespo_6825", ids)
-        self.assertIn("occ_crespo_6890", ids)
-        self.assertIn("occ_crespo_6906", ids)
-        self.assertIn("occ_crespo_6820", ids)
-        self.assertIn("occ_crespo_5890", ids)
-        self.assertIn("occ_crespo_4493", ids)
-        self.assertIn("occ_crespo_4501", ids)
+        for expected_id in [
+            "occ_crespo_6156", "occ_crespo_6177", "occ_crespo_6587", "occ_crespo_6627",
+            "occ_crespo_6825", "occ_crespo_6890", "occ_crespo_6906", "occ_crespo_6820",
+            "occ_crespo_5890", "occ_crespo_4493", "occ_crespo_4501",
+            "occ_crespo_2841", "occ_crespo_6951", "occ_crespo_6100", "occ_crespo_6949",
+            "occ_crespo_6931", "occ_crespo_7113", "occ_crespo_6431", "occ_crespo_7488",
+            "occ_crespo_5921", "occ_crespo_6087",
+        ]:
+            self.assertIn(expected_id, ids)
 
     def test_attestation_structure(self):
         candidates = CrespoAdapter.load_and_transform_candidates()

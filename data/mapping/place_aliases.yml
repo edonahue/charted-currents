@@ -1,0 +1,337 @@
+# data/mapping/place_aliases.yml
+# Packet 13 (Phase 2): Canonical Place-Alias Authority Table
+#
+# Deterministic, multilingual toponym resolution authority for Charted Currents.
+# - Separates raw source strings from canonical place IDs and normalized search keys.
+# - Preserves explicit geographic precision (port_city vs colony_or_island vs province_or_region).
+# - Records explicit homonym exclusions so ambiguous or foreign-empire toponyms are never silently merged.
+# - Source-native IDs (e.g. Crespo LUGARES IDs) take precedence over string aliases when present.
+
+version: "1.0.0"
+review_status: "packet13_review_pending"
+
+places:
+  - canonical_place_id: "place_cadiz"
+    canonical_name: "Cádiz"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 195
+    aliases:
+      - "Cádiz"
+      - "Cadiz"
+      - "Cadix"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_seville"
+    canonical_name: "Sevilla"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 873
+    aliases:
+      - "Sevilla"
+      - "Seville"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_havana"
+    canonical_name: "Havana"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 498
+    aliases:
+      - "Havana"
+      - "La Habana"
+      - "Habana"
+      - "La Havane"
+      - "La Habana (puerto de San Cristobal)"
+    explicit_exclusions:
+      - label: "Cabo de Corrientes (Cuba-La Habana)"
+        crespo_lugar_id: 1657
+        reason: "Cape/landmark on western Cuba, distinct from Havana harbor."
+
+  - canonical_place_id: "place_veracruz"
+    canonical_name: "Veracruz"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 990
+    aliases:
+      - "Veracruz"
+      - "Vera Cruz"
+      - "La Veracruz"
+      - "Nueva Veracruz"
+      - "San Juan de Ulúa"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_portobelo"
+    canonical_name: "Portobelo"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 751
+    aliases:
+      - "Portobelo"
+      - "Porto Belo"
+      - "Puerto Belo"
+      - "Portobello"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_cartagena"
+    canonical_name: "Cartagena"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 219
+    aliases:
+      - "Cartagena de Indias"
+      - "Cartegena de Indias"
+      - "Carthagena"
+    explicit_exclusions:
+      - label: "Cartagena (Murcia)"
+        crespo_lugar_id: 218
+        reason: "Mediterranean port in Murcia, Spain — distinct from Cartagena de Indias."
+      - label: "Alajar (Huelva)"
+        crespo_lugar_id: 217
+        reason: "Known Crespo MDB foreign-key corruption where 'Cartagena' text points to LUGARES 217."
+      - label: "Palmarito (Cartagena de Indias)"
+        crespo_lugar_id: 1171
+        reason: "Sub-locality distinct from main Cartagena de Indias port."
+
+  - canonical_place_id: "place_santo_domingo"
+    canonical_name: "Santo Domingo"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 858
+    aliases:
+      - "Santo Domingo"
+      - "Ciudad de Santo Domingo"
+    explicit_exclusions:
+      - label: "Santo Domingo (La Rioja)"
+        crespo_lugar_id: 859
+        reason: "Inland town in La Rioja, Spain — distinct from colonial Santo Domingo on Hispaniola."
+      - label: "Saint-Domingue (Hispaniola)"
+        crespo_lugar_id: null
+        reason: "French western Hispaniola colony (place_st_domingo); must never be conflated with Spanish colonial Santo Domingo."
+      - label: "Puerto de la Caldera (Santo Domingo)"
+        crespo_lugar_id: 1110
+        reason: "Separate bay/anchorage distinct from Santo Domingo city port."
+      - label: "Por de Paix (Santo Domingo)"
+        crespo_lugar_id: 1729
+        reason: "Port-de-Paix in French Saint-Domingue; distinct from Spanish Santo Domingo."
+
+  - canonical_place_id: "place_st_domingo"
+    canonical_name: "Saint-Domingue (Hispaniola)"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "Saint-Domingue"
+      - "Saint-Domingue (Hispaniola)"
+      - "St Domingue"
+    explicit_exclusions:
+      - label: "Santo Domingo"
+        crespo_lugar_id: 858
+        reason: "Spanish colonial port/Audiencia (place_santo_domingo); distinct imperial jurisdiction."
+
+  - canonical_place_id: "place_curacao"
+    canonical_name: "Curaçao"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: 282
+    aliases:
+      - "Curaçao"
+      - "Curacao"
+      - "Curazao"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_amsterdam"
+    canonical_name: "Amsterdam"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 41
+    aliases:
+      - "Amsterdam"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_puerto_rico"
+    canonical_name: "Puerto Rico"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: 767
+    aliases:
+      - "Puerto Rico"
+      - "Porto Rico"
+      - "San Juan de Puerto Rico"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_venezuela"
+    canonical_name: "Venezuela"
+    geographic_precision: "province_or_region"
+    crespo_lugar_id: 985
+    aliases:
+      - "Venezuela"
+      - "Provincia de Venezuela"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_bristol"
+    canonical_name: "Bristol"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 177
+    aliases:
+      - "Bristol"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_london"
+    canonical_name: "London"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 559
+    aliases:
+      - "London"
+      - "Londres"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_barbados"
+    canonical_name: "Barbados"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: 109
+    aliases:
+      - "Barbados"
+      - "Barbada"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_jamaica"
+    canonical_name: "Jamaica"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: 486
+    aliases:
+      - "Jamaica"
+      - "Xamaica"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_martinique"
+    canonical_name: "Martinique"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: 596
+    aliases:
+      - "Martinique"
+      - "Martinica"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_st_augustine"
+    canonical_name: "St Augustine"
+    geographic_precision: "populated_place"
+    crespo_lugar_id: 1344
+    aliases:
+      - "St Augustine"
+      - "San Agustín de Florida"
+      - "San Agustin"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_marseille"
+    canonical_name: "Marseille"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 595
+    aliases:
+      - "Marseille"
+      - "Marsella"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_plymouth"
+    canonical_name: "Plymouth, Devon"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 736
+    aliases:
+      - "Plymouth"
+      - "Plymouth, Devon"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_rochelle"
+    canonical_name: "La Rochelle"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 503
+    aliases:
+      - "La Rochelle"
+      - "Rochelle"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_nantes"
+    canonical_name: "Nantes"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 654
+    aliases:
+      - "Nantes"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_port_mahon"
+    canonical_name: "Port Mahon, Minorca"
+    geographic_precision: "port_town"
+    crespo_lugar_id: 749
+    aliases:
+      - "Port Mahon"
+      - "Port Mahon, Minorca"
+      - "Mahón"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_port_royal"
+    canonical_name: "Port Royal"
+    geographic_precision: "populated_place"
+    crespo_lugar_id: null
+    aliases:
+      - "Port Royal"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_dartmouth"
+    canonical_name: "Dartmouth, Devon"
+    geographic_precision: "port_town"
+    crespo_lugar_id: null
+    aliases:
+      - "Dartmouth"
+      - "Dartmouth, Devon"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_antigua"
+    canonical_name: "Antigua"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "Antigua"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_nevis"
+    canonical_name: "Nevis"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "Nevis"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_st_christopher"
+    canonical_name: "St Christopher (St Kitts)"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "St Christopher"
+      - "St Christopher (St Kitts)"
+      - "St Kitts"
+      - "Saint-Christophe"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_montserrat"
+    canonical_name: "Montserrat"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "Montserrat"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_south_carolina"
+    canonical_name: "South Carolina"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "South Carolina"
+      - "Carolina"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_biddeford"
+    canonical_name: "Bideford, Devon"
+    geographic_precision: "port_town"
+    crespo_lugar_id: null
+    aliases:
+      - "Bideford"
+      - "Bideford, Devon"
+      - "Biddeford"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_guernsey"
+    canonical_name: "Guernsey"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "Guernsey"
+    explicit_exclusions: []
