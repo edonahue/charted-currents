@@ -1,0 +1,45 @@
+{
+  "packet": 15,
+  "title": "Phase 2 UI: Corpus Coverage Reporting & Archival Document Cards Verification",
+  "status": "review_pending",
+  "base_commit": "7a843ae",
+  "working_branch": "packet15-coverage-and-document-cards",
+  "objective": "Generalize timeline discrete coverage markers so Nationaal Archief 2.22.24 Sailing Letters and CrespoDynCoopNet both render cleanly, add a restrained Corpus Coverage & Sample Scope panel inside SourceDrawer backed by public/data/coverage.json, verify Packet 14 archival document cards (persistent handles, scan counts, metadata_only inspection state), and synchronize ROADMAP.md and FOLLOWUPS.md with Packets 13 and 14.",
+  "acceptance": [
+    {
+      "id": "P15-A01",
+      "requirement": "TimelineRail.astro generalizes discrete coverage markers across all non-continuous source_coverages (rendering both 14 Crespo and 6 NA 2.22.24 discrete years with cross-source staggering) and updates the timeline footer note to reflect corpus 0.9.0.",
+      "proof_class": "behavioral",
+      "required_command": "npm run review:behavioral"
+    },
+    {
+      "id": "P15-A02",
+      "requirement": "Corpus Coverage button opens SourceDrawer in coverage mode (data-mode=\"coverage\"), rendering all 3 source coverage cards (IMLM, Crespo, NA 2.22.24) with declared, local pinned, and reviewed public scopes, methodological caveats, direct provenance transition, and native Escape focus restoration.",
+      "proof_class": "behavioral",
+      "required_command": "npm run review:behavioral"
+    },
+    {
+      "id": "P15-A03",
+      "requirement": "Packet 14 archival document cards (e.g., Endeavour of Barbados, 1674) render Metadata only inspection state, 7-scan non-commercial access readout, upstream TNA HCA 32/8B/58 reference, and persistent hdl.handle.net link with zero hosted non-commercial images.",
+      "proof_class": "behavioral",
+      "required_command": "npm run review:behavioral"
+    },
+    {
+      "id": "P15-A04",
+      "requirement": "Full Astro build, interaction/cartographic suites, 7-viewport accessibility/layout audit (0 Critical/Serious A11y, 0 layout failures, 5/5 journeys), native navigation, and native spatial reviews pass with zero regressions.",
+      "proof_class": "behavioral",
+      "required_command": "npm run preflight && npm run verify && npm run test:interaction && npm run test:cartographic && npm run review:quality:full && npm run review:navigation && npm run review:spatial"
+    }
+  ],
+  "required_commands": [
+    "npm run preflight",
+    "npm run verify",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run review:behavioral",
+    "npm run review:quality:full",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run packet:report"
+  ]
+}

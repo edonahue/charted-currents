@@ -2521,11 +2521,152 @@ async function runReviewSuite() {
     // Close drawer
     await send("Runtime.evaluate", {
       expression: `(() => {
-        const drawerClose = document.querySelector('[data-drawer-close]');
+        const drawerClose = document.querySelector('[data-source-drawer-close]');
         drawerClose?.click();
       })()`,
     });
     await new Promise((r) => setTimeout(r, 300));
+
+    // =========================================================================
+    // Packet 15: Corpus Coverage Reporting & Packet 14 NA Document Cards
+    // =========================================================================
+    console.log("\nTesting Packet 15 Corpus Coverage reporting & Packet 14 NA document cards...");
+
+    // A. Verify generalized discrete coverage markers include NA 2.22.24 on the timeline
+    const timelineCovCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const naMarkers = document.querySelectorAll('[data-coverage-source="src_na_2_22_24_sailing_letters"]');
+        const crespoMarkers = document.querySelectorAll('[data-coverage-source="src_crespo_dyncoopnet"]');
+        const trigger = document.querySelector('[data-open-coverage]');
+        return {
+          naCount: naMarkers.length,
+          crespoCount: crespoMarkers.length,
+          hasTrigger: Boolean(trigger),
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const tlCovVal = timelineCovCheck?.result?.value;
+    assert(tlCovVal?.naCount === 6, `Timeline renders 6 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
+    assert(tlCovVal?.crespoCount === 14, `Timeline renders 14 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
+
+    // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        const trigger = document.querySelector('[data-open-coverage]');
+        trigger?.focus();
+        trigger?.click();
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+
+    const coverageDrawerCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const drawer = document.getElementById("source-drawer");
+        const isOpen = drawer && !drawer.hidden && drawer.getAttribute("data-state") === "open";
+        const mode = drawer?.getAttribute("data-mode");
+        const title = document.querySelector("[data-source-title]")?.textContent?.trim();
+        const cards = Array.from(document.querySelectorAll("[data-coverage-card]")).map((el) => el.getAttribute("data-coverage-card"));
+        const text = document.querySelector("[data-source-cards-container]")?.textContent || "";
+        return {
+          isOpen,
+          mode,
+          title,
+          cards,
+          hasImlmScope: text.includes("1650–1815") && text.includes("1702–1712"),
+          hasCrespoScope: text.includes("1648–1778") && text.includes("13,767"),
+          hasNaScope: text.includes("1564–1830") && text.includes("1655–1674") && text.includes("metadata_only"),
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const covVal = coverageDrawerCheck?.result?.value;
+    assert(covVal?.isOpen && covVal?.mode === "coverage", "Corpus Coverage opens SourceDrawer in coverage mode");
+    assert(covVal?.title === "Corpus Coverage & Sample Scope", `Coverage drawer title matches (got "${covVal?.title}")`);
+    assert(
+      covVal?.cards?.includes("src_imlm_ukda_852135") &&
+      covVal?.cards?.includes("src_crespo_dyncoopnet") &&
+      covVal?.cards?.includes("src_na_2_22_24_sailing_letters"),
+      `Coverage drawer renders all 3 source coverage cards (got ${JSON.stringify(covVal?.cards)})`
+    );
+    assert(covVal?.hasImlmScope, "Coverage drawer displays IMLM declared and reviewed scopes");
+    assert(covVal?.hasCrespoScope, "Coverage drawer displays Crespo declared and local MDB scopes");
+    assert(covVal?.hasNaScope, "Coverage drawer displays NA 2.22.24 declared (1564–1830) and pinned metadata_only scopes");
+
+    // Transition from Coverage drawer directly to NA source provenance, then Escape closes and restores focus
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        document.querySelector('[data-coverage-inspect-source="src_na_2_22_24_sailing_letters"]')?.click();
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+
+    const transitionCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const drawer = document.getElementById("source-drawer");
+        const mode = drawer?.getAttribute("data-mode");
+        const text = document.querySelector("[data-source-cards-container]")?.textContent || "";
+        return { mode, hasNaInstitution: text.includes("Nationaal Archief, Den Haag") };
+      })()`,
+      returnByValue: true,
+    });
+    assert(transitionCheck?.result?.value?.mode === "sources", "Inspect provenance button transitions coverage drawer to sources mode");
+    assert(transitionCheck?.result?.value?.hasNaInstitution, "Transitioned NA provenance view renders Nationaal Archief metadata");
+
+    await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+    await send("Input.dispatchKeyEvent", { type: "keyUp", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+    await new Promise((r) => setTimeout(r, 300));
+
+    const escapeFocusCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const drawer = document.getElementById("source-drawer");
+        const isClosed = drawer?.hidden && drawer?.getAttribute("data-state") === "closed";
+        const restoredToCoverageTrigger = document.activeElement === document.querySelector('[data-open-coverage]');
+        return { isClosed, restoredToCoverageTrigger };
+      })()`,
+      returnByValue: true,
+    });
+    assert(escapeFocusCheck?.result?.value?.isClosed, "Native Escape closes Coverage/Source drawer");
+    assert(escapeFocusCheck?.result?.value?.restoredToCoverageTrigger, "Closing Coverage drawer via Escape restores focus to Corpus Coverage trigger");
+
+    // C. Verify Packet 14 NA prize vessel (Endeavour, 1674) archival document card in SourceDrawer
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_endeavour_barbados_1674" } }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        document.querySelector('[data-ship-evidence-btn]')?.click();
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+
+    const p14DocCardCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const container = document.querySelector("[data-source-cards-container]");
+        const text = container?.textContent || "";
+        const handle = container?.querySelector('a[href*="10648/aa19a57e-e450-094f-e053-09f0900ae341"]');
+        return {
+          hasMetadataOnly: text.includes("Catalogue metadata inspected"),
+          hasSevenScans: text.includes("7 scans (Non-commercial access via Nationaal Archief)"),
+          hasUpstreamTna: text.includes("TNA HCA 32/8B/58"),
+          hasHandle: Boolean(handle),
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p14Val = p14DocCardCheck?.result?.value;
+    assert(p14Val?.hasMetadataOnly, "Packet 14 Endeavour document card displays Catalogue metadata inspected state");
+    assert(p14Val?.hasSevenScans, "Packet 14 Endeavour document card displays 7 scans non-commercial access readout");
+    assert(p14Val?.hasUpstreamTna, "Packet 14 Endeavour document card displays upstream TNA HCA 32/8B/58 reference");
+    assert(p14Val?.hasHandle, "Packet 14 Endeavour document card links persistent hdl.handle.net viewer");
+
+    await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+    await send("Input.dispatchKeyEvent", { type: "keyUp", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+    await new Promise((r) => setTimeout(r, 250));
 
     // 29. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);

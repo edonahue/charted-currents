@@ -71,8 +71,8 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
 </aside>
 
 <script>
-  import type { PublishedSources } from "../../lib/domain/types";
-  import { loadPublishedSources } from "../../lib/data/loadPublished";
+  import type { PublishedSourceCoverage, PublishedSources } from "../../lib/domain/types";
+  import { loadPublishedCoverage, loadPublishedSources } from "../../lib/data/loadPublished";
   import { selectionStore } from "../../lib/state/selection";
   import { CURRENT_SELECTION_FOCUS_EVENT } from "../../lib/map/interactionState";
 
@@ -85,6 +85,7 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
   const container = document.querySelector<HTMLElement>("[data-source-cards-container]");
 
   let sourcesCache: PublishedSources | null = null;
+  let coverageCache: PublishedSourceCoverage[] | null = null;
   let returnElement: HTMLElement | null = null;
   let openingRequest = 0;
   const lifecycle = new AbortController();
@@ -113,6 +114,61 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
     }
   }
 
+  async function loadCoverage(): Promise<PublishedSourceCoverage[] | null> {
+    if (coverageCache) return coverageCache;
+    try {
+      coverageCache = await loadPublishedCoverage();
+      return coverageCache;
+    } catch {
+      return null;
+    }
+  }
+
+  export async function openCoverageDrawer(options: {
+    triggerEl?: HTMLElement | null;
+  } = {}): Promise<void> {
+    if (!drawer || !container) return;
+    const request = ++openingRequest;
+    returnElement = options.triggerEl || (document.activeElement as HTMLElement);
+    container.replaceChildren();
+    const loading = document.createElement("p");
+    loading.className = "inspector-note";
+    loading.setAttribute("role", "status");
+    loading.textContent = "Loading corpus coverage metadata…";
+    container.appendChild(loading);
+    if (titleEl) titleEl.textContent = "Corpus Coverage & Sample Scope";
+    if (subtitleEl) subtitleEl.textContent = "";
+    drawer.hidden = false;
+    drawer.setAttribute("data-state", "open");
+    drawer.setAttribute("data-mode", "coverage");
+    syncReadingLayout();
+    container.setAttribute("aria-busy", "true");
+    titleEl?.focus();
+
+    const [coverages, sources, renderer] = await Promise.all([
+      loadCoverage(),
+      loadSources(),
+      import("../../lib/evidence/renderCoverageReport").catch(() => null),
+    ]);
+    if (request !== openingRequest) return;
+    container.removeAttribute("aria-busy");
+    if (!renderer || !coverages) {
+      loading.textContent = "Corpus coverage metadata could not be loaded. You can close this view and try again.";
+      return;
+    }
+
+    renderer.renderCoverageReport(
+      coverages,
+      sources,
+      container,
+      titleEl,
+      subtitleEl,
+      (sourceId, btnEl) => {
+        openSourceDrawer({ sourceId, triggerEl: returnElement || btnEl });
+      },
+    );
+  }
+
   export async function openSourceDrawer(options: {
     sourceId?: string | null;
     assertionIds?: string[] | null;
@@ -132,6 +188,7 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
     if (subtitleEl) subtitleEl.textContent = "";
     drawer.hidden = false;
     drawer.setAttribute("data-state", "open");
+    drawer.setAttribute("data-mode", "sources");
     syncReadingLayout();
     container.setAttribute("aria-busy", "true");
     titleEl?.focus();
@@ -233,6 +290,10 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
         upstreamRef: e.detail.upstreamRef,
       });
     }
+  }) as EventListener, { signal });
+
+  window.addEventListener("cc:open-coverage", ((e: CustomEvent<{ triggerEl?: HTMLElement }>) => {
+    openCoverageDrawer({ triggerEl: e.detail?.triggerEl ?? null });
   }) as EventListener, { signal });
 </script>
 
@@ -440,6 +501,66 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
     color: var(--cc-ink-muted);
     font-style: italic;
     margin-top: 0.2rem;
+  }
+
+  .source-drawer-panel :global(.coverage-card__header) {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .source-drawer-panel :global(.coverage-sample-badge) {
+    display: inline-block;
+    padding: 0.15rem 0.45rem;
+    font-family: var(--cc-font-mono);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--cc-ink-soft);
+    background: var(--cc-paper-raised);
+    border: 1px solid var(--cc-line-strong);
+    border-radius: var(--cc-radius-xs);
+    white-space: nowrap;
+  }
+
+  .source-drawer-panel :global(.coverage-card__caveat) {
+    margin: 0;
+    font-size: var(--cc-text-xs);
+    color: var(--cc-ink-soft);
+    line-height: 1.45;
+  }
+
+  .source-drawer-panel :global(.coverage-card__actions) {
+    display: flex;
+    justify-content: flex-start;
+    padding-top: 0.5rem;
+    border-top: 1px solid color-mix(in srgb, var(--cc-line) 65%, transparent);
+  }
+
+  .source-drawer-panel :global(.coverage-source-btn) {
+    appearance: none;
+    background: var(--cc-paper-raised);
+    border: 1px solid var(--cc-line-strong);
+    border-radius: var(--cc-radius-xs);
+    padding: 0.35rem 0.7rem;
+    font-family: var(--cc-font-sans);
+    font-size: var(--cc-text-xs);
+    font-weight: 500;
+    color: var(--cc-ink);
+    cursor: pointer;
+    transition: all var(--cc-duration-fast) var(--cc-ease-standard);
+  }
+
+  .source-drawer-panel :global(.coverage-source-btn:hover) {
+    border-color: var(--cc-atlantic);
+    color: var(--cc-atlantic);
+  }
+
+  .source-drawer-panel :global(.coverage-source-btn:focus-visible) {
+    outline: 2px solid var(--cc-atlantic);
+    outline-offset: 2px;
   }
 
   @media (max-width: 767px) {

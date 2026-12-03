@@ -4,6 +4,7 @@ import type {
   PublishedManifest,
   PublishedPortFeatureCollection,
   PublishedRouteFeatureCollection,
+  PublishedSourceCoverage,
   PublishedSources,
 } from "../domain/types";
 import { withBase } from "../paths";
@@ -15,6 +16,7 @@ export const PUBLISHED_ARTIFACTS = {
   entities: "entities.json",
   events: "events.json",
   sources: "sources.json",
+  coverage: "coverage.json",
   dataset_context: "dataset_context.json",
 } as const;
 
@@ -68,4 +70,8 @@ export function loadPublishedEvents(): Promise<PublishedEvents> {
 
 export function loadPublishedSources(): Promise<PublishedSources> {
   return loadPublishedJson<PublishedSources>("sources");
+}
+
+export function loadPublishedCoverage(): Promise<PublishedSourceCoverage[]> {
+  return loadPublishedJson<PublishedSourceCoverage[]>("coverage");
 }
