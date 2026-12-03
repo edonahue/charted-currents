@@ -6,9 +6,11 @@ Verifies archival metadata, EAD components, and METS digital object manifests fr
 Nationaal Archief, Den Haag:
 Archive 2.22.24 (High Court of Admiralty: Prize Papers / Sailing Letters).
 
-Focuses on Candidate 2:
-- HCA 32-11.380 (Schip Nostra Seniora Concepcion y St Joseph van Cadiz onder leiding van Antonio de Witte; 1666)
-- HCA 32-11.391 (Schip Nostra Seniora Concepcion y St Joseph onder leiding van Antonio de Witte; 1666)
+Covers all 7 pinned components (Packet 9 + Packet 14):
+- HCA 32-11.380, HCA 32-11.391 (Nostra Seniora Concepcion y St Joseph, 1666)
+- HCA 32-8B.58 (Endeavour, 1674), HCA 32-9.46 (Nevis Adventure, 1672),
+  HCA 32-10.13 (St Peter, 1664), HCA 32-8A.44 (Elizabeth, 1655),
+  HCA 32-10.112 (Mary, 1665)
 
 Note: Full facsimile document scans are subject to Nationaal Archief non-commercial
 licensing restrictions and are accessed via official persistent handles; scans are
@@ -43,6 +45,36 @@ EXPECTED_COMPONENTS = {
         "title_keyword": "Seniora",
         "forbidden_keyword": "Seniiora",
     },
+    "HCA32-8B.58": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e450-094f-e053-09f0900ae341",
+        "scan_count": 7,
+        "title_keyword": "Endeavour",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-9.46": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-df51-094f-e053-09f0900ae341",
+        "scan_count": 3,
+        "title_keyword": "Nevis Adventure",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-10.13": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-dfaa-094f-e053-09f0900ae341",
+        "scan_count": 3,
+        "title_keyword": "St Peter",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-8A.44": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e3e3-094f-e053-09f0900ae341",
+        "scan_count": 3,
+        "title_keyword": "Elizabeth",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-10.112": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e00d-094f-e053-09f0900ae341",
+        "scan_count": 3,
+        "title_keyword": "Mary",
+        "forbidden_keyword": "Seniiora",
+    },
 }
 
 
@@ -71,7 +103,9 @@ def verify_acquisition() -> bool:
 
     # 2. Components invariants
     components = meta.get("components", [])
-    assert len(components) == 2, f"Expected 2 components, got {len(components)}"
+    assert len(components) == len(EXPECTED_COMPONENTS), (
+        f"Expected {len(EXPECTED_COMPONENTS)} components, got {len(components)}"
+    )
 
     for comp in components:
         unitid = comp.get("unitid")
@@ -130,6 +164,13 @@ def verify_acquisition() -> bool:
     unittitles = [elem.text for elem in ead_root.findall(".//unittitle") if elem.text]
     assert any("Seniora" in t for t in unittitles), "Seniora missing from EAD component XML"
     assert not any("Seniiora" in t for t in unittitles), "Forbidden Seniiora found in EAD component XML"
+
+    # Packet 14 EAD excerpt verification
+    p14_ead_file = os.path.join(ACQUISITION_DIR, meta.get("local_packet14_ead_components_file", ""))
+    assert os.path.exists(p14_ead_file), f"Packet 14 EAD file missing: {p14_ead_file}"
+    assert compute_sha256(p14_ead_file) == meta.get("local_packet14_ead_components_sha256"), (
+        "Packet 14 EAD SHA mismatch"
+    )
 
     print(f"[PASS] Nationaal Archief 2.22.24 acquisition verified successfully:")
     print(f"       - Archive: {meta['archive_id']} ({meta['archive_title']})")

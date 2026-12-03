@@ -60,5 +60,36 @@
       "record_count": 16,
       "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 16 records); non-continuous sample."
     }
+  },
+  {
+    "source_id": "src_na_2_22_24_sailing_letters",
+    "short_label": "NA Sailing Letters (HCA 32)",
+    "sample_type": "discrete_archival_metadata_sample",
+    "source_declared_scope": {
+      "start_year": 1564,
+      "end_year": 1830,
+      "description": "Nationaal Archief 2.22.24 (Sailing Letters, ca. 1564–1830) CC0 EAD finding aid indexing microfilmed/digitized TNA HCA 32 Prize Papers."
+    },
+    "local_database_scope": {
+      "start_year": 1655,
+      "end_year": 1674,
+      "record_count": 7,
+      "description": "7 pinned CC0 EAD components and METS manifests verified locally in data/source_acquisitions/na_2_22_24_sailing_letters/."
+    },
+    "project_reviewed_sample": {
+      "start_year": 1655,
+      "end_year": 1674,
+      "sample_type": "discrete_archival_metadata_sample",
+      "discrete_years": [
+        1655,
+        1664,
+        1665,
+        1666,
+        1672,
+        1674
+      ],
+      "record_count": 7,
+      "caveat": "Discrete metadata_only sample of 7 pinned HCA 32 prize-paper finding-aid entries (1655–1674); individual digitized letters are linked via hdl.handle.net and have not been transcribed."
+    }
   }
 ]

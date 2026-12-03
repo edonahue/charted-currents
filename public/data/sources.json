@@ -2453,6 +2453,66 @@
       "inspection_state": "dataset_record_inspected",
       "upstream_archive_source_id": "src_pares_agi",
       "upstream_archive_reference": "CONTRATACION, 1225, N.1"
+    },
+    {
+      "id": "sr_na_hca32_8b_58",
+      "source_id": "src_na_2_22_24_sailing_letters",
+      "record_type": "prize_cause_ship_papers",
+      "native_identifier": "HCA 32-8B.58",
+      "inspection_state": "metadata_only",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/8B/58",
+      "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e450-094f-e053-09f0900ae341",
+      "mets_manifest_url": "https://service.archief.nl/gaf/api/mets/v1/cc234594-6943-4a46-b6c0-c5dcf52b7c46",
+      "scan_count": 7
+    },
+    {
+      "id": "sr_na_hca32_9_46",
+      "source_id": "src_na_2_22_24_sailing_letters",
+      "record_type": "prize_cause_ship_papers",
+      "native_identifier": "HCA 32-9.46",
+      "inspection_state": "metadata_only",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/9/46",
+      "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-df51-094f-e053-09f0900ae341",
+      "mets_manifest_url": "https://service.archief.nl/gaf/api/mets/v1/70c71cad-2329-45b3-8e6e-cc9ecd479853",
+      "scan_count": 3
+    },
+    {
+      "id": "sr_na_hca32_10_13",
+      "source_id": "src_na_2_22_24_sailing_letters",
+      "record_type": "prize_cause_ship_papers",
+      "native_identifier": "HCA 32-10.13",
+      "inspection_state": "metadata_only",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/10/13",
+      "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-dfaa-094f-e053-09f0900ae341",
+      "mets_manifest_url": "https://service.archief.nl/gaf/api/mets/v1/a05db449-76e5-4036-becb-95f1e9899c86",
+      "scan_count": 3
+    },
+    {
+      "id": "sr_na_hca32_8a_44",
+      "source_id": "src_na_2_22_24_sailing_letters",
+      "record_type": "prize_cause_ship_papers",
+      "native_identifier": "HCA 32-8A.44",
+      "inspection_state": "metadata_only",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/8A/44",
+      "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e3e3-094f-e053-09f0900ae341",
+      "mets_manifest_url": "https://service.archief.nl/gaf/api/mets/v1/c7a4f5c7-7615-4835-bd26-6b5c5d417439",
+      "scan_count": 3
+    },
+    {
+      "id": "sr_na_hca32_10_112",
+      "source_id": "src_na_2_22_24_sailing_letters",
+      "record_type": "prize_cause_ship_papers",
+      "native_identifier": "HCA 32-10.112",
+      "inspection_state": "metadata_only",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/10/112",
+      "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e00d-094f-e053-09f0900ae341",
+      "mets_manifest_url": "https://service.archief.nl/gaf/api/mets/v1/c3248f8a-9a20-4d84-97f1-e55b80800cc9",
+      "scan_count": 3
     }
   ],
   "assertions": [
@@ -13240,6 +13300,246 @@
       "source_record_id": "sr_crespo_navio_6087",
       "field": "fuente",
       "raw_value": "A.G.I.: CONTRATACION, 1225, N.1"
+    },
+    {
+      "id": "ast_na_8b_58_title",
+      "source_record_id": "sr_na_hca32_8b_58",
+      "field": "archival_finding_aid_title",
+      "raw_value": "Schip Endeavour van Barbados onder leiding van John Money;",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8b_58_ship_name",
+      "source_record_id": "sr_na_hca32_8b_58",
+      "field": "ship_name",
+      "raw_value": "Endeavour",
+      "language": "nl",
+      "normalized_search_key": "endeavour",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8b_58_master",
+      "source_record_id": "sr_na_hca32_8b_58",
+      "field": "master",
+      "raw_value": "John Money",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8b_58_year",
+      "source_record_id": "sr_na_hca32_8b_58",
+      "field": "event_date",
+      "year": 1674,
+      "date_as_recorded": "1674",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8b_58_origin_descriptor",
+      "source_record_id": "sr_na_hca32_8b_58",
+      "field": "recorded_origin_descriptor",
+      "raw_value": "van Barbados",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8b_58_origin_place_mapping",
+      "source_record_id": "sr_na_hca32_8b_58",
+      "source_assertion_id": "ast_na_8b_58_origin_descriptor",
+      "field": "place_mapping",
+      "derived_value": "Barbados",
+      "place_id": "place_barbados",
+      "derivation_method": "deterministic_catalogue_place_mapping",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_na_9_46_title",
+      "source_record_id": "sr_na_hca32_9_46",
+      "field": "archival_finding_aid_title",
+      "raw_value": "Schip Nevis Adventure van Bristol onder leiding van Jacob Hoelants;",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_9_46_ship_name",
+      "source_record_id": "sr_na_hca32_9_46",
+      "field": "ship_name",
+      "raw_value": "Nevis Adventure",
+      "language": "nl",
+      "normalized_search_key": "nevis adventure",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_9_46_master",
+      "source_record_id": "sr_na_hca32_9_46",
+      "field": "master",
+      "raw_value": "Jacob Hoelants",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_9_46_year",
+      "source_record_id": "sr_na_hca32_9_46",
+      "field": "event_date",
+      "year": 1672,
+      "date_as_recorded": "1672",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_9_46_origin_descriptor",
+      "source_record_id": "sr_na_hca32_9_46",
+      "field": "recorded_origin_descriptor",
+      "raw_value": "van Bristol",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_9_46_origin_place_mapping",
+      "source_record_id": "sr_na_hca32_9_46",
+      "source_assertion_id": "ast_na_9_46_origin_descriptor",
+      "field": "place_mapping",
+      "derived_value": "Bristol",
+      "place_id": "place_bristol",
+      "derivation_method": "deterministic_catalogue_place_mapping",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_na_10_13_title",
+      "source_record_id": "sr_na_hca32_10_13",
+      "field": "archival_finding_aid_title",
+      "raw_value": "Schip St Peter van Amsterdam onder leiding van John Martins;",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_13_ship_name",
+      "source_record_id": "sr_na_hca32_10_13",
+      "field": "ship_name",
+      "raw_value": "St Peter",
+      "language": "nl",
+      "normalized_search_key": "st peter",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_13_master",
+      "source_record_id": "sr_na_hca32_10_13",
+      "field": "master",
+      "raw_value": "John Martins",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_13_year",
+      "source_record_id": "sr_na_hca32_10_13",
+      "field": "event_date",
+      "year": 1664,
+      "date_as_recorded": "1664",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_13_origin_descriptor",
+      "source_record_id": "sr_na_hca32_10_13",
+      "field": "recorded_origin_descriptor",
+      "raw_value": "van Amsterdam",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_13_origin_place_mapping",
+      "source_record_id": "sr_na_hca32_10_13",
+      "source_assertion_id": "ast_na_10_13_origin_descriptor",
+      "field": "place_mapping",
+      "derived_value": "Amsterdam",
+      "place_id": "place_amsterdam",
+      "derivation_method": "deterministic_catalogue_place_mapping",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_na_8a_44_title",
+      "source_record_id": "sr_na_hca32_8a_44",
+      "field": "archival_finding_aid_title",
+      "raw_value": "Schip Elizabeth van Plymouth onder leiding van Thomas Parrett;",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8a_44_ship_name",
+      "source_record_id": "sr_na_hca32_8a_44",
+      "field": "ship_name",
+      "raw_value": "Elizabeth",
+      "language": "nl",
+      "normalized_search_key": "elizabeth",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8a_44_master",
+      "source_record_id": "sr_na_hca32_8a_44",
+      "field": "master",
+      "raw_value": "Thomas Parrett",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8a_44_year",
+      "source_record_id": "sr_na_hca32_8a_44",
+      "field": "event_date",
+      "year": 1655,
+      "date_as_recorded": "1655",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8a_44_origin_descriptor",
+      "source_record_id": "sr_na_hca32_8a_44",
+      "field": "recorded_origin_descriptor",
+      "raw_value": "van Plymouth",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_8a_44_origin_place_mapping",
+      "source_record_id": "sr_na_hca32_8a_44",
+      "source_assertion_id": "ast_na_8a_44_origin_descriptor",
+      "field": "place_mapping",
+      "derived_value": "Plymouth",
+      "place_id": "place_plymouth",
+      "derivation_method": "deterministic_catalogue_place_mapping",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_na_10_112_title",
+      "source_record_id": "sr_na_hca32_10_112",
+      "field": "archival_finding_aid_title",
+      "raw_value": "Schip Mary van Nantes onder leiding van Stephen Destix;",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_112_ship_name",
+      "source_record_id": "sr_na_hca32_10_112",
+      "field": "ship_name",
+      "raw_value": "Mary",
+      "language": "nl",
+      "normalized_search_key": "mary",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_112_master",
+      "source_record_id": "sr_na_hca32_10_112",
+      "field": "master",
+      "raw_value": "Stephen Destix",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_112_year",
+      "source_record_id": "sr_na_hca32_10_112",
+      "field": "event_date",
+      "year": 1665,
+      "date_as_recorded": "1665",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_112_origin_descriptor",
+      "source_record_id": "sr_na_hca32_10_112",
+      "field": "recorded_origin_descriptor",
+      "raw_value": "van Nantes",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_na_10_112_origin_place_mapping",
+      "source_record_id": "sr_na_hca32_10_112",
+      "source_assertion_id": "ast_na_10_112_origin_descriptor",
+      "field": "place_mapping",
+      "derived_value": "Nantes",
+      "place_id": "place_nantes",
+      "derivation_method": "deterministic_catalogue_place_mapping",
+      "risk_class": "B"
     }
   ]
 }

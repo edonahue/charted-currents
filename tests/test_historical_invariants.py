@@ -190,13 +190,52 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 32 verified vessels (22 prior + 10 Packet 13) and 31 archival routes across 24 display edges."""
+        """Corpus must contain exactly 37 verified vessels (32 prior + 5 Packet 14 NA) and 31 archival routes across 24 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 32, f"Expected 32 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 37, f"Expected 37 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
         self.assertEqual(len(archival_routes), 31, f"Expected 31 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
         self.assertEqual(len(display_edges), 24, f"Expected 24 display edges, found {len(display_edges)}")
+
+    def test_packet14_na_sailing_letters_invariants(self):
+        """Packet 14 NA 2.22.24 prize threads must remain metadata_only, origin-only, and linked via persistent handles."""
+        expected_ship_ids = {
+            "ship_endeavour_barbados_1674",
+            "ship_nevis_adventure_bristol_1672",
+            "ship_st_peter_amsterdam_1664",
+            "ship_elizabeth_plymouth_1655",
+            "ship_mary_nantes_1665",
+        }
+        ships_by_id = {s["id"]: s for s in self.entities["ships"]}
+        for sid in expected_ship_ids:
+            self.assertIn(sid, ships_by_id, f"Missing Packet 14 ship: {sid}")
+            self.assertEqual(ships_by_id[sid]["evidence_state"], "documented")
+
+        # No fabricated destination routes for Packet 14 ships
+        route_vessel_ids = {r["vessel_id"] for r in self.entities.get("routes", [])}
+        for sid in expected_ship_ids:
+            self.assertNotIn(sid, route_vessel_ids, f"Packet 14 ship must not have fabricated route: {sid}")
+
+        # Verify 7 total persons (2 prior + 5 Packet 14 masters)
+        persons = self.entities.get("persons", [])
+        self.assertEqual(len(persons), 7, f"Expected 7 persons, found {len(persons)}")
+
+        # Verify all 5 new NA source records remain metadata_only with hdl.handle.net links
+        sr_by_id = {sr["id"]: sr for sr in self.sources["source_records"]}
+        for sr_id in (
+            "sr_na_hca32_8b_58",
+            "sr_na_hca32_9_46",
+            "sr_na_hca32_10_13",
+            "sr_na_hca32_8a_44",
+            "sr_na_hca32_10_112",
+        ):
+            self.assertIn(sr_id, sr_by_id)
+            self.assertEqual(sr_by_id[sr_id]["inspection_state"], "metadata_only")
+            self.assertTrue(
+                str(sr_by_id[sr_id].get("persistent_handle", "")).startswith("http://hdl.handle.net/10648/"),
+                f"Expected persistent hdl.handle.net handle for {sr_id}",
+            )
 
     def test_packet6_recorded_goods_invariants(self):
         """Packet 6 Recorded Goods occurrences must preserve exact counts, provenance, and ethical boundaries."""

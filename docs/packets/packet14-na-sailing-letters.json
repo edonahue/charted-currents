@@ -1,0 +1,50 @@
+{
+  "packet": 14,
+  "title": "Phase 2 Source Adapter: Nationaal Archief 2.22.24 (Sailing Letters / HCA Prize Papers) CC0 EAD XML & Expanded Prize Threads",
+  "status": "review_pending",
+  "base_commit": "e153f38",
+  "working_branch": "packet14-na-sailing-letters",
+  "objective": "Operationalize the Nationaal Archief 2.22.24 (Sailing Letters / HCA 32 Prize Papers) CC0 EAD XML finding aid into a reproducible extractor and source adapter backed by PlaceAliasResolver and ship_rubric.py, pin 5 new METS manifests with verified SHA-256 checksums and persistent hdl.handle.net links (zero locally hosted non-commercial scans), and promote 5 metadata_only prize-ship threads (Endeavour 1674, Nevis Adventure 1672, St Peter 1664, Elizabeth 1655, Mary 1665) into corpus 0.9.0 without fabricating destination routes.",
+  "acceptance": [
+    {
+      "id": "P14-A01",
+      "requirement": "5 new Nationaal Archief 2.22.24 METS manifests (HCA32-8B.58, HCA32-9.46, HCA32-10.13, HCA32-8A.44, HCA32-10.112) and the CC0 EAD excerpt are pinned with verified SHA-256 checksums, physical scan counts, and persistent hdl.handle.net links, with zero non-commercial scan images hosted in the repository.",
+      "proof_class": "source",
+      "required_command": "npm run data:verify-na-acquisition"
+    },
+    {
+      "id": "P14-A02",
+      "requirement": "Reproducible EAD extractor (data/pipeline/adapters/na_sailing_letters_extract.py) and source adapter (data/pipeline/adapters/na_sailing_letters_adapter.py) parse Dutch single- and compound-ship clauses, resolve recorded origins via PlaceAliasResolver, preserve inspection_state: metadata_only, and never fabricate destination routes.",
+      "proof_class": "structural",
+      "required_command": "PYTHONPATH=. python3 -m unittest tests/test_na_sailing_letters_adapter.py -v"
+    },
+    {
+      "id": "P14-A03",
+      "requirement": "All 5 new NA prize threads are evaluated via ship_rubric.py (data/review/na_sailing_letters/packet14_resolution_dossiers.yml), promoted into data/reviewed_corpus.yml (corpus 0.9.0: 37 ships, 7 persons, 32 places unchanged, 31 routes unchanged), and deterministically compiled and validated into public/data/.",
+      "proof_class": "source",
+      "required_command": "npm run data:build && npm run data:validate && npm run data:test && npm run data:test-negative"
+    },
+    {
+      "id": "P14-A04",
+      "requirement": "Full application build, interaction/cartographic suites, behavioral assertions, 7-viewport accessibility/layout audit, native navigation, and native spatial reviews pass with zero regressions and zero workstation path leaks.",
+      "proof_class": "behavioral",
+      "required_command": "npm run preflight && npm run test:interaction && npm run test:cartographic && npm run verify && npm run review:behavioral && npm run review:quality:full && npm run review:navigation && npm run review:spatial"
+    }
+  ],
+  "required_commands": [
+    "npm run preflight",
+    "npm run data:verify-na-acquisition",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:quality:full",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run packet:report"
+  ]
+}
