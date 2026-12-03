@@ -1,7 +1,7 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 0.8.0
+  version: 0.9.0
   reviewed_at: '2026-12-03'
   review_status: reviewed_for_publication
 sources:
@@ -1956,6 +1956,56 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_pares_agi
   upstream_archive_reference: CONTRATACION, 1225, N.1
+- id: sr_na_hca32_8b_58
+  source_id: src_na_2_22_24_sailing_letters
+  record_type: prize_cause_ship_papers
+  native_identifier: HCA 32-8B.58
+  inspection_state: metadata_only
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/8B/58
+  persistent_handle: http://hdl.handle.net/10648/aa19a57e-e450-094f-e053-09f0900ae341
+  mets_manifest_url: https://service.archief.nl/gaf/api/mets/v1/cc234594-6943-4a46-b6c0-c5dcf52b7c46
+  scan_count: 7
+- id: sr_na_hca32_9_46
+  source_id: src_na_2_22_24_sailing_letters
+  record_type: prize_cause_ship_papers
+  native_identifier: HCA 32-9.46
+  inspection_state: metadata_only
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/9/46
+  persistent_handle: http://hdl.handle.net/10648/aa19a57e-df51-094f-e053-09f0900ae341
+  mets_manifest_url: https://service.archief.nl/gaf/api/mets/v1/70c71cad-2329-45b3-8e6e-cc9ecd479853
+  scan_count: 3
+- id: sr_na_hca32_10_13
+  source_id: src_na_2_22_24_sailing_letters
+  record_type: prize_cause_ship_papers
+  native_identifier: HCA 32-10.13
+  inspection_state: metadata_only
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/10/13
+  persistent_handle: http://hdl.handle.net/10648/aa19a57e-dfaa-094f-e053-09f0900ae341
+  mets_manifest_url: https://service.archief.nl/gaf/api/mets/v1/a05db449-76e5-4036-becb-95f1e9899c86
+  scan_count: 3
+- id: sr_na_hca32_8a_44
+  source_id: src_na_2_22_24_sailing_letters
+  record_type: prize_cause_ship_papers
+  native_identifier: HCA 32-8A.44
+  inspection_state: metadata_only
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/8A/44
+  persistent_handle: http://hdl.handle.net/10648/aa19a57e-e3e3-094f-e053-09f0900ae341
+  mets_manifest_url: https://service.archief.nl/gaf/api/mets/v1/c7a4f5c7-7615-4835-bd26-6b5c5d417439
+  scan_count: 3
+- id: sr_na_hca32_10_112
+  source_id: src_na_2_22_24_sailing_letters
+  record_type: prize_cause_ship_papers
+  native_identifier: HCA 32-10.112
+  inspection_state: metadata_only
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/10/112
+  persistent_handle: http://hdl.handle.net/10648/aa19a57e-e00d-094f-e053-09f0900ae341
+  mets_manifest_url: https://service.archief.nl/gaf/api/mets/v1/c3248f8a-9a20-4d84-97f1-e55b80800cc9
+  scan_count: 3
 assertions:
 - id: ast_2052_name
   source_record_id: sr_imlm_ship_2052
@@ -9955,6 +10005,186 @@ assertions:
   source_record_id: sr_crespo_navio_6087
   field: fuente
   raw_value: 'A.G.I.: CONTRATACION, 1225, N.1'
+- id: ast_na_8b_58_title
+  source_record_id: sr_na_hca32_8b_58
+  field: archival_finding_aid_title
+  raw_value: Schip Endeavour van Barbados onder leiding van John Money;
+  risk_class: A
+- id: ast_na_8b_58_ship_name
+  source_record_id: sr_na_hca32_8b_58
+  field: ship_name
+  raw_value: Endeavour
+  language: nl
+  normalized_search_key: endeavour
+  risk_class: A
+- id: ast_na_8b_58_master
+  source_record_id: sr_na_hca32_8b_58
+  field: master
+  raw_value: John Money
+  risk_class: A
+- id: ast_na_8b_58_year
+  source_record_id: sr_na_hca32_8b_58
+  field: event_date
+  year: 1674
+  date_as_recorded: '1674'
+  risk_class: A
+- id: ast_na_8b_58_origin_descriptor
+  source_record_id: sr_na_hca32_8b_58
+  field: recorded_origin_descriptor
+  raw_value: van Barbados
+  risk_class: A
+- id: ast_na_8b_58_origin_place_mapping
+  source_record_id: sr_na_hca32_8b_58
+  source_assertion_id: ast_na_8b_58_origin_descriptor
+  field: place_mapping
+  derived_value: Barbados
+  place_id: place_barbados
+  derivation_method: deterministic_catalogue_place_mapping
+  risk_class: B
+- id: ast_na_9_46_title
+  source_record_id: sr_na_hca32_9_46
+  field: archival_finding_aid_title
+  raw_value: Schip Nevis Adventure van Bristol onder leiding van Jacob Hoelants;
+  risk_class: A
+- id: ast_na_9_46_ship_name
+  source_record_id: sr_na_hca32_9_46
+  field: ship_name
+  raw_value: Nevis Adventure
+  language: nl
+  normalized_search_key: nevis adventure
+  risk_class: A
+- id: ast_na_9_46_master
+  source_record_id: sr_na_hca32_9_46
+  field: master
+  raw_value: Jacob Hoelants
+  risk_class: A
+- id: ast_na_9_46_year
+  source_record_id: sr_na_hca32_9_46
+  field: event_date
+  year: 1672
+  date_as_recorded: '1672'
+  risk_class: A
+- id: ast_na_9_46_origin_descriptor
+  source_record_id: sr_na_hca32_9_46
+  field: recorded_origin_descriptor
+  raw_value: van Bristol
+  risk_class: A
+- id: ast_na_9_46_origin_place_mapping
+  source_record_id: sr_na_hca32_9_46
+  source_assertion_id: ast_na_9_46_origin_descriptor
+  field: place_mapping
+  derived_value: Bristol
+  place_id: place_bristol
+  derivation_method: deterministic_catalogue_place_mapping
+  risk_class: B
+- id: ast_na_10_13_title
+  source_record_id: sr_na_hca32_10_13
+  field: archival_finding_aid_title
+  raw_value: Schip St Peter van Amsterdam onder leiding van John Martins;
+  risk_class: A
+- id: ast_na_10_13_ship_name
+  source_record_id: sr_na_hca32_10_13
+  field: ship_name
+  raw_value: St Peter
+  language: nl
+  normalized_search_key: st peter
+  risk_class: A
+- id: ast_na_10_13_master
+  source_record_id: sr_na_hca32_10_13
+  field: master
+  raw_value: John Martins
+  risk_class: A
+- id: ast_na_10_13_year
+  source_record_id: sr_na_hca32_10_13
+  field: event_date
+  year: 1664
+  date_as_recorded: '1664'
+  risk_class: A
+- id: ast_na_10_13_origin_descriptor
+  source_record_id: sr_na_hca32_10_13
+  field: recorded_origin_descriptor
+  raw_value: van Amsterdam
+  risk_class: A
+- id: ast_na_10_13_origin_place_mapping
+  source_record_id: sr_na_hca32_10_13
+  source_assertion_id: ast_na_10_13_origin_descriptor
+  field: place_mapping
+  derived_value: Amsterdam
+  place_id: place_amsterdam
+  derivation_method: deterministic_catalogue_place_mapping
+  risk_class: B
+- id: ast_na_8a_44_title
+  source_record_id: sr_na_hca32_8a_44
+  field: archival_finding_aid_title
+  raw_value: Schip Elizabeth van Plymouth onder leiding van Thomas Parrett;
+  risk_class: A
+- id: ast_na_8a_44_ship_name
+  source_record_id: sr_na_hca32_8a_44
+  field: ship_name
+  raw_value: Elizabeth
+  language: nl
+  normalized_search_key: elizabeth
+  risk_class: A
+- id: ast_na_8a_44_master
+  source_record_id: sr_na_hca32_8a_44
+  field: master
+  raw_value: Thomas Parrett
+  risk_class: A
+- id: ast_na_8a_44_year
+  source_record_id: sr_na_hca32_8a_44
+  field: event_date
+  year: 1655
+  date_as_recorded: '1655'
+  risk_class: A
+- id: ast_na_8a_44_origin_descriptor
+  source_record_id: sr_na_hca32_8a_44
+  field: recorded_origin_descriptor
+  raw_value: van Plymouth
+  risk_class: A
+- id: ast_na_8a_44_origin_place_mapping
+  source_record_id: sr_na_hca32_8a_44
+  source_assertion_id: ast_na_8a_44_origin_descriptor
+  field: place_mapping
+  derived_value: Plymouth
+  place_id: place_plymouth
+  derivation_method: deterministic_catalogue_place_mapping
+  risk_class: B
+- id: ast_na_10_112_title
+  source_record_id: sr_na_hca32_10_112
+  field: archival_finding_aid_title
+  raw_value: Schip Mary van Nantes onder leiding van Stephen Destix;
+  risk_class: A
+- id: ast_na_10_112_ship_name
+  source_record_id: sr_na_hca32_10_112
+  field: ship_name
+  raw_value: Mary
+  language: nl
+  normalized_search_key: mary
+  risk_class: A
+- id: ast_na_10_112_master
+  source_record_id: sr_na_hca32_10_112
+  field: master
+  raw_value: Stephen Destix
+  risk_class: A
+- id: ast_na_10_112_year
+  source_record_id: sr_na_hca32_10_112
+  field: event_date
+  year: 1665
+  date_as_recorded: '1665'
+  risk_class: A
+- id: ast_na_10_112_origin_descriptor
+  source_record_id: sr_na_hca32_10_112
+  field: recorded_origin_descriptor
+  raw_value: van Nantes
+  risk_class: A
+- id: ast_na_10_112_origin_place_mapping
+  source_record_id: sr_na_hca32_10_112
+  source_assertion_id: ast_na_10_112_origin_descriptor
+  field: place_mapping
+  derived_value: Nantes
+  place_id: place_nantes
+  derivation_method: deterministic_catalogue_place_mapping
+  risk_class: B
 places:
 - id: place_jamaica
   canonical_name: Jamaica
@@ -11431,6 +11661,136 @@ ship_occurrences:
   - ast_crespo_6087_fuente
   raw_tonnage: '192'
   recorded_master: Martín de Echevarría Zornoza
+- id: occ_ship_na_endeavour_8b_58
+  source_record_id: sr_na_hca32_8b_58
+  record_context: prize_capture
+  raw_name: Endeavour
+  attestations:
+  - raw_name: Endeavour
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_8b_58
+    normalized_search_key: endeavour
+  recorded_master: John Money
+  recorded_year: 1674
+  date_precision: year
+  recorded_origin_descriptor_raw: van Barbados
+  recorded_origin_place_id: place_barbados
+  recorded_voyage_origin: null
+  recorded_voyage_destination: null
+  archival_register_reference: NL-HaNA 2.22.24 / HCA 32-8B.58
+  assertion_ids:
+  - ast_na_8b_58_title
+  - ast_na_8b_58_ship_name
+  - ast_na_8b_58_master
+  - ast_na_8b_58_year
+  - ast_na_8b_58_origin_descriptor
+  - ast_na_8b_58_origin_place_mapping
+- id: occ_ship_na_nevis_adventure_9_46
+  source_record_id: sr_na_hca32_9_46
+  record_context: prize_capture
+  raw_name: Nevis Adventure
+  attestations:
+  - raw_name: Nevis Adventure
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_9_46
+    normalized_search_key: nevis adventure
+  recorded_master: Jacob Hoelants
+  recorded_year: 1672
+  date_precision: year
+  recorded_origin_descriptor_raw: van Bristol
+  recorded_origin_place_id: place_bristol
+  recorded_voyage_origin: null
+  recorded_voyage_destination: null
+  archival_register_reference: NL-HaNA 2.22.24 / HCA 32-9.46
+  assertion_ids:
+  - ast_na_9_46_title
+  - ast_na_9_46_ship_name
+  - ast_na_9_46_master
+  - ast_na_9_46_year
+  - ast_na_9_46_origin_descriptor
+  - ast_na_9_46_origin_place_mapping
+- id: occ_ship_na_st_peter_10_13
+  source_record_id: sr_na_hca32_10_13
+  record_context: prize_capture
+  raw_name: St Peter
+  attestations:
+  - raw_name: St Peter
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_10_13
+    normalized_search_key: st peter
+  recorded_master: John Martins
+  recorded_year: 1664
+  date_precision: year
+  recorded_origin_descriptor_raw: van Amsterdam
+  recorded_origin_place_id: place_amsterdam
+  recorded_voyage_origin: null
+  recorded_voyage_destination: null
+  archival_register_reference: NL-HaNA 2.22.24 / HCA 32-10.13
+  assertion_ids:
+  - ast_na_10_13_title
+  - ast_na_10_13_ship_name
+  - ast_na_10_13_master
+  - ast_na_10_13_year
+  - ast_na_10_13_origin_descriptor
+  - ast_na_10_13_origin_place_mapping
+- id: occ_ship_na_elizabeth_8a_44
+  source_record_id: sr_na_hca32_8a_44
+  record_context: prize_capture
+  raw_name: Elizabeth
+  attestations:
+  - raw_name: Elizabeth
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_8a_44
+    normalized_search_key: elizabeth
+  recorded_master: Thomas Parrett
+  recorded_year: 1655
+  date_precision: year
+  recorded_origin_descriptor_raw: van Plymouth
+  recorded_origin_place_id: place_plymouth
+  recorded_voyage_origin: null
+  recorded_voyage_destination: null
+  archival_register_reference: NL-HaNA 2.22.24 / HCA 32-8A.44
+  assertion_ids:
+  - ast_na_8a_44_title
+  - ast_na_8a_44_ship_name
+  - ast_na_8a_44_master
+  - ast_na_8a_44_year
+  - ast_na_8a_44_origin_descriptor
+  - ast_na_8a_44_origin_place_mapping
+- id: occ_ship_na_mary_10_112
+  source_record_id: sr_na_hca32_10_112
+  record_context: prize_capture
+  raw_name: Mary
+  attestations:
+  - raw_name: Mary
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_10_112
+    normalized_search_key: mary
+  recorded_master: Stephen Destix
+  recorded_year: 1665
+  date_precision: year
+  recorded_origin_descriptor_raw: van Nantes
+  recorded_origin_place_id: place_nantes
+  recorded_voyage_origin: null
+  recorded_voyage_destination: null
+  archival_register_reference: NL-HaNA 2.22.24 / HCA 32-10.112
+  assertion_ids:
+  - ast_na_10_112_title
+  - ast_na_10_112_ship_name
+  - ast_na_10_112_master
+  - ast_na_10_112_year
+  - ast_na_10_112_origin_descriptor
+  - ast_na_10_112_origin_place_mapping
 person_occurrences:
 - id: occ_person_crespo_6627_master
   source_record_id: sr_crespo_navio_6627
@@ -11510,6 +11870,71 @@ person_occurrences:
   assertion_ids:
   - ast_na_391_master
   - ast_na_391_year
+- id: occ_person_john_money_8b_58
+  source_record_id: sr_na_hca32_8b_58
+  raw_name: John Money
+  role: master
+  ship_occurrence_id: occ_ship_na_endeavour_8b_58
+  vessel_name_raw: Endeavour
+  year_as_recorded: 1674
+  departure_place_raw: null
+  origin_descriptor_raw: van Barbados
+  assertion_ids:
+  - ast_na_8b_58_master
+  - ast_na_8b_58_year
+  - ast_na_8b_58_origin_descriptor
+- id: occ_person_jacob_hoelants_9_46
+  source_record_id: sr_na_hca32_9_46
+  raw_name: Jacob Hoelants
+  role: master
+  ship_occurrence_id: occ_ship_na_nevis_adventure_9_46
+  vessel_name_raw: Nevis Adventure
+  year_as_recorded: 1672
+  departure_place_raw: null
+  origin_descriptor_raw: van Bristol
+  assertion_ids:
+  - ast_na_9_46_master
+  - ast_na_9_46_year
+  - ast_na_9_46_origin_descriptor
+- id: occ_person_john_martins_10_13
+  source_record_id: sr_na_hca32_10_13
+  raw_name: John Martins
+  role: master
+  ship_occurrence_id: occ_ship_na_st_peter_10_13
+  vessel_name_raw: St Peter
+  year_as_recorded: 1664
+  departure_place_raw: null
+  origin_descriptor_raw: van Amsterdam
+  assertion_ids:
+  - ast_na_10_13_master
+  - ast_na_10_13_year
+  - ast_na_10_13_origin_descriptor
+- id: occ_person_thomas_parrett_8a_44
+  source_record_id: sr_na_hca32_8a_44
+  raw_name: Thomas Parrett
+  role: master
+  ship_occurrence_id: occ_ship_na_elizabeth_8a_44
+  vessel_name_raw: Elizabeth
+  year_as_recorded: 1655
+  departure_place_raw: null
+  origin_descriptor_raw: van Plymouth
+  assertion_ids:
+  - ast_na_8a_44_master
+  - ast_na_8a_44_year
+  - ast_na_8a_44_origin_descriptor
+- id: occ_person_stephen_destix_10_112
+  source_record_id: sr_na_hca32_10_112
+  raw_name: Stephen Destix
+  role: master
+  ship_occurrence_id: occ_ship_na_mary_10_112
+  vessel_name_raw: Mary
+  year_as_recorded: 1665
+  departure_place_raw: null
+  origin_descriptor_raw: van Nantes
+  assertion_ids:
+  - ast_na_10_112_master
+  - ast_na_10_112_year
+  - ast_na_10_112_origin_descriptor
 crew_occurrences:
 - id: occ_crew_5035
   source_record_id: sr_imlm_crew_5035
@@ -12225,6 +12650,61 @@ ships:
   register_display: Registered in AGI CONTRATACION, 1225, N.1
   reported_burden_display: 'Recorded tonnage: 192'
   master_display: 'Master: Martín de Echevarría Zornoza'
+- id: ship_endeavour_barbados_1674
+  canonical_name: Endeavour
+  disambiguation_display: (1674, Master John Money)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_na_endeavour_8b_58
+  reported_burden_display: Burden unrecorded in Dutch inventory
+  voyage_display: "Recorded origin: Barbados · Destination unrecorded (1674)"
+  capture_display: High Court of Admiralty prize papers (1674, HCA 32-8B.58)
+  master_display: John Money
+  register_display: NL-HaNA 2.22.24, inv. nr. HCA 32-8B.58
+- id: ship_nevis_adventure_bristol_1672
+  canonical_name: Nevis Adventure
+  disambiguation_display: (1672, Master Jacob Hoelants)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_na_nevis_adventure_9_46
+  reported_burden_display: Burden unrecorded in Dutch inventory
+  voyage_display: "Recorded origin: Bristol · Destination unrecorded (1672)"
+  capture_display: High Court of Admiralty prize papers (1672, HCA 32-9.46)
+  master_display: Jacob Hoelants
+  register_display: NL-HaNA 2.22.24, inv. nr. HCA 32-9.46
+- id: ship_st_peter_amsterdam_1664
+  canonical_name: St Peter
+  disambiguation_display: (1664, Master John Martins)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_na_st_peter_10_13
+  reported_burden_display: Burden unrecorded in Dutch inventory
+  voyage_display: "Recorded origin: Amsterdam · Destination unrecorded (1664)"
+  capture_display: High Court of Admiralty prize papers (1664, HCA 32-10.13)
+  master_display: John Martins
+  register_display: NL-HaNA 2.22.24, inv. nr. HCA 32-10.13
+- id: ship_elizabeth_plymouth_1655
+  canonical_name: Elizabeth
+  disambiguation_display: (1655, Master Thomas Parrett)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_na_elizabeth_8a_44
+  reported_burden_display: Burden unrecorded in Dutch inventory
+  voyage_display: "Recorded origin: Plymouth · Destination unrecorded (1655)"
+  capture_display: High Court of Admiralty prize papers (1655, HCA 32-8A.44)
+  master_display: Thomas Parrett
+  register_display: NL-HaNA 2.22.24, inv. nr. HCA 32-8A.44
+- id: ship_mary_nantes_1665
+  canonical_name: Mary
+  disambiguation_display: (1665, Master Stephen Destix)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_na_mary_10_112
+  reported_burden_display: Burden unrecorded in Dutch inventory
+  voyage_display: "Recorded origin: Nantes · Destination unrecorded (1665)"
+  capture_display: High Court of Admiralty prize papers (1665, HCA 32-10.112)
+  master_display: Stephen Destix
+  register_display: NL-HaNA 2.22.24, inv. nr. HCA 32-10.112
 persons:
 - id: person_bartolome_antonio_garrote
   canonical_name: Bartolomé Antonio Garrote
@@ -12299,6 +12779,141 @@ persons:
   notes: Master of the Nostra Seniora Concepcion y St Joseph (1666). Recorded in two
     separate Prize Papers inventory entries (HCA 32-11.380 and 11.391); probable match
     representing the same master.
+- id: person_john_money_1674
+  canonical_name: John Money
+  raw_source_name: John Money
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1674
+  - 1674
+  member_occurrence_years:
+  - 1674
+  active_year_range:
+  - 1674
+  - 1674
+  occurrence_ids:
+  - occ_person_john_money_8b_58
+  source_record_ids:
+  - sr_na_hca32_8b_58
+  attestations:
+  - raw_name: John Money
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_8b_58
+    normalized_search_key: john money
+  notes: Master of the Endeavour of Barbados (1674) as recorded in the Nationaal Archief
+    2.22.24 EAD finding aid (HCA 32-8B.58; metadata_only).
+- id: person_jacob_hoelants_1672
+  canonical_name: Jacob Hoelants
+  raw_source_name: Jacob Hoelants
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1672
+  - 1672
+  member_occurrence_years:
+  - 1672
+  active_year_range:
+  - 1672
+  - 1672
+  occurrence_ids:
+  - occ_person_jacob_hoelants_9_46
+  source_record_ids:
+  - sr_na_hca32_9_46
+  attestations:
+  - raw_name: Jacob Hoelants
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_9_46
+    normalized_search_key: jacob hoelants
+  notes: Master of the Nevis Adventure of Bristol (1672) as recorded in the Nationaal
+    Archief 2.22.24 EAD finding aid (HCA 32-9.46; metadata_only).
+- id: person_john_martins_1664
+  canonical_name: John Martins
+  raw_source_name: John Martins
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1664
+  - 1664
+  member_occurrence_years:
+  - 1664
+  active_year_range:
+  - 1664
+  - 1664
+  occurrence_ids:
+  - occ_person_john_martins_10_13
+  source_record_ids:
+  - sr_na_hca32_10_13
+  attestations:
+  - raw_name: John Martins
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_10_13
+    normalized_search_key: john martins
+  notes: Master of the St Peter of Amsterdam (1664) as recorded in the Nationaal Archief
+    2.22.24 EAD finding aid (HCA 32-10.13; metadata_only).
+- id: person_thomas_parrett_1655
+  canonical_name: Thomas Parrett
+  raw_source_name: Thomas Parrett
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1655
+  - 1655
+  member_occurrence_years:
+  - 1655
+  active_year_range:
+  - 1655
+  - 1655
+  occurrence_ids:
+  - occ_person_thomas_parrett_8a_44
+  source_record_ids:
+  - sr_na_hca32_8a_44
+  attestations:
+  - raw_name: Thomas Parrett
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_8a_44
+    normalized_search_key: thomas parrett
+  notes: Master of the Elizabeth of Plymouth (1655) as recorded in the Nationaal Archief
+    2.22.24 EAD finding aid (HCA 32-8A.44; metadata_only).
+- id: person_stephen_destix_1665
+  canonical_name: Stephen Destix
+  raw_source_name: Stephen Destix
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1665
+  - 1665
+  member_occurrence_years:
+  - 1665
+  active_year_range:
+  - 1665
+  - 1665
+  occurrence_ids:
+  - occ_person_stephen_destix_10_112
+  source_record_ids:
+  - sr_na_hca32_10_112
+  attestations:
+  - raw_name: Stephen Destix
+    evidence_layer: archival_catalogue_metadata
+    language: nl
+    attestation_relationship: catalogue_title_variant
+    source_record_id: sr_na_hca32_10_112
+    normalized_search_key: stephen destix
+  notes: Master of the Mary of Nantes (1665) as recorded in the Nationaal Archief
+    2.22.24 EAD finding aid (HCA 32-10.112; metadata_only).
 entity_resolution_edges:
 - occurrence_id: occ_ship_imlm_2052
   target_entity_id: ship_richard_and_sarah_1705
@@ -12641,6 +13256,86 @@ entity_resolution_edges:
   - ast_crespo_6087_year
   - ast_crespo_6087_master
   - ast_crespo_6087_fuente
+- occurrence_id: occ_ship_na_endeavour_8b_58
+  target_entity_id: ship_endeavour_barbados_1674
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_8b_58_ship_name
+  - ast_na_8b_58_master
+  - ast_na_8b_58_year
+- occurrence_id: occ_person_john_money_8b_58
+  target_entity_id: person_john_money_1674
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_8b_58_master
+  - ast_na_8b_58_year
+  - ast_na_8b_58_ship_name
+- occurrence_id: occ_ship_na_nevis_adventure_9_46
+  target_entity_id: ship_nevis_adventure_bristol_1672
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_9_46_ship_name
+  - ast_na_9_46_master
+  - ast_na_9_46_year
+- occurrence_id: occ_person_jacob_hoelants_9_46
+  target_entity_id: person_jacob_hoelants_1672
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_9_46_master
+  - ast_na_9_46_year
+  - ast_na_9_46_ship_name
+- occurrence_id: occ_ship_na_st_peter_10_13
+  target_entity_id: ship_st_peter_amsterdam_1664
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_10_13_ship_name
+  - ast_na_10_13_master
+  - ast_na_10_13_year
+- occurrence_id: occ_person_john_martins_10_13
+  target_entity_id: person_john_martins_1664
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_10_13_master
+  - ast_na_10_13_year
+  - ast_na_10_13_ship_name
+- occurrence_id: occ_ship_na_elizabeth_8a_44
+  target_entity_id: ship_elizabeth_plymouth_1655
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_8a_44_ship_name
+  - ast_na_8a_44_master
+  - ast_na_8a_44_year
+- occurrence_id: occ_person_thomas_parrett_8a_44
+  target_entity_id: person_thomas_parrett_1655
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_8a_44_master
+  - ast_na_8a_44_year
+  - ast_na_8a_44_ship_name
+- occurrence_id: occ_ship_na_mary_10_112
+  target_entity_id: ship_mary_nantes_1665
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_10_112_ship_name
+  - ast_na_10_112_master
+  - ast_na_10_112_year
+- occurrence_id: occ_person_stephen_destix_10_112
+  target_entity_id: person_stephen_destix_1665
+  resolution_state: documented_identity
+  resolver: project_archival_intake_na_2_22_24
+  evidence_assertions:
+  - ast_na_10_112_master
+  - ast_na_10_112_year
+  - ast_na_10_112_ship_name
 routes:
 - id: route_richard_and_sarah_1705
   vessel_id: ship_richard_and_sarah_1705
@@ -13467,6 +14162,35 @@ source_coverages:
     record_count: 16
     caveat: Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic
       and Caribbean ports (1650–1729, 16 records); non-continuous sample.
+- source_id: src_na_2_22_24_sailing_letters
+  short_label: NA Sailing Letters (HCA 32)
+  sample_type: discrete_archival_metadata_sample
+  source_declared_scope:
+    start_year: 1564
+    end_year: 1830
+    description: Nationaal Archief 2.22.24 (Sailing Letters, ca. 1564–1830) CC0 EAD finding
+      aid indexing microfilmed/digitized TNA HCA 32 Prize Papers.
+  local_database_scope:
+    start_year: 1655
+    end_year: 1674
+    record_count: 7
+    description: 7 pinned CC0 EAD components and METS manifests verified locally in
+      data/source_acquisitions/na_2_22_24_sailing_letters/.
+  project_reviewed_sample:
+    start_year: 1655
+    end_year: 1674
+    sample_type: discrete_archival_metadata_sample
+    discrete_years:
+    - 1655
+    - 1664
+    - 1665
+    - 1666
+    - 1672
+    - 1674
+    record_count: 7
+    caveat: Discrete metadata_only sample of 7 pinned HCA 32 prize-paper finding-aid entries
+      (1655–1674); individual digitized letters are linked via hdl.handle.net and have not
+      been transcribed.
 goods_occurrences:
 - id: occ_goods_crespo_487
   source_record_id: sr_crespo_merc_487
