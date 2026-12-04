@@ -354,7 +354,11 @@ export function initializeInspector(): void {
             const archivalRoute = routesCache?.archival_routes?.find(
               (ar) => ar.vessel_id === vid && (ar.origin_place_id === r.properties.origin_place_id && ar.destination_place_id === r.properties.destination_place_id)
             );
-            const vesselYear = archivalRoute?.associated_record_year || r.properties.associated_record_year;
+            const vesselYear = archivalRoute?.associated_record_year
+              ? archivalRoute.associated_record_year_end
+                ? `${archivalRoute.associated_record_year}–${archivalRoute.associated_record_year_end}`
+                : String(archivalRoute.associated_record_year)
+              : String(r.properties.associated_record_year);
             placeConnectionsList.appendChild(
               createRelationshipRow("VESSEL", role, `${shipName} (${vesselYear})`, "ship", vid)
             );
@@ -1131,8 +1135,13 @@ export function initializeInspector(): void {
       for (const ar of constituentRouteObjs) {
         const ship = entitiesCache.ships.find((s) => s.id === ar.vessel_id);
         const shipName = ship ? ship.canonical_name : ar.vessel_id;
-        const yearDisplay = ar.associated_record_year || "Unknown Year";
-        const isOutOfPeriod = filterActive && (!ar.associated_record_year || ar.associated_record_year < startY || ar.associated_record_year > endY);
+        const yearDisplay = ar.associated_record_year
+          ? ar.associated_record_year_end
+            ? `${ar.associated_record_year}–${ar.associated_record_year_end}`
+            : String(ar.associated_record_year)
+          : "Unknown Year";
+        const arEndYear = ar.associated_record_year_end ?? ar.associated_record_year;
+        const isOutOfPeriod = filterActive && (ar.associated_record_year == null || arEndYear == null || arEndYear < startY || ar.associated_record_year > endY);
         const label = `${shipName} (${yearDisplay})${isOutOfPeriod ? " · Outside Focus" : ""}`;
         voyageVesselsList.appendChild(
           createRelationshipRow("VESSEL", "Documented Voyage", label, "ship", ar.vessel_id)

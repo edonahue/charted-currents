@@ -51,6 +51,14 @@ class TestResolutionWorkbench(unittest.TestCase):
         self.assertEqual(report["status"], "FAIL")
         self.assertGreaterEqual(report["counts"]["merged_contradictions"], 1)
 
+    def test_dangling_canonical_occurrence_reference_fails_workbench(self):
+        mutated = copy.deepcopy(self.corpus)
+        mutated["ships"][0]["occurrence_ids"].append("nonexistent_occurrence")
+        report = run_workbench(mutated)
+        self.assertEqual(report["status"], "FAIL")
+        self.assertGreaterEqual(report["counts"]["edge_integrity_errors"], 1)
+        self.assertTrue(any("nonexistent_occurrence" in e for e in report["edge_integrity_errors"]))
+
 
 if __name__ == "__main__":
     unittest.main()

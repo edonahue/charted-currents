@@ -17,6 +17,18 @@ import unicodedata
 from typing import Any, Dict, List, Optional, Tuple
 
 
+MISSING_DISCRIMINATOR_KEYS = {
+    "unrecorded",
+    "no data on form",
+    "unknown",
+    "none",
+    "n a",
+    "not recorded",
+    "desconocido",
+    "sin datos",
+}
+
+
 def normalize_key(text: Optional[str]) -> str:
     if not text:
         return ""
@@ -51,17 +63,27 @@ def extract_occurrence_profile(occ: Dict[str, Any]) -> Dict[str, Any]:
     raw_name = raw.get("raw_vessel_name") or raw.get("ship_name") or occ.get("raw_name") or ""
     raw_alias = raw.get("raw_alias") or raw.get("alias")
     year = norm.get("recorded_year") or occ.get("year")
+    month = norm.get("recorded_month") or occ.get("month")
+    date_fallback = (
+        raw.get("recorded_year")
+        or raw.get("recorded_capture_date")
+        or occ.get("recorded_capture_date")
+    )
     if year is None:
-        date_fallback = (
-            raw.get("recorded_year")
-            or raw.get("recorded_capture_date")
-            or occ.get("recorded_capture_date")
-        )
         if date_fallback:
-            m = re.search(r"\d{4}", str(date_fallback))
-            year = int(m.group(0)) if m else None
+            m = re.search(r"(\d{4})(?:-(\d{1,2}))?", str(date_fallback))
+            if m:
+                year = int(m.group(1))
+                if month is None and m.group(2):
+                    month = int(m.group(2))
     else:
         year = int(year)
+        if month is None and date_fallback:
+            m = re.search(r"\d{4}-(\d{1,2})", str(date_fallback))
+            if m:
+                month = int(m.group(1))
+    if month is not None:
+        month = int(month)
 
     master = (
         norm.get("recorded_master")
@@ -84,6 +106,10 @@ def extract_occurrence_profile(occ: Dict[str, Any]) -> Dict[str, Any]:
     fleet_id = raw.get("fleet_convoy_id") or occ.get("fleet_convoy_id")
     citation = occ.get("source_citation") or raw.get("fuente_citation")
 
+    build_origin_key = normalize_key(build_origin)
+    if build_origin_key in MISSING_DISCRIMINATOR_KEYS:
+        build_origin_key = ""
+
     return {
         "occurrence_id": occ_id,
         "source_record_id": source_record_id,
@@ -92,12 +118,13 @@ def extract_occurrence_profile(occ: Dict[str, Any]) -> Dict[str, Any]:
         "raw_alias": raw_alias,
         "alias_key": normalize_key(raw_alias),
         "year": year,
+        "month": month,
         "master": master,
         "master_key": normalize_key(master),
         "tonnage_raw": tonnage_raw,
         "tonnage_num": parse_numeric_tonnage(tonnage_raw),
         "build_origin": build_origin,
-        "build_origin_key": normalize_key(build_origin),
+        "build_origin_key": build_origin_key,
         "origin_place_id": origin_id,
         "destination_place_id": dest_id,
         "fleet_convoy_id": fleet_id,
@@ -153,10 +180,18 @@ def evaluate_vessel_pair(occ_a: Dict[str, Any], occ_b: Dict[str, Any]) -> Dict[s
                 and a["destination_place_id"] == b["origin_place_id"]
             )
             if route_a != route_b and not is_return_leg and all(route_a) and all(route_b):
-                contradictions.append(
-                    f"Simultaneous incompatible voyages in {a['year']}: {route_a[0]}→{route_a[1]} vs {route_b[0]}→{route_b[1]}."
-                )
-                chronology_note = f"Incompatible same-year voyages ({a['year']})."
+                if a["month"] is not None and b["month"] is not None and a["month"] == b["month"]:
+                    contradictions.append(
+                        f"Simultaneous incompatible voyages in {a['year']}-{a['month']:02d}: {route_a[0]}→{route_a[1]} vs {route_b[0]}→{route_b[1]}."
+                    )
+                    chronology_note = f"Incompatible same-month voyages ({a['year']}-{a['month']:02d})."
+                else:
+                    chronology_note = (
+                        f"Unresolved same-year chronology ({a['year']}): distinct routes "
+                        f"({route_a[0]}→{route_a[1]} vs {route_b[0]}→{route_b[1]}) without overlapping sub-year dates; "
+                        "sequential legs remain possible."
+                    )
+                    missing.append("sub-year voyage dates missing to establish whether same-year routes overlapped")
             else:
                 chronology_note = f"Same-year appearance ({a['year']}); route geometry compatible or return leg."
                 positive.append(f"Compatible same-year chronology ({a['year']}).")
@@ -249,22 +284,31 @@ def generate_candidate_dossiers(
     dossiers: List[Dict[str, Any]] = []
     pool_existing = existing_occurrences or []
 
+    def _names(profile: Dict[str, Any]) -> set:
+        return {k for k in (profile["name_key"], profile["alias_key"]) if k}
+
     # Pairwise within new candidates
     for i in range(len(candidates)):
         pa = extract_occurrence_profile(candidates[i])
+        na = _names(pa)
+        if not na:
+            continue
         for j in range(i + 1, len(candidates)):
             pb = extract_occurrence_profile(candidates[j])
-            if pa["name_key"] and pa["name_key"] == pb["name_key"]:
+            if na & _names(pb):
                 dossiers.append(evaluate_vessel_pair(candidates[i], candidates[j]))
 
     # New candidates against existing occurrences
     for cand in candidates:
         pa = extract_occurrence_profile(cand)
+        na = _names(pa)
+        if not na:
+            continue
         for ex in pool_existing:
             pb = extract_occurrence_profile(ex)
             if pa["occurrence_id"] == pb["occurrence_id"]:
                 continue
-            if pa["name_key"] and pa["name_key"] == pb["name_key"]:
+            if na & _names(pb):
                 dossiers.append(evaluate_vessel_pair(cand, ex))
 
     return dossiers

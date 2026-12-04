@@ -61,6 +61,20 @@ def run_workbench(corpus: Dict[str, Any]) -> Dict[str, Any]:
         if oid and tid:
             occ_to_target[oid] = tid
 
+    # Validate all canonical ship and person occurrence_ids references
+    for s in ships:
+        for oid in s.get("occurrence_ids", []):
+            if oid not in ship_occ_by_id:
+                edge_integrity_errors.append(
+                    f"Canonical ship {s.get('id')} references unknown ship occurrence: {oid}"
+                )
+    for p in persons:
+        for oid in p.get("occurrence_ids", []):
+            if oid not in person_occ_by_id:
+                edge_integrity_errors.append(
+                    f"Canonical person {p.get('id')} references unknown person occurrence: {oid}"
+                )
+
     # Multi-occurrence canonical merges
     multi_occ_ships = [
         {

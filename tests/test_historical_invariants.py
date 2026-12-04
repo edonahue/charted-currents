@@ -368,6 +368,14 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertEqual(len(ch["constituent_route_ids"]), 4)
         self.assertEqual(ch["member_years"], [1673, 1684, 1695, 1706])
 
+        # Crespo 6087 (1674-1675) must preserve year_range in machine-readable route metadata
+        r6087 = next(r for r in self.entities["routes"] if r["id"] == "route_crespo_6087_cadiz_santo_domingo")
+        self.assertEqual(r6087["associated_record_year"], 1674)
+        self.assertEqual(r6087["associated_record_year_end"], 1675)
+        self.assertEqual(r6087["date_precision"], "year_range")
+        csd = edges_by_id["display_edge_place_cadiz_place_santo_domingo"]
+        self.assertEqual(csd["temporal_extent"]["end_year"], 1675)
+
     def test_crespo_garrote_recurring_master_depth(self):
         """Garrote entity resolution must maintain evidence chain, probable_match state, and member occurrence years."""
         persons = {p["id"]: p for p in self.entities.get("persons", [])}
