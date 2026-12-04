@@ -30,11 +30,12 @@ class TestShipResolutionRubric(unittest.TestCase):
         self.assertTrue(dossier["human_review_required"])
         self.assertEqual(dossier["contradictory_evidence"], [])
 
-    def test_simultaneous_incompatible_voyages_flagged(self):
+    def test_simultaneous_incompatible_voyages_flagged_when_dates_overlap(self):
         a = {
             "id": "occ_a",
             "raw_name": "San José",
             "year": 1678,
+            "month": 5,
             "origin_place_id": "place_cadiz",
             "destination_place_id": "place_veracruz",
         }
@@ -42,12 +43,45 @@ class TestShipResolutionRubric(unittest.TestCase):
             "id": "occ_b",
             "raw_name": "San José",
             "year": 1678,
+            "month": 5,
             "origin_place_id": "place_cadiz",
             "destination_place_id": "place_portobelo",
         }
         dossier = evaluate_vessel_pair(a, b)
         self.assertEqual(dossier["proposed_resolution_state"], "distinct_occurrence")
         self.assertTrue(any("Simultaneous incompatible voyages" in c for c in dossier["contradictory_evidence"]))
+
+    def test_same_year_distinct_routes_without_subyear_dates_remain_unresolved(self):
+        a = {
+            "id": "occ_leg1",
+            "raw_name": "San José",
+            "year": 1678,
+            "origin_place_id": "place_cadiz",
+            "destination_place_id": "place_portobelo",
+        }
+        b = {
+            "id": "occ_leg2",
+            "raw_name": "San José",
+            "year": 1678,
+            "origin_place_id": "place_portobelo",
+            "destination_place_id": "place_havana",
+        }
+        dossier = evaluate_vessel_pair(a, b)
+        self.assertEqual(dossier["contradictory_evidence"], [])
+        self.assertEqual(dossier["proposed_resolution_state"], "possible_candidate")
+        self.assertIn("Unresolved same-year chronology", dossier["chronology_compatibility"])
+
+    def test_unrecorded_construction_place_is_treated_as_missing_discriminator(self):
+        a = {"id": "occ_a", "raw_name": "Stapleton", "year": 1703, "raw_construction_place": "Unrecorded"}
+        b = {"id": "occ_b", "raw_name": "Stapleton", "year": 1703, "raw_construction_place": "Unrecorded"}
+        dossier_same = evaluate_vessel_pair(a, b)
+        self.assertEqual(dossier_same["proposed_resolution_state"], "possible_candidate")
+        self.assertTrue(any("construction_origin missing" in m for m in dossier_same["missing_discriminators"]))
+
+        c = {"id": "occ_c", "raw_name": "Stapleton", "year": 1703, "raw_construction_place": "English built"}
+        dossier_vs_known = evaluate_vessel_pair(a, c)
+        self.assertEqual(dossier_vs_known["contradictory_evidence"], [])
+        self.assertTrue(any("construction_origin missing" in m for m in dossier_vs_known["missing_discriminators"]))
 
     def test_conflicting_masters_flagged(self):
         a = {"id": "occ_5921", "raw_name": "San Juan Bautista", "year": 1650, "master": "Fernando de Olivares Castillejo"}
@@ -103,6 +137,41 @@ class TestShipResolutionRubric(unittest.TestCase):
         dossiers = generate_candidate_dossiers(cands)
         self.assertEqual(len(dossiers), 1)
         self.assertEqual(dossiers[0]["occurrences_compared"], ["occ_5921", "occ_7113"])
+
+    def test_generate_candidate_dossiers_includes_attested_aliases(self):
+        cands = [
+            {
+                "id": "occ_2841",
+                "raw_name": "Nuestra Señora de la Buenadicha",
+                "raw_alias": "La Ninfa",
+                "year": 1721,
+            },
+        ]
+        existing = [
+            {"id": "occ_ninfa", "raw_name": "La Ninfa", "year": 1722},
+        ]
+        dossiers = generate_candidate_dossiers(cands, existing)
+        self.assertEqual(len(dossiers), 1)
+        self.assertEqual(dossiers[0]["occurrences_compared"], ["occ_2841", "occ_ninfa"])
+
+    def test_year_range_string_does_not_fabricate_month(self):
+        from data.pipeline.resolution.ship_rubric import extract_occurrence_profile
+
+        prof_range = extract_occurrence_profile({
+            "id": "occ_6087",
+            "raw_record": {"raw_vessel_name": "Santo Cristo de Zalamea", "recorded_year": "1674-1675"},
+            "normalized_fields": {"recorded_year": 1674},
+        })
+        self.assertEqual(prof_range["year"], 1674)
+        self.assertIsNone(prof_range["month"])
+
+        prof_ym = extract_occurrence_profile({
+            "id": "occ_2052",
+            "raw_name": "Richard & Sarah of London",
+            "recorded_capture_date": "1705-05",
+        })
+        self.assertEqual(prof_ym["year"], 1705)
+        self.assertEqual(prof_ym["month"], 5)
 
 
 if __name__ == "__main__":

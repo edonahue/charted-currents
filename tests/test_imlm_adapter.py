@@ -65,7 +65,8 @@ class TestIMLMAdapter(unittest.TestCase):
         self.assertEqual(cand["raw_record"]["ShipName"], "Carlisle Merhcant")
         self.assertEqual(cand["name_attestations"][0]["raw_name"], "Carlisle Merhcant")
         self.assertEqual(cand["normalized_fields"]["destination_place_id"], "place_antigua")
-        self.assertIsNone(cand["raw_record"]["ShipConstrPlace"])
+        # Raw source literal preserved verbatim; missing-value normalization applied only to normalized_fields
+        self.assertEqual(cand["raw_record"]["ShipConstrPlace"], "No data on form")
         self.assertIsNone(cand["normalized_fields"]["construction_origin"])
 
 

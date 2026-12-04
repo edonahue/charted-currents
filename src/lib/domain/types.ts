@@ -178,6 +178,7 @@ export interface PublishedArchivalRoute {
   destination_place_id: string;
   date_display: string;
   associated_record_year?: number | null;
+  associated_record_year_end?: number | null;
   associated_record_month?: number | null;
   temporal_basis?: string;
   date_precision?: string;

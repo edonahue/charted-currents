@@ -129,6 +129,8 @@ def main():
         if not route_src_ids and r["vessel_id"] in ship_to_source_id:
             route_src_ids.append(ship_to_source_id[r["vessel_id"]])
 
+        year_end = r.get("year_end")
+        date_precision = "year_range" if year_end else ("year_month" if month else "year")
         archival_routes.append({
             "id": r["id"],
             "vessel_id": r["vessel_id"],
@@ -136,9 +138,10 @@ def main():
             "destination_place_id": r["destination_place_id"],
             "date_display": r.get("date_display", ""),
             "associated_record_year": year,
+            "associated_record_year_end": year_end,
             "associated_record_month": month,
             "temporal_basis": r.get("temporal_basis", "capture_record" if cap_date else "register_record"),
-            "date_precision": "year_month" if month else "year",
+            "date_precision": date_precision,
             "geometry_kind": r.get("geometry_kind", "endpoints_only"),
             "evidence_state": r.get("evidence_state", "documented"),
             "is_track_observed": False,
@@ -172,9 +175,10 @@ def main():
                     all_src_ids.append(sid)
 
         years = sorted([r["associated_record_year"] for r in group if r.get("associated_record_year") is not None])
+        end_years = [r["associated_record_year_end"] for r in group if r.get("associated_record_year_end") is not None]
         primary_year = years[0] if years else 1700
         min_year = min(years) if years else None
-        max_year = max(years) if years else None
+        max_year = max(years + end_years) if (years or end_years) else None
 
         orig_name = place_names.get(orig_id, orig_id)
         dest_name = place_names.get(dest_id, dest_id)
