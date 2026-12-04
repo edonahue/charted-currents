@@ -16,6 +16,7 @@
 - [x] define source-coverage schema (Completed in Packet 5; expanded to 3 sources in Packet 14 and surfaced in UI in Packet 15);
 - [x] define field/component-level rights storage (Completed in Packet 17: structured `component_rights` on all 12 sources + validator/negative-test enforcement);
 - scope `"St Domingo"` alias disambiguation in `data/mapping/place_aliases.yml` by vessel/imperial context if future non-French HCA 32 records refer to Spanish Santo Domingo, and review moving `place_st_domingo`'s reference coordinate from eastern Hispaniola toward western Hispaniola (e.g., Léogâne / Petit-Goâve / Cap-Français) for cleaner spatial separation from `place_santo_domingo`;
+- audit and issue formal `CORRECTIONS_POLICY.md` corrections for pre-Packet-16 Phase 1 legacy IMLM `crew_occurrences` (`occ_crew_5301`, `occ_crew_3816`, `occ_crew_4873`) identified during Packet 19 audit as mismatched against pinned `data/raw/imlm_ukda_852135/Crew.csv`;
 - when material-afterlife work begins, formalize `ship_loss_event`, `wreck_site`, `ship_wreck_resolution`, `archaeological_investigation`, `museum_object`, and custody/ownership distinctions;
 - ensure wreck geometry supports separate private/source precision and public/generalized/withheld precision.
 

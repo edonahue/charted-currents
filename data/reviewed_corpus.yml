@@ -1,7 +1,7 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 1.1.0
+  version: 1.2.0
   reviewed_at: '2026-12-03'
   review_status: reviewed_for_publication
 sources:
@@ -13395,6 +13395,132 @@ person_occurrences:
   - ast_na_10_112_master
   - ast_na_10_112_year
   - ast_na_10_112_origin_descriptor
+- id: occ_person_occ_crew_2645
+  source_record_id: sr_imlm_crew_2645
+  raw_name: Marvin Chantreau
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1043
+  vessel_name_raw: Benjamin
+  year_as_recorded: 1705
+  departure_place_raw: Martinique
+  arrival_place_raw: Nantes
+  assertion_ids:
+  - ast_crew_2645
+- id: occ_person_occ_crew_4376
+  source_record_id: sr_imlm_crew_4376
+  raw_name: Bartholamey Butter
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1735
+  vessel_name_raw: Mary of Rochelle
+  year_as_recorded: 1709
+  departure_place_raw: Martinicoe
+  arrival_place_raw: Rochelle
+  assertion_ids:
+  - ast_crew_4376
+- id: occ_person_occ_crew_4783
+  source_record_id: sr_imlm_crew_4783
+  raw_name: Gaspard Le Blanc
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1942
+  vessel_name_raw: Providence de Rochell
+  year_as_recorded: 1704
+  departure_place_raw: Martinicoe
+  arrival_place_raw: Rochell
+  assertion_ids:
+  - ast_crew_4783
+- id: occ_person_occ_crew_3515
+  source_record_id: sr_imlm_crew_3515
+  raw_name: Jacques Billotteau
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1394
+  vessel_name_raw: Hardie La Rochelle
+  year_as_recorded: 1709
+  departure_place_raw: Rochelle
+  arrival_place_raw: St Domingo
+  assertion_ids:
+  - ast_crew_3515
+- id: occ_person_occ_crew_5098
+  source_record_id: sr_imlm_crew_5098
+  raw_name: Jean Bonamy
+  role: master
+  ship_occurrence_id: occ_ship_imlm_2073
+  vessel_name_raw: Royal of Nantes
+  year_as_recorded: 1709
+  departure_place_raw: St Domingo
+  arrival_place_raw: Nantes
+  assertion_ids:
+  - ast_crew_5098
+- id: occ_person_occ_crew_5229
+  source_record_id: sr_imlm_crew_5229
+  raw_name: Louis Guiochet
+  role: master
+  ship_occurrence_id: occ_ship_imlm_2121
+  vessel_name_raw: Strong de Curacau
+  year_as_recorded: 1710
+  departure_place_raw: Martinicoe
+  arrival_place_raw: Rochell
+  assertion_ids:
+  - ast_crew_5229
+- id: occ_person_crespo_6951_master
+  source_record_id: sr_crespo_navio_6951
+  raw_name: Pedro Toscano
+  role: master
+  ship_occurrence_id: occ_crespo_6951
+  vessel_name_raw: Santa Rosa María Americana
+  year_as_recorded: 1686
+  departure_place_raw: Veracruz
+  arrival_place_raw: Cádiz
+  assertion_ids: &id011
+  - ast_crespo_6951_name
+  - ast_crespo_6951_year
+  - ast_crespo_6951_master
+  - ast_crespo_6951_dep
+  - ast_crespo_6951_arr
+- id: occ_person_crespo_6100_master
+  source_record_id: sr_crespo_navio_6100
+  raw_name: Juan Antonio de Esqueda y Osorio
+  role: master
+  ship_occurrence_id: occ_crespo_6100
+  vessel_name_raw: Nuestra Señora del rosario y San Miguel
+  year_as_recorded: 1678
+  departure_place_raw: Cádiz
+  arrival_place_raw: Portobelo
+  assertion_ids: &id012
+  - ast_crespo_6100_name
+  - ast_crespo_6100_year
+  - ast_crespo_6100_master
+  - ast_crespo_6100_dep
+  - ast_crespo_6100_arr
+- id: occ_person_crespo_2841_master
+  source_record_id: sr_crespo_navio_2841
+  raw_name: Domingo de Eguía
+  role: master
+  ship_occurrence_id: occ_crespo_2841
+  vessel_name_raw: Nuestra Señora de la Buenadicha
+  year_as_recorded: 1721
+  departure_place_raw: Cádiz
+  arrival_place_raw: Veracruz
+  assertion_ids: &id013
+  - ast_crespo_2841_name
+  - ast_crespo_2841_year
+  - ast_crespo_2841_master
+  - ast_crespo_2841_dep
+  - ast_crespo_2841_arr
+- id: occ_person_crespo_6087_master
+  source_record_id: sr_crespo_navio_6087
+  raw_name: Martín de Echevarría Zornoza
+  role: master
+  ship_occurrence_id: occ_crespo_6087
+  vessel_name_raw: Santo Cristo de Zalamea y Nuestra Señora de Altagracia
+  year_as_recorded: 1674
+  departure_place_raw: Cádiz
+  arrival_place_raw: Santo Domingo
+  assertion_ids: &id014
+  - ast_crespo_6087_name
+  - ast_crespo_6087_year
+  - ast_crespo_6087_master
+  - ast_crespo_6087_dep
+  - ast_crespo_6087_arr
 crew_occurrences:
 - id: occ_crew_5035
   source_record_id: sr_imlm_crew_5035
@@ -14878,6 +15004,276 @@ persons:
     normalized_search_key: stephen destix
   notes: Master of the Mary of Nantes (1665) as recorded in the Nationaal Archief
     2.22.24 EAD finding aid (HCA 32-10.112; metadata_only).
+- id: person_marvin_chantreau_1705
+  canonical_name: Marvin Chantreau
+  raw_source_name: Marvin Chantreau
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1705
+  - 1705
+  member_occurrence_years:
+  - 1705
+  active_year_range:
+  - 1705
+  - 1705
+  occurrence_ids:
+  - occ_person_occ_crew_2645
+  source_record_ids:
+  - sr_imlm_crew_2645
+  attestations:
+  - raw_name: Marvin Chantreau
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_2645
+    normalized_search_key: marvin chantreau
+  notes: Master of the Benjamin (1705, Martinique -> Nantes) in UKDA 852135 (TNA HCA
+    32/52).
+- id: person_bartholamey_butter_1709
+  canonical_name: Bartholamey Butter
+  raw_source_name: Bartholamey Butter
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1709
+  - 1709
+  member_occurrence_years:
+  - 1709
+  active_year_range:
+  - 1709
+  - 1709
+  occurrence_ids:
+  - occ_person_occ_crew_4376
+  source_record_ids:
+  - sr_imlm_crew_4376
+  attestations:
+  - raw_name: Bartholamey Butter
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4376
+    normalized_search_key: bartholamey butter
+  notes: Magister navis of the Mary of Rochelle (1709, Martinicoe -> Rochelle) in
+    UKDA 852135 (TNA HCA 32/72).
+- id: person_gaspard_le_blanc_1704
+  canonical_name: Gaspard Le Blanc
+  raw_source_name: Gaspard Le Blanc
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1704
+  - 1704
+  member_occurrence_years:
+  - 1704
+  active_year_range:
+  - 1704
+  - 1704
+  occurrence_ids:
+  - occ_person_occ_crew_4783
+  source_record_ids:
+  - sr_imlm_crew_4783
+  attestations:
+  - raw_name: Gaspard Le Blanc
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4783
+    normalized_search_key: gaspard le blanc
+  notes: Master of the Providence de Rochell (1704, Martinicoe -> Rochell) in UKDA
+    852135 (TNA HCA 32/77).
+- id: person_jacques_billotteau_1709
+  canonical_name: Jacques Billotteau
+  raw_source_name: Jacques Billotteau
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1709
+  - 1709
+  member_occurrence_years:
+  - 1709
+  active_year_range:
+  - 1709
+  - 1709
+  occurrence_ids:
+  - occ_person_occ_crew_3515
+  source_record_ids:
+  - sr_imlm_crew_3515
+  attestations:
+  - raw_name: Jacques Billotteau
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_3515
+    normalized_search_key: jacques billotteau
+  notes: Captain of the Hardie La Rochelle (1709, Rochelle -> St Domingo) in UKDA
+    852135 (TNA HCA 32/63).
+- id: person_jean_bonamy_1709
+  canonical_name: Jean Bonamy
+  raw_source_name: Jean Bonamy
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1709
+  - 1709
+  member_occurrence_years:
+  - 1709
+  active_year_range:
+  - 1709
+  - 1709
+  occurrence_ids:
+  - occ_person_occ_crew_5098
+  source_record_ids:
+  - sr_imlm_crew_5098
+  attestations:
+  - raw_name: Jean Bonamy
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_5098
+    normalized_search_key: jean bonamy
+  notes: Captain of the Royal of Nantes (1709, St Domingo -> Nantes) in UKDA 852135
+    (TNA HCA 32/80).
+- id: person_louis_guiochet_1710
+  canonical_name: Louis Guiochet
+  raw_source_name: Louis Guiochet
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1710
+  - 1710
+  member_occurrence_years:
+  - 1710
+  active_year_range:
+  - 1710
+  - 1710
+  occurrence_ids:
+  - occ_person_occ_crew_5229
+  source_record_ids:
+  - sr_imlm_crew_5229
+  attestations:
+  - raw_name: Louis Guiochet
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_5229
+    normalized_search_key: louis guiochet
+  notes: Captain and Commander of the Strong de Curacau (1710, Martinicoe -> Rochell)
+    in UKDA 852135 (TNA HCA 32/82).
+- id: person_pedro_toscano_1686
+  canonical_name: Pedro Toscano
+  raw_source_name: Pedro Toscano
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1686
+  - 1686
+  member_occurrence_years:
+  - 1686
+  active_year_range:
+  - 1686
+  - 1686
+  occurrence_ids:
+  - occ_person_crespo_6951_master
+  source_record_ids:
+  - sr_crespo_navio_6951
+  attestations:
+  - raw_name: Pedro Toscano
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6951
+    normalized_search_key: pedro toscano
+  notes: Master of the Santa Rosa María Americana (1686, Veracruz -> Cádiz) in CrespoDynCoopNet
+    (AGI CONTRATACION, 2915, N.4, R.2).
+- id: person_juan_antonio_de_esqueda_y_osorio_1678
+  canonical_name: Juan Antonio de Esqueda y Osorio
+  raw_source_name: Juan Antonio de Esqueda y Osorio
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1678
+  - 1678
+  member_occurrence_years:
+  - 1678
+  active_year_range:
+  - 1678
+  - 1678
+  occurrence_ids:
+  - occ_person_crespo_6100_master
+  source_record_ids:
+  - sr_crespo_navio_6100
+  attestations:
+  - raw_name: Juan Antonio de Esqueda y Osorio
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6100
+    normalized_search_key: juan antonio de esqueda y osorio
+  notes: Master of the Nuestra Señora del rosario y San Miguel (1678, Cádiz -> Portobelo)
+    in CrespoDynCoopNet (AGI CONTRATACION, 1231, N. 1).
+- id: person_domingo_de_eguia_1721
+  canonical_name: Domingo de Eguía
+  raw_source_name: Domingo de Eguía
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1721
+  - 1721
+  member_occurrence_years:
+  - 1721
+  active_year_range:
+  - 1721
+  - 1721
+  occurrence_ids:
+  - occ_person_crespo_2841_master
+  source_record_ids:
+  - sr_crespo_navio_2841
+  attestations:
+  - raw_name: Domingo de Eguía
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_2841
+    normalized_search_key: domingo de eguia
+  notes: Master of the Nuestra Señora de la Buenadicha (1721, Cádiz -> Veracruz) in
+    CrespoDynCoopNet (AGI CONTRATACION,2918, N.4, R.2).
+- id: person_martin_de_echevarria_zornoza_1674
+  canonical_name: Martín de Echevarría Zornoza
+  raw_source_name: Martín de Echevarría Zornoza
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1674
+  - 1675
+  member_occurrence_years:
+  - 1674
+  active_year_range:
+  - 1674
+  - 1675
+  occurrence_ids:
+  - occ_person_crespo_6087_master
+  source_record_ids:
+  - sr_crespo_navio_6087
+  attestations:
+  - raw_name: Martín de Echevarría Zornoza
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_6087
+    normalized_search_key: martin de echevarria zornoza
+  notes: Master of the Santo Cristo de Zalamea y Nuestra Señora de Altagracia (1674–1675,
+    Cádiz -> Santo Domingo) in CrespoDynCoopNet (AGI CONTRATACION, 1225, N.1).
 entity_resolution_edges:
 - occurrence_id: occ_ship_imlm_2052
   target_entity_id: ship_richard_and_sarah_1705
@@ -15412,6 +15808,62 @@ entity_resolution_edges:
   - ast_2121_name
   - ast_2121_tonnage
   - ast_2121_voyage
+- occurrence_id: occ_person_occ_crew_2645
+  target_entity_id: person_marvin_chantreau_1705
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions:
+  - ast_crew_2645
+- occurrence_id: occ_person_occ_crew_4376
+  target_entity_id: person_bartholamey_butter_1709
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions:
+  - ast_crew_4376
+- occurrence_id: occ_person_occ_crew_4783
+  target_entity_id: person_gaspard_le_blanc_1704
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions:
+  - ast_crew_4783
+- occurrence_id: occ_person_occ_crew_3515
+  target_entity_id: person_jacques_billotteau_1709
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions:
+  - ast_crew_3515
+- occurrence_id: occ_person_occ_crew_5098
+  target_entity_id: person_jean_bonamy_1709
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions:
+  - ast_crew_5098
+- occurrence_id: occ_person_occ_crew_5229
+  target_entity_id: person_louis_guiochet_1710
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions:
+  - ast_crew_5229
+- occurrence_id: occ_person_crespo_6951_master
+  target_entity_id: person_pedro_toscano_1686
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions: *id011
+- occurrence_id: occ_person_crespo_6100_master
+  target_entity_id: person_juan_antonio_de_esqueda_y_osorio_1678
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions: *id012
+- occurrence_id: occ_person_crespo_2841_master
+  target_entity_id: person_domingo_de_eguia_1721
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions: *id013
+- occurrence_id: occ_person_crespo_6087_master
+  target_entity_id: person_martin_de_echevarria_zornoza_1674
+  resolution_state: documented_identity
+  resolver: project_phase3_person_network_promotion
+  evidence_assertions: *id014
 routes:
 - id: route_richard_and_sarah_1705
   vessel_id: ship_richard_and_sarah_1705

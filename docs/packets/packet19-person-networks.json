@@ -1,0 +1,38 @@
+{
+  "packet": 19,
+  "title": "Phase 3 Kickoff: Multi-Tradition Master & Captain Person Network Expansion (corpus 1.2.0)",
+  "status": "review_pending",
+  "base_commit": "f1b0fd1",
+  "working_branch": "packet19-person-networks",
+  "objective": "Kick off Phase 3 person/merchant networks by promoting 10 documented masters and captains from already-inspected English/French IMLM (UKDA 852135) crew depositions and Spanish Carrera de Indias (CrespoDynCoopNet) registers into canonical persons linked via person_occurrences and entity_resolution_edges (corpus 1.2.0: 17 persons, 21 person occurrences, 75 resolution edges, 51 ships, 45 routes, 30 display edges, 32 places).",
+  "acceptance": [
+    {
+      "id": "P19-A01",
+      "requirement": "10 verified masters (Marvin Chantreau, Bartholamey Butter, Gaspard Le Blanc, Jacques Billotteau, Jean Bonamy, Louis Guiochet, Pedro Toscano, Juan Antonio de Esqueda y Osorio, Domingo de Eguía, Martín de Echevarría Zornoza) are promoted with verbatim raw names, existing source_record_id and assertion_ids links, and documented_identity resolution edges into corpus 1.2.0.",
+      "proof_class": "source",
+      "required_command": "npm run data:build && npm run data:validate && npm run data:resolution-workbench && npm run data:test && npm run data:test-negative"
+    },
+    {
+      "id": "P19-A02",
+      "requirement": "Full application build, interaction/cartographic suites, behavioral assertions, 7-viewport accessibility/layout audit, native navigation, and native spatial reviews pass with zero regressions and zero workstation path leaks.",
+      "proof_class": "behavioral",
+      "required_command": "npm run preflight && npm run verify && npm run test:interaction && npm run test:cartographic && npm run review:behavioral && npm run review:quality:full && npm run review:navigation && npm run review:spatial"
+    }
+  ],
+  "required_commands": [
+    "npm run preflight",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:resolution-workbench",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run verify",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run review:behavioral",
+    "npm run review:quality:full",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run packet:report"
+  ]
+}
