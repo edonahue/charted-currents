@@ -190,13 +190,49 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 37 verified vessels (32 prior + 5 Packet 14 NA) and 31 archival routes across 24 display edges."""
+        """Corpus must contain exactly 45 verified vessels (37 prior + 8 Packet 16 IMLM) and 39 archival routes across 28 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 37, f"Expected 37 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 45, f"Expected 45 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
-        self.assertEqual(len(archival_routes), 31, f"Expected 31 archival routes, found {len(archival_routes)}")
+        self.assertEqual(len(archival_routes), 39, f"Expected 39 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
-        self.assertEqual(len(display_edges), 24, f"Expected 24 display edges, found {len(display_edges)}")
+        self.assertEqual(len(display_edges), 28, f"Expected 28 display edges, found {len(display_edges)}")
+
+    def test_packet16_imlm_expansion_invariants(self):
+        """Packet 16 IMLM UKDA 852135 vessels must preserve raw spellings, TNA HCA 32 citations, and crew depositions."""
+        expected_ship_ids = {
+            "ship_anne_and_dorothy_1709",
+            "ship_benjamin_1705",
+            "ship_carlisle_merchant_1703",
+            "ship_hopewell_of_london_1705",
+            "ship_st_lewis_de_nantes_1703",
+            "ship_st_marke_of_nantes_1702",
+            "ship_mary_of_rochelle_1709",
+            "ship_providence_de_rochell_1704",
+        }
+        ships_by_id = {s["id"]: s for s in self.entities["ships"]}
+        for sid in expected_ship_ids:
+            self.assertIn(sid, ships_by_id, f"Missing Packet 16 ship: {sid}")
+            self.assertEqual(ships_by_id[sid]["evidence_state"], "documented")
+
+        # Raw dataset orthography preserved on Carlisle Merhcant occurrence
+        occ_by_id = {o["id"]: o for o in self.entities["ship_occurrences"]}
+        self.assertEqual(occ_by_id["occ_ship_imlm_1072"]["raw_name"], "Carlisle Merhcant")
+
+        # Verify 45 total crew occurrences (26 prior + 19 Packet 16)
+        crews = self.entities.get("crew_occurrences", [])
+        self.assertEqual(len(crews), 45, f"Expected 45 crew occurrences, found {len(crews)}")
+
+        # Verify all 8 new IMLM ship source records cite TNA HCA 32 upstream
+        sr_by_id = {sr["id"]: sr for sr in self.sources["source_records"]}
+        for sid_num in ("961", "1043", "1072", "1367", "1612", "1699", "1735", "1942"):
+            sr_id = f"sr_imlm_ship_{sid_num}"
+            self.assertIn(sr_id, sr_by_id)
+            self.assertEqual(sr_by_id[sr_id]["inspection_state"], "dataset_record_inspected")
+            self.assertTrue(
+                str(sr_by_id[sr_id].get("upstream_archive_reference", "")).startswith("TNA HCA 32/"),
+                f"Expected TNA HCA 32/ upstream ref on {sr_id}",
+            )
 
     def test_packet14_na_sailing_letters_invariants(self):
         """Packet 14 NA 2.22.24 prize threads must remain metadata_only, origin-only, and linked via persistent handles."""

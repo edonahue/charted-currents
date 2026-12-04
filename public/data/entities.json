@@ -1275,6 +1275,251 @@
         "ast_na_10_112_origin_descriptor",
         "ast_na_10_112_origin_place_mapping"
       ]
+    },
+    {
+      "id": "occ_ship_imlm_961",
+      "source_record_id": "sr_imlm_ship_961",
+      "raw_name": "The Anne & Dorothy",
+      "attestations": [
+        {
+          "raw_name": "The Anne & Dorothy",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_961",
+          "normalized_search_key": "the anne dorothy"
+        }
+      ],
+      "raw_tonnage": "60",
+      "recorded_voyage_origin": "Bristoll",
+      "recorded_voyage_destination": "Antigua",
+      "recorded_capture_date": "1709-01",
+      "assertion_ids": [
+        "ast_961_name",
+        "ast_961_tonnage",
+        "ast_961_construction",
+        "ast_961_owner",
+        "ast_961_voyage",
+        "ast_961_capture",
+        "ast_961_upstream_hca"
+      ],
+      "raw_construction_place": "Bristoll",
+      "reported_owner_residence": "Bristoll"
+    },
+    {
+      "id": "occ_ship_imlm_1043",
+      "source_record_id": "sr_imlm_ship_1043",
+      "raw_name": "Benjamin",
+      "attestations": [
+        {
+          "raw_name": "Benjamin",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1043",
+          "normalized_search_key": "benjamin"
+        }
+      ],
+      "raw_tonnage": "250",
+      "recorded_voyage_origin": "Martinique",
+      "recorded_voyage_destination": "Nantes",
+      "recorded_capture_date": "1705-04",
+      "assertion_ids": [
+        "ast_1043_name",
+        "ast_1043_tonnage",
+        "ast_1043_construction",
+        "ast_1043_owner",
+        "ast_1043_voyage",
+        "ast_1043_capture",
+        "ast_1043_upstream_hca"
+      ],
+      "raw_construction_place": "Dutch built",
+      "reported_owner_residence": "Nantes"
+    },
+    {
+      "id": "occ_ship_imlm_1072",
+      "source_record_id": "sr_imlm_ship_1072",
+      "raw_name": "Carlisle Merhcant",
+      "attestations": [
+        {
+          "raw_name": "Carlisle Merhcant",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1072",
+          "normalized_search_key": "carlisle merhcant"
+        }
+      ],
+      "raw_tonnage": "150",
+      "recorded_voyage_origin": "London",
+      "recorded_voyage_destination": "Antigua",
+      "recorded_capture_date": "1703-10",
+      "assertion_ids": [
+        "ast_1072_name",
+        "ast_1072_tonnage",
+        "ast_1072_construction",
+        "ast_1072_owner",
+        "ast_1072_voyage",
+        "ast_1072_capture",
+        "ast_1072_upstream_hca"
+      ],
+      "raw_construction_place": "english built",
+      "reported_owner_residence": "London"
+    },
+    {
+      "id": "occ_ship_imlm_1367",
+      "source_record_id": "sr_imlm_ship_1367",
+      "raw_name": "Hopewell of London",
+      "attestations": [
+        {
+          "raw_name": "Hopewell of London",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1367",
+          "normalized_search_key": "hopewell of london"
+        }
+      ],
+      "raw_tonnage": "100",
+      "recorded_voyage_origin": "Antego",
+      "recorded_voyage_destination": "London",
+      "recorded_capture_date": "1705-11",
+      "assertion_ids": [
+        "ast_1367_name",
+        "ast_1367_tonnage",
+        "ast_1367_construction",
+        "ast_1367_owner",
+        "ast_1367_voyage",
+        "ast_1367_capture",
+        "ast_1367_upstream_hca"
+      ],
+      "raw_construction_place": "English built",
+      "reported_owner_residence": "London",
+      "recorded_capture_location": "Guernsey"
+    },
+    {
+      "id": "occ_ship_imlm_1612",
+      "source_record_id": "sr_imlm_ship_1612",
+      "raw_name": "St Lewis de Nantes",
+      "attestations": [
+        {
+          "raw_name": "St Lewis de Nantes",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1612",
+          "normalized_search_key": "st lewis de nantes"
+        }
+      ],
+      "raw_tonnage": "200",
+      "recorded_voyage_origin": "Martinicoe",
+      "recorded_voyage_destination": "Nantes",
+      "recorded_capture_date": "1703-01",
+      "assertion_ids": [
+        "ast_1612_name",
+        "ast_1612_tonnage",
+        "ast_1612_construction",
+        "ast_1612_owner",
+        "ast_1612_voyage",
+        "ast_1612_capture",
+        "ast_1612_upstream_hca"
+      ],
+      "raw_construction_place": "River of Nantes",
+      "reported_owner_residence": "Nantes",
+      "recorded_capture_location": "Plymouth, Devon"
+    },
+    {
+      "id": "occ_ship_imlm_1699",
+      "source_record_id": "sr_imlm_ship_1699",
+      "raw_name": "St Marke of Nantes",
+      "attestations": [
+        {
+          "raw_name": "St Marke of Nantes",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1699",
+          "normalized_search_key": "st marke of nantes"
+        }
+      ],
+      "raw_tonnage": "130",
+      "recorded_voyage_origin": "Nantes",
+      "recorded_voyage_destination": "Martinicoe",
+      "recorded_capture_date": "1702-08",
+      "assertion_ids": [
+        "ast_1699_name",
+        "ast_1699_tonnage",
+        "ast_1699_construction",
+        "ast_1699_owner",
+        "ast_1699_voyage",
+        "ast_1699_capture",
+        "ast_1699_upstream_hca"
+      ],
+      "raw_construction_place": "English built",
+      "reported_owner_residence": "Nantes",
+      "recorded_capture_location": "Gibraltar"
+    },
+    {
+      "id": "occ_ship_imlm_1735",
+      "source_record_id": "sr_imlm_ship_1735",
+      "raw_name": "Mary of Rochelle",
+      "attestations": [
+        {
+          "raw_name": "Mary of Rochelle",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1735",
+          "normalized_search_key": "mary of rochelle"
+        }
+      ],
+      "raw_tonnage": "80",
+      "recorded_voyage_origin": "Martinicoe",
+      "recorded_voyage_destination": "Rochelle",
+      "recorded_capture_date": "1709-01",
+      "assertion_ids": [
+        "ast_1735_name",
+        "ast_1735_tonnage",
+        "ast_1735_construction",
+        "ast_1735_owner",
+        "ast_1735_voyage",
+        "ast_1735_capture",
+        "ast_1735_upstream_hca"
+      ],
+      "raw_construction_place": "English built",
+      "reported_owner_residence": "Rochell",
+      "recorded_capture_location": "Weymouth, Dorset"
+    },
+    {
+      "id": "occ_ship_imlm_1942",
+      "source_record_id": "sr_imlm_ship_1942",
+      "raw_name": "Providence de Rochell",
+      "attestations": [
+        {
+          "raw_name": "Providence de Rochell",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1942",
+          "normalized_search_key": "providence de rochell"
+        }
+      ],
+      "raw_tonnage": "140",
+      "recorded_voyage_origin": "Martinicoe",
+      "recorded_voyage_destination": "Rochell",
+      "recorded_capture_date": "1704-08",
+      "assertion_ids": [
+        "ast_1942_name",
+        "ast_1942_tonnage",
+        "ast_1942_construction",
+        "ast_1942_owner",
+        "ast_1942_voyage",
+        "ast_1942_capture",
+        "ast_1942_upstream_hca"
+      ],
+      "raw_construction_place": "French built",
+      "reported_owner_residence": "Rochell",
+      "recorded_capture_location": "Deale, Kent"
     }
   ],
   "crew_occurrences": [
@@ -1669,6 +1914,251 @@
       "assertion_ids": [
         "ast_crew_4874"
       ]
+    },
+    {
+      "id": "occ_crew_2450",
+      "source_record_id": "sr_imlm_crew_2450",
+      "ship_occurrence_id": "occ_ship_imlm_961",
+      "first_name": "William",
+      "last_name": "Griffith",
+      "assertion_ids": [
+        "ast_crew_2450"
+      ],
+      "birthplace_as_recorded": "Portsmouth",
+      "residence_as_recorded": "Longhouse"
+    },
+    {
+      "id": "occ_crew_2451",
+      "source_record_id": "sr_imlm_crew_2451",
+      "ship_occurrence_id": "occ_ship_imlm_961",
+      "first_name": "James",
+      "last_name": "Barry",
+      "assertion_ids": [
+        "ast_crew_2451"
+      ],
+      "birthplace_as_recorded": "Bristoll",
+      "residence_as_recorded": "Bristoll"
+    },
+    {
+      "id": "occ_crew_2645",
+      "source_record_id": "sr_imlm_crew_2645",
+      "ship_occurrence_id": "occ_ship_imlm_1043",
+      "first_name": "Marvin",
+      "last_name": "Chantreau",
+      "assertion_ids": [
+        "ast_crew_2645"
+      ],
+      "rank_as_recorded": "master",
+      "birthplace_as_recorded": "Nantes",
+      "residence_as_recorded": "Nantes"
+    },
+    {
+      "id": "occ_crew_2646",
+      "source_record_id": "sr_imlm_crew_2646",
+      "ship_occurrence_id": "occ_ship_imlm_1043",
+      "first_name": "Francois",
+      "last_name": "Quines",
+      "assertion_ids": [
+        "ast_crew_2646"
+      ],
+      "rank_as_recorded": "pilot",
+      "birthplace_as_recorded": "Nantes",
+      "residence_as_recorded": "Nantes"
+    },
+    {
+      "id": "occ_crew_2717",
+      "source_record_id": "sr_imlm_crew_2717",
+      "ship_occurrence_id": "occ_ship_imlm_1072",
+      "first_name": "William",
+      "last_name": "Tinch",
+      "assertion_ids": [
+        "ast_crew_2717"
+      ],
+      "rank_as_recorded": "mariner",
+      "birthplace_as_recorded": "County of Devon",
+      "residence_as_recorded": "County of Devon"
+    },
+    {
+      "id": "occ_crew_2718",
+      "source_record_id": "sr_imlm_crew_2718",
+      "ship_occurrence_id": "occ_ship_imlm_1072",
+      "first_name": "George",
+      "last_name": "Lowring",
+      "assertion_ids": [
+        "ast_crew_2718"
+      ],
+      "rank_as_recorded": "mariner",
+      "birthplace_as_recorded": "county of Devon",
+      "residence_as_recorded": "County of Devon"
+    },
+    {
+      "id": "occ_crew_3450",
+      "source_record_id": "sr_imlm_crew_3450",
+      "ship_occurrence_id": "occ_ship_imlm_1367",
+      "first_name": "Abraham",
+      "last_name": "Risbrow",
+      "assertion_ids": [
+        "ast_crew_3450"
+      ],
+      "rank_as_recorded": "boatswayne",
+      "birthplace_as_recorded": "North Yarmouth",
+      "residence_as_recorded": "London"
+    },
+    {
+      "id": "occ_crew_3451",
+      "source_record_id": "sr_imlm_crew_3451",
+      "ship_occurrence_id": "occ_ship_imlm_1367",
+      "first_name": "Jeremiah",
+      "last_name": "Smith",
+      "assertion_ids": [
+        "ast_crew_3451"
+      ],
+      "rank_as_recorded": "master's secundant",
+      "birthplace_as_recorded": "London",
+      "residence_as_recorded": "London"
+    },
+    {
+      "id": "occ_crew_4076",
+      "source_record_id": "sr_imlm_crew_4076",
+      "ship_occurrence_id": "occ_ship_imlm_1612",
+      "first_name": "Noel",
+      "last_name": "Brobanes",
+      "assertion_ids": [
+        "ast_crew_4076"
+      ],
+      "rank_as_recorded": "second captain",
+      "birthplace_as_recorded": "River Nantes",
+      "residence_as_recorded": "River Nantes"
+    },
+    {
+      "id": "occ_crew_4077",
+      "source_record_id": "sr_imlm_crew_4077",
+      "ship_occurrence_id": "occ_ship_imlm_1612",
+      "first_name": "Jacques",
+      "last_name": "Laurnies",
+      "assertion_ids": [
+        "ast_crew_4077"
+      ],
+      "rank_as_recorded": "captain",
+      "birthplace_as_recorded": "Tours in France",
+      "residence_as_recorded": "Nantes"
+    },
+    {
+      "id": "occ_crew_4078",
+      "source_record_id": "sr_imlm_crew_4078",
+      "ship_occurrence_id": "occ_ship_imlm_1612",
+      "first_name": "John",
+      "last_name": "Brossaud",
+      "assertion_ids": [
+        "ast_crew_4078"
+      ],
+      "rank_as_recorded": "pilot or first mate",
+      "birthplace_as_recorded": "Nantes",
+      "residence_as_recorded": "Nantes"
+    },
+    {
+      "id": "occ_crew_4295",
+      "source_record_id": "sr_imlm_crew_4295",
+      "ship_occurrence_id": "occ_ship_imlm_1699",
+      "first_name": "Pierre",
+      "last_name": "Brunaud",
+      "assertion_ids": [
+        "ast_crew_4295"
+      ],
+      "rank_as_recorded": "commander",
+      "birthplace_as_recorded": "Nantes",
+      "residence_as_recorded": "Nantes"
+    },
+    {
+      "id": "occ_crew_4296",
+      "source_record_id": "sr_imlm_crew_4296",
+      "ship_occurrence_id": "occ_ship_imlm_1699",
+      "first_name": "Matthieau",
+      "last_name": "Bernard",
+      "assertion_ids": [
+        "ast_crew_4296"
+      ],
+      "rank_as_recorded": "pilot",
+      "birthplace_as_recorded": "10 leagues from Nantes",
+      "residence_as_recorded": "10 leagues from Nantes"
+    },
+    {
+      "id": "occ_crew_4297",
+      "source_record_id": "sr_imlm_crew_4297",
+      "ship_occurrence_id": "occ_ship_imlm_1699",
+      "first_name": "Peter",
+      "last_name": "Merlon",
+      "assertion_ids": [
+        "ast_crew_4297"
+      ],
+      "rank_as_recorded": "boatswaine",
+      "birthplace_as_recorded": "Pilexain three leagues from Nantes",
+      "residence_as_recorded": "Pilexain three leagues from Nantes"
+    },
+    {
+      "id": "occ_crew_4376",
+      "source_record_id": "sr_imlm_crew_4376",
+      "ship_occurrence_id": "occ_ship_imlm_1735",
+      "first_name": "Bartholamey",
+      "last_name": "Butter",
+      "assertion_ids": [
+        "ast_crew_4376"
+      ],
+      "rank_as_recorded": "magister navis",
+      "birthplace_as_recorded": "Bridges",
+      "residence_as_recorded": "Rochell"
+    },
+    {
+      "id": "occ_crew_4377",
+      "source_record_id": "sr_imlm_crew_4377",
+      "ship_occurrence_id": "occ_ship_imlm_1735",
+      "first_name": "Ignatius",
+      "last_name": "Biggs",
+      "assertion_ids": [
+        "ast_crew_4377"
+      ],
+      "rank_as_recorded": "master mate",
+      "birthplace_as_recorded": "Dublin in Ireland",
+      "residence_as_recorded": "Lived at sea"
+    },
+    {
+      "id": "occ_crew_4378",
+      "source_record_id": "sr_imlm_crew_4378",
+      "ship_occurrence_id": "occ_ship_imlm_1735",
+      "first_name": "Edward",
+      "last_name": "Davis",
+      "assertion_ids": [
+        "ast_crew_4378"
+      ],
+      "rank_as_recorded": "supercargo",
+      "birthplace_as_recorded": "Rorhill",
+      "residence_as_recorded": "Rochell and other ports in France"
+    },
+    {
+      "id": "occ_crew_4783",
+      "source_record_id": "sr_imlm_crew_4783",
+      "ship_occurrence_id": "occ_ship_imlm_1942",
+      "first_name": "Gaspard",
+      "last_name": "Le Blanc",
+      "assertion_ids": [
+        "ast_crew_4783"
+      ],
+      "rank_as_recorded": "master",
+      "birthplace_as_recorded": "St John de Luce",
+      "residence_as_recorded": "Rochell"
+    },
+    {
+      "id": "occ_crew_4784",
+      "source_record_id": "sr_imlm_crew_4784",
+      "ship_occurrence_id": "occ_ship_imlm_1942",
+      "first_name": "Jean",
+      "last_name": "Bouchoneau",
+      "assertion_ids": [
+        "ast_crew_4784"
+      ],
+      "rank_as_recorded": "mate",
+      "birthplace_as_recorded": "St Martins in France",
+      "residence_as_recorded": "St Martins in France"
     }
   ],
   "person_occurrences": [
@@ -6161,6 +6651,110 @@
       "capture_display": "High Court of Admiralty prize papers (1665, HCA 32-10.112)",
       "master_display": "Stephen Destix",
       "register_display": "NL-HaNA 2.22.24, inv. nr. HCA 32-10.112"
+    },
+    {
+      "id": "ship_anne_and_dorothy_1709",
+      "canonical_name": "The Anne & Dorothy",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_961"
+      ],
+      "reported_burden_display": "60 tons reported burden",
+      "voyage_display": "Bristol → Antigua",
+      "capture_display": "High Court of Admiralty prize record (January 1709)",
+      "construction_display": "Bristoll",
+      "owner_display": "Bristoll"
+    },
+    {
+      "id": "ship_benjamin_1705",
+      "canonical_name": "Benjamin",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1043"
+      ],
+      "reported_burden_display": "250 tons reported burden",
+      "voyage_display": "Martinique → Nantes",
+      "capture_display": "High Court of Admiralty prize record (April 1705)",
+      "construction_display": "Dutch built",
+      "owner_display": "Nantes"
+    },
+    {
+      "id": "ship_carlisle_merchant_1703",
+      "canonical_name": "Carlisle Merchant",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1072"
+      ],
+      "reported_burden_display": "150 tons reported burden",
+      "voyage_display": "London → Antigua",
+      "capture_display": "High Court of Admiralty prize record (October 1703)",
+      "construction_display": "English built",
+      "owner_display": "London"
+    },
+    {
+      "id": "ship_hopewell_of_london_1705",
+      "canonical_name": "Hopewell of London",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1367"
+      ],
+      "reported_burden_display": "100 tons reported burden",
+      "voyage_display": "Antigua → London",
+      "capture_display": "Guernsey (November 1705)",
+      "construction_display": "English built",
+      "owner_display": "London"
+    },
+    {
+      "id": "ship_st_lewis_de_nantes_1703",
+      "canonical_name": "St Lewis de Nantes",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1612"
+      ],
+      "reported_burden_display": "200 tons reported burden",
+      "voyage_display": "Martinique → Nantes",
+      "capture_display": "Plymouth, Devon (January 1703)",
+      "construction_display": "River of Nantes",
+      "owner_display": "Nantes"
+    },
+    {
+      "id": "ship_st_marke_of_nantes_1702",
+      "canonical_name": "St Marke of Nantes",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1699"
+      ],
+      "reported_burden_display": "130 tons reported burden",
+      "voyage_display": "Nantes → Martinique",
+      "capture_display": "Gibraltar (August 1702)",
+      "construction_display": "English built",
+      "owner_display": "Nantes"
+    },
+    {
+      "id": "ship_mary_of_rochelle_1709",
+      "canonical_name": "Mary of Rochelle",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1735"
+      ],
+      "reported_burden_display": "80 tons reported burden",
+      "voyage_display": "Martinique → La Rochelle",
+      "capture_display": "Weymouth, Dorset (January 1709)",
+      "construction_display": "English built",
+      "owner_display": "Rochell"
+    },
+    {
+      "id": "ship_providence_de_rochell_1704",
+      "canonical_name": "Providence de Rochell",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1942"
+      ],
+      "reported_burden_display": "140 tons reported burden",
+      "voyage_display": "Martinique → La Rochelle",
+      "capture_display": "Deale, Kent (August 1704)",
+      "construction_display": "French built",
+      "owner_display": "Rochell"
     }
   ],
   "persons": [
@@ -7016,6 +7610,94 @@
         "ast_na_10_112_master",
         "ast_na_10_112_year",
         "ast_na_10_112_ship_name"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_961",
+      "target_entity_id": "ship_anne_and_dorothy_1709",
+      "resolution_state": "documented_identity",
+      "resolver": "project_imlm_ukda_852135_adapter",
+      "evidence_assertions": [
+        "ast_961_name",
+        "ast_961_tonnage",
+        "ast_961_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1043",
+      "target_entity_id": "ship_benjamin_1705",
+      "resolution_state": "documented_identity",
+      "resolver": "project_imlm_ukda_852135_adapter",
+      "evidence_assertions": [
+        "ast_1043_name",
+        "ast_1043_tonnage",
+        "ast_1043_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1072",
+      "target_entity_id": "ship_carlisle_merchant_1703",
+      "resolution_state": "documented_identity",
+      "resolver": "project_imlm_ukda_852135_adapter",
+      "evidence_assertions": [
+        "ast_1072_name",
+        "ast_1072_tonnage",
+        "ast_1072_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1367",
+      "target_entity_id": "ship_hopewell_of_london_1705",
+      "resolution_state": "documented_identity",
+      "resolver": "project_imlm_ukda_852135_adapter",
+      "evidence_assertions": [
+        "ast_1367_name",
+        "ast_1367_tonnage",
+        "ast_1367_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1612",
+      "target_entity_id": "ship_st_lewis_de_nantes_1703",
+      "resolution_state": "documented_identity",
+      "resolver": "project_imlm_ukda_852135_adapter",
+      "evidence_assertions": [
+        "ast_1612_name",
+        "ast_1612_tonnage",
+        "ast_1612_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1699",
+      "target_entity_id": "ship_st_marke_of_nantes_1702",
+      "resolution_state": "documented_identity",
+      "resolver": "project_imlm_ukda_852135_adapter",
+      "evidence_assertions": [
+        "ast_1699_name",
+        "ast_1699_tonnage",
+        "ast_1699_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1735",
+      "target_entity_id": "ship_mary_of_rochelle_1709",
+      "resolution_state": "documented_identity",
+      "resolver": "project_imlm_ukda_852135_adapter",
+      "evidence_assertions": [
+        "ast_1735_name",
+        "ast_1735_tonnage",
+        "ast_1735_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1942",
+      "target_entity_id": "ship_providence_de_rochell_1704",
+      "resolution_state": "documented_identity",
+      "resolver": "project_imlm_ukda_852135_adapter",
+      "evidence_assertions": [
+        "ast_1942_name",
+        "ast_1942_tonnage",
+        "ast_1942_voyage"
       ]
     }
   ],
@@ -8375,6 +9057,182 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": "Documented Cádiz → Santo Domingo voyage register from AGI CONTRATACION, 1225, N.1 in Crespo 6087."
+    },
+    {
+      "id": "route_anne_and_dorothy_1709",
+      "vessel_id": "ship_anne_and_dorothy_1709",
+      "origin_place_id": "place_bristol",
+      "destination_place_id": "place_antigua",
+      "date_display": "Associated with January 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_961_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Bristol → Antigua voyage relationship from IMLM 961; rendered line is schematic."
+    },
+    {
+      "id": "route_benjamin_1705",
+      "vessel_id": "ship_benjamin_1705",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with April 1705 capture record",
+      "associated_record_year": 1705,
+      "associated_record_month": 4,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1043_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → Nantes voyage relationship from IMLM 1043; rendered line is schematic."
+    },
+    {
+      "id": "route_carlisle_merchant_1703",
+      "vessel_id": "ship_carlisle_merchant_1703",
+      "origin_place_id": "place_london",
+      "destination_place_id": "place_antigua",
+      "date_display": "Associated with October 1703 capture record",
+      "associated_record_year": 1703,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1072_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented London → Antigua voyage relationship from IMLM 1072; rendered line is schematic."
+    },
+    {
+      "id": "route_hopewell_of_london_1705",
+      "vessel_id": "ship_hopewell_of_london_1705",
+      "origin_place_id": "place_antigua",
+      "destination_place_id": "place_london",
+      "date_display": "Associated with November 1705 capture record",
+      "associated_record_year": 1705,
+      "associated_record_month": 11,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1367_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Antigua → London voyage relationship from IMLM 1367; rendered line is schematic."
+    },
+    {
+      "id": "route_st_lewis_de_nantes_1703",
+      "vessel_id": "ship_st_lewis_de_nantes_1703",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with January 1703 capture record",
+      "associated_record_year": 1703,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1612_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → Nantes voyage relationship from IMLM 1612; rendered line is schematic."
+    },
+    {
+      "id": "route_st_marke_of_nantes_1702",
+      "vessel_id": "ship_st_marke_of_nantes_1702",
+      "origin_place_id": "place_nantes",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with August 1702 capture record",
+      "associated_record_year": 1702,
+      "associated_record_month": 8,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1699_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Nantes → Martinique voyage relationship from IMLM 1699; rendered line is schematic."
+    },
+    {
+      "id": "route_mary_of_rochelle_1709",
+      "vessel_id": "ship_mary_of_rochelle_1709",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_rochelle",
+      "date_display": "Associated with January 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1735_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → La Rochelle voyage relationship from IMLM 1735; rendered line is schematic."
+    },
+    {
+      "id": "route_providence_de_rochell_1704",
+      "vessel_id": "ship_providence_de_rochell_1704",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_rochelle",
+      "date_display": "Associated with August 1704 capture record",
+      "associated_record_year": 1704,
+      "associated_record_month": 8,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1942_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → La Rochelle voyage relationship from IMLM 1942; rendered line is schematic."
     }
   ],
   "visuals": [
@@ -8469,17 +9327,17 @@
         "description": "Relational database 1650-1815 compiled from High Court of Admiralty prize records."
       },
       "local_database_scope": {
-        "start_year": 1702,
-        "end_year": 1712,
-        "record_count": 15,
-        "description": "Inspected Queen Anne's War prize sample (HCA 32)."
+        "start_year": 1692,
+        "end_year": 1803,
+        "record_count": 6440,
+        "description": "Pinned UKDA 852135 Ship.csv (6,440 ship rows spanning 1692–1803 in three wartime clusters, plus 2 blank and 2 raw year typos '12' and '1997') and Crew.csv (15,550 crew rows), verified via SHA-256."
       },
       "project_reviewed_sample": {
         "start_year": 1702,
         "end_year": 1712,
         "sample_type": "continuous_chronological_sample",
-        "record_count": 15,
-        "caveat": "Sample slice from English Prize Court examinations (HCA 32)."
+        "record_count": 23,
+        "caveat": "Reviewed Queen Anne’s War prize sample (23 vessels across 1702–1705 and 1709–1712; 0 reviewed vessels in 1706–1708) from English High Court of Admiralty examinations (TNA HCA 32)."
       }
     },
     {

@@ -9,17 +9,17 @@
       "description": "Relational database 1650-1815 compiled from High Court of Admiralty prize records."
     },
     "local_database_scope": {
-      "start_year": 1702,
-      "end_year": 1712,
-      "record_count": 15,
-      "description": "Inspected Queen Anne's War prize sample (HCA 32)."
+      "start_year": 1692,
+      "end_year": 1803,
+      "record_count": 6440,
+      "description": "Pinned UKDA 852135 Ship.csv (6,440 ship rows spanning 1692–1803 in three wartime clusters, plus 2 blank and 2 raw year typos '12' and '1997') and Crew.csv (15,550 crew rows), verified via SHA-256."
     },
     "project_reviewed_sample": {
       "start_year": 1702,
       "end_year": 1712,
       "sample_type": "continuous_chronological_sample",
-      "record_count": 15,
-      "caveat": "Sample slice from English Prize Court examinations (HCA 32)."
+      "record_count": 23,
+      "caveat": "Reviewed Queen Anne’s War prize sample (23 vessels across 1702–1705 and 1709–1712; 0 reviewed vessels in 1706–1708) from English High Court of Admiralty examinations (TNA HCA 32)."
     }
   },
   {
