@@ -71,19 +71,25 @@ def extract_occurrence_profile(occ: Dict[str, Any]) -> Dict[str, Any]:
     )
     if year is None:
         if date_fallback:
-            m = re.search(r"(\d{4})(?:-(\d{1,2}))?", str(date_fallback))
-            if m:
-                year = int(m.group(1))
-                if month is None and m.group(2):
-                    month = int(m.group(2))
+            m_ym = re.search(r"\b(\d{4})-(0?[1-9]|1[0-2])(?=$|-\d{1,2}\b)", str(date_fallback))
+            if m_ym:
+                year = int(m_ym.group(1))
+                if month is None:
+                    month = int(m_ym.group(2))
+            else:
+                m_y = re.search(r"\b(\d{4})\b", str(date_fallback))
+                if m_y:
+                    year = int(m_y.group(1))
     else:
         year = int(year)
         if month is None and date_fallback:
-            m = re.search(r"\d{4}-(\d{1,2})", str(date_fallback))
-            if m:
-                month = int(m.group(1))
+            m_ym = re.search(r"\b\d{4}-(0?[1-9]|1[0-2])(?=$|-\d{1,2}\b)", str(date_fallback))
+            if m_ym:
+                month = int(m_ym.group(1))
     if month is not None:
         month = int(month)
+        if not (1 <= month <= 12):
+            month = None
 
     master = (
         norm.get("recorded_master")

@@ -154,6 +154,25 @@ class TestShipResolutionRubric(unittest.TestCase):
         self.assertEqual(len(dossiers), 1)
         self.assertEqual(dossiers[0]["occurrences_compared"], ["occ_2841", "occ_ninfa"])
 
+    def test_year_range_string_does_not_fabricate_month(self):
+        from data.pipeline.resolution.ship_rubric import extract_occurrence_profile
+
+        prof_range = extract_occurrence_profile({
+            "id": "occ_6087",
+            "raw_record": {"raw_vessel_name": "Santo Cristo de Zalamea", "recorded_year": "1674-1675"},
+            "normalized_fields": {"recorded_year": 1674},
+        })
+        self.assertEqual(prof_range["year"], 1674)
+        self.assertIsNone(prof_range["month"])
+
+        prof_ym = extract_occurrence_profile({
+            "id": "occ_2052",
+            "raw_name": "Richard & Sarah of London",
+            "recorded_capture_date": "1705-05",
+        })
+        self.assertEqual(prof_ym["year"], 1705)
+        self.assertEqual(prof_ym["month"], 5)
+
 
 if __name__ == "__main__":
     unittest.main()
