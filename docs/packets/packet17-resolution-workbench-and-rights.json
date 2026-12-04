@@ -1,0 +1,44 @@
+{
+  "packet": 17,
+  "title": "Phase 2 Governance & Workbench: Field/Component-Level Rights Storage & Static Entity-Resolution Workbench",
+  "status": "review_pending",
+  "base_commit": "ce9bea3",
+  "working_branch": "packet17-resolution-workbench-and-rights",
+  "objective": "Formalize structured component_rights metadata across all 12 sources in data/reviewed_corpus.yml, enforce non-commercial/restricted hosting invariants in validate-published-data.mjs and test_validator_negative.mjs, surface component rights in SourceDrawer, build the static Entity-Resolution Workbench CLI (data/pipeline/resolution/workbench.py), and synchronize ROADMAP.md and FOLLOWUPS.md with deployed Packets 15 and 16.",
+  "acceptance": [
+    {
+      "id": "P17-A01",
+      "requirement": "All 12 sources in data/reviewed_corpus.yml and public/data/sources.json publish validated component_rights entries separating metadata, factual dataset rows, cartographic rasters, archival manuscripts, and non-commercial scans, enforced by positive and negative validator tests.",
+      "proof_class": "structural",
+      "required_command": "npm run data:build && npm run data:validate && npm run data:test-negative"
+    },
+    {
+      "id": "P17-A02",
+      "requirement": "Static Entity-Resolution Workbench CLI (npm run data:resolution-workbench) audits all canonical ships, persons, occurrences, and entity_resolution_edges via ship_rubric.py, verifies zero merged contradictions, and passes unit tests including synthetic contradictory-merge detection.",
+      "proof_class": "structural",
+      "required_command": "npm run data:resolution-workbench && npm run data:test"
+    },
+    {
+      "id": "P17-A03",
+      "requirement": "SourceDrawer renders component_rights metadata cleanly with zero regressions across build, interaction, cartographic, behavioral, 7-viewport quality/accessibility, navigation, and spatial suites.",
+      "proof_class": "behavioral",
+      "required_command": "npm run preflight && npm run verify && npm run test:interaction && npm run test:cartographic && npm run review:behavioral && npm run review:quality:full && npm run review:navigation && npm run review:spatial"
+    }
+  ],
+  "required_commands": [
+    "npm run preflight",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:resolution-workbench",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run verify",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run review:behavioral",
+    "npm run review:quality:full",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run packet:report"
+  ]
+}

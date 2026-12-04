@@ -402,5 +402,41 @@ function createTempDataCopy() {
   fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
+// Test 31: Non-commercial component claiming host_public_domain fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const sources = JSON.parse(fs.readFileSync(path.join(tmpDir, "sources.json"), "utf8"));
+  const naSrc = sources.sources.find((s) => s.id === "src_na_2_22_24_sailing_letters");
+  naSrc.component_rights = [
+    {
+      component: "digitized_scans",
+      rights_state: "non_commercial_link_only",
+      hosting_policy: "host_public_domain",
+    },
+  ];
+  fs.writeFileSync(path.join(tmpDir, "sources.json"), JSON.stringify(sources));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when non_commercial_link_only component claims host_public_domain");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 32: Invalid component_rights component enum fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const sources = JSON.parse(fs.readFileSync(path.join(tmpDir, "sources.json"), "utf8"));
+  const naSrc = sources.sources.find((s) => s.id === "src_na_2_22_24_sailing_letters");
+  naSrc.component_rights = [
+    {
+      component: "unreviewed_blob",
+      rights_state: "public_domain",
+      hosting_policy: "publish_derived",
+    },
+  ];
+  fs.writeFileSync(path.join(tmpDir, "sources.json"), JSON.stringify(sources));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when component_rights has invalid component enum");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
 console.log(`\nNegative Test Summary: ${passedTests} passed, ${failedTests} failed.`);
 process.exit(failedTests > 0 ? 1 : 0);

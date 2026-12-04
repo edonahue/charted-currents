@@ -22,7 +22,8 @@ def normalize_key(text: Optional[str]) -> str:
         return ""
     decomposed = unicodedata.normalize("NFKD", str(text))
     stripped = "".join(c for c in decomposed if not unicodedata.combining(c))
-    cleaned = re.sub(r"[^\w\s]", " ", stripped.lower())
+    ampersand_norm = re.sub(r"\s*&\s*", " and ", stripped.lower())
+    cleaned = re.sub(r"[^\w\s]", " ", ampersand_norm)
     return " ".join(cleaned.split())
 
 
@@ -50,15 +51,34 @@ def extract_occurrence_profile(occ: Dict[str, Any]) -> Dict[str, Any]:
     raw_name = raw.get("raw_vessel_name") or raw.get("ship_name") or occ.get("raw_name") or ""
     raw_alias = raw.get("raw_alias") or raw.get("alias")
     year = norm.get("recorded_year") or occ.get("year")
-    if year is None and raw.get("recorded_year"):
-        m = re.search(r"\d{4}", str(raw["recorded_year"]))
-        year = int(m.group(0)) if m else None
-    elif year is not None:
+    if year is None:
+        date_fallback = (
+            raw.get("recorded_year")
+            or raw.get("recorded_capture_date")
+            or occ.get("recorded_capture_date")
+        )
+        if date_fallback:
+            m = re.search(r"\d{4}", str(date_fallback))
+            year = int(m.group(0)) if m else None
+    else:
         year = int(year)
 
-    master = norm.get("recorded_master") or raw.get("master_name") or occ.get("master")
-    tonnage_raw = raw.get("recorded_tonnage") if "recorded_tonnage" in raw else occ.get("tonnage")
-    build_origin = raw.get("construction_origin_raw") or occ.get("construction_place")
+    master = (
+        norm.get("recorded_master")
+        or raw.get("master_name")
+        or occ.get("recorded_master")
+        or occ.get("master")
+    )
+    tonnage_raw = (
+        raw.get("recorded_tonnage")
+        if "recorded_tonnage" in raw
+        else occ.get("raw_tonnage", occ.get("tonnage"))
+    )
+    build_origin = (
+        raw.get("construction_origin_raw")
+        or occ.get("raw_construction_place")
+        or occ.get("construction_place")
+    )
     origin_id = norm.get("origin_place_id") or occ.get("origin_place_id")
     dest_id = norm.get("destination_place_id") or occ.get("destination_place_id")
     fleet_id = raw.get("fleet_convoy_id") or occ.get("fleet_convoy_id")
@@ -100,6 +120,19 @@ def evaluate_vessel_pair(occ_a: Dict[str, Any], occ_b: Dict[str, Any]) -> Dict[s
     names_a = {k for k in (a["name_key"], a["alias_key"]) if k}
     names_b = {k for k in (b["name_key"], b["alias_key"]) if k}
     name_overlap = bool(names_a & names_b)
+    if not name_overlap and names_a and names_b:
+        for na in names_a:
+            for nb in names_b:
+                if (
+                    na.startswith(nb + " of ")
+                    or nb.startswith(na + " of ")
+                    or na.startswith(nb + " de ")
+                    or nb.startswith(na + " de ")
+                ):
+                    name_overlap = True
+                    break
+            if name_overlap:
+                break
     if name_overlap:
         positive.append(f"Normalized vessel name match: '{a['raw_name']}' ↔ '{b['raw_name']}' (candidate signal only, not identity proof).")
     else:
