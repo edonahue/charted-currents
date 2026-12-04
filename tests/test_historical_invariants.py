@@ -256,9 +256,24 @@ class TestHistoricalInvariants(unittest.TestCase):
         for sid in expected_ship_ids:
             self.assertNotIn(sid, route_vessel_ids, f"Packet 14 ship must not have fabricated route: {sid}")
 
-        # Verify 7 total persons (2 prior + 5 Packet 14 masters)
+        # Verify 17 total persons (7 prior + 10 Packet 19 English/French/Spanish masters)
         persons = self.entities.get("persons", [])
-        self.assertEqual(len(persons), 7, f"Expected 7 persons, found {len(persons)}")
+        self.assertEqual(len(persons), 17, f"Expected 17 persons, found {len(persons)}")
+        persons_by_id = {p["id"]: p for p in persons}
+        for pid in (
+            "person_marvin_chantreau_1705",
+            "person_bartholamey_butter_1709",
+            "person_gaspard_le_blanc_1704",
+            "person_jacques_billotteau_1709",
+            "person_jean_bonamy_1709",
+            "person_louis_guiochet_1710",
+            "person_pedro_toscano_1686",
+            "person_juan_antonio_de_esqueda_y_osorio_1678",
+            "person_domingo_de_eguia_1721",
+            "person_martin_de_echevarria_zornoza_1674",
+        ):
+            self.assertIn(pid, persons_by_id, f"Missing Packet 19 master: {pid}")
+            self.assertEqual(persons_by_id[pid]["evidence_state"], "documented")
 
         # Verify all 5 new NA source records remain metadata_only with hdl.handle.net links
         sr_by_id = {sr["id"]: sr for sr in self.sources["source_records"]}
