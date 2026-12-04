@@ -1,7 +1,7 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 1.4.0
+  version: 1.5.0
   reviewed_at: '2026-12-04'
   review_status: reviewed_for_publication
 sources:
@@ -2843,6 +2843,209 @@ source_records:
   source_table: MERCANCIAS
   native_identifier: '3204'
   parent_ship_record_id: sr_crespo_navio_4998
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_4570
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '4570'
+  inspection_state: dataset_record_inspected
+  source_citation: El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I,
+    p. 231
+- id: sr_crespo_merc_3622
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3622'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3623
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3623'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3624
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3624'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3625
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3625'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3626
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3626'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3627
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3627'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3628
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3628'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3629
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3629'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3630
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3630'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3631
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3631'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3632
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3632'
+  parent_ship_record_id: sr_crespo_navio_4570
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_4577
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '4577'
+  inspection_state: dataset_record_inspected
+  source_citation: El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I,
+    p. 232
+- id: sr_crespo_merc_1151
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1151'
+  parent_ship_record_id: sr_crespo_navio_4577
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1152
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1152'
+  parent_ship_record_id: sr_crespo_navio_4577
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1153
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1153'
+  parent_ship_record_id: sr_crespo_navio_4577
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1154
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1154'
+  parent_ship_record_id: sr_crespo_navio_4577
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1155
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1155'
+  parent_ship_record_id: sr_crespo_navio_4577
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_4572
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '4572'
+  inspection_state: dataset_record_inspected
+  source_citation: El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I,
+    p. 231
+- id: sr_crespo_merc_3618
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3618'
+  parent_ship_record_id: sr_crespo_navio_4572
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3619
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3619'
+  parent_ship_record_id: sr_crespo_navio_4572
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3620
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3620'
+  parent_ship_record_id: sr_crespo_navio_4572
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_3621
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '3621'
+  parent_ship_record_id: sr_crespo_navio_4572
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_4579
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '4579'
+  inspection_state: dataset_record_inspected
+  source_citation: El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I,
+    p. 232
+- id: sr_crespo_merc_1225
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1225'
+  parent_ship_record_id: sr_crespo_navio_4579
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1226
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1226'
+  parent_ship_record_id: sr_crespo_navio_4579
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1227
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1227'
+  parent_ship_record_id: sr_crespo_navio_4579
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1228
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1228'
+  parent_ship_record_id: sr_crespo_navio_4579
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1229
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1229'
+  parent_ship_record_id: sr_crespo_navio_4579
   inspection_state: dataset_record_inspected
 assertions:
 - id: ast_2052_name
@@ -13356,6 +13559,898 @@ assertions:
   derivation_method: deterministic_facet_mapping
   source_assertion_id: ast_crespo_merc_3204_commodity
   risk_class: B
+- id: ast_crespo_4570_name
+  source_record_id: sr_crespo_navio_4570
+  field: ESPECTRO DEL NAVIO
+  raw_value: La Bendición
+  risk_class: A
+- id: ast_crespo_4570_year
+  source_record_id: sr_crespo_navio_4570
+  field: AÑO
+  raw_value: 1724 (21 de noviembre)
+  risk_class: A
+- id: ast_crespo_4570_master
+  source_record_id: sr_crespo_navio_4570
+  field: CAPITAN / MAESTRE
+  raw_value: Joseph Weste
+  risk_class: A
+- id: ast_crespo_4570_dep
+  source_record_id: sr_crespo_navio_4570
+  field: PUERTO DE SALIDA
+  raw_value: Curaçao
+  risk_class: A
+- id: ast_crespo_4570_arr
+  source_record_id: sr_crespo_navio_4570
+  field: PUERTO DE LLEGADA
+  raw_value: La Guaira
+  risk_class: A
+- id: ast_crespo_4570_fuente
+  source_record_id: sr_crespo_navio_4570
+  field: FUENTE
+  raw_value: El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I, p. 231
+  risk_class: A
+- id: ast_crespo_4570_goods_summary
+  source_record_id: sr_crespo_navio_4570
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: 2 paquetillos con 12 lios de hilo de carreto de a 6 libras cada uno ;
+    1 caja con 8 palotes ; 4 docenas de platillos de peltre ; 2 resmas de papel blanco
+    ; 6 líos pequeños de albayalde ; 12 líos de tachuelas doradas ; 12 camisas ; 9
+    docenas de retazos de tela ; 1 mochila de café ; 1 pedrero ; 1 bredón con sus
+    pistolas
+  risk_class: A
+- id: ast_crespo_4570_incidencias
+  source_record_id: sr_crespo_navio_4570
+  field: INCIDENCIAS
+  raw_value: La fecha indicada, corresponde a su salida de La Guaira
+  risk_class: A
+- id: ast_crespo_merc_3622_fk
+  source_record_id: sr_crespo_merc_3622
+  field: MERCANCIA
+  raw_value: '184'
+  risk_class: A
+- id: ast_crespo_merc_3622_qty
+  source_record_id: sr_crespo_merc_3622
+  field: CANTIDAD
+  raw_value: '2'
+  risk_class: A
+- id: ast_crespo_merc_3622_meas
+  source_record_id: sr_crespo_merc_3622
+  field: MEDIDAS
+  raw_value: '49'
+  risk_class: A
+- id: ast_crespo_merc_3622_commodity
+  source_record_id: sr_crespo_merc_3622
+  field: recorded_commodity_label
+  derived_value: Hilo Acarreto
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3622_fk
+  risk_class: C
+- id: ast_crespo_merc_3622_measure
+  source_record_id: sr_crespo_merc_3622
+  field: recorded_measure_label
+  derived_value: Paquetillo
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3622_meas
+  risk_class: C
+- id: ast_crespo_merc_3623_fk
+  source_record_id: sr_crespo_merc_3623
+  field: MERCANCIA
+  raw_value: '517'
+  risk_class: A
+- id: ast_crespo_merc_3623_qty
+  source_record_id: sr_crespo_merc_3623
+  field: CANTIDAD
+  raw_value: '1'
+  risk_class: A
+- id: ast_crespo_merc_3623_meas
+  source_record_id: sr_crespo_merc_3623
+  field: MEDIDAS
+  raw_value: '16'
+  risk_class: A
+- id: ast_crespo_merc_3623_commodity
+  source_record_id: sr_crespo_merc_3623
+  field: recorded_commodity_label
+  derived_value: Palote
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3623_fk
+  risk_class: C
+- id: ast_crespo_merc_3623_measure
+  source_record_id: sr_crespo_merc_3623
+  field: recorded_measure_label
+  derived_value: Caja
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3623_meas
+  risk_class: C
+- id: ast_crespo_merc_3624_fk
+  source_record_id: sr_crespo_merc_3624
+  field: MERCANCIA
+  raw_value: '331'
+  risk_class: A
+- id: ast_crespo_merc_3624_qty
+  source_record_id: sr_crespo_merc_3624
+  field: CANTIDAD
+  raw_value: '4'
+  risk_class: A
+- id: ast_crespo_merc_3624_meas
+  source_record_id: sr_crespo_merc_3624
+  field: MEDIDAS
+  raw_value: '28'
+  risk_class: A
+- id: ast_crespo_merc_3624_commodity
+  source_record_id: sr_crespo_merc_3624
+  field: recorded_commodity_label
+  derived_value: Platillos de peltre
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3624_fk
+  risk_class: C
+- id: ast_crespo_merc_3624_measure
+  source_record_id: sr_crespo_merc_3624
+  field: recorded_measure_label
+  derived_value: Docena
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3624_meas
+  risk_class: C
+- id: ast_crespo_merc_3625_fk
+  source_record_id: sr_crespo_merc_3625
+  field: MERCANCIA
+  raw_value: '468'
+  risk_class: A
+- id: ast_crespo_merc_3625_qty
+  source_record_id: sr_crespo_merc_3625
+  field: CANTIDAD
+  raw_value: '2'
+  risk_class: A
+- id: ast_crespo_merc_3625_meas
+  source_record_id: sr_crespo_merc_3625
+  field: MEDIDAS
+  raw_value: '60'
+  risk_class: A
+- id: ast_crespo_merc_3625_commodity
+  source_record_id: sr_crespo_merc_3625
+  field: recorded_commodity_label
+  derived_value: Papel Blanco
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3625_fk
+  risk_class: C
+- id: ast_crespo_merc_3625_measure
+  source_record_id: sr_crespo_merc_3625
+  field: recorded_measure_label
+  derived_value: Resma
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3625_meas
+  risk_class: C
+- id: ast_crespo_merc_3626_fk
+  source_record_id: sr_crespo_merc_3626
+  field: MERCANCIA
+  raw_value: '14'
+  risk_class: A
+- id: ast_crespo_merc_3626_qty
+  source_record_id: sr_crespo_merc_3626
+  field: CANTIDAD
+  raw_value: '6'
+  risk_class: A
+- id: ast_crespo_merc_3626_meas
+  source_record_id: sr_crespo_merc_3626
+  field: MEDIDAS
+  raw_value: '38'
+  risk_class: A
+- id: ast_crespo_merc_3626_commodity
+  source_record_id: sr_crespo_merc_3626
+  field: recorded_commodity_label
+  derived_value: Albayalde
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3626_fk
+  risk_class: C
+- id: ast_crespo_merc_3626_measure
+  source_record_id: sr_crespo_merc_3626
+  field: recorded_measure_label
+  derived_value: Lío
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3626_meas
+  risk_class: C
+- id: ast_crespo_merc_3627_fk
+  source_record_id: sr_crespo_merc_3627
+  field: MERCANCIA
+  raw_value: '379'
+  risk_class: A
+- id: ast_crespo_merc_3627_qty
+  source_record_id: sr_crespo_merc_3627
+  field: CANTIDAD
+  raw_value: '12'
+  risk_class: A
+- id: ast_crespo_merc_3627_meas
+  source_record_id: sr_crespo_merc_3627
+  field: MEDIDAS
+  raw_value: '38'
+  risk_class: A
+- id: ast_crespo_merc_3627_commodity
+  source_record_id: sr_crespo_merc_3627
+  field: recorded_commodity_label
+  derived_value: Tachuelas doradas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3627_fk
+  risk_class: C
+- id: ast_crespo_merc_3627_measure
+  source_record_id: sr_crespo_merc_3627
+  field: recorded_measure_label
+  derived_value: Lío
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3627_meas
+  risk_class: C
+- id: ast_crespo_merc_3628_fk
+  source_record_id: sr_crespo_merc_3628
+  field: MERCANCIA
+  raw_value: '80'
+  risk_class: A
+- id: ast_crespo_merc_3628_qty
+  source_record_id: sr_crespo_merc_3628
+  field: CANTIDAD
+  raw_value: '12'
+  risk_class: A
+- id: ast_crespo_merc_3628_meas
+  source_record_id: sr_crespo_merc_3628
+  field: MEDIDAS
+  raw_value: '96'
+  risk_class: A
+- id: ast_crespo_merc_3628_commodity
+  source_record_id: sr_crespo_merc_3628
+  field: recorded_commodity_label
+  derived_value: Camisas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3628_fk
+  risk_class: C
+- id: ast_crespo_merc_3628_measure
+  source_record_id: sr_crespo_merc_3628
+  field: recorded_measure_label
+  derived_value: Unidades
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3628_meas
+  risk_class: C
+- id: ast_crespo_merc_3629_fk
+  source_record_id: sr_crespo_merc_3629
+  field: MERCANCIA
+  raw_value: '518'
+  risk_class: A
+- id: ast_crespo_merc_3629_qty
+  source_record_id: sr_crespo_merc_3629
+  field: CANTIDAD
+  raw_value: '9'
+  risk_class: A
+- id: ast_crespo_merc_3629_meas
+  source_record_id: sr_crespo_merc_3629
+  field: MEDIDAS
+  raw_value: '28'
+  risk_class: A
+- id: ast_crespo_merc_3629_commodity
+  source_record_id: sr_crespo_merc_3629
+  field: recorded_commodity_label
+  derived_value: Retazo de Tela
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3629_fk
+  risk_class: C
+- id: ast_crespo_merc_3629_measure
+  source_record_id: sr_crespo_merc_3629
+  field: recorded_measure_label
+  derived_value: Docena
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3629_meas
+  risk_class: C
+- id: ast_crespo_merc_3630_fk
+  source_record_id: sr_crespo_merc_3630
+  field: MERCANCIA
+  raw_value: '72'
+  risk_class: A
+- id: ast_crespo_merc_3630_qty
+  source_record_id: sr_crespo_merc_3630
+  field: CANTIDAD
+  raw_value: '1'
+  risk_class: A
+- id: ast_crespo_merc_3630_meas
+  source_record_id: sr_crespo_merc_3630
+  field: MEDIDAS
+  raw_value: '105'
+  risk_class: A
+- id: ast_crespo_merc_3630_commodity
+  source_record_id: sr_crespo_merc_3630
+  field: recorded_commodity_label
+  derived_value: Café
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3630_fk
+  risk_class: C
+- id: ast_crespo_merc_3630_measure
+  source_record_id: sr_crespo_merc_3630
+  field: recorded_measure_label
+  derived_value: Mochila
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3630_meas
+  risk_class: C
+- id: ast_crespo_merc_3631_fk
+  source_record_id: sr_crespo_merc_3631
+  field: MERCANCIA
+  raw_value: '294'
+  risk_class: A
+- id: ast_crespo_merc_3631_qty
+  source_record_id: sr_crespo_merc_3631
+  field: CANTIDAD
+  raw_value: '1'
+  risk_class: A
+- id: ast_crespo_merc_3631_meas
+  source_record_id: sr_crespo_merc_3631
+  field: MEDIDAS
+  raw_value: '96'
+  risk_class: A
+- id: ast_crespo_merc_3631_commodity
+  source_record_id: sr_crespo_merc_3631
+  field: recorded_commodity_label
+  derived_value: Pedrero
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3631_fk
+  risk_class: C
+- id: ast_crespo_merc_3631_measure
+  source_record_id: sr_crespo_merc_3631
+  field: recorded_measure_label
+  derived_value: Unidades
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3631_meas
+  risk_class: C
+- id: ast_crespo_merc_3632_fk
+  source_record_id: sr_crespo_merc_3632
+  field: MERCANCIA
+  raw_value: '64'
+  risk_class: A
+- id: ast_crespo_merc_3632_qty
+  source_record_id: sr_crespo_merc_3632
+  field: CANTIDAD
+  raw_value: '1'
+  risk_class: A
+- id: ast_crespo_merc_3632_meas
+  source_record_id: sr_crespo_merc_3632
+  field: MEDIDAS
+  raw_value: '96'
+  risk_class: A
+- id: ast_crespo_merc_3632_commodity
+  source_record_id: sr_crespo_merc_3632
+  field: recorded_commodity_label
+  derived_value: Bredón con sus pistolas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3632_fk
+  risk_class: C
+- id: ast_crespo_merc_3632_measure
+  source_record_id: sr_crespo_merc_3632
+  field: recorded_measure_label
+  derived_value: Unidades
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3632_meas
+  risk_class: C
+- id: ast_crespo_4577_name
+  source_record_id: sr_crespo_navio_4577
+  field: ESPECTRO DEL NAVIO
+  raw_value: La Bendición
+  risk_class: A
+- id: ast_crespo_4577_year
+  source_record_id: sr_crespo_navio_4577
+  field: AÑO
+  raw_value: 1725 (23 de febrero)
+  risk_class: A
+- id: ast_crespo_4577_master
+  source_record_id: sr_crespo_navio_4577
+  field: CAPITAN / MAESTRE
+  raw_value: Joseph Weste
+  risk_class: A
+- id: ast_crespo_4577_dep
+  source_record_id: sr_crespo_navio_4577
+  field: PUERTO DE SALIDA
+  raw_value: Curaçao
+  risk_class: A
+- id: ast_crespo_4577_arr
+  source_record_id: sr_crespo_navio_4577
+  field: PUERTO DE LLEGADA
+  raw_value: La Guaira
+  risk_class: A
+- id: ast_crespo_4577_fuente
+  source_record_id: sr_crespo_navio_4577
+  field: FUENTE
+  raw_value: El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I, p. 232
+  risk_class: A
+- id: ast_crespo_4577_goods_summary
+  source_record_id: sr_crespo_navio_4577
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: 9 barriles de carne ; 1 barrica de vino ; 1 cisnete de caballas (sic)
+    ; 10 barricas de arroz ; 10 anclotes de aguardiente
+  risk_class: A
+- id: ast_crespo_4577_incidencias
+  source_record_id: sr_crespo_navio_4577
+  field: INCIDENCIAS
+  raw_value: La fecha indicada, corresponde a su salida de La Guaira
+  risk_class: A
+- id: ast_crespo_merc_1151_fk
+  source_record_id: sr_crespo_merc_1151
+  field: MERCANCIA
+  raw_value: '89'
+  risk_class: A
+- id: ast_crespo_merc_1151_qty
+  source_record_id: sr_crespo_merc_1151
+  field: CANTIDAD
+  raw_value: '9'
+  risk_class: A
+- id: ast_crespo_merc_1151_meas
+  source_record_id: sr_crespo_merc_1151
+  field: MEDIDAS
+  raw_value: '9'
+  risk_class: A
+- id: ast_crespo_merc_1151_commodity
+  source_record_id: sr_crespo_merc_1151
+  field: recorded_commodity_label
+  derived_value: Carne
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1151_fk
+  risk_class: C
+- id: ast_crespo_merc_1151_measure
+  source_record_id: sr_crespo_merc_1151
+  field: recorded_measure_label
+  derived_value: Barril
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1151_meas
+  risk_class: C
+- id: ast_crespo_merc_1152_fk
+  source_record_id: sr_crespo_merc_1152
+  field: MERCANCIA
+  raw_value: '407'
+  risk_class: A
+- id: ast_crespo_merc_1152_qty
+  source_record_id: sr_crespo_merc_1152
+  field: CANTIDAD
+  raw_value: '1'
+  risk_class: A
+- id: ast_crespo_merc_1152_meas
+  source_record_id: sr_crespo_merc_1152
+  field: MEDIDAS
+  raw_value: '8'
+  risk_class: A
+- id: ast_crespo_merc_1152_commodity
+  source_record_id: sr_crespo_merc_1152
+  field: recorded_commodity_label
+  derived_value: vino
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1152_fk
+  risk_class: C
+- id: ast_crespo_merc_1152_measure
+  source_record_id: sr_crespo_merc_1152
+  field: recorded_measure_label
+  derived_value: Barrica
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1152_meas
+  risk_class: C
+- id: ast_crespo_merc_1153_fk
+  source_record_id: sr_crespo_merc_1153
+  field: MERCANCIA
+  raw_value: '450'
+  risk_class: A
+- id: ast_crespo_merc_1153_qty
+  source_record_id: sr_crespo_merc_1153
+  field: CANTIDAD
+  raw_value: '1'
+  risk_class: A
+- id: ast_crespo_merc_1153_meas
+  source_record_id: sr_crespo_merc_1153
+  field: MEDIDAS
+  raw_value: '23'
+  risk_class: A
+- id: ast_crespo_merc_1153_commodity
+  source_record_id: sr_crespo_merc_1153
+  field: recorded_commodity_label
+  derived_value: Caballas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1153_fk
+  risk_class: C
+- id: ast_crespo_merc_1153_measure
+  source_record_id: sr_crespo_merc_1153
+  field: recorded_measure_label
+  derived_value: Cisnete
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1153_meas
+  risk_class: C
+- id: ast_crespo_merc_1154_fk
+  source_record_id: sr_crespo_merc_1154
+  field: MERCANCIA
+  raw_value: '35'
+  risk_class: A
+- id: ast_crespo_merc_1154_qty
+  source_record_id: sr_crespo_merc_1154
+  field: CANTIDAD
+  raw_value: '10'
+  risk_class: A
+- id: ast_crespo_merc_1154_meas
+  source_record_id: sr_crespo_merc_1154
+  field: MEDIDAS
+  raw_value: '8'
+  risk_class: A
+- id: ast_crespo_merc_1154_commodity
+  source_record_id: sr_crespo_merc_1154
+  field: recorded_commodity_label
+  derived_value: Arroz
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1154_fk
+  risk_class: C
+- id: ast_crespo_merc_1154_measure
+  source_record_id: sr_crespo_merc_1154
+  field: recorded_measure_label
+  derived_value: Barrica
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1154_meas
+  risk_class: C
+- id: ast_crespo_merc_1155_fk
+  source_record_id: sr_crespo_merc_1155
+  field: MERCANCIA
+  raw_value: '9'
+  risk_class: A
+- id: ast_crespo_merc_1155_qty
+  source_record_id: sr_crespo_merc_1155
+  field: CANTIDAD
+  raw_value: '10'
+  risk_class: A
+- id: ast_crespo_merc_1155_meas
+  source_record_id: sr_crespo_merc_1155
+  field: MEDIDAS
+  raw_value: '2'
+  risk_class: A
+- id: ast_crespo_merc_1155_commodity
+  source_record_id: sr_crespo_merc_1155
+  field: recorded_commodity_label
+  derived_value: Aguardiente
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1155_fk
+  risk_class: C
+- id: ast_crespo_merc_1155_measure
+  source_record_id: sr_crespo_merc_1155
+  field: recorded_measure_label
+  derived_value: Anclote
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1155_meas
+  risk_class: C
+- id: ast_crespo_4572_name
+  source_record_id: sr_crespo_navio_4572
+  field: ESPECTRO DEL NAVIO
+  raw_value: San Esteban y Sta. Catalina
+  risk_class: A
+- id: ast_crespo_4572_year
+  source_record_id: sr_crespo_navio_4572
+  field: AÑO
+  raw_value: 1724 (18 de diciembre)
+  risk_class: A
+- id: ast_crespo_4572_master
+  source_record_id: sr_crespo_navio_4572
+  field: CAPITAN / MAESTRE
+  raw_value: Carlos Strahen
+  risk_class: A
+- id: ast_crespo_4572_dep
+  source_record_id: sr_crespo_navio_4572
+  field: PUERTO DE SALIDA
+  raw_value: Curaçao
+  risk_class: A
+- id: ast_crespo_4572_arr
+  source_record_id: sr_crespo_navio_4572
+  field: PUERTO DE LLEGADA
+  raw_value: La Guaira
+  risk_class: A
+- id: ast_crespo_4572_fuente
+  source_record_id: sr_crespo_navio_4572
+  field: FUENTE
+  raw_value: El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I, p. 231
+  risk_class: A
+- id: ast_crespo_4572_goods_summary
+  source_record_id: sr_crespo_navio_4572
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: 20 barriles de harina ; 20 barrilitos de aguardiente ; 10 barrilitos
+    de manteca ; 2 frasquelas de mixtela
+  risk_class: A
+- id: ast_crespo_4572_incidencias
+  source_record_id: sr_crespo_navio_4572
+  field: INCIDENCIAS
+  raw_value: La fecha indicada, corresponde a su salida de La Guaira
+  risk_class: A
+- id: ast_crespo_merc_3618_fk
+  source_record_id: sr_crespo_merc_3618
+  field: MERCANCIA
+  raw_value: '173'
+  risk_class: A
+- id: ast_crespo_merc_3618_qty
+  source_record_id: sr_crespo_merc_3618
+  field: CANTIDAD
+  raw_value: '20'
+  risk_class: A
+- id: ast_crespo_merc_3618_meas
+  source_record_id: sr_crespo_merc_3618
+  field: MEDIDAS
+  raw_value: '9'
+  risk_class: A
+- id: ast_crespo_merc_3618_commodity
+  source_record_id: sr_crespo_merc_3618
+  field: recorded_commodity_label
+  derived_value: Harina
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3618_fk
+  risk_class: C
+- id: ast_crespo_merc_3618_measure
+  source_record_id: sr_crespo_merc_3618
+  field: recorded_measure_label
+  derived_value: Barril
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3618_meas
+  risk_class: C
+- id: ast_crespo_merc_3619_fk
+  source_record_id: sr_crespo_merc_3619
+  field: MERCANCIA
+  raw_value: '9'
+  risk_class: A
+- id: ast_crespo_merc_3619_qty
+  source_record_id: sr_crespo_merc_3619
+  field: CANTIDAD
+  raw_value: '20'
+  risk_class: A
+- id: ast_crespo_merc_3619_meas
+  source_record_id: sr_crespo_merc_3619
+  field: MEDIDAS
+  raw_value: '10'
+  risk_class: A
+- id: ast_crespo_merc_3619_commodity
+  source_record_id: sr_crespo_merc_3619
+  field: recorded_commodity_label
+  derived_value: Aguardiente
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3619_fk
+  risk_class: C
+- id: ast_crespo_merc_3619_measure
+  source_record_id: sr_crespo_merc_3619
+  field: recorded_measure_label
+  derived_value: Barrilito
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3619_meas
+  risk_class: C
+- id: ast_crespo_merc_3620_fk
+  source_record_id: sr_crespo_merc_3620
+  field: MERCANCIA
+  raw_value: '244'
+  risk_class: A
+- id: ast_crespo_merc_3620_qty
+  source_record_id: sr_crespo_merc_3620
+  field: CANTIDAD
+  raw_value: '10'
+  risk_class: A
+- id: ast_crespo_merc_3620_meas
+  source_record_id: sr_crespo_merc_3620
+  field: MEDIDAS
+  raw_value: '10'
+  risk_class: A
+- id: ast_crespo_merc_3620_commodity
+  source_record_id: sr_crespo_merc_3620
+  field: recorded_commodity_label
+  derived_value: Manteca
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3620_fk
+  risk_class: C
+- id: ast_crespo_merc_3620_measure
+  source_record_id: sr_crespo_merc_3620
+  field: recorded_measure_label
+  derived_value: Barrilito
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3620_meas
+  risk_class: C
+- id: ast_crespo_merc_3621_fk
+  source_record_id: sr_crespo_merc_3621
+  field: MERCANCIA
+  raw_value: '265'
+  risk_class: A
+- id: ast_crespo_merc_3621_qty
+  source_record_id: sr_crespo_merc_3621
+  field: CANTIDAD
+  raw_value: '2'
+  risk_class: A
+- id: ast_crespo_merc_3621_meas
+  source_record_id: sr_crespo_merc_3621
+  field: MEDIDAS
+  raw_value: '33'
+  risk_class: A
+- id: ast_crespo_merc_3621_commodity
+  source_record_id: sr_crespo_merc_3621
+  field: recorded_commodity_label
+  derived_value: Mixtela
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_3621_fk
+  risk_class: C
+- id: ast_crespo_merc_3621_measure
+  source_record_id: sr_crespo_merc_3621
+  field: recorded_measure_label
+  derived_value: Frasquera
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_3621_meas
+  risk_class: C
+- id: ast_crespo_4579_name
+  source_record_id: sr_crespo_navio_4579
+  field: ESPECTRO DEL NAVIO
+  raw_value: San Esteban
+  risk_class: A
+- id: ast_crespo_4579_year
+  source_record_id: sr_crespo_navio_4579
+  field: AÑO
+  raw_value: 1725 (20 de marzo de 1725)
+  risk_class: A
+- id: ast_crespo_4579_master
+  source_record_id: sr_crespo_navio_4579
+  field: CAPITAN / MAESTRE
+  raw_value: Carlos Strahen
+  risk_class: A
+- id: ast_crespo_4579_dep
+  source_record_id: sr_crespo_navio_4579
+  field: PUERTO DE SALIDA
+  raw_value: Barbados
+  risk_class: A
+- id: ast_crespo_4579_arr
+  source_record_id: sr_crespo_navio_4579
+  field: PUERTO DE LLEGADA
+  raw_value: La Guaira
+  risk_class: A
+- id: ast_crespo_4579_fuente
+  source_record_id: sr_crespo_navio_4579
+  field: FUENTE
+  raw_value: El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I, p. 232
+  risk_class: A
+- id: ast_crespo_4579_goods_summary
+  source_record_id: sr_crespo_navio_4579
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: 8 pipotes de bacalao ; 1 pipa de aguardiente romo ; 1 tonel con 2 mesitas
+    ; 4 escritorios ; 2 sillas de montas
+  risk_class: A
+- id: ast_crespo_4579_incidencias
+  source_record_id: sr_crespo_navio_4579
+  field: INCIDENCIAS
+  raw_value: La fecha indicada, corresponde a su salida de La Guaira
+  risk_class: A
+- id: ast_crespo_merc_1225_fk
+  source_record_id: sr_crespo_merc_1225
+  field: MERCANCIA
+  raw_value: '48'
+  risk_class: A
+- id: ast_crespo_merc_1225_qty
+  source_record_id: sr_crespo_merc_1225
+  field: CANTIDAD
+  raw_value: '8'
+  risk_class: A
+- id: ast_crespo_merc_1225_meas
+  source_record_id: sr_crespo_merc_1225
+  field: MEDIDAS
+  raw_value: '57'
+  risk_class: A
+- id: ast_crespo_merc_1225_commodity
+  source_record_id: sr_crespo_merc_1225
+  field: recorded_commodity_label
+  derived_value: Bacalao
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1225_fk
+  risk_class: C
+- id: ast_crespo_merc_1225_measure
+  source_record_id: sr_crespo_merc_1225
+  field: recorded_measure_label
+  derived_value: Pipote
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1225_meas
+  risk_class: C
+- id: ast_crespo_merc_1226_fk
+  source_record_id: sr_crespo_merc_1226
+  field: MERCANCIA
+  raw_value: '13'
+  risk_class: A
+- id: ast_crespo_merc_1226_qty
+  source_record_id: sr_crespo_merc_1226
+  field: CANTIDAD
+  raw_value: '1'
+  risk_class: A
+- id: ast_crespo_merc_1226_meas
+  source_record_id: sr_crespo_merc_1226
+  field: MEDIDAS
+  raw_value: '55'
+  risk_class: A
+- id: ast_crespo_merc_1226_commodity
+  source_record_id: sr_crespo_merc_1226
+  field: recorded_commodity_label
+  derived_value: Aguardiente romo
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1226_fk
+  risk_class: C
+- id: ast_crespo_merc_1226_measure
+  source_record_id: sr_crespo_merc_1226
+  field: recorded_measure_label
+  derived_value: Pipa
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1226_meas
+  risk_class: C
+- id: ast_crespo_merc_1227_fk
+  source_record_id: sr_crespo_merc_1227
+  field: MERCANCIA
+  raw_value: '260'
+  risk_class: A
+- id: ast_crespo_merc_1227_qty
+  source_record_id: sr_crespo_merc_1227
+  field: CANTIDAD
+  raw_value: '2'
+  risk_class: A
+- id: ast_crespo_merc_1227_meas
+  source_record_id: sr_crespo_merc_1227
+  field: MEDIDAS
+  raw_value: '54'
+  risk_class: A
+- id: ast_crespo_merc_1227_commodity
+  source_record_id: sr_crespo_merc_1227
+  field: recorded_commodity_label
+  derived_value: Mesitas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1227_fk
+  risk_class: C
+- id: ast_crespo_merc_1227_measure
+  source_record_id: sr_crespo_merc_1227
+  field: recorded_measure_label
+  derived_value: Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1227_meas
+  risk_class: C
+- id: ast_crespo_merc_1228_fk
+  source_record_id: sr_crespo_merc_1228
+  field: MERCANCIA
+  raw_value: '150'
+  risk_class: A
+- id: ast_crespo_merc_1228_qty
+  source_record_id: sr_crespo_merc_1228
+  field: CANTIDAD
+  raw_value: '4'
+  risk_class: A
+- id: ast_crespo_merc_1228_meas
+  source_record_id: sr_crespo_merc_1228
+  field: MEDIDAS
+  raw_value: '54'
+  risk_class: A
+- id: ast_crespo_merc_1228_commodity
+  source_record_id: sr_crespo_merc_1228
+  field: recorded_commodity_label
+  derived_value: Escritorios
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1228_fk
+  risk_class: C
+- id: ast_crespo_merc_1228_measure
+  source_record_id: sr_crespo_merc_1228
+  field: recorded_measure_label
+  derived_value: Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1228_meas
+  risk_class: C
+- id: ast_crespo_merc_1229_fk
+  source_record_id: sr_crespo_merc_1229
+  field: MERCANCIA
+  raw_value: '362'
+  risk_class: A
+- id: ast_crespo_merc_1229_qty
+  source_record_id: sr_crespo_merc_1229
+  field: CANTIDAD
+  raw_value: '2'
+  risk_class: A
+- id: ast_crespo_merc_1229_meas
+  source_record_id: sr_crespo_merc_1229
+  field: MEDIDAS
+  raw_value: '54'
+  risk_class: A
+- id: ast_crespo_merc_1229_commodity
+  source_record_id: sr_crespo_merc_1229
+  field: recorded_commodity_label
+  derived_value: Sillas de montar
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1229_fk
+  risk_class: C
+- id: ast_crespo_merc_1229_measure
+  source_record_id: sr_crespo_merc_1229
+  field: recorded_measure_label
+  derived_value: Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_1229_meas
+  risk_class: C
 places:
 - id: place_jamaica
   canonical_name: Jamaica
@@ -13889,6 +14984,31 @@ places:
     attestation_relationship: source_transcription
     source_record_id: sr_crespo_navio_4998
     normalized_search_key: caracas
+- id: place_la_guaira
+  canonical_name: La Guaira
+  raw_source_name: La Guaira
+  endonym: La Guaira
+  region: Tierra Firme / Southern Caribbean
+  geographic_precision: port_city
+  coordinates:
+  - -66.9331
+  - 10.6
+  geometry_provenance: modern_generalized_navigation_reference
+  notes: Primary Caribbean seaport serving Caracas, recorded as destination in CrespoDynCoopNet
+    TODOSNAVIOS IDs 4570, 4572, 4577, and 4579 (1724–1725). Kept distinct from inland
+    place_caracas and regional place_venezuela.
+  source_assertion_ids:
+  - ast_crespo_4570_arr
+  - ast_crespo_4572_arr
+  - ast_crespo_4577_arr
+  - ast_crespo_4579_arr
+  attestations:
+  - raw_name: La Guaira
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_4570
+    normalized_search_key: la guaira
 ship_occurrences:
 - id: occ_ship_imlm_2052
   source_record_id: sr_imlm_ship_2052
@@ -15489,6 +16609,118 @@ ship_occurrences:
   - ast_crespo_4998_arr
   - ast_crespo_4998_fuente
   - ast_crespo_4998_goods_summary
+- id: occ_ship_crespo_4570
+  source_record_id: sr_crespo_navio_4570
+  raw_name: La Bendición
+  raw_tonnage: null
+  recorded_voyage_origin: Curaçao
+  recorded_voyage_destination: La Guaira
+  recorded_year: 1724
+  recorded_master: Joseph Weste
+  recorded_goods_summary: 2 paquetillos con 12 lios de hilo de carreto de a 6 libras
+    cada uno ; 1 caja con 8 palotes ; 4 docenas de platillos de peltre ; 2 resmas
+    de papel blanco ; 6 líos pequeños de albayalde ; 12 líos de tachuelas doradas
+    ; 12 camisas ; 9 docenas de retazos de tela ; 1 mochila de café ; 1 pedrero ;
+    1 bredón con sus pistolas
+  recorded_goods_value_text: null
+  goods_occurrence_ids:
+  - occ_goods_crespo_3622
+  - occ_goods_crespo_3623
+  - occ_goods_crespo_3624
+  - occ_goods_crespo_3625
+  - occ_goods_crespo_3626
+  - occ_goods_crespo_3627
+  - occ_goods_crespo_3628
+  - occ_goods_crespo_3629
+  - occ_goods_crespo_3630
+  - occ_goods_crespo_3631
+  - occ_goods_crespo_3632
+  assertion_ids:
+  - ast_crespo_4570_name
+  - ast_crespo_4570_year
+  - ast_crespo_4570_master
+  - ast_crespo_4570_dep
+  - ast_crespo_4570_arr
+  - ast_crespo_4570_fuente
+  - ast_crespo_4570_goods_summary
+  - ast_crespo_4570_incidencias
+- id: occ_ship_crespo_4577
+  source_record_id: sr_crespo_navio_4577
+  raw_name: La Bendición
+  raw_tonnage: null
+  recorded_voyage_origin: Curaçao
+  recorded_voyage_destination: La Guaira
+  recorded_year: 1725
+  recorded_master: Joseph Weste
+  recorded_goods_summary: 9 barriles de carne ; 1 barrica de vino ; 1 cisnete de caballas
+    (sic) ; 10 barricas de arroz ; 10 anclotes de aguardiente
+  recorded_goods_value_text: null
+  goods_occurrence_ids:
+  - occ_goods_crespo_1151
+  - occ_goods_crespo_1152
+  - occ_goods_crespo_1153
+  - occ_goods_crespo_1154
+  - occ_goods_crespo_1155
+  assertion_ids:
+  - ast_crespo_4577_name
+  - ast_crespo_4577_year
+  - ast_crespo_4577_master
+  - ast_crespo_4577_dep
+  - ast_crespo_4577_arr
+  - ast_crespo_4577_fuente
+  - ast_crespo_4577_goods_summary
+  - ast_crespo_4577_incidencias
+- id: occ_ship_crespo_4572
+  source_record_id: sr_crespo_navio_4572
+  raw_name: San Esteban y Sta. Catalina
+  raw_tonnage: null
+  recorded_voyage_origin: Curaçao
+  recorded_voyage_destination: La Guaira
+  recorded_year: 1724
+  recorded_master: Carlos Strahen
+  recorded_goods_summary: 20 barriles de harina ; 20 barrilitos de aguardiente ; 10
+    barrilitos de manteca ; 2 frasquelas de mixtela
+  recorded_goods_value_text: null
+  goods_occurrence_ids:
+  - occ_goods_crespo_3618
+  - occ_goods_crespo_3619
+  - occ_goods_crespo_3620
+  - occ_goods_crespo_3621
+  assertion_ids:
+  - ast_crespo_4572_name
+  - ast_crespo_4572_year
+  - ast_crespo_4572_master
+  - ast_crespo_4572_dep
+  - ast_crespo_4572_arr
+  - ast_crespo_4572_fuente
+  - ast_crespo_4572_goods_summary
+  - ast_crespo_4572_incidencias
+- id: occ_ship_crespo_4579
+  source_record_id: sr_crespo_navio_4579
+  raw_name: San Esteban
+  raw_tonnage: null
+  recorded_voyage_origin: Barbados
+  recorded_voyage_destination: La Guaira
+  recorded_year: 1725
+  recorded_master: Carlos Strahen
+  recorded_goods_summary: 8 pipotes de bacalao ; 1 pipa de aguardiente romo ; 1 tonel
+    con 2 mesitas ; 4 escritorios ; 2 sillas de montas
+  recorded_goods_value_text: null
+  goods_occurrence_ids:
+  - occ_goods_crespo_1225
+  - occ_goods_crespo_1226
+  - occ_goods_crespo_1227
+  - occ_goods_crespo_1228
+  - occ_goods_crespo_1229
+  assertion_ids:
+  - ast_crespo_4579_name
+  - ast_crespo_4579_year
+  - ast_crespo_4579_master
+  - ast_crespo_4579_dep
+  - ast_crespo_4579_arr
+  - ast_crespo_4579_fuente
+  - ast_crespo_4579_goods_summary
+  - ast_crespo_4579_incidencias
 person_occurrences:
 - id: occ_person_crespo_6627_master
   source_record_id: sr_crespo_navio_6627
@@ -15930,6 +17162,66 @@ person_occurrences:
   - ast_crew_4231
   departure_place_raw: St Domingo
   arrival_place_raw: Rochelle
+- id: occ_person_crespo_4570_master
+  source_record_id: sr_crespo_navio_4570
+  raw_name: Joseph Weste
+  role: master
+  ship_occurrence_id: occ_ship_crespo_4570
+  vessel_name_raw: La Bendición
+  year_as_recorded: 1724
+  departure_place_raw: Curaçao
+  arrival_place_raw: La Guaira
+  assertion_ids: &id015
+  - ast_crespo_4570_name
+  - ast_crespo_4570_year
+  - ast_crespo_4570_master
+  - ast_crespo_4570_dep
+  - ast_crespo_4570_arr
+- id: occ_person_crespo_4577_master
+  source_record_id: sr_crespo_navio_4577
+  raw_name: Joseph Weste
+  role: master
+  ship_occurrence_id: occ_ship_crespo_4577
+  vessel_name_raw: La Bendición
+  year_as_recorded: 1725
+  departure_place_raw: Curaçao
+  arrival_place_raw: La Guaira
+  assertion_ids: &id016
+  - ast_crespo_4577_name
+  - ast_crespo_4577_year
+  - ast_crespo_4577_master
+  - ast_crespo_4577_dep
+  - ast_crespo_4577_arr
+- id: occ_person_crespo_4572_master
+  source_record_id: sr_crespo_navio_4572
+  raw_name: Carlos Strahen
+  role: master
+  ship_occurrence_id: occ_ship_crespo_4572
+  vessel_name_raw: San Esteban y Sta. Catalina
+  year_as_recorded: 1724
+  departure_place_raw: Curaçao
+  arrival_place_raw: La Guaira
+  assertion_ids: &id017
+  - ast_crespo_4572_name
+  - ast_crespo_4572_year
+  - ast_crespo_4572_master
+  - ast_crespo_4572_dep
+  - ast_crespo_4572_arr
+- id: occ_person_crespo_4579_master
+  source_record_id: sr_crespo_navio_4579
+  raw_name: Carlos Strahen
+  role: master
+  ship_occurrence_id: occ_ship_crespo_4579
+  vessel_name_raw: San Esteban
+  year_as_recorded: 1725
+  departure_place_raw: Barbados
+  arrival_place_raw: La Guaira
+  assertion_ids: &id018
+  - ast_crespo_4579_name
+  - ast_crespo_4579_year
+  - ast_crespo_4579_master
+  - ast_crespo_4579_dep
+  - ast_crespo_4579_arr
 crew_occurrences:
 - id: occ_crew_5035
   source_record_id: sr_imlm_crew_5035
@@ -17267,6 +18559,61 @@ ships:
   goods_summary_display: 2499 fanegas y 19 libras de cacao en grano ; 27 cajones de
     pasta de chocolate ; 1042 pesos y 4 reales de plata acuñada
   goods_value_display: null
+- id: ship_crespo_4570
+  canonical_name: La Bendición (1724)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_crespo_4570
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Curaçao → La Guaira (1724)
+  master_display: Joseph Weste
+  fleet_display: Barco inglés
+  capture_display: null
+  goods_summary_display: 2 paquetillos con 12 lios de hilo de carreto de a 6 libras
+    cada uno ; 1 caja con 8 palotes ; 4 docenas de platillos de peltre ; 2 resmas
+    de papel blanco ; 6 líos pequeños de albayalde ; 12 líos de tachuelas doradas
+    ; 12 camisas ; 9 docenas de retazos de tela ; 1 mochila de café ; 1 pedrero ;
+    1 bredón con sus pistolas
+  goods_value_display: null
+- id: ship_crespo_4577
+  canonical_name: La Bendición (1725)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_crespo_4577
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Curaçao → La Guaira (1725)
+  master_display: Joseph Weste
+  fleet_display: Barco inglés
+  capture_display: null
+  goods_summary_display: 9 barriles de carne ; 1 barrica de vino ; 1 cisnete de caballas
+    (sic) ; 10 barricas de arroz ; 10 anclotes de aguardiente
+  goods_value_display: null
+- id: ship_crespo_4572
+  canonical_name: San Esteban y Sta. Catalina (1724)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_crespo_4572
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Curaçao → La Guaira (1724)
+  master_display: Carlos Strahen
+  fleet_display: Barco inglés
+  capture_display: null
+  goods_summary_display: 20 barriles de harina ; 20 barrilitos de aguardiente ; 10
+    barrilitos de manteca ; 2 frasquelas de mixtela
+  goods_value_display: null
+- id: ship_crespo_4579
+  canonical_name: San Esteban (1725)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_crespo_4579
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Barbados → La Guaira (1725)
+  master_display: Carlos Strahen
+  fleet_display: Barco inglés
+  capture_display: null
+  goods_summary_display: 8 pipotes de bacalao ; 1 pipa de aguardiente romo ; 1 tonel
+    con 2 mesitas ; 4 escritorios ; 2 sillas de montas
+  goods_value_display: null
 persons:
 - id: person_bartolome_antonio_garrote
   canonical_name: Bartolomé Antonio Garrote
@@ -18111,6 +19458,92 @@ persons:
     normalized_search_key: jacques cartier
   notes: 'Recorded as magister navis of Le Michael Galere de Rochelle (1704, St Domingo
     -> Rochelle) in UKDA 852135 (IdCrew 4231; cited archive: TNA HCA 32/71).'
+- id: person_joseph_weste_1724_1725
+  canonical_name: Joseph Weste
+  raw_source_name: Joseph Weste
+  roles:
+  - master
+  evidence_state: probable_match
+  recorded_year_range:
+  - 1724
+  - 1725
+  occurrence_year_range:
+  - 1724
+  - 1725
+  member_occurrence_years:
+  - 1724
+  - 1725
+  active_year_range:
+  - 1724
+  - 1725
+  occurrence_ids:
+  - occ_person_crespo_4570_master
+  - occ_person_crespo_4577_master
+  source_record_ids:
+  - sr_crespo_navio_4570
+  - sr_crespo_navio_4577
+  attestations:
+  - raw_name: Joseph Weste
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_4570
+    normalized_search_key: joseph weste
+  - raw_name: Joseph Weste
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_4577
+    normalized_search_key: joseph weste
+  notes: 'Probable match across two reviewed La Guaira voyages in CrespoDynCoopNet:
+    La Bendición (Curaçao → La Guaira, 1724, ID 4570); La Bendición (Curaçao → La
+    Guaira, 1725, ID 4577) (cited: El contrabando holandés en el Caribe…/Aruz Monfante,
+    C.A. vol.I, p. 231; El contrabando holandés en el Caribe…/Aruz Monfante, C.A.
+    vol.I, p. 232). Identity across separate voyage rows is rated probable_match pending
+    independent biographical corroboration.'
+- id: person_carlos_strahen_1724_1725
+  canonical_name: Carlos Strahen
+  raw_source_name: Carlos Strahen
+  roles:
+  - master
+  evidence_state: probable_match
+  recorded_year_range:
+  - 1724
+  - 1725
+  occurrence_year_range:
+  - 1724
+  - 1725
+  member_occurrence_years:
+  - 1724
+  - 1725
+  active_year_range:
+  - 1724
+  - 1725
+  occurrence_ids:
+  - occ_person_crespo_4572_master
+  - occ_person_crespo_4579_master
+  source_record_ids:
+  - sr_crespo_navio_4572
+  - sr_crespo_navio_4579
+  attestations:
+  - raw_name: Carlos Strahen
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_4572
+    normalized_search_key: carlos strahen
+  - raw_name: Carlos Strahen
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_4579
+    normalized_search_key: carlos strahen
+  notes: 'Probable match across two reviewed La Guaira voyages in CrespoDynCoopNet:
+    San Esteban y Sta. Catalina (Curaçao → La Guaira, 1724, ID 4572); San Esteban
+    (Barbados → La Guaira, 1725, ID 4579) (cited: El contrabando holandés en el Caribe…/Aruz
+    Monfante, C.A. vol.I, p. 231; El contrabando holandés en el Caribe…/Aruz Monfante,
+    C.A. vol.I, p. 232). Identity across separate voyage rows is rated probable_match
+    pending independent biographical corroboration.'
 entity_resolution_edges:
 - occurrence_id: occ_ship_imlm_2052
   target_entity_id: ship_richard_and_sarah_1705
@@ -18829,6 +20262,54 @@ entity_resolution_edges:
   resolver: project_phase3_person_network_promotion
   evidence_assertions:
   - ast_crew_4231
+- occurrence_id: occ_ship_crespo_4570
+  target_entity_id: ship_crespo_4570
+  resolution_state: documented_identity
+  resolver: project_phase3_la_guaira_trade_promotion
+  evidence_assertions:
+  - ast_crespo_4570_name
+  - ast_crespo_4570_year
+- occurrence_id: occ_ship_crespo_4577
+  target_entity_id: ship_crespo_4577
+  resolution_state: documented_identity
+  resolver: project_phase3_la_guaira_trade_promotion
+  evidence_assertions:
+  - ast_crespo_4577_name
+  - ast_crespo_4577_year
+- occurrence_id: occ_ship_crespo_4572
+  target_entity_id: ship_crespo_4572
+  resolution_state: documented_identity
+  resolver: project_phase3_la_guaira_trade_promotion
+  evidence_assertions:
+  - ast_crespo_4572_name
+  - ast_crespo_4572_year
+- occurrence_id: occ_ship_crespo_4579
+  target_entity_id: ship_crespo_4579
+  resolution_state: documented_identity
+  resolver: project_phase3_la_guaira_trade_promotion
+  evidence_assertions:
+  - ast_crespo_4579_name
+  - ast_crespo_4579_year
+- occurrence_id: occ_person_crespo_4570_master
+  target_entity_id: person_joseph_weste_1724_1725
+  resolution_state: probable_match
+  resolver: project_phase3_la_guaira_trade_promotion
+  evidence_assertions: *id015
+- occurrence_id: occ_person_crespo_4577_master
+  target_entity_id: person_joseph_weste_1724_1725
+  resolution_state: probable_match
+  resolver: project_phase3_la_guaira_trade_promotion
+  evidence_assertions: *id016
+- occurrence_id: occ_person_crespo_4572_master
+  target_entity_id: person_carlos_strahen_1724_1725
+  resolution_state: probable_match
+  resolver: project_phase3_la_guaira_trade_promotion
+  evidence_assertions: *id017
+- occurrence_id: occ_person_crespo_4579_master
+  target_entity_id: person_carlos_strahen_1724_1725
+  resolution_state: probable_match
+  resolver: project_phase3_la_guaira_trade_promotion
+  evidence_assertions: *id018
 routes:
 - id: route_richard_and_sarah_1705
   vessel_id: ship_richard_and_sarah_1705
@@ -19487,6 +20968,46 @@ routes:
   - ast_crespo_4998_dep
   - ast_crespo_4998_arr
   year: 1725
+- id: route_crespo_4570
+  origin_place_id: place_curacao
+  destination_place_id: place_la_guaira
+  vessel_id: ship_crespo_4570
+  year: 1724
+  source_ids:
+  - src_crespo_dyncoopnet
+  source_assertion_ids:
+  - ast_crespo_4570_dep
+  - ast_crespo_4570_arr
+- id: route_crespo_4577
+  origin_place_id: place_curacao
+  destination_place_id: place_la_guaira
+  vessel_id: ship_crespo_4577
+  year: 1725
+  source_ids:
+  - src_crespo_dyncoopnet
+  source_assertion_ids:
+  - ast_crespo_4577_dep
+  - ast_crespo_4577_arr
+- id: route_crespo_4572
+  origin_place_id: place_curacao
+  destination_place_id: place_la_guaira
+  vessel_id: ship_crespo_4572
+  year: 1724
+  source_ids:
+  - src_crespo_dyncoopnet
+  source_assertion_ids:
+  - ast_crespo_4572_dep
+  - ast_crespo_4572_arr
+- id: route_crespo_4579
+  origin_place_id: place_barbados
+  destination_place_id: place_la_guaira
+  vessel_id: ship_crespo_4579
+  year: 1725
+  source_ids:
+  - src_crespo_dyncoopnet
+  source_assertion_ids:
+  - ast_crespo_4579_dep
+  - ast_crespo_4579_arr
 events:
 - id: event_port_royal_earthquake_1692
   title: The Port Royal Earthquake of 1692
@@ -19880,12 +21401,13 @@ source_coverages:
     - 1716
     - 1718
     - 1721
+    - 1724
     - 1725
     - 1727
     - 1729
-    record_count: 20
+    record_count: 24
     caveat: Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic
-      and Caribbean ports (1650–1729, 20 records); non-continuous sample.
+      and Caribbean ports (1650–1729, 24 records); non-continuous sample.
 - source_id: src_na_2_22_24_sailing_letters
   short_label: NA Sailing Letters (HCA 32)
   sample_type: discrete_archival_metadata_sample
@@ -23962,3 +25484,453 @@ goods_occurrences:
   - ast_crespo_merc_3204_commodity
   - ast_crespo_merc_3204_measure
   - ast_crespo_merc_3204_facet
+- id: occ_goods_crespo_3622
+  source_record_id: sr_crespo_merc_3622
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 184
+  recorded_commodity_label: Hilo Acarreto
+  commodity_facet: null
+  raw_quantity: 2
+  parsed_quantity: 2
+  measure_ref_key: 49
+  recorded_measure_label: Paquetillo
+  recorded_consignee: null
+  raw_notes: En cada paquetillo, 12 lios de hilo de 6 libras cada uno)
+  assertion_ids:
+  - ast_crespo_merc_3622_fk
+  - ast_crespo_merc_3622_qty
+  - ast_crespo_merc_3622_meas
+  - ast_crespo_merc_3622_commodity
+  - ast_crespo_merc_3622_measure
+- id: occ_goods_crespo_3623
+  source_record_id: sr_crespo_merc_3623
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 517
+  recorded_commodity_label: Palote
+  commodity_facet: null
+  raw_quantity: 1
+  parsed_quantity: 1
+  measure_ref_key: 16
+  recorded_measure_label: Caja
+  recorded_consignee: null
+  raw_notes: Con 8 cada una.
+  assertion_ids:
+  - ast_crespo_merc_3623_fk
+  - ast_crespo_merc_3623_qty
+  - ast_crespo_merc_3623_meas
+  - ast_crespo_merc_3623_commodity
+  - ast_crespo_merc_3623_measure
+- id: occ_goods_crespo_3624
+  source_record_id: sr_crespo_merc_3624
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 331
+  recorded_commodity_label: Platillos de peltre
+  commodity_facet: null
+  raw_quantity: 4
+  parsed_quantity: 4
+  measure_ref_key: 28
+  recorded_measure_label: Docena
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3624_fk
+  - ast_crespo_merc_3624_qty
+  - ast_crespo_merc_3624_meas
+  - ast_crespo_merc_3624_commodity
+  - ast_crespo_merc_3624_measure
+- id: occ_goods_crespo_3625
+  source_record_id: sr_crespo_merc_3625
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 468
+  recorded_commodity_label: Papel Blanco
+  commodity_facet: null
+  raw_quantity: 2
+  parsed_quantity: 2
+  measure_ref_key: 60
+  recorded_measure_label: Resma
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3625_fk
+  - ast_crespo_merc_3625_qty
+  - ast_crespo_merc_3625_meas
+  - ast_crespo_merc_3625_commodity
+  - ast_crespo_merc_3625_measure
+- id: occ_goods_crespo_3626
+  source_record_id: sr_crespo_merc_3626
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 14
+  recorded_commodity_label: Albayalde
+  commodity_facet: null
+  raw_quantity: 6
+  parsed_quantity: 6
+  measure_ref_key: 38
+  recorded_measure_label: Lío
+  recorded_consignee: null
+  raw_notes: Líos pequeños.
+  assertion_ids:
+  - ast_crespo_merc_3626_fk
+  - ast_crespo_merc_3626_qty
+  - ast_crespo_merc_3626_meas
+  - ast_crespo_merc_3626_commodity
+  - ast_crespo_merc_3626_measure
+- id: occ_goods_crespo_3627
+  source_record_id: sr_crespo_merc_3627
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 379
+  recorded_commodity_label: Tachuelas doradas
+  commodity_facet: null
+  raw_quantity: 12
+  parsed_quantity: 12
+  measure_ref_key: 38
+  recorded_measure_label: Lío
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3627_fk
+  - ast_crespo_merc_3627_qty
+  - ast_crespo_merc_3627_meas
+  - ast_crespo_merc_3627_commodity
+  - ast_crespo_merc_3627_measure
+- id: occ_goods_crespo_3628
+  source_record_id: sr_crespo_merc_3628
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 80
+  recorded_commodity_label: Camisas
+  commodity_facet: null
+  raw_quantity: 12
+  parsed_quantity: 12
+  measure_ref_key: 96
+  recorded_measure_label: Unidades
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3628_fk
+  - ast_crespo_merc_3628_qty
+  - ast_crespo_merc_3628_meas
+  - ast_crespo_merc_3628_commodity
+  - ast_crespo_merc_3628_measure
+- id: occ_goods_crespo_3629
+  source_record_id: sr_crespo_merc_3629
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 518
+  recorded_commodity_label: Retazo de Tela
+  commodity_facet: null
+  raw_quantity: 9
+  parsed_quantity: 9
+  measure_ref_key: 28
+  recorded_measure_label: Docena
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3629_fk
+  - ast_crespo_merc_3629_qty
+  - ast_crespo_merc_3629_meas
+  - ast_crespo_merc_3629_commodity
+  - ast_crespo_merc_3629_measure
+- id: occ_goods_crespo_3630
+  source_record_id: sr_crespo_merc_3630
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 72
+  recorded_commodity_label: Café
+  commodity_facet: null
+  raw_quantity: 1
+  parsed_quantity: 1
+  measure_ref_key: 105
+  recorded_measure_label: Mochila
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3630_fk
+  - ast_crespo_merc_3630_qty
+  - ast_crespo_merc_3630_meas
+  - ast_crespo_merc_3630_commodity
+  - ast_crespo_merc_3630_measure
+- id: occ_goods_crespo_3631
+  source_record_id: sr_crespo_merc_3631
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 294
+  recorded_commodity_label: Pedrero
+  commodity_facet: null
+  raw_quantity: 1
+  parsed_quantity: 1
+  measure_ref_key: 96
+  recorded_measure_label: Unidades
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3631_fk
+  - ast_crespo_merc_3631_qty
+  - ast_crespo_merc_3631_meas
+  - ast_crespo_merc_3631_commodity
+  - ast_crespo_merc_3631_measure
+- id: occ_goods_crespo_3632
+  source_record_id: sr_crespo_merc_3632
+  ship_occurrence_id: occ_ship_crespo_4570
+  commodity_ref_key: 64
+  recorded_commodity_label: Bredón con sus pistolas
+  commodity_facet: null
+  raw_quantity: 1
+  parsed_quantity: 1
+  measure_ref_key: 96
+  recorded_measure_label: Unidades
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3632_fk
+  - ast_crespo_merc_3632_qty
+  - ast_crespo_merc_3632_meas
+  - ast_crespo_merc_3632_commodity
+  - ast_crespo_merc_3632_measure
+- id: occ_goods_crespo_1151
+  source_record_id: sr_crespo_merc_1151
+  ship_occurrence_id: occ_ship_crespo_4577
+  commodity_ref_key: 89
+  recorded_commodity_label: Carne
+  commodity_facet: null
+  raw_quantity: 9
+  parsed_quantity: 9
+  measure_ref_key: 9
+  recorded_measure_label: Barril
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1151_fk
+  - ast_crespo_merc_1151_qty
+  - ast_crespo_merc_1151_meas
+  - ast_crespo_merc_1151_commodity
+  - ast_crespo_merc_1151_measure
+- id: occ_goods_crespo_1152
+  source_record_id: sr_crespo_merc_1152
+  ship_occurrence_id: occ_ship_crespo_4577
+  commodity_ref_key: 407
+  recorded_commodity_label: vino
+  commodity_facet: null
+  raw_quantity: 1
+  parsed_quantity: 1
+  measure_ref_key: 8
+  recorded_measure_label: Barrica
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1152_fk
+  - ast_crespo_merc_1152_qty
+  - ast_crespo_merc_1152_meas
+  - ast_crespo_merc_1152_commodity
+  - ast_crespo_merc_1152_measure
+- id: occ_goods_crespo_1153
+  source_record_id: sr_crespo_merc_1153
+  ship_occurrence_id: occ_ship_crespo_4577
+  commodity_ref_key: 450
+  recorded_commodity_label: Caballas
+  commodity_facet: null
+  raw_quantity: 1
+  parsed_quantity: 1
+  measure_ref_key: 23
+  recorded_measure_label: Cisnete
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1153_fk
+  - ast_crespo_merc_1153_qty
+  - ast_crespo_merc_1153_meas
+  - ast_crespo_merc_1153_commodity
+  - ast_crespo_merc_1153_measure
+- id: occ_goods_crespo_1154
+  source_record_id: sr_crespo_merc_1154
+  ship_occurrence_id: occ_ship_crespo_4577
+  commodity_ref_key: 35
+  recorded_commodity_label: Arroz
+  commodity_facet: null
+  raw_quantity: 10
+  parsed_quantity: 10
+  measure_ref_key: 8
+  recorded_measure_label: Barrica
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1154_fk
+  - ast_crespo_merc_1154_qty
+  - ast_crespo_merc_1154_meas
+  - ast_crespo_merc_1154_commodity
+  - ast_crespo_merc_1154_measure
+- id: occ_goods_crespo_1155
+  source_record_id: sr_crespo_merc_1155
+  ship_occurrence_id: occ_ship_crespo_4577
+  commodity_ref_key: 9
+  recorded_commodity_label: Aguardiente
+  commodity_facet: null
+  raw_quantity: 10
+  parsed_quantity: 10
+  measure_ref_key: 2
+  recorded_measure_label: Anclote
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1155_fk
+  - ast_crespo_merc_1155_qty
+  - ast_crespo_merc_1155_meas
+  - ast_crespo_merc_1155_commodity
+  - ast_crespo_merc_1155_measure
+- id: occ_goods_crespo_3618
+  source_record_id: sr_crespo_merc_3618
+  ship_occurrence_id: occ_ship_crespo_4572
+  commodity_ref_key: 173
+  recorded_commodity_label: Harina
+  commodity_facet: null
+  raw_quantity: 20
+  parsed_quantity: 20
+  measure_ref_key: 9
+  recorded_measure_label: Barril
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3618_fk
+  - ast_crespo_merc_3618_qty
+  - ast_crespo_merc_3618_meas
+  - ast_crespo_merc_3618_commodity
+  - ast_crespo_merc_3618_measure
+- id: occ_goods_crespo_3619
+  source_record_id: sr_crespo_merc_3619
+  ship_occurrence_id: occ_ship_crespo_4572
+  commodity_ref_key: 9
+  recorded_commodity_label: Aguardiente
+  commodity_facet: null
+  raw_quantity: 20
+  parsed_quantity: 20
+  measure_ref_key: 10
+  recorded_measure_label: Barrilito
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3619_fk
+  - ast_crespo_merc_3619_qty
+  - ast_crespo_merc_3619_meas
+  - ast_crespo_merc_3619_commodity
+  - ast_crespo_merc_3619_measure
+- id: occ_goods_crespo_3620
+  source_record_id: sr_crespo_merc_3620
+  ship_occurrence_id: occ_ship_crespo_4572
+  commodity_ref_key: 244
+  recorded_commodity_label: Manteca
+  commodity_facet: null
+  raw_quantity: 10
+  parsed_quantity: 10
+  measure_ref_key: 10
+  recorded_measure_label: Barrilito
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3620_fk
+  - ast_crespo_merc_3620_qty
+  - ast_crespo_merc_3620_meas
+  - ast_crespo_merc_3620_commodity
+  - ast_crespo_merc_3620_measure
+- id: occ_goods_crespo_3621
+  source_record_id: sr_crespo_merc_3621
+  ship_occurrence_id: occ_ship_crespo_4572
+  commodity_ref_key: 265
+  recorded_commodity_label: Mixtela
+  commodity_facet: null
+  raw_quantity: 2
+  parsed_quantity: 2
+  measure_ref_key: 33
+  recorded_measure_label: Frasquera
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_3621_fk
+  - ast_crespo_merc_3621_qty
+  - ast_crespo_merc_3621_meas
+  - ast_crespo_merc_3621_commodity
+  - ast_crespo_merc_3621_measure
+- id: occ_goods_crespo_1225
+  source_record_id: sr_crespo_merc_1225
+  ship_occurrence_id: occ_ship_crespo_4579
+  commodity_ref_key: 48
+  recorded_commodity_label: Bacalao
+  commodity_facet: null
+  raw_quantity: 8
+  parsed_quantity: 8
+  measure_ref_key: 57
+  recorded_measure_label: Pipote
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1225_fk
+  - ast_crespo_merc_1225_qty
+  - ast_crespo_merc_1225_meas
+  - ast_crespo_merc_1225_commodity
+  - ast_crespo_merc_1225_measure
+- id: occ_goods_crespo_1226
+  source_record_id: sr_crespo_merc_1226
+  ship_occurrence_id: occ_ship_crespo_4579
+  commodity_ref_key: 13
+  recorded_commodity_label: Aguardiente romo
+  commodity_facet: null
+  raw_quantity: 1
+  parsed_quantity: 1
+  measure_ref_key: 55
+  recorded_measure_label: Pipa
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1226_fk
+  - ast_crespo_merc_1226_qty
+  - ast_crespo_merc_1226_meas
+  - ast_crespo_merc_1226_commodity
+  - ast_crespo_merc_1226_measure
+- id: occ_goods_crespo_1227
+  source_record_id: sr_crespo_merc_1227
+  ship_occurrence_id: occ_ship_crespo_4579
+  commodity_ref_key: 260
+  recorded_commodity_label: Mesitas
+  commodity_facet: null
+  raw_quantity: 2
+  parsed_quantity: 2
+  measure_ref_key: 54
+  recorded_measure_label: Pieza
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1227_fk
+  - ast_crespo_merc_1227_qty
+  - ast_crespo_merc_1227_meas
+  - ast_crespo_merc_1227_commodity
+  - ast_crespo_merc_1227_measure
+- id: occ_goods_crespo_1228
+  source_record_id: sr_crespo_merc_1228
+  ship_occurrence_id: occ_ship_crespo_4579
+  commodity_ref_key: 150
+  recorded_commodity_label: Escritorios
+  commodity_facet: null
+  raw_quantity: 4
+  parsed_quantity: 4
+  measure_ref_key: 54
+  recorded_measure_label: Pieza
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1228_fk
+  - ast_crespo_merc_1228_qty
+  - ast_crespo_merc_1228_meas
+  - ast_crespo_merc_1228_commodity
+  - ast_crespo_merc_1228_measure
+- id: occ_goods_crespo_1229
+  source_record_id: sr_crespo_merc_1229
+  ship_occurrence_id: occ_ship_crespo_4579
+  commodity_ref_key: 362
+  recorded_commodity_label: Sillas de montar
+  commodity_facet: null
+  raw_quantity: 2
+  parsed_quantity: 2
+  measure_ref_key: 54
+  recorded_measure_label: Pieza
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_1229_fk
+  - ast_crespo_merc_1229_qty
+  - ast_crespo_merc_1229_meas
+  - ast_crespo_merc_1229_commodity
+  - ast_crespo_merc_1229_measure

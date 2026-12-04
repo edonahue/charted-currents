@@ -951,6 +951,43 @@
         ],
         "notes": "Caracas recorded as departure location in CrespoDynCoopNet TODOSNAVIOS ID 4998 (1725, Caracas → Cádiz). Kept distinct from regional province entity place_venezuela."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_la_guaira",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.9331,
+          10.6
+        ]
+      },
+      "properties": {
+        "id": "place_la_guaira",
+        "canonical_name": "La Guaira",
+        "raw_source_name": "La Guaira",
+        "endonym": "La Guaira",
+        "attestations": [
+          {
+            "raw_name": "La Guaira",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_4570",
+            "normalized_search_key": "la guaira"
+          }
+        ],
+        "region": "Tierra Firme / Southern Caribbean",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_crespo_4570_arr",
+          "ast_crespo_4572_arr",
+          "ast_crespo_4577_arr",
+          "ast_crespo_4579_arr"
+        ],
+        "notes": "Primary Caribbean seaport serving Caracas, recorded as destination in CrespoDynCoopNet TODOSNAVIOS IDs 4570, 4572, 4577, and 4579 (1724–1725). Kept distinct from inland place_caracas and regional place_venezuela."
+      }
     }
   ]
 }
