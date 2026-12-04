@@ -1,0 +1,42 @@
+{
+  "packet_id": "packet22-imlm-masters",
+  "title": "Packet 22 — Phase 3: Verified IMLM Prize Papers Master & Captain Network Expansion",
+  "status": "REVIEW_PENDING",
+  "branch": "packet22-imlm-masters",
+  "corpus_version": "1.4.0",
+  "depends_on": [
+    "packet20-imlm-crew-corrections",
+    "packet21-crespo-commodities"
+  ],
+  "scope": [
+    "Promote 10 Crew.csv-verified IMLM Prize Papers masters and captains across 9 English and French Atlantic vessels (Henry Purser, Abraham Carou, Jean de la Roche, Stephan Monsieur, Allain Bredet, Richard Pearle, Jacques Laurnies, Michel Richards, Oliver Foray, Jacques Cartier) into person_occurrences, canonical persons, and documented entity_resolution_edges.",
+    "Generate all provenance notes programmatically from verified crew_occurrences, ship_occurrences, and source_records (zero hand-typed archival citations or routes).",
+    "Sync docs/ROADMAP.md with completed Packet 21 (PR #23, 1957fd6).",
+    "Add tests/test_packet22_imlm_masters.py verifying all 10 newly promoted masters against reviewed_corpus.yml and published entities.json."
+  ],
+  "acceptance_evidence": {
+    "structural": [
+      "npm run data:build",
+      "npm run data:validate",
+      "npm run data:test",
+      "npm run data:test-negative",
+      "npm run test:interaction",
+      "npm run test:cartographic",
+      "npm run verify",
+      "npm run preflight",
+      "npm run packet:report"
+    ],
+    "source": [
+      "All 10 masters verified against pinned data/raw/imlm_ukda_852135/Crew.csv via tests/test_imlm_crew_fidelity.py",
+      "Independent read-only historical integrity audit confirms zero provenance inflation and 100% Crew.csv/Ship.csv fidelity"
+    ],
+    "behavioral": [
+      "npm run review:behavioral",
+      "npm run review:spatial",
+      "npm run review:navigation"
+    ],
+    "hosted": [
+      "Post-merge main CI verify + Cloudflare Pages production deployment serving corpus 1.4.0"
+    ]
+  }
+}
