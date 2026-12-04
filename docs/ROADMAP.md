@@ -17,7 +17,11 @@ Astro/TypeScript, MapLibre, original light historical-atlas design system, inspe
 Shipwreck/museum enrichment is **not** a Phase 1 dependency. If a first-slice vessel happens to have unusually strong archaeological evidence, the model may preserve the linkage without expanding Phase 1 scope.
 
 ## Phase 2 — source adapters and deeper sample
-CrespoDynCoopNet ingestion, PARES research/import utilities, selected open voyage sources, coverage reporting, entity-resolution workbench, more ships/Port Royal connections, document cards.
+CrespoDynCoopNet ingestion, Nationaal Archief `2.22.24` (Sailing Letters) CC0 EAD adapter, PARES/IMLM research/import utilities, selected open voyage sources, coverage reporting, entity-resolution workbench, more ships/Port Royal connections, document cards.
+
+*Completed Phase 2 Milestones*:
+- Packet 13 (`e153f38`, PR #14): Place-Alias Authority Table (`data/mapping/place_aliases.yml`), Ship-Resolution Evidence Rubric & Contradiction Engine (`data/pipeline/resolution/ship_rubric.py`, `docs/SHIP_RESOLUTION_RUBRIC.md`), and 10 multi-port CrespoDynCoopNet vessels across Veracruz, Portobelo, Cartagena de Indias, La Habana, and Santo Domingo (corpus `0.8.0`). Accepted, merged, and hosted-verified on `https://charted-currents.com/`.
+- Packet 14 (`7a843ae`, PR #15): Nationaal Archief `2.22.24` (Sailing Letters / TNA HCA 32 Prize Papers) CC0 EAD XML extractor and source adapter (`na_sailing_letters_extract.py`, `na_sailing_letters_adapter.py`), 5 pinned METS manifests with verified SHA-256 checksums and persistent `hdl.handle.net` links, and 5 `metadata_only` prize-ship threads (corpus `0.9.0`: 37 ships, 7 persons, 32 places, 31 routes, 3 source coverages). Accepted, merged, and hosted-verified on `https://charted-currents.com/`.
 
 Begin passively flagging canonical vessels with plausible documented loss/wreck/museum leads; do not build a broad wreck database.
 

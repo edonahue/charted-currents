@@ -11,9 +11,9 @@
 - cross-reference French privateer (20 guns, 166 men) in French naval/privateering records (Archives nationales Marine B/4, Dunkerque/Saint-Malo/Martinique commissions 1704–1705).
 
 ## Data
-- design place-alias authority table;
-- design ship-resolution evidence rubric;
-- [x] define source-coverage schema (Completed in Packet 5);
+- [x] design place-alias authority table (Completed in Packet 13: `data/mapping/place_aliases.yml`);
+- [x] design ship-resolution evidence rubric (Completed in Packet 13: `docs/SHIP_RESOLUTION_RUBRIC.md` & `data/pipeline/resolution/ship_rubric.py`);
+- [x] define source-coverage schema (Completed in Packet 5; expanded to 3 sources in Packet 14);
 - define field/component-level rights storage;
 - when material-afterlife work begins, formalize `ship_loss_event`, `wreck_site`, `ship_wreck_resolution`, `archaeological_investigation`, `museum_object`, and custody/ownership distinctions;
 - ensure wreck geometry supports separate private/source precision and public/generalized/withheld precision.

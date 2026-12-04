@@ -95,20 +95,34 @@ const continuousCoverages = (coverageData as any[]).filter(
   caveat: cov.project_reviewed_sample.caveat,
 }));
 
-const discreteCoverages = (coverageData as any[]).filter(
-  (cov: any) => cov.project_reviewed_sample?.sample_type === "discrete_carrera_records"
+const rawDiscreteCoverages = (coverageData as any[]).filter(
+  (cov: any) =>
+    cov.project_reviewed_sample?.sample_type !== "continuous_chronological_sample" &&
+    Array.isArray(cov.project_reviewed_sample?.discrete_years) &&
+    cov.project_reviewed_sample.discrete_years.length > 0
 ).flatMap((cov: any) => {
-  const years = (cov.project_reviewed_sample.discrete_years || [1684, 1694, 1695, 1706]) as number[];
-  return years.map((yr: number, idx: number) => {
-    const prevYear = idx > 0 ? years[idx - 1] : null;
-    const isClose = prevYear !== null && (yr - prevYear <= 2);
-    return {
-      year: yr,
-      label: `${yr} ${cov.short_label}`,
-      caveat: cov.project_reviewed_sample.caveat,
-      isClose,
-    };
-  });
+  const years = cov.project_reviewed_sample.discrete_years as number[];
+  const sampleType = String(cov.project_reviewed_sample.sample_type || "discrete");
+  return years.map((yr: number) => ({
+    year: yr,
+    label: `${yr} ${cov.short_label}`,
+    caveat: cov.project_reviewed_sample.caveat,
+    sourceId: cov.source_id,
+    sampleType,
+  }));
+}).sort((a, b) => a.year - b.year || a.sourceId.localeCompare(b.sourceId));
+
+let lastLabeledYear = -Infinity;
+let lastStaggered = false;
+const discreteCoverages = rawDiscreteCoverages.map((item) => {
+  const isDuplicateYear = item.year === lastLabeledYear;
+  const showLabel = !isDuplicateYear;
+  const isClose = showLabel && (item.year - lastLabeledYear <= 2) && !lastStaggered;
+  if (showLabel) {
+    lastLabeledYear = item.year;
+    lastStaggered = isClose;
+  }
+  return { ...item, showLabel, isClose };
 });
 ---
 
@@ -174,16 +188,22 @@ const discreteCoverages = (coverageData as any[]).filter(
       })}
       {discreteCoverages.map((marker) => {
         const left = ((marker.year - TIMELINE_RANGE.startYear) / totalSpan) * 100;
+        const archivalMod = marker.sampleType === "discrete_archival_metadata_sample"
+          ? " timeline-coverage-marker--archival"
+          : "";
         return (
           <div
-            class="timeline-coverage-marker timeline-coverage-marker--discrete"
+            class={`timeline-coverage-marker timeline-coverage-marker--discrete${archivalMod}`}
+            data-coverage-source={marker.sourceId}
             style={`left: ${left}%;`}
             title={`Discrete archival sample record: ${marker.label} (${marker.caveat})`}
           >
             <span class="timeline-coverage-marker-line"></span>
-            <span class={`timeline-coverage-label ${marker.isClose ? "timeline-coverage-label--staggered" : ""}`}>
-              {marker.year}
-            </span>
+            {marker.showLabel && (
+              <span class={`timeline-coverage-label ${marker.isClose ? "timeline-coverage-label--staggered" : ""}`}>
+                {marker.year}
+              </span>
+            )}
           </div>
         );
       })}
@@ -249,8 +269,16 @@ const discreteCoverages = (coverageData as any[]).filter(
 
   <div class="timeline-shell__footer">
     <span class="timeline-shell__note">
-      Focus highlights Prize Papers-derived sample (1702–1712), discrete Spanish Atlantic registers (1684, 1694, 1695, 1706), and Port Royal contextual disaster history.
+      Focus highlights Prize Papers-derived sample (1702–1712), discrete Spanish Atlantic registers (1650–1729), and Nationaal Archief HCA 32 Sailing Letters metadata (1655–1674).
     </span>
+    <button
+      type="button"
+      class="timeline-coverage-trigger"
+      data-open-coverage
+      aria-label="Inspect corpus source coverage and sample scope"
+    >
+      Corpus Coverage
+    </button>
   </div>
 </section>
 
@@ -263,9 +291,14 @@ const discreteCoverages = (coverageData as any[]).filter(
   const markers = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-timeline-event]"));
   const listEvents = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-timeline-list-event]"));
   const filterBtns = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-time-filter]"));
+  const coverageBtn = document.querySelector<HTMLButtonElement>("[data-open-coverage]");
 
   const lifecycle = new AbortController();
   const count = document.querySelector<HTMLElement>("[data-timeline-record-count]");
+
+  coverageBtn?.addEventListener("click", () => {
+    window.dispatchEvent(new CustomEvent("cc:open-coverage", { detail: { triggerEl: coverageBtn } }));
+  }, { signal: lifecycle.signal });
 
   [...markers, ...listEvents].forEach((btn) => {
     btn.addEventListener("click", (event) => {
@@ -382,7 +415,33 @@ const discreteCoverages = (coverageData as any[]).filter(
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--cc-space-3);
+    gap: var(--cc-space-2) var(--cc-space-3);
+    flex-wrap: wrap;
+  }
+
+  .timeline-coverage-trigger {
+    appearance: none;
+    background: var(--cc-paper);
+    border: var(--cc-rule-thin) solid var(--cc-line-strong);
+    border-radius: var(--cc-radius-xs);
+    padding: 0.22rem 0.6rem;
+    font-family: var(--cc-font-sans);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    color: var(--cc-ink);
+    cursor: pointer;
+    transition: all var(--cc-duration-fast) var(--cc-ease-standard);
+  }
+
+  .timeline-coverage-trigger:hover {
+    background: var(--cc-paper-sunk);
+    border-color: var(--cc-atlantic);
+    color: var(--cc-atlantic);
+  }
+
+  .timeline-coverage-trigger:focus-visible {
+    outline: 2px solid var(--cc-atlantic);
+    outline-offset: 2px;
   }
 
   .timeline-shell__heading {
@@ -471,8 +530,12 @@ const discreteCoverages = (coverageData as any[]).filter(
     bottom: 0;
     left: 0;
     width: 2px;
-    background: color-mix(in srgb, var(--cc-brass) 40%, transparent);
+    background: color-mix(in srgb, var(--cc-brass) 45%, transparent);
     border-radius: 1px;
+  }
+
+  .timeline-coverage-marker--archival .timeline-coverage-marker-line {
+    background: color-mix(in srgb, var(--cc-atlantic) 55%, transparent);
   }
 
   .timeline-coverage-label {
@@ -635,7 +698,9 @@ const discreteCoverages = (coverageData as any[]).filter(
   .timeline-shell__footer {
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
+    gap: var(--cc-space-2) var(--cc-space-3);
+    flex-wrap: wrap;
     font-size: 0.6875rem;
     color: var(--cc-ink-muted);
   }

@@ -62,7 +62,10 @@ export interface NameAttestation {
   normalized_search_key?: string;
 }
 
-export type CoverageSampleType = "continuous_chronological_sample" | "discrete_carrera_records";
+export type CoverageSampleType =
+  | "continuous_chronological_sample"
+  | "discrete_carrera_records"
+  | "discrete_archival_metadata_sample";
 
 export interface PublishedSourceCoverage {
   source_id: string;
