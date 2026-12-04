@@ -917,6 +917,40 @@
         ],
         "notes": "Spanish colonial port and Audiencia seat on Hispaniola (Crespo LUGARES 858); kept distinct from French Saint-Domingue (place_st_domingo)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_caracas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.9036,
+          10.4806
+        ]
+      },
+      "properties": {
+        "id": "place_caracas",
+        "canonical_name": "Caracas",
+        "raw_source_name": "Caracas",
+        "endonym": "Caracas",
+        "attestations": [
+          {
+            "raw_name": "Caracas",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_4998",
+            "normalized_search_key": "caracas"
+          }
+        ],
+        "region": "Tierra Firme / Southern Caribbean",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_crespo_4998_dep"
+        ],
+        "notes": "Caracas recorded as departure location in CrespoDynCoopNet TODOSNAVIOS ID 4998 (1725, Caracas → Cádiz). Kept distinct from regional province entity place_venezuela."
+      }
     }
   ]
 }

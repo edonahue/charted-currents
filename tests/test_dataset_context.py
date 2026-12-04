@@ -36,11 +36,11 @@ class TestDatasetContext(unittest.TestCase):
         """Every canonical place must have an explicit reviewed mapping entry."""
         mapped_ids = {m["canonical_place_id"] for m in self.mappings}
         self.assertEqual(mapped_ids, self.canonical_place_ids)
-        self.assertEqual(len(self.mappings), 32)
+        self.assertEqual(len(self.mappings), 33)
 
         mapped_count = sum(1 for m in self.mappings if m.get("crespo_lugar_id") is not None)
         unmapped_count = sum(1 for m in self.mappings if m.get("crespo_lugar_id") is None)
-        self.assertEqual(mapped_count, 22)
+        self.assertEqual(mapped_count, 23)
         self.assertEqual(unmapped_count, 10)
 
     def test_counting_unit_and_baseline_metadata(self):

@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(32)"),
-      `Locator browser shows current published places count of 32 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(33)"),
+      `Locator browser shows current published places count of 33 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 6, `Timeline renders 6 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 14, `Timeline renders 14 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 18, `Timeline renders 18 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape

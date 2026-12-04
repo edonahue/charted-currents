@@ -86,6 +86,15 @@ mappings:
     rationale: "Direct reviewed toponym resolution: canonical 'Venezuela' ↔ Crespo 'Venezuela' LUGARES 985; preserves regional precision without municipal port inference."
     editorial_review: "accepted_by_external_review"
 
+  - canonical_place_id: "place_caracas"
+    canonical_name: "Caracas"
+    status: "mapped"
+    crespo_lugar_id: 210
+    crespo_source_label: "Caracas"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Caracas' ↔ Crespo 'Caracas' LUGARES 210; kept distinct from regional 'Venezuela' (LUGARES 985)."
+    editorial_review: "pending_external_review"
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     status: "mapped"
