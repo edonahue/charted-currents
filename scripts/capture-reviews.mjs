@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(32)"),
-      `Locator browser shows current published places count of 32 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(33)"),
+      `Locator browser shows current published places count of 33 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {

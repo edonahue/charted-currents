@@ -110,7 +110,7 @@ def main():
     # Build individual archival route records
     archival_routes = []
     for r in routes:
-        explicit_year = r.get("year")
+        explicit_year = r.get("year") if r.get("year") is not None else r.get("associated_record_year")
         cap_date = ship_to_capture_date.get(r["vessel_id"], "")
         year = explicit_year
         month = r.get("month")

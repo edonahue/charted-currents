@@ -160,6 +160,14 @@ places:
       - "Provincia de Venezuela"
     explicit_exclusions: []
 
+  - canonical_place_id: "place_caracas"
+    canonical_name: "Caracas"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 210
+    aliases:
+      - "Caracas"
+    explicit_exclusions: []
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     geographic_precision: "port_city"

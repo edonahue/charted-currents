@@ -557,6 +557,59 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_caracas_place_cadiz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -66.9036,
+            10.4806
+          ],
+          [
+            -6.2886,
+            36.5298
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_caracas_place_cadiz",
+        "origin_place_id": "place_caracas",
+        "destination_place_id": "place_cadiz",
+        "origin_name": "Caracas",
+        "destination_name": "Cádiz",
+        "route_group_id": "route_group_place_caracas_place_cadiz",
+        "constituent_vessel_ids": [
+          "ship_crespo_4998"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_4998"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_4998_dep",
+          "ast_crespo_4998_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1725
+        ],
+        "associated_record_year": 1725,
+        "temporal_extent": {
+          "start_year": 1725,
+          "end_year": 1725,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Caracas and Cádiz."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_cartagena_place_marseille",
       "geometry": {
         "type": "LineString",
@@ -716,12 +769,15 @@
         "record_count": 5,
         "member_years": [
           1700,
-          1718
+          1706,
+          1716,
+          1718,
+          1727
         ],
         "associated_record_year": 1700,
         "temporal_extent": {
           "start_year": 1700,
-          "end_year": 1718,
+          "end_year": 1727,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
@@ -1557,57 +1613,6 @@
     },
     {
       "type": "Feature",
-      "id": "display_edge_place_venezuela_place_cadiz",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -66.9036,
-            10.4806
-          ],
-          [
-            -6.2886,
-            36.5298
-          ]
-        ]
-      },
-      "properties": {
-        "id": "display_edge_place_venezuela_place_cadiz",
-        "origin_place_id": "place_venezuela",
-        "destination_place_id": "place_cadiz",
-        "origin_name": "Venezuela",
-        "destination_name": "Cádiz",
-        "route_group_id": "route_group_place_venezuela_place_cadiz",
-        "constituent_vessel_ids": [
-          "ship_crespo_4998"
-        ],
-        "constituent_route_ids": [
-          "route_crespo_4998"
-        ],
-        "constituent_assertion_ids": [
-          "ast_crespo_4998_dep",
-          "ast_crespo_4998_arr"
-        ],
-        "constituent_source_ids": [
-          "src_crespo_dyncoopnet"
-        ],
-        "record_count": 1,
-        "member_years": [],
-        "associated_record_year": 1700,
-        "temporal_extent": {
-          "start_year": null,
-          "end_year": null,
-          "temporal_basis": "historical_record"
-        },
-        "geometry_kind": "endpoints_only",
-        "evidence_state": "documented",
-        "is_track_observed": false,
-        "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Venezuela and Cádiz."
-      }
-    },
-    {
-      "type": "Feature",
       "id": "display_edge_place_venezuela_place_seville",
       "geometry": {
         "type": "LineString",
@@ -1643,11 +1648,13 @@
           "src_crespo_dyncoopnet"
         ],
         "record_count": 1,
-        "member_years": [],
-        "associated_record_year": 1700,
+        "member_years": [
+          1694
+        ],
+        "associated_record_year": 1694,
         "temporal_extent": {
-          "start_year": null,
-          "end_year": null,
+          "start_year": 1694,
+          "end_year": 1694,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
@@ -2139,7 +2146,7 @@
       "origin_place_id": "place_venezuela",
       "destination_place_id": "place_seville",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1694,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
@@ -2163,7 +2170,7 @@
       "origin_place_id": "place_curacao",
       "destination_place_id": "place_amsterdam",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1706,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
@@ -2783,7 +2790,7 @@
       "origin_place_id": "place_curacao",
       "destination_place_id": "place_amsterdam",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1716,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
@@ -2807,7 +2814,7 @@
       "origin_place_id": "place_curacao",
       "destination_place_id": "place_amsterdam",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1727,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
@@ -2852,10 +2859,10 @@
     {
       "id": "route_crespo_4998",
       "vessel_id": "ship_crespo_4998",
-      "origin_place_id": "place_venezuela",
+      "origin_place_id": "place_caracas",
       "destination_place_id": "place_cadiz",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1725,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",

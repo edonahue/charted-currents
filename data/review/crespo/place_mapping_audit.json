@@ -5,9 +5,9 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "a9903b73aec7175ae0b0f3e63b654308aa5da970e56e9ba10863b6222b61e045",
-  "total_places_audited": 32,
-  "mapped_places_count": 22,
+  "mapping_file_sha256": "54bc765a6dc733b5989eb2d2d4bc7df176770562b9e7cc1ce9470910843f93f8",
+  "total_places_audited": 33,
+  "mapped_places_count": 23,
   "unmapped_places_count": 10,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
@@ -101,6 +101,17 @@
       "geographic_precision": "province_or_region",
       "source_qa_status": "SOURCE_LABEL_VERIFIED",
       "editorial_resolution_status": "accepted_by_external_review"
+    },
+    {
+      "canonical_place_id": "place_caracas",
+      "canonical_name": "Caracas",
+      "status": "mapped",
+      "crespo_lugar_id": 210,
+      "declared_source_label": "Caracas",
+      "raw_table_label": "Caracas",
+      "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
     },
     {
       "canonical_place_id": "place_bristol",

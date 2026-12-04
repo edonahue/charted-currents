@@ -1,9 +1,11 @@
+import json
 import os
 import unittest
 import yaml
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 CORPUS_PATH = os.path.join(ROOT, "data", "reviewed_corpus.yml")
+ENTITIES_PATH = os.path.join(ROOT, "public", "data", "entities.json")
 
 PACKET21_SHIP_IDS = {
     "ship_crespo_4494": ("occ_ship_crespo_4494", 20, "Elías Pietersz"),
@@ -74,6 +76,22 @@ class TestPacket21CrespoCommodities(unittest.TestCase):
         self.assertEqual(prs["record_count"], 20)
         for yr in (1716, 1718, 1725, 1727):
             self.assertIn(yr, prs["discrete_years"])
+
+    def test_published_routes_preserve_years_and_caracas_origin(self):
+        with open(ENTITIES_PATH, "r", encoding="utf-8") as f:
+            entities = json.load(f)
+        routes_by_id = {r["id"]: r for r in entities.get("routes", [])}
+        for r in entities.get("routes", []):
+            self.assertIsInstance(
+                r.get("associated_record_year"),
+                int,
+                f"Route {r['id']} must have non-null integer associated_record_year",
+            )
+        self.assertEqual(routes_by_id["route_crespo_4494"]["associated_record_year"], 1716)
+        self.assertEqual(routes_by_id["route_crespo_4495"]["associated_record_year"], 1727)
+        self.assertEqual(routes_by_id["route_crespo_5007"]["associated_record_year"], 1718)
+        self.assertEqual(routes_by_id["route_crespo_4998"]["associated_record_year"], 1725)
+        self.assertEqual(routes_by_id["route_crespo_4998"]["origin_place_id"], "place_caracas")
 
 
 if __name__ == "__main__":

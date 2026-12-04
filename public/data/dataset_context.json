@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "a9903b73aec7175ae0b0f3e63b654308aa5da970e56e9ba10863b6222b61e045",
+    "mapping_file_sha256": "54bc765a6dc733b5989eb2d2d4bc7df176770562b9e7cc1ce9470910843f93f8",
     "generator_version": "1.1.0",
     "generator_sha256": "2af5f3cd1cc2a4921dc7d3fa60392646556e9aa2fa1ca13cc03046f686123dec",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -943,6 +943,143 @@
           "departure_records": 0,
           "arrival_records": 0,
           "top_counterparts": []
+        }
+      }
+    },
+    "place_caracas": {
+      "canonical_place_id": "place_caracas",
+      "canonical_name": "Caracas",
+      "status": "mapped",
+      "crespo_lugar_id": 210,
+      "source_native_label": "Caracas",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 57,
+          "records_with_origin": 21,
+          "records_with_destination": 36,
+          "both_endpoint_records": 0,
+          "departure_records": 21,
+          "arrival_records": 36,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 25,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 24
+            },
+            {
+              "crespo_lugar_id": 497,
+              "source_label": "La Guaira",
+              "total_records": 14,
+              "recorded_as_destination": 14,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 282,
+              "source_label": "Curaçao",
+              "total_records": 4,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 3
+            },
+            {
+              "crespo_lugar_id": 41,
+              "source_label": "Amsterdam",
+              "total_records": 3,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 183,
+              "source_label": "Buenos Aires",
+              "total_records": 2,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 2
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 5,
+          "records_with_origin": 3,
+          "records_with_destination": 2,
+          "both_endpoint_records": 0,
+          "departure_records": 3,
+          "arrival_records": 2,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 3,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 497,
+              "source_label": "La Guaira",
+              "total_records": 2,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 5,
+          "records_with_origin": 2,
+          "records_with_destination": 3,
+          "both_endpoint_records": 0,
+          "departure_records": 2,
+          "arrival_records": 3,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 282,
+              "source_label": "Curaçao",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 497,
+              "source_label": "La Guaira",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 820,
+              "source_label": "Saint Thomas",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": null,
+              "source_label": "Unspecified Endpoint",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
         }
       }
     },

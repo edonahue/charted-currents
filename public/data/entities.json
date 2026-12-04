@@ -11063,6 +11063,33 @@
         "ast_crespo_5921_arr",
         "ast_crespo_6087_arr"
       ]
+    },
+    {
+      "id": "place_caracas",
+      "canonical_name": "Caracas",
+      "raw_source_name": "Caracas",
+      "endonym": "Caracas",
+      "region": "Tierra Firme / Southern Caribbean",
+      "geographic_precision": "port_city",
+      "coordinates": [
+        -66.9036,
+        10.4806
+      ],
+      "geometry_provenance": "modern_generalized_navigation_reference",
+      "notes": "Caracas recorded as departure location in CrespoDynCoopNet TODOSNAVIOS ID 4998 (1725, Caracas → Cádiz). Kept distinct from regional province entity place_venezuela.",
+      "source_assertion_ids": [
+        "ast_crespo_4998_dep"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Caracas",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_4998",
+          "normalized_search_key": "caracas"
+        }
+      ]
     }
   ],
   "routes": [
@@ -11492,7 +11519,7 @@
       "origin_place_id": "place_venezuela",
       "destination_place_id": "place_seville",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1694,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
@@ -11516,7 +11543,7 @@
       "origin_place_id": "place_curacao",
       "destination_place_id": "place_amsterdam",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1706,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
@@ -12136,7 +12163,7 @@
       "origin_place_id": "place_curacao",
       "destination_place_id": "place_amsterdam",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1716,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
@@ -12160,7 +12187,7 @@
       "origin_place_id": "place_curacao",
       "destination_place_id": "place_amsterdam",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1727,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
@@ -12205,10 +12232,10 @@
     {
       "id": "route_crespo_4998",
       "vessel_id": "ship_crespo_4998",
-      "origin_place_id": "place_venezuela",
+      "origin_place_id": "place_caracas",
       "destination_place_id": "place_cadiz",
       "date_display": "",
-      "associated_record_year": null,
+      "associated_record_year": 1725,
       "associated_record_year_end": null,
       "associated_record_month": null,
       "temporal_basis": "register_record",
