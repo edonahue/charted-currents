@@ -16,18 +16,24 @@ class TestIMLMAdapter(unittest.TestCase):
             f"Missing derived fixture: {DEFAULT_SOURCE_ROWS_PATH}",
         )
         candidates = IMLMAdapter.load_and_transform_candidates(DEFAULT_SOURCE_ROWS_PATH)
-        self.assertEqual(len(candidates), 8)
+        self.assertEqual(len(candidates), 14)
 
         by_id = {c["raw_record"]["IdShip"]: c for c in candidates}
         expected_routes = {
             "961": ("place_bristol", "place_antigua"),
             "1043": ("place_martinique", "place_nantes"),
             "1072": ("place_london", "place_antigua"),
+            "1332": ("place_martinique", "place_nantes"),
             "1367": ("place_antigua", "place_london"),
+            "1394": ("place_rochelle", "place_st_domingo"),
+            "1407": ("place_st_domingo", "place_nantes"),
             "1612": ("place_martinique", "place_nantes"),
+            "1678": ("place_st_domingo", "place_rochelle"),
             "1699": ("place_nantes", "place_martinique"),
             "1735": ("place_martinique", "place_rochelle"),
             "1942": ("place_martinique", "place_rochelle"),
+            "2073": ("place_st_domingo", "place_nantes"),
+            "2121": ("place_martinique", "place_rochelle"),
         }
         for sid, (exp_orig, exp_dest) in expected_routes.items():
             self.assertIn(sid, by_id)

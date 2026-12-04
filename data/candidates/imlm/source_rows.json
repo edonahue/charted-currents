@@ -135,6 +135,63 @@
     ]
   },
   {
+    "IdShip": "1332",
+    "ShipSource": "61",
+    "ShipName": "St Germain de Nantes",
+    "ShipDateMonth": "6",
+    "ShipDateYear": "1712",
+    "ShipTakenLocation": "Guernsey",
+    "ShipLastage": "",
+    "ShipTonnage": "250",
+    "ShipAge": "",
+    "ShipCrewTot": "94",
+    "ShipCrewNat": "french",
+    "ShipMustPlace": "",
+    "ShipOwnRes": "Nantes",
+    "ShipSkipPart": "No",
+    "ShipJournBegin": "Fort Royal in Martinico",
+    "ShipJournEnd": "Nantes",
+    "ShipConstrPlace": "English built",
+    "crew_rows": [
+      {
+        "IdCrew": "3355",
+        "IdSchipVerwijzing": "1332",
+        "CrewFirstName": "Pierre",
+        "CrewLastName": "Bonneau",
+        "CrewAge": "39",
+        "CrewRank": "liftenant",
+        "CrewPlaceBirth": "St Nazere",
+        "CrewPlaceRes": "St Nazere",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed"
+      },
+      {
+        "IdCrew": "3356",
+        "IdSchipVerwijzing": "1332",
+        "CrewFirstName": "Jean",
+        "CrewLastName": "Jumell",
+        "CrewAge": "40",
+        "CrewRank": "sailer",
+        "CrewPlaceBirth": "Priacq in Britany",
+        "CrewPlaceRes": "Priacq in Britany",
+        "CrewPlaceMust": "",
+        "CrewLit": "Cross"
+      },
+      {
+        "IdCrew": "3357",
+        "IdSchipVerwijzing": "1332",
+        "CrewFirstName": "Anthoine",
+        "CrewLastName": "Prunneou",
+        "CrewAge": "46",
+        "CrewRank": "sailer",
+        "CrewPlaceBirth": "Isle Dieu",
+        "CrewPlaceRes": "Isle Dieu",
+        "CrewPlaceMust": "",
+        "CrewLit": "Mark"
+      }
+    ]
+  },
+  {
     "IdShip": "1367",
     "ShipSource": "62",
     "ShipName": "Hopewell of London",
@@ -176,6 +233,120 @@
         "CrewPlaceRes": "London",
         "CrewPlaceMust": "",
         "CrewLit": "Signed by clerk"
+      }
+    ]
+  },
+  {
+    "IdShip": "1394",
+    "ShipSource": "63",
+    "ShipName": "Hardie La Rochelle",
+    "ShipDateMonth": "10",
+    "ShipDateYear": "1709",
+    "ShipTakenLocation": "",
+    "ShipLastage": "",
+    "ShipTonnage": "130",
+    "ShipAge": "9",
+    "ShipCrewTot": "30",
+    "ShipCrewNat": "french",
+    "ShipMustPlace": "",
+    "ShipOwnRes": "Rochelle",
+    "ShipSkipPart": "No",
+    "ShipJournBegin": "Rochelle",
+    "ShipJournEnd": "St Domingo",
+    "ShipConstrPlace": "french built",
+    "crew_rows": [
+      {
+        "IdCrew": "3515",
+        "IdSchipVerwijzing": "1394",
+        "CrewFirstName": "Jacques",
+        "CrewLastName": "Billotteau",
+        "CrewAge": "",
+        "CrewRank": "captain",
+        "CrewPlaceBirth": "Rochelle",
+        "CrewPlaceRes": "Rochelle",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed"
+      },
+      {
+        "IdCrew": "3516",
+        "IdSchipVerwijzing": "1394",
+        "CrewFirstName": "Pierre",
+        "CrewLastName": "Arnaud",
+        "CrewAge": "",
+        "CrewRank": "second Captain",
+        "CrewPlaceBirth": "Rochelle",
+        "CrewPlaceRes": "Rochelle",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed"
+      },
+      {
+        "IdCrew": "3517",
+        "IdSchipVerwijzing": "1394",
+        "CrewFirstName": "Francois",
+        "CrewLastName": "Jacques",
+        "CrewAge": "",
+        "CrewRank": "mate",
+        "CrewPlaceBirth": "Rochelle",
+        "CrewPlaceRes": "Rochelle",
+        "CrewPlaceMust": "",
+        "CrewLit": ""
+      }
+    ]
+  },
+  {
+    "IdShip": "1407",
+    "ShipSource": "63",
+    "ShipName": "Hope of Peace de Nantes",
+    "ShipDateMonth": "12",
+    "ShipDateYear": "1707",
+    "ShipTakenLocation": "Newfoundland",
+    "ShipLastage": "",
+    "ShipTonnage": "150",
+    "ShipAge": "12",
+    "ShipCrewTot": "53",
+    "ShipCrewNat": "all French",
+    "ShipMustPlace": "",
+    "ShipOwnRes": "Nantes",
+    "ShipSkipPart": "Yes",
+    "ShipJournBegin": "In the Creeks in St Domingo in the west indies",
+    "ShipJournEnd": "Nantes",
+    "ShipConstrPlace": "St Malo",
+    "crew_rows": [
+      {
+        "IdCrew": "3542",
+        "IdSchipVerwijzing": "1407",
+        "CrewFirstName": "Michel",
+        "CrewLastName": "Richards",
+        "CrewAge": "32",
+        "CrewRank": "captain and commander",
+        "CrewPlaceBirth": "Nantes",
+        "CrewPlaceRes": "Nantes",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed"
+      },
+      {
+        "IdCrew": "3543",
+        "IdSchipVerwijzing": "1407",
+        "CrewFirstName": "Oliver",
+        "CrewLastName": "Foray",
+        "CrewAge": "",
+        "CrewRank": "master",
+        "CrewPlaceBirth": "",
+        "CrewPlaceRes": "",
+        "CrewPlaceMust": "",
+        "CrewLit": "Mark"
+      },
+      {
+        "IdCrew": "3544",
+        "IdSchipVerwijzing": "1407",
+        "CrewFirstName": "Guy",
+        "CrewLastName": "Mayet",
+        "CrewAge": "",
+        "CrewRank": "second commander",
+        "CrewPlaceBirth": "",
+        "CrewPlaceRes": "",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed"
       }
     ]
   },
@@ -231,6 +402,63 @@
         "CrewRank": "pilot or first mate",
         "CrewPlaceBirth": "Nantes",
         "CrewPlaceRes": "Nantes",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed"
+      }
+    ]
+  },
+  {
+    "IdShip": "1678",
+    "ShipSource": "71",
+    "ShipName": "Le Michael Galere de Rochelle",
+    "ShipDateMonth": "5",
+    "ShipDateYear": "1704",
+    "ShipTakenLocation": "Plymouth, Devon",
+    "ShipLastage": "",
+    "ShipTonnage": "80",
+    "ShipAge": "3",
+    "ShipCrewTot": "9",
+    "ShipCrewNat": "all French",
+    "ShipMustPlace": "",
+    "ShipOwnRes": "Rochelle",
+    "ShipSkipPart": "No",
+    "ShipJournBegin": "St Domingo",
+    "ShipJournEnd": "Rochelle",
+    "ShipConstrPlace": "English built",
+    "crew_rows": [
+      {
+        "IdCrew": "4231",
+        "IdSchipVerwijzing": "1678",
+        "CrewFirstName": "Jacques",
+        "CrewLastName": "Cartier",
+        "CrewAge": "",
+        "CrewRank": "magister navis",
+        "CrewPlaceBirth": "Rochelle",
+        "CrewPlaceRes": "Rochelle",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed"
+      },
+      {
+        "IdCrew": "4232",
+        "IdSchipVerwijzing": "1678",
+        "CrewFirstName": "Bartholomew",
+        "CrewLastName": "Garvier",
+        "CrewAge": "",
+        "CrewRank": "boatswaine",
+        "CrewPlaceBirth": "Marseille",
+        "CrewPlaceRes": "Marseille",
+        "CrewPlaceMust": "",
+        "CrewLit": "Cross"
+      },
+      {
+        "IdCrew": "4233",
+        "IdSchipVerwijzing": "1678",
+        "CrewFirstName": "Pierre",
+        "CrewLastName": "Boyant",
+        "CrewAge": "",
+        "CrewRank": "naut",
+        "CrewPlaceBirth": "Rochelle",
+        "CrewPlaceRes": "Rochelle",
         "CrewPlaceMust": "",
         "CrewLit": "Signed"
       }
@@ -392,6 +620,120 @@
         "CrewPlaceRes": "St Martins in France",
         "CrewPlaceMust": "",
         "CrewLit": "Signed"
+      }
+    ]
+  },
+  {
+    "IdShip": "2073",
+    "ShipSource": "80",
+    "ShipName": "Royal of Nantes",
+    "ShipDateMonth": "8",
+    "ShipDateYear": "1709",
+    "ShipTakenLocation": "Lisbon",
+    "ShipLastage": "",
+    "ShipTonnage": "350",
+    "ShipAge": "13",
+    "ShipCrewTot": "80",
+    "ShipCrewNat": "all subjects of France",
+    "ShipMustPlace": "all at Nantes",
+    "ShipOwnRes": "Nantes",
+    "ShipSkipPart": "No",
+    "ShipJournBegin": "St Domingo",
+    "ShipJournEnd": "Nantes",
+    "ShipConstrPlace": "Dutch built",
+    "crew_rows": [
+      {
+        "IdCrew": "5098",
+        "IdSchipVerwijzing": "2073",
+        "CrewFirstName": "Jean",
+        "CrewLastName": "Bonamy",
+        "CrewAge": "",
+        "CrewRank": "captain",
+        "CrewPlaceBirth": "Nantes",
+        "CrewPlaceRes": "Nantes",
+        "CrewPlaceMust": "Nantes",
+        "CrewLit": "Signed"
+      },
+      {
+        "IdCrew": "5099",
+        "IdSchipVerwijzing": "2073",
+        "CrewFirstName": "Michel",
+        "CrewLastName": "Jocies",
+        "CrewAge": "",
+        "CrewRank": "2nd captain",
+        "CrewPlaceBirth": "Nantes",
+        "CrewPlaceRes": "Nantes",
+        "CrewPlaceMust": "Nantes",
+        "CrewLit": "Signed"
+      },
+      {
+        "IdCrew": "5100",
+        "IdSchipVerwijzing": "2073",
+        "CrewFirstName": "Pierre",
+        "CrewLastName": "Favereau",
+        "CrewAge": "",
+        "CrewRank": "mate",
+        "CrewPlaceBirth": "near Nantes",
+        "CrewPlaceRes": "near Nantes",
+        "CrewPlaceMust": "Nantes",
+        "CrewLit": "Signed"
+      }
+    ]
+  },
+  {
+    "IdShip": "2121",
+    "ShipSource": "82",
+    "ShipName": "Strong de Curacau",
+    "ShipDateMonth": "11",
+    "ShipDateYear": "1710",
+    "ShipTakenLocation": "Guernsey",
+    "ShipLastage": "",
+    "ShipTonnage": "80",
+    "ShipAge": "",
+    "ShipCrewTot": "22",
+    "ShipCrewNat": "french",
+    "ShipMustPlace": "",
+    "ShipOwnRes": "Martinicoe",
+    "ShipSkipPart": "No",
+    "ShipJournBegin": "Martinicoe",
+    "ShipJournEnd": "Rochell",
+    "ShipConstrPlace": "french built",
+    "crew_rows": [
+      {
+        "IdCrew": "5229",
+        "IdSchipVerwijzing": "2121",
+        "CrewFirstName": "Louis",
+        "CrewLastName": "Guiochet",
+        "CrewAge": "40",
+        "CrewRank": "captain and Commander",
+        "CrewPlaceBirth": "Rochell",
+        "CrewPlaceRes": "Rochell",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed by clerk"
+      },
+      {
+        "IdCrew": "5230",
+        "IdSchipVerwijzing": "2121",
+        "CrewFirstName": "Anthonie",
+        "CrewLastName": "Pere",
+        "CrewAge": "28",
+        "CrewRank": "mate",
+        "CrewPlaceBirth": "Canary",
+        "CrewPlaceRes": "Rochell",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed by clerk"
+      },
+      {
+        "IdCrew": "5231",
+        "IdSchipVerwijzing": "2121",
+        "CrewFirstName": "Andre",
+        "CrewLastName": "Mallard",
+        "CrewAge": "19",
+        "CrewRank": "pillot",
+        "CrewPlaceBirth": "Rochell",
+        "CrewPlaceRes": "Rochell",
+        "CrewPlaceMust": "",
+        "CrewLit": "Signed by clerk"
       }
     ]
   }

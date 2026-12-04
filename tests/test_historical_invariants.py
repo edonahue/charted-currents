@@ -190,13 +190,13 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 45 verified vessels (37 prior + 8 Packet 16 IMLM) and 39 archival routes across 28 display edges."""
+        """Corpus must contain exactly 51 verified vessels (45 prior + 6 Packet 18 IMLM) and 45 archival routes across 30 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 45, f"Expected 45 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 51, f"Expected 51 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
-        self.assertEqual(len(archival_routes), 39, f"Expected 39 archival routes, found {len(archival_routes)}")
+        self.assertEqual(len(archival_routes), 45, f"Expected 45 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
-        self.assertEqual(len(display_edges), 28, f"Expected 28 display edges, found {len(display_edges)}")
+        self.assertEqual(len(display_edges), 30, f"Expected 30 display edges, found {len(display_edges)}")
 
     def test_packet16_imlm_expansion_invariants(self):
         """Packet 16 IMLM UKDA 852135 vessels must preserve raw spellings, TNA HCA 32 citations, and crew depositions."""
@@ -219,13 +219,16 @@ class TestHistoricalInvariants(unittest.TestCase):
         occ_by_id = {o["id"]: o for o in self.entities["ship_occurrences"]}
         self.assertEqual(occ_by_id["occ_ship_imlm_1072"]["raw_name"], "Carlisle Merhcant")
 
-        # Verify 45 total crew occurrences (26 prior + 19 Packet 16)
+        # Verify 63 total crew occurrences (26 prior + 19 Packet 16 + 18 Packet 18)
         crews = self.entities.get("crew_occurrences", [])
-        self.assertEqual(len(crews), 45, f"Expected 45 crew occurrences, found {len(crews)}")
+        self.assertEqual(len(crews), 63, f"Expected 63 crew occurrences, found {len(crews)}")
 
-        # Verify all 8 new IMLM ship source records cite TNA HCA 32 upstream
+        # Verify all 14 Packet 16 + Packet 18 IMLM ship source records cite TNA HCA 32 upstream
         sr_by_id = {sr["id"]: sr for sr in self.sources["source_records"]}
-        for sid_num in ("961", "1043", "1072", "1367", "1612", "1699", "1735", "1942"):
+        for sid_num in (
+            "961", "1043", "1072", "1332", "1367", "1394", "1407",
+            "1612", "1678", "1699", "1735", "1942", "2073", "2121",
+        ):
             sr_id = f"sr_imlm_ship_{sid_num}"
             self.assertIn(sr_id, sr_by_id)
             self.assertEqual(sr_by_id[sr_id]["inspection_state"], "dataset_record_inspected")
@@ -354,9 +357,9 @@ class TestHistoricalInvariants(unittest.TestCase):
 
         self.assertIn("display_edge_place_st_domingo_place_rochelle", edges_by_id)
         sr = edges_by_id["display_edge_place_st_domingo_place_rochelle"]
-        self.assertEqual(sr["record_count"], 2)
-        self.assertEqual(len(sr["constituent_vessel_ids"]), 2)
-        self.assertEqual(len(sr["constituent_route_ids"]), 2)
+        self.assertEqual(sr["record_count"], 3)
+        self.assertEqual(len(sr["constituent_vessel_ids"]), 3)
+        self.assertEqual(len(sr["constituent_route_ids"]), 3)
 
         self.assertIn("display_edge_place_cadiz_place_havana", edges_by_id)
         ch = edges_by_id["display_edge_place_cadiz_place_havana"]

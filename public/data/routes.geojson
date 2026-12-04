@@ -903,35 +903,39 @@
         "route_group_id": "route_group_place_martinique_place_nantes",
         "constituent_vessel_ids": [
           "ship_benjamin_1705",
-          "ship_st_lewis_de_nantes_1703"
+          "ship_st_lewis_de_nantes_1703",
+          "ship_st_germain_de_nantes_1712"
         ],
         "constituent_route_ids": [
           "route_benjamin_1705",
-          "route_st_lewis_de_nantes_1703"
+          "route_st_lewis_de_nantes_1703",
+          "route_st_germain_de_nantes_1712"
         ],
         "constituent_assertion_ids": [
           "ast_1043_voyage",
-          "ast_1612_voyage"
+          "ast_1612_voyage",
+          "ast_1332_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
-        "record_count": 2,
+        "record_count": 3,
         "member_years": [
           1703,
-          1705
+          1705,
+          1712
         ],
         "associated_record_year": 1703,
         "temporal_extent": {
           "start_year": 1703,
-          "end_year": 1705,
+          "end_year": 1712,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Martinique and Nantes."
+        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Martinique and Nantes."
       }
     },
     {
@@ -960,38 +964,42 @@
         "constituent_vessel_ids": [
           "ship_john_and_james_1705",
           "ship_mary_of_rochelle_1709",
-          "ship_providence_de_rochell_1704"
+          "ship_providence_de_rochell_1704",
+          "ship_strong_de_curacau_1710"
         ],
         "constituent_route_ids": [
           "route_john_and_james_1705",
           "route_mary_of_rochelle_1709",
-          "route_providence_de_rochell_1704"
+          "route_providence_de_rochell_1704",
+          "route_strong_de_curacau_1710"
         ],
         "constituent_assertion_ids": [
           "ast_1516_voyage",
           "ast_1735_voyage",
-          "ast_1942_voyage"
+          "ast_1942_voyage",
+          "ast_2121_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
-        "record_count": 3,
+        "record_count": 4,
         "member_years": [
           1704,
           1705,
-          1709
+          1709,
+          1710
         ],
         "associated_record_year": 1704,
         "temporal_extent": {
           "start_year": 1704,
-          "end_year": 1709,
+          "end_year": 1710,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Martinique and La Rochelle."
+        "notes": "Aggregated display edge for 4 documented transatlantic vessel voyages between Martinique and La Rochelle."
       }
     },
     {
@@ -1264,6 +1272,58 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_rochelle_place_st_domingo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.1511,
+            46.1603
+          ],
+          [
+            -69.9312,
+            18.4861
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_rochelle_place_st_domingo",
+        "origin_place_id": "place_rochelle",
+        "destination_place_id": "place_st_domingo",
+        "origin_name": "La Rochelle",
+        "destination_name": "Saint-Domingue (Hispaniola)",
+        "route_group_id": "route_group_place_rochelle_place_st_domingo",
+        "constituent_vessel_ids": [
+          "ship_hardie_la_rochelle_1709"
+        ],
+        "constituent_route_ids": [
+          "route_hardie_la_rochelle_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1394_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1709
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between La Rochelle and Saint-Domingue (Hispaniola)."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_south_carolina_place_biddeford",
       "geometry": {
         "type": "LineString",
@@ -1368,6 +1428,62 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_st_domingo_place_nantes",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -69.9312,
+            18.4861
+          ],
+          [
+            -1.5536,
+            47.2184
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_st_domingo_place_nantes",
+        "origin_place_id": "place_st_domingo",
+        "destination_place_id": "place_nantes",
+        "origin_name": "Saint-Domingue (Hispaniola)",
+        "destination_name": "Nantes",
+        "route_group_id": "route_group_place_st_domingo_place_nantes",
+        "constituent_vessel_ids": [
+          "ship_hope_of_peace_de_nantes_1707",
+          "ship_royal_of_nantes_1709"
+        ],
+        "constituent_route_ids": [
+          "route_hope_of_peace_de_nantes_1707",
+          "route_royal_of_nantes_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1407_voyage",
+          "ast_2073_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "record_count": 2,
+        "member_years": [
+          1707,
+          1709
+        ],
+        "associated_record_year": 1707,
+        "temporal_extent": {
+          "start_year": 1707,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Saint-Domingue (Hispaniola) and Nantes."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_st_domingo_place_rochelle",
       "geometry": {
         "type": "LineString",
@@ -1391,27 +1507,31 @@
         "route_group_id": "route_group_place_st_domingo_place_rochelle",
         "constituent_vessel_ids": [
           "ship_st_francis_de_rochelle_1709",
-          "ship_st_peter_galley_1711"
+          "ship_st_peter_galley_1711",
+          "ship_le_michael_galere_de_rochelle_1704"
         ],
         "constituent_route_ids": [
           "route_st_francis_de_rochelle_1709",
-          "route_st_peter_galley_1711"
+          "route_st_peter_galley_1711",
+          "route_le_michael_galere_de_rochelle_1704"
         ],
         "constituent_assertion_ids": [
           "ast_1245_voyage",
-          "ast_1993_voyage"
+          "ast_1993_voyage",
+          "ast_1678_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
-        "record_count": 2,
+        "record_count": 3,
         "member_years": [
+          1704,
           1709,
           1711
         ],
-        "associated_record_year": 1709,
+        "associated_record_year": 1704,
         "temporal_extent": {
-          "start_year": 1709,
+          "start_year": 1704,
           "end_year": 1711,
           "temporal_basis": "historical_record"
         },
@@ -1419,7 +1539,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Saint-Domingue (Hispaniola) and La Rochelle."
+        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Saint-Domingue (Hispaniola) and La Rochelle."
       }
     },
     {
@@ -2415,6 +2535,138 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Martinique → La Rochelle voyage relationship from IMLM 1942; rendered line is schematic."
+    },
+    {
+      "id": "route_st_germain_de_nantes_1712",
+      "vessel_id": "ship_st_germain_de_nantes_1712",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with June 1712 capture record",
+      "associated_record_year": 1712,
+      "associated_record_month": 6,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1332_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → Nantes voyage relationship from IMLM 1332; rendered line is schematic."
+    },
+    {
+      "id": "route_hardie_la_rochelle_1709",
+      "vessel_id": "ship_hardie_la_rochelle_1709",
+      "origin_place_id": "place_rochelle",
+      "destination_place_id": "place_st_domingo",
+      "date_display": "Associated with October 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1394_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented La Rochelle → Saint-Domingue (Hispaniola) voyage relationship from IMLM 1394; rendered line is schematic."
+    },
+    {
+      "id": "route_hope_of_peace_de_nantes_1707",
+      "vessel_id": "ship_hope_of_peace_de_nantes_1707",
+      "origin_place_id": "place_st_domingo",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with December 1707 capture record",
+      "associated_record_year": 1707,
+      "associated_record_month": 12,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1407_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Saint-Domingue (Hispaniola) → Nantes voyage relationship from IMLM 1407; rendered line is schematic."
+    },
+    {
+      "id": "route_le_michael_galere_de_rochelle_1704",
+      "vessel_id": "ship_le_michael_galere_de_rochelle_1704",
+      "origin_place_id": "place_st_domingo",
+      "destination_place_id": "place_rochelle",
+      "date_display": "Associated with May 1704 capture record",
+      "associated_record_year": 1704,
+      "associated_record_month": 5,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1678_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Saint-Domingue (Hispaniola) → La Rochelle voyage relationship from IMLM 1678; rendered line is schematic."
+    },
+    {
+      "id": "route_royal_of_nantes_1709",
+      "vessel_id": "ship_royal_of_nantes_1709",
+      "origin_place_id": "place_st_domingo",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with August 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_month": 8,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2073_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Saint-Domingue (Hispaniola) → Nantes voyage relationship from IMLM 2073; rendered line is schematic."
+    },
+    {
+      "id": "route_strong_de_curacau_1710",
+      "vessel_id": "ship_strong_de_curacau_1710",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_rochelle",
+      "date_display": "Associated with November 1710 capture record",
+      "associated_record_year": 1710,
+      "associated_record_month": 11,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2121_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → La Rochelle voyage relationship from IMLM 2121; rendered line is schematic."
     }
   ]
 }
