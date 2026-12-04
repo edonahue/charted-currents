@@ -1,0 +1,50 @@
+{
+  "packet": 16,
+  "title": "Phase 2 Source Adapter: IMLM UKDA 852135 Reproducible Adapter & Greater Caribbean Expansion (corpus 1.0.0)",
+  "status": "review_pending",
+  "base_commit": "bfc7cd5",
+  "working_branch": "packet16-imlm-adapter",
+  "objective": "Pin the open-access UK Data Service ReShare 852135 (International Maritime Labour Market, 1650-1815) CSVs with SHA-256 verification, build a reproducible extractor and source adapter wired to PlaceAliasResolver and ship_rubric.py, promote 8 high-evidence Greater Caribbean vessels and 19 crew depositions (1702-1709) into corpus 1.0.0 (45 ships, 45 crew occurrences, 39 routes, 28 display edges, 32 places), and update IMLM source_coverages with profiled totals.",
+  "acceptance": [
+    {
+      "id": "P16-A01",
+      "requirement": "UKDA 852135 open-access CSVs (Ship.csv, Crew.csv, variables_metadata.csv) are pinned via SHA-256 in data/acquisition/imlm_ukda_852135.json and verified by scripts/acquire-imlm.py without committing raw payloads.",
+      "proof_class": "source",
+      "required_command": "npm run data:verify-imlm-acquisition"
+    },
+    {
+      "id": "P16-A02",
+      "requirement": "Reproducible extractor (data/pipeline/adapters/imlm_extract.py) and source adapter (data/pipeline/adapters/imlm_adapter.py) resolve historical HCA 32 place spellings via PlaceAliasResolver, preserve raw orthography (e.g., Carlisle Merhcant), treat missing values honestly (never synthetic 'Unknown'), and emit committed derived fixtures.",
+      "proof_class": "structural",
+      "required_command": "PYTHONPATH=. python3 -m unittest tests/test_imlm_adapter.py -v"
+    },
+    {
+      "id": "P16-A03",
+      "requirement": "All 8 new IMLM vessels are evaluated via ship_rubric.py (data/review/imlm/packet16_resolution_dossiers.yml), promoted with 19 crew depositions and 8 archival routes into data/reviewed_corpus.yml (corpus 1.0.0: 45 ships, 39 routes, 28 display edges, 45 crew occurrences, 32 places unchanged), and deterministically compiled and validated into public/data/.",
+      "proof_class": "source",
+      "required_command": "npm run data:build && npm run data:validate && npm run data:test && npm run data:test-negative"
+    },
+    {
+      "id": "P16-A04",
+      "requirement": "Full application build, interaction/cartographic suites, behavioral assertions, 7-viewport accessibility/layout audit, native navigation, and native spatial reviews pass with zero regressions and zero workstation path leaks.",
+      "proof_class": "behavioral",
+      "required_command": "npm run preflight && npm run verify && npm run test:interaction && npm run test:cartographic && npm run review:behavioral && npm run review:quality:full && npm run review:navigation && npm run review:spatial"
+    }
+  ],
+  "required_commands": [
+    "npm run preflight",
+    "npm run data:verify-imlm-acquisition",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run verify",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run review:behavioral",
+    "npm run review:quality:full",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run packet:report"
+  ]
+}

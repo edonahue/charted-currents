@@ -1,0 +1,35 @@
+{
+  "source_id": "src_imlm_ukda_852135",
+  "source_title": "The international maritime labour market in Europe, relational database 1650-1815",
+  "creator": "Van Lottum, Jelle (University of Birmingham)",
+  "official_catalog_url": "https://reshare.ukdataservice.ac.uk/852135/",
+  "doi": "10.5255/UKDA-SN-852135",
+  "rights_posture": "open_access_no_registration_required",
+  "license": "UK Data Service ReShare Open Access (no registration required)",
+  "retrieval_date": "2026-12-03",
+  "profiled_counts": {
+    "ship_rows": 6440,
+    "crew_rows": 15550
+  },
+  "files": [
+    {
+      "filename": "Ship.csv",
+      "download_url": "https://reshare.ukdataservice.ac.uk/852135/2/Ship.csv",
+      "size_bytes": 1118170,
+      "sha256": "2d76ebe91d5f0bdb087cbc1f7ed81e71ccd4222dfc3e517b7305ae4902d147bc"
+    },
+    {
+      "filename": "Crew.csv",
+      "download_url": "https://reshare.ukdataservice.ac.uk/852135/1/Crew.csv",
+      "size_bytes": 2647477,
+      "sha256": "56299f13ff855046e165b48c167574581c1496dbcf4c3de4fa1a0545ba8923ef"
+    },
+    {
+      "filename": "variables_metadata.csv",
+      "download_url": "https://reshare.ukdataservice.ac.uk/852135/3/variables_metadata.csv",
+      "size_bytes": 2524,
+      "sha256": "2aec021b3cadc1a58d137490c4eea7864b692328f284b6ea359ab92139c84545"
+    }
+  ],
+  "adapter_version": "1.0.0"
+}

@@ -55,6 +55,58 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_antigua_place_london",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -61.7964,
+            17.0608
+          ],
+          [
+            -0.1278,
+            51.5074
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_antigua_place_london",
+        "origin_place_id": "place_antigua",
+        "destination_place_id": "place_london",
+        "origin_name": "Antigua",
+        "destination_name": "London",
+        "route_group_id": "route_group_place_antigua_place_london",
+        "constituent_vessel_ids": [
+          "ship_hopewell_of_london_1705"
+        ],
+        "constituent_route_ids": [
+          "route_hopewell_of_london_1705"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1367_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1705
+        ],
+        "associated_record_year": 1705,
+        "temporal_extent": {
+          "start_year": 1705,
+          "end_year": 1705,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Antigua and London."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_barbados_place_london",
       "geometry": {
         "type": "LineString",
@@ -103,6 +155,58 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Barbados and London."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_bristol_place_antigua",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.5879,
+            51.4545
+          ],
+          [
+            -61.7964,
+            17.0608
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_bristol_place_antigua",
+        "origin_place_id": "place_bristol",
+        "destination_place_id": "place_antigua",
+        "origin_name": "Bristol",
+        "destination_name": "Antigua",
+        "route_group_id": "route_group_place_bristol_place_antigua",
+        "constituent_vessel_ids": [
+          "ship_anne_and_dorothy_1709"
+        ],
+        "constituent_route_ids": [
+          "route_anne_and_dorothy_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_961_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1709
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Bristol and Antigua."
       }
     },
     {
@@ -724,6 +828,114 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_london_place_antigua",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.1278,
+            51.5074
+          ],
+          [
+            -61.7964,
+            17.0608
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_london_place_antigua",
+        "origin_place_id": "place_london",
+        "destination_place_id": "place_antigua",
+        "origin_name": "London",
+        "destination_name": "Antigua",
+        "route_group_id": "route_group_place_london_place_antigua",
+        "constituent_vessel_ids": [
+          "ship_carlisle_merchant_1703"
+        ],
+        "constituent_route_ids": [
+          "route_carlisle_merchant_1703"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1072_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1703
+        ],
+        "associated_record_year": 1703,
+        "temporal_extent": {
+          "start_year": 1703,
+          "end_year": 1703,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between London and Antigua."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_martinique_place_nantes",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -61.0242,
+            14.6415
+          ],
+          [
+            -1.5536,
+            47.2184
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_martinique_place_nantes",
+        "origin_place_id": "place_martinique",
+        "destination_place_id": "place_nantes",
+        "origin_name": "Martinique",
+        "destination_name": "Nantes",
+        "route_group_id": "route_group_place_martinique_place_nantes",
+        "constituent_vessel_ids": [
+          "ship_benjamin_1705",
+          "ship_st_lewis_de_nantes_1703"
+        ],
+        "constituent_route_ids": [
+          "route_benjamin_1705",
+          "route_st_lewis_de_nantes_1703"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1043_voyage",
+          "ast_1612_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "record_count": 2,
+        "member_years": [
+          1703,
+          1705
+        ],
+        "associated_record_year": 1703,
+        "temporal_extent": {
+          "start_year": 1703,
+          "end_year": 1705,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Martinique and Nantes."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_martinique_place_rochelle",
       "geometry": {
         "type": "LineString",
@@ -746,32 +958,40 @@
         "destination_name": "La Rochelle",
         "route_group_id": "route_group_place_martinique_place_rochelle",
         "constituent_vessel_ids": [
-          "ship_john_and_james_1705"
+          "ship_john_and_james_1705",
+          "ship_mary_of_rochelle_1709",
+          "ship_providence_de_rochell_1704"
         ],
         "constituent_route_ids": [
-          "route_john_and_james_1705"
+          "route_john_and_james_1705",
+          "route_mary_of_rochelle_1709",
+          "route_providence_de_rochell_1704"
         ],
         "constituent_assertion_ids": [
-          "ast_1516_voyage"
+          "ast_1516_voyage",
+          "ast_1735_voyage",
+          "ast_1942_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
-        "record_count": 1,
+        "record_count": 3,
         "member_years": [
-          1705
+          1704,
+          1705,
+          1709
         ],
-        "associated_record_year": 1705,
+        "associated_record_year": 1704,
         "temporal_extent": {
-          "start_year": 1705,
-          "end_year": 1705,
+          "start_year": 1704,
+          "end_year": 1709,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Martinique and La Rochelle."
+        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Martinique and La Rochelle."
       }
     },
     {
@@ -850,24 +1070,28 @@
         "destination_name": "Martinique",
         "route_group_id": "route_group_place_nantes_place_martinique",
         "constituent_vessel_ids": [
-          "ship_francis_ameriquain_1710"
+          "ship_francis_ameriquain_1710",
+          "ship_st_marke_of_nantes_1702"
         ],
         "constituent_route_ids": [
-          "route_francis_ameriquain_1710"
+          "route_francis_ameriquain_1710",
+          "route_st_marke_of_nantes_1702"
         ],
         "constituent_assertion_ids": [
-          "ast_1278_voyage"
+          "ast_1278_voyage",
+          "ast_1699_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
+          1702,
           1710
         ],
-        "associated_record_year": 1710,
+        "associated_record_year": 1702,
         "temporal_extent": {
-          "start_year": 1710,
+          "start_year": 1702,
           "end_year": 1710,
           "temporal_basis": "historical_record"
         },
@@ -875,7 +1099,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Nantes and Martinique."
+        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Nantes and Martinique."
       }
     },
     {
@@ -2015,6 +2239,182 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": "Documented Cádiz → Santo Domingo voyage register from AGI CONTRATACION, 1225, N.1 in Crespo 6087."
+    },
+    {
+      "id": "route_anne_and_dorothy_1709",
+      "vessel_id": "ship_anne_and_dorothy_1709",
+      "origin_place_id": "place_bristol",
+      "destination_place_id": "place_antigua",
+      "date_display": "Associated with January 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_961_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Bristol → Antigua voyage relationship from IMLM 961; rendered line is schematic."
+    },
+    {
+      "id": "route_benjamin_1705",
+      "vessel_id": "ship_benjamin_1705",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with April 1705 capture record",
+      "associated_record_year": 1705,
+      "associated_record_month": 4,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1043_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → Nantes voyage relationship from IMLM 1043; rendered line is schematic."
+    },
+    {
+      "id": "route_carlisle_merchant_1703",
+      "vessel_id": "ship_carlisle_merchant_1703",
+      "origin_place_id": "place_london",
+      "destination_place_id": "place_antigua",
+      "date_display": "Associated with October 1703 capture record",
+      "associated_record_year": 1703,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1072_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented London → Antigua voyage relationship from IMLM 1072; rendered line is schematic."
+    },
+    {
+      "id": "route_hopewell_of_london_1705",
+      "vessel_id": "ship_hopewell_of_london_1705",
+      "origin_place_id": "place_antigua",
+      "destination_place_id": "place_london",
+      "date_display": "Associated with November 1705 capture record",
+      "associated_record_year": 1705,
+      "associated_record_month": 11,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1367_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Antigua → London voyage relationship from IMLM 1367; rendered line is schematic."
+    },
+    {
+      "id": "route_st_lewis_de_nantes_1703",
+      "vessel_id": "ship_st_lewis_de_nantes_1703",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with January 1703 capture record",
+      "associated_record_year": 1703,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1612_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → Nantes voyage relationship from IMLM 1612; rendered line is schematic."
+    },
+    {
+      "id": "route_st_marke_of_nantes_1702",
+      "vessel_id": "ship_st_marke_of_nantes_1702",
+      "origin_place_id": "place_nantes",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with August 1702 capture record",
+      "associated_record_year": 1702,
+      "associated_record_month": 8,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1699_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Nantes → Martinique voyage relationship from IMLM 1699; rendered line is schematic."
+    },
+    {
+      "id": "route_mary_of_rochelle_1709",
+      "vessel_id": "ship_mary_of_rochelle_1709",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_rochelle",
+      "date_display": "Associated with January 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1735_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → La Rochelle voyage relationship from IMLM 1735; rendered line is schematic."
+    },
+    {
+      "id": "route_providence_de_rochell_1704",
+      "vessel_id": "ship_providence_de_rochell_1704",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_rochelle",
+      "date_display": "Associated with August 1704 capture record",
+      "associated_record_year": 1704,
+      "associated_record_month": 8,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1942_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → La Rochelle voyage relationship from IMLM 1942; rendered line is schematic."
     }
   ]
 }
