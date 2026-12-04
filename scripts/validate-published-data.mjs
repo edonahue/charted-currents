@@ -274,8 +274,24 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
       assert(shipOccIds.has(occ.ship_occurrence_id), `Person occurrence ${occ.id} references nonexistent ship_occurrence_id ${occ.ship_occurrence_id}`);
     }
     assert(Array.isArray(occ.assertion_ids) && occ.assertion_ids.length > 0, `Person occurrence ${occ.id} missing assertion_ids`);
+    if (occ.year_end_as_recorded !== undefined) {
+      assert(typeof occ.year_end_as_recorded === "number" && typeof occ.year_as_recorded === "number", `Person occurrence ${occ.id} year_end_as_recorded requires numeric year_as_recorded`);
+      assert(occ.year_end_as_recorded >= occ.year_as_recorded, `Person occurrence ${occ.id} year_end_as_recorded (${occ.year_end_as_recorded}) < year_as_recorded (${occ.year_as_recorded})`);
+    }
     for (const astId of occ.assertion_ids || []) {
       assert(assertionIds.has(astId), `Person occurrence ${occ.id} references nonexistent assertion ${astId}`);
+      const ast = (sourcesData.assertions || []).find((a) => a.id === astId);
+      if (ast && ast.field === "year" && typeof ast.raw_value === "string") {
+        const rangeMatch = ast.raw_value.trim().match(/^(\d{4})\s*[-–]\s*(\d{4})$/);
+        if (rangeMatch) {
+          const expectedStart = Number(rangeMatch[1]);
+          const expectedEnd = Number(rangeMatch[2]);
+          assert(
+            occ.year_as_recorded === expectedStart && occ.year_end_as_recorded === expectedEnd,
+            `Person occurrence ${occ.id} must preserve recorded year range ${expectedStart}-${expectedEnd} from ${astId}`
+          );
+        }
+      }
     }
   }
 

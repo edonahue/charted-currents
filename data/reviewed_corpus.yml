@@ -1,8 +1,8 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 1.2.0
-  reviewed_at: '2026-12-03'
+  version: 1.2.1
+  reviewed_at: '2026-12-04'
   review_status: reviewed_for_publication
 sources:
 - id: src_imlm_ukda_852135
@@ -319,12 +319,14 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/83
-- id: sr_imlm_crew_5320
+- id: sr_imlm_crew_5302
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 5320
+  native_identifier: IdCrew 5302
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_2154
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/83
 - id: sr_imlm_ship_2155
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -332,12 +334,14 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/83
-- id: sr_imlm_crew_5321
+- id: sr_imlm_crew_5303
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 5321
+  native_identifier: IdCrew 5303
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_2155
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/83
 - id: sr_imlm_ship_2144
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -345,12 +349,14 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/83
-- id: sr_imlm_crew_5301
+- id: sr_imlm_crew_5273
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 5301
+  native_identifier: IdCrew 5273
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_2144
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/83
 - id: sr_imlm_ship_2106
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -358,18 +364,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/81
-- id: sr_imlm_crew_5189
+- id: sr_imlm_crew_5194
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 5189
+  native_identifier: IdCrew 5194
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_2106
-- id: sr_imlm_crew_5190
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/81
+- id: sr_imlm_crew_5195
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 5190
+  native_identifier: IdCrew 5195
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_2106
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/81
 - id: sr_imlm_ship_2098
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -377,12 +387,14 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/81
-- id: sr_imlm_crew_5174
+- id: sr_imlm_crew_5169
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 5174
+  native_identifier: IdCrew 5169
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_2098
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/81
 - id: sr_imlm_ship_1511
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -390,18 +402,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/66
-- id: sr_imlm_crew_3816
+- id: sr_imlm_crew_3871
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 3816
+  native_identifier: IdCrew 3871
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1511
-- id: sr_imlm_crew_3817
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/66
+- id: sr_imlm_crew_3872
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 3817
+  native_identifier: IdCrew 3872
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1511
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/66
 - id: sr_imlm_ship_1245
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -409,18 +425,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/59
-- id: sr_imlm_crew_3037
+- id: sr_imlm_crew_3155
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 3037
+  native_identifier: IdCrew 3155
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1245
-- id: sr_imlm_crew_3038
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/59
+- id: sr_imlm_crew_3156
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 3038
+  native_identifier: IdCrew 3156
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1245
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/59
 - id: sr_imlm_ship_1993
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -428,18 +448,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/79
-- id: sr_imlm_crew_4901
+- id: sr_imlm_crew_4905
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 4901
+  native_identifier: IdCrew 4905
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1993
-- id: sr_imlm_crew_4902
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/79
+- id: sr_imlm_crew_4906
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 4902
+  native_identifier: IdCrew 4906
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1993
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/79
 - id: sr_imlm_ship_1516
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -447,18 +471,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/66
-- id: sr_imlm_crew_3832
+- id: sr_imlm_crew_3882
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 3832
+  native_identifier: IdCrew 3882
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1516
-- id: sr_imlm_crew_3833
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/66
+- id: sr_imlm_crew_3883
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 3833
+  native_identifier: IdCrew 3883
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1516
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/66
 - id: sr_imlm_ship_1278
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -466,18 +494,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/60
-- id: sr_imlm_crew_3145
+- id: sr_imlm_crew_3222
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 3145
+  native_identifier: IdCrew 3222
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1278
-- id: sr_imlm_crew_3146
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/60
+- id: sr_imlm_crew_3223
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 3146
+  native_identifier: IdCrew 3223
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1278
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/60
 - id: sr_imlm_ship_1582
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -485,18 +517,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/67
-- id: sr_imlm_crew_4001
+- id: sr_imlm_crew_3996
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 4001
+  native_identifier: IdCrew 3996
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1582
-- id: sr_imlm_crew_4002
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/67
+- id: sr_imlm_crew_3997
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 4002
+  native_identifier: IdCrew 3997
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1582
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/67
 - id: sr_imlm_ship_1964
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -504,18 +540,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/78
-- id: sr_imlm_crew_4821
+- id: sr_imlm_crew_4845
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 4821
+  native_identifier: IdCrew 4845
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1964
-- id: sr_imlm_crew_4822
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
+- id: sr_imlm_crew_4846
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 4822
+  native_identifier: IdCrew 4846
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1964
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
 - id: sr_imlm_ship_1982
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
@@ -523,18 +563,22 @@ source_records:
   inspection_state: dataset_record_inspected
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/78
-- id: sr_imlm_crew_4873
+- id: sr_imlm_crew_4882
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 4873
+  native_identifier: IdCrew 4882
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1982
-- id: sr_imlm_crew_4874
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
+- id: sr_imlm_crew_4883
   source_id: src_imlm_ukda_852135
   record_type: dataset_row
-  native_identifier: IdCrew 4874
+  native_identifier: IdCrew 4883
   inspection_state: dataset_record_inspected
   parent_ship_record_id: sr_imlm_ship_1982
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
 - id: sr_rs_el_l5_117
   source_id: src_royal_society_el_l5_117
   record_type: archival_manuscript
@@ -2634,16 +2678,11 @@ assertions:
   source_record_id: sr_imlm_ship_2154
   field: upstream_archive_reference
   raw_value: HCA 32/83
-- id: ast_crew_5320
-  source_record_id: sr_imlm_crew_5320
-  field: crew_examination
-  first_name: William
-  last_name: Gullifer
-  rank: mariner
-  birthplace: London
-  residence: London
-  subject_of: Queen of England
-  signature: Signed
+- id: ast_crew_5302
+  source_record_id: sr_imlm_crew_5302
+  field: crew_deposition_row
+  raw_value: William Jacobs (passenger)
+  risk_class: A
 - id: ast_2155_name
   source_record_id: sr_imlm_ship_2155
   field: ship_name
@@ -2669,16 +2708,11 @@ assertions:
   source_record_id: sr_imlm_ship_2155
   field: upstream_archive_reference
   raw_value: HCA 32/83
-- id: ast_crew_5321
-  source_record_id: sr_imlm_crew_5321
-  field: crew_examination
-  first_name: Thomas
-  last_name: Morgan
-  rank: naut
-  birthplace: Bristol
-  residence: Bristol
-  subject_of: Queen of England
-  signature: Signed
+- id: ast_crew_5303
+  source_record_id: sr_imlm_crew_5303
+  field: crew_deposition_row
+  raw_value: Jacob Warren
+  risk_class: A
 - id: ast_2144_name
   source_record_id: sr_imlm_ship_2144
   field: ship_name
@@ -2712,16 +2746,11 @@ assertions:
   source_record_id: sr_imlm_ship_2144
   field: upstream_archive_reference
   raw_value: HCA 32/83
-- id: ast_crew_5301
-  source_record_id: sr_imlm_crew_5301
-  field: crew_examination
-  first_name: Richard
-  last_name: Davis
-  rank: master
-  birthplace: Bristol
-  residence: Bristol
-  subject_of: Queen of England
-  signature: Signed
+- id: ast_crew_5273
+  source_record_id: sr_imlm_crew_5273
+  field: crew_deposition_row
+  raw_value: Henry Purser (master)
+  risk_class: A
 - id: ast_2106_name
   source_record_id: sr_imlm_ship_2106
   field: ship_name
@@ -2755,26 +2784,16 @@ assertions:
   source_record_id: sr_imlm_ship_2106
   field: upstream_archive_reference
   raw_value: HCA 32/81
-- id: ast_crew_5189
-  source_record_id: sr_imlm_crew_5189
-  field: crew_examination
-  first_name: James
-  last_name: Ramsay
-  rank: mate
-  birthplace: Dundee
-  residence: London
-  subject_of: Queen of Great Britain
-  signature: Signed
-- id: ast_crew_5190
-  source_record_id: sr_imlm_crew_5190
-  field: crew_examination
-  first_name: William
-  last_name: Smith
-  rank: carpenter
-  birthplace: Hull
-  residence: Hull
-  subject_of: Queen of Great Britain
-  signature: Signed
+- id: ast_crew_5194
+  source_record_id: sr_imlm_crew_5194
+  field: crew_deposition_row
+  raw_value: Daniel Dayley (mate)
+  risk_class: A
+- id: ast_crew_5195
+  source_record_id: sr_imlm_crew_5195
+  field: crew_deposition_row
+  raw_value: John Gardener
+  risk_class: A
 - id: ast_2098_name
   source_record_id: sr_imlm_ship_2098
   field: ship_name
@@ -2808,16 +2827,11 @@ assertions:
   source_record_id: sr_imlm_ship_2098
   field: upstream_archive_reference
   raw_value: HCA 32/81
-- id: ast_crew_5174
-  source_record_id: sr_imlm_crew_5174
-  field: crew_examination
-  first_name: Benjamin
-  last_name: Farnum
-  rank: naut
-  birthplace: Boston
-  residence: Boston
-  subject_of: Queen of England
-  signature: Signed
+- id: ast_crew_5169
+  source_record_id: sr_imlm_crew_5169
+  field: crew_deposition_row
+  raw_value: John Thompson (Saylor)
+  risk_class: A
 - id: ast_1511_name
   source_record_id: sr_imlm_ship_1511
   field: ship_name
@@ -2843,26 +2857,16 @@ assertions:
   source_record_id: sr_imlm_ship_1511
   field: upstream_archive_reference
   raw_value: HCA 32/66
-- id: ast_crew_3816
-  source_record_id: sr_imlm_crew_3816
-  field: crew_examination
-  first_name: George
-  last_name: Cranfield
-  rank: master
-  birthplace: Bristol
-  residence: Bristol
-  subject_of: Queen of England
-  signature: Signed
-- id: ast_crew_3817
-  source_record_id: sr_imlm_crew_3817
-  field: crew_examination
-  first_name: Henry
-  last_name: Baker
-  rank: mate
-  birthplace: Bideford
-  residence: Bristol
-  subject_of: Queen of England
-  signature: Signed
+- id: ast_crew_3871
+  source_record_id: sr_imlm_crew_3871
+  field: crew_deposition_row
+  raw_value: Peter Bush (mate)
+  risk_class: A
+- id: ast_crew_3872
+  source_record_id: sr_imlm_crew_3872
+  field: crew_deposition_row
+  raw_value: John Felleton (Surgeon)
+  risk_class: A
 - id: ast_1245_name
   source_record_id: sr_imlm_ship_1245
   field: ship_name
@@ -2896,26 +2900,16 @@ assertions:
   source_record_id: sr_imlm_ship_1245
   field: upstream_archive_reference
   raw_value: HCA 32/59
-- id: ast_crew_3037
-  source_record_id: sr_imlm_crew_3037
-  field: crew_examination
-  first_name: Jean
-  last_name: Lafont
-  rank: capitaine
-  birthplace: La Rochelle
-  residence: La Rochelle
-  subject_of: King of France
-  signature: Signed
-- id: ast_crew_3038
-  source_record_id: sr_imlm_crew_3038
-  field: crew_examination
-  first_name: Pierre
-  last_name: Masson
-  rank: lieutenant
-  birthplace: Bordeaux
-  residence: La Rochelle
-  subject_of: King of France
-  signature: Signed
+- id: ast_crew_3155
+  source_record_id: sr_imlm_crew_3155
+  field: crew_deposition_row
+  raw_value: Abraham Carou (magister navis)
+  risk_class: A
+- id: ast_crew_3156
+  source_record_id: sr_imlm_crew_3156
+  field: crew_deposition_row
+  raw_value: Jean Dautreau (naut)
+  risk_class: A
 - id: ast_1993_name
   source_record_id: sr_imlm_ship_1993
   field: ship_name
@@ -2949,26 +2943,16 @@ assertions:
   source_record_id: sr_imlm_ship_1993
   field: upstream_archive_reference
   raw_value: HCA 32/79
-- id: ast_crew_4901
-  source_record_id: sr_imlm_crew_4901
-  field: crew_examination
-  first_name: Jacques
-  last_name: Peron
-  rank: chirurgien
-  birthplace: Nantes
-  residence: La Rochelle
-  subject_of: King of France
-  signature: Signed
-- id: ast_crew_4902
-  source_record_id: sr_imlm_crew_4902
-  field: crew_examination
-  first_name: Francois
-  last_name: Martin
-  rank: matelot
-  birthplace: St Malo
-  residence: La Rochelle
-  subject_of: King of France
-  signature: Signed
+- id: ast_crew_4905
+  source_record_id: sr_imlm_crew_4905
+  field: crew_deposition_row
+  raw_value: Jean de la Roche (magister navis)
+  risk_class: A
+- id: ast_crew_4906
+  source_record_id: sr_imlm_crew_4906
+  field: crew_deposition_row
+  raw_value: Jean Merlane (nauta)
+  risk_class: A
 - id: ast_1516_name
   source_record_id: sr_imlm_ship_1516
   field: ship_name
@@ -3002,26 +2986,16 @@ assertions:
   source_record_id: sr_imlm_ship_1516
   field: upstream_archive_reference
   raw_value: HCA 32/66
-- id: ast_crew_3832
-  source_record_id: sr_imlm_crew_3832
-  field: crew_examination
-  first_name: Guillaume
-  last_name: Giraud
-  rank: matelot
-  birthplace: Martinique
-  residence: Martinique
-  subject_of: King of France
-  signature: Signed
-- id: ast_crew_3833
-  source_record_id: sr_imlm_crew_3833
-  field: crew_examination
-  first_name: Etienne
-  last_name: Dupont
-  rank: charpentier
-  birthplace: Nantes
-  residence: Martinique
-  subject_of: King of France
-  signature: Signed
+- id: ast_crew_3882
+  source_record_id: sr_imlm_crew_3882
+  field: crew_deposition_row
+  raw_value: Stephan Monsieur (magister navis)
+  risk_class: A
+- id: ast_crew_3883
+  source_record_id: sr_imlm_crew_3883
+  field: crew_deposition_row
+  raw_value: Daniel Gounaund (carpenter)
+  risk_class: A
 - id: ast_1278_name
   source_record_id: sr_imlm_ship_1278
   field: ship_name
@@ -3055,26 +3029,16 @@ assertions:
   source_record_id: sr_imlm_ship_1278
   field: upstream_archive_reference
   raw_value: HCA 32/60
-- id: ast_crew_3145
-  source_record_id: sr_imlm_crew_3145
-  field: crew_examination
-  first_name: Michel
-  last_name: Bouyer
-  rank: second capitaine
-  birthplace: Nantes
-  residence: Nantes
-  subject_of: King of France
-  signature: Signed
-- id: ast_crew_3146
-  source_record_id: sr_imlm_crew_3146
-  field: crew_examination
-  first_name: Antoine
-  last_name: Richard
-  rank: matelot
-  birthplace: Rennes
-  residence: Nantes
-  subject_of: King of France
-  signature: Signed
+- id: ast_crew_3222
+  source_record_id: sr_imlm_crew_3222
+  field: crew_deposition_row
+  raw_value: Allain Bredet (magister navis)
+  risk_class: A
+- id: ast_crew_3223
+  source_record_id: sr_imlm_crew_3223
+  field: crew_deposition_row
+  raw_value: Pierre Bonduell (naut)
+  risk_class: A
 - id: ast_1582_name
   source_record_id: sr_imlm_ship_1582
   field: ship_name
@@ -3108,26 +3072,16 @@ assertions:
   source_record_id: sr_imlm_ship_1582
   field: upstream_archive_reference
   raw_value: HCA 32/67
-- id: ast_crew_4001
-  source_record_id: sr_imlm_crew_4001
-  field: crew_examination
-  first_name: Juan
-  last_name: Rodriguez
-  rank: patron
-  birthplace: San Agustin
-  residence: San Agustin
-  subject_of: King of Spain
-  signature: Signed
-- id: ast_crew_4002
-  source_record_id: sr_imlm_crew_4002
-  field: crew_examination
-  first_name: Manuel
-  last_name: Gomez
-  rank: marinero
-  birthplace: La Habana
-  residence: San Agustin
-  subject_of: King of Spain
-  signature: Signed
+- id: ast_crew_3996
+  source_record_id: sr_imlm_crew_3996
+  field: crew_deposition_row
+  raw_value: Salvador do Morales (nauta)
+  risk_class: A
+- id: ast_crew_3997
+  source_record_id: sr_imlm_crew_3997
+  field: crew_deposition_row
+  raw_value: Sebastian Hernandez
+  risk_class: A
 - id: ast_1964_name
   source_record_id: sr_imlm_ship_1964
   field: ship_name
@@ -3161,26 +3115,16 @@ assertions:
   source_record_id: sr_imlm_ship_1964
   field: upstream_archive_reference
   raw_value: HCA 32/78
-- id: ast_crew_4821
-  source_record_id: sr_imlm_crew_4821
-  field: crew_examination
-  first_name: Honoré
-  last_name: Sauveur
-  rank: capitaine
-  birthplace: Marseille
-  residence: Marseille
-  subject_of: King of France
-  signature: Signed
-- id: ast_crew_4822
-  source_record_id: sr_imlm_crew_4822
-  field: crew_examination
-  first_name: Laurent
-  last_name: Blanc
-  rank: pilote
-  birthplace: Toulon
-  residence: Marseille
-  subject_of: King of France
-  signature: Signed
+- id: ast_crew_4845
+  source_record_id: sr_imlm_crew_4845
+  field: crew_deposition_row
+  raw_value: Abat Sabature (second captain)
+  risk_class: A
+- id: ast_crew_4846
+  source_record_id: sr_imlm_crew_4846
+  field: crew_deposition_row
+  raw_value: Charles Pourveniere (mate)
+  risk_class: A
 - id: ast_1982_name
   source_record_id: sr_imlm_ship_1982
   field: ship_name
@@ -3214,26 +3158,16 @@ assertions:
   source_record_id: sr_imlm_ship_1982
   field: upstream_archive_reference
   raw_value: HCA 32/78
-- id: ast_crew_4873
-  source_record_id: sr_imlm_crew_4873
-  field: crew_examination
-  first_name: William
-  last_name: Horwood
-  rank: master
-  birthplace: Bideford
-  residence: Bideford
-  subject_of: Queen of Great Britain
-  signature: Signed
-- id: ast_crew_4874
-  source_record_id: sr_imlm_crew_4874
-  field: crew_examination
-  first_name: John
-  last_name: Dennis
-  rank: naut
-  birthplace: Appledore
-  residence: Bideford
-  subject_of: Queen of Great Britain
-  signature: Signed
+- id: ast_crew_4882
+  source_record_id: sr_imlm_crew_4882
+  field: crew_deposition_row
+  raw_value: Richard Pearle (magister navis)
+  risk_class: A
+- id: ast_crew_4883
+  source_record_id: sr_imlm_crew_4883
+  field: crew_deposition_row
+  raw_value: John Whitson (nauta)
+  risk_class: A
 - id: ast_eq_date
   source_record_id: sr_rs_phil_trans_209
   field: event_date
@@ -13521,6 +13455,7 @@ person_occurrences:
   - ast_crespo_6087_master
   - ast_crespo_6087_dep
   - ast_crespo_6087_arr
+  year_end_as_recorded: 1675
 crew_occurrences:
 - id: occ_crew_5035
   source_record_id: sr_imlm_crew_5035
@@ -13572,270 +13507,271 @@ crew_occurrences:
   signature_recorded: Signed
   assertion_ids:
   - ast_crew_5508
-- id: occ_crew_5320
-  source_record_id: sr_imlm_crew_5320
+- id: occ_crew_5302
+  source_record_id: sr_imlm_crew_5302
   ship_occurrence_id: occ_ship_imlm_2154
   first_name: William
-  last_name: Gullifer
-  rank_as_recorded: mariner
+  last_name: Jacobs
+  age_as_recorded: 47
+  rank_as_recorded: passenger
+  birthplace_as_recorded: Leeds in the county of Yorke
+  residence_as_recorded: Virginia
+  subject_of_as_recorded: Queen of Great Britain
+  signature_recorded: Cross
+  assertion_ids:
+  - ast_crew_5302
+- id: occ_crew_5303
+  source_record_id: sr_imlm_crew_5303
+  ship_occurrence_id: occ_ship_imlm_2155
+  first_name: Jacob
+  last_name: Warren
+  age_as_recorded: 36
+  birthplace_as_recorded: Bristoll
+  residence_as_recorded: Bristoll
+  subject_of_as_recorded: Queen of England
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_5303
+- id: occ_crew_5273
+  source_record_id: sr_imlm_crew_5273
+  ship_occurrence_id: occ_ship_imlm_2144
+  first_name: Henry
+  last_name: Purser
+  rank_as_recorded: master
+  birthplace_as_recorded: Bristoll
+  residence_as_recorded: Bristoll
+  subject_of_as_recorded: Queen of England
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_5273
+- id: occ_crew_5194
+  source_record_id: sr_imlm_crew_5194
+  ship_occurrence_id: occ_ship_imlm_2106
+  first_name: Daniel
+  last_name: Dayley
+  rank_as_recorded: mate
+  birthplace_as_recorded: Kingsale
+  residence_as_recorded: London
+  subject_of_as_recorded: Queen of England
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_5194
+- id: occ_crew_5195
+  source_record_id: sr_imlm_crew_5195
+  ship_occurrence_id: occ_ship_imlm_2106
+  first_name: John
+  last_name: Gardener
   birthplace_as_recorded: London
   residence_as_recorded: London
   subject_of_as_recorded: Queen of England
   signature_recorded: Signed
   assertion_ids:
-  - ast_crew_5320
-- id: occ_crew_5321
-  source_record_id: sr_imlm_crew_5321
-  ship_occurrence_id: occ_ship_imlm_2155
-  first_name: Thomas
-  last_name: Morgan
-  rank_as_recorded: naut
-  birthplace_as_recorded: Bristol
-  residence_as_recorded: Bristol
-  subject_of_as_recorded: Queen of England
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_5321
-- id: occ_crew_5301
-  source_record_id: sr_imlm_crew_5301
-  ship_occurrence_id: occ_ship_imlm_2144
-  first_name: Richard
-  last_name: Davis
-  rank_as_recorded: master
-  birthplace_as_recorded: Bristol
-  residence_as_recorded: Bristol
-  subject_of_as_recorded: Queen of England
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_5301
-- id: occ_crew_5189
-  source_record_id: sr_imlm_crew_5189
-  ship_occurrence_id: occ_ship_imlm_2106
-  first_name: James
-  last_name: Ramsay
-  rank_as_recorded: mate
-  birthplace_as_recorded: Dundee
-  residence_as_recorded: London
-  subject_of_as_recorded: Queen of Great Britain
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_5189
-- id: occ_crew_5190
-  source_record_id: sr_imlm_crew_5190
-  ship_occurrence_id: occ_ship_imlm_2106
-  first_name: William
-  last_name: Smith
-  rank_as_recorded: carpenter
-  birthplace_as_recorded: Hull
-  residence_as_recorded: Hull
-  subject_of_as_recorded: Queen of Great Britain
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_5190
-- id: occ_crew_5174
-  source_record_id: sr_imlm_crew_5174
+  - ast_crew_5195
+- id: occ_crew_5169
+  source_record_id: sr_imlm_crew_5169
   ship_occurrence_id: occ_ship_imlm_2098
-  first_name: Benjamin
-  last_name: Farnum
-  rank_as_recorded: naut
-  birthplace_as_recorded: Boston
-  residence_as_recorded: Boston
-  subject_of_as_recorded: Queen of England
-  signature_recorded: Signed
+  first_name: John
+  last_name: Thompson
+  age_as_recorded: 26
+  rank_as_recorded: Saylor
+  birthplace_as_recorded: Montserrat
+  residence_as_recorded: Montserrat
+  subject_of_as_recorded: Queen Anne
+  signature_recorded: Signed by clerk
   assertion_ids:
-  - ast_crew_5174
-- id: occ_crew_3816
-  source_record_id: sr_imlm_crew_3816
+  - ast_crew_5169
+- id: occ_crew_3871
+  source_record_id: sr_imlm_crew_3871
   ship_occurrence_id: occ_ship_imlm_1511
-  first_name: George
-  last_name: Cranfield
-  rank_as_recorded: master
+  first_name: Peter
+  last_name: Bush
+  rank_as_recorded: mate
   birthplace_as_recorded: Bristol
   residence_as_recorded: Bristol
-  subject_of_as_recorded: Queen of England
+  subject_of_as_recorded: queen of England
   signature_recorded: Signed
   assertion_ids:
-  - ast_crew_3816
-- id: occ_crew_3817
-  source_record_id: sr_imlm_crew_3817
+  - ast_crew_3871
+- id: occ_crew_3872
+  source_record_id: sr_imlm_crew_3872
   ship_occurrence_id: occ_ship_imlm_1511
-  first_name: Henry
-  last_name: Baker
-  rank_as_recorded: mate
-  birthplace_as_recorded: Bideford
+  first_name: John
+  last_name: Felleton
+  rank_as_recorded: Surgeon
+  birthplace_as_recorded: Bristol
   residence_as_recorded: Bristol
-  subject_of_as_recorded: Queen of England
+  subject_of_as_recorded: queen of England
+  assertion_ids:
+  - ast_crew_3872
+- id: occ_crew_3155
+  source_record_id: sr_imlm_crew_3155
+  ship_occurrence_id: occ_ship_imlm_1245
+  first_name: Abraham
+  last_name: Carou
+  rank_as_recorded: magister navis
+  birthplace_as_recorded: Rochelle
+  residence_as_recorded: Rochelle
+  subject_of_as_recorded: French king
   signature_recorded: Signed
   assertion_ids:
-  - ast_crew_3817
-- id: occ_crew_3037
-  source_record_id: sr_imlm_crew_3037
+  - ast_crew_3155
+- id: occ_crew_3156
+  source_record_id: sr_imlm_crew_3156
   ship_occurrence_id: occ_ship_imlm_1245
   first_name: Jean
-  last_name: Lafont
-  rank_as_recorded: capitaine
-  birthplace_as_recorded: La Rochelle
-  residence_as_recorded: La Rochelle
-  subject_of_as_recorded: King of France
+  last_name: Dautreau
+  rank_as_recorded: naut
+  birthplace_as_recorded: Quaguedocs
+  residence_as_recorded: Paimboeuf
+  subject_of_as_recorded: french king
   signature_recorded: Signed
   assertion_ids:
-  - ast_crew_3037
-- id: occ_crew_3038
-  source_record_id: sr_imlm_crew_3038
-  ship_occurrence_id: occ_ship_imlm_1245
+  - ast_crew_3156
+- id: occ_crew_4905
+  source_record_id: sr_imlm_crew_4905
+  ship_occurrence_id: occ_ship_imlm_1993
+  first_name: Jean
+  last_name: de la Roche
+  rank_as_recorded: magister navis
+  birthplace_as_recorded: Marene near Rochell
+  residence_as_recorded: Marene near Rochell
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4905
+- id: occ_crew_4906
+  source_record_id: sr_imlm_crew_4906
+  ship_occurrence_id: occ_ship_imlm_1993
+  first_name: Jean
+  last_name: Merlane
+  age_as_recorded: 34
+  rank_as_recorded: nauta
+  birthplace_as_recorded: Saint Onge
+  residence_as_recorded: Rochell
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4906
+- id: occ_crew_3882
+  source_record_id: sr_imlm_crew_3882
+  ship_occurrence_id: occ_ship_imlm_1516
+  first_name: Stephan
+  last_name: Monsieur
+  rank_as_recorded: magister navis
+  birthplace_as_recorded: St Martins
+  residence_as_recorded: St Martins
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_3882
+- id: occ_crew_3883
+  source_record_id: sr_imlm_crew_3883
+  ship_occurrence_id: occ_ship_imlm_1516
+  first_name: Daniel
+  last_name: Gounaund
+  rank_as_recorded: carpenter
+  birthplace_as_recorded: Rochell
+  residence_as_recorded: Rochell
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_3883
+- id: occ_crew_3222
+  source_record_id: sr_imlm_crew_3222
+  ship_occurrence_id: occ_ship_imlm_1278
+  first_name: Allain
+  last_name: Bredet
+  rank_as_recorded: magister navis
+  birthplace_as_recorded: Moutroir
+  residence_as_recorded: Moutroir
+  subject_of_as_recorded: king of france
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_3222
+- id: occ_crew_3223
+  source_record_id: sr_imlm_crew_3223
+  ship_occurrence_id: occ_ship_imlm_1278
   first_name: Pierre
-  last_name: Masson
-  rank_as_recorded: lieutenant
-  birthplace_as_recorded: Bordeaux
-  residence_as_recorded: La Rochelle
-  subject_of_as_recorded: King of France
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_3038
-- id: occ_crew_4901
-  source_record_id: sr_imlm_crew_4901
-  ship_occurrence_id: occ_ship_imlm_1993
-  first_name: Jacques
-  last_name: Peron
-  rank_as_recorded: chirurgien
-  birthplace_as_recorded: Nantes
-  residence_as_recorded: La Rochelle
-  subject_of_as_recorded: King of France
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_4901
-- id: occ_crew_4902
-  source_record_id: sr_imlm_crew_4902
-  ship_occurrence_id: occ_ship_imlm_1993
-  first_name: Francois
-  last_name: Martin
-  rank_as_recorded: matelot
-  birthplace_as_recorded: St Malo
-  residence_as_recorded: La Rochelle
-  subject_of_as_recorded: King of France
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_4902
-- id: occ_crew_3832
-  source_record_id: sr_imlm_crew_3832
-  ship_occurrence_id: occ_ship_imlm_1516
-  first_name: Guillaume
-  last_name: Giraud
-  rank_as_recorded: matelot
-  birthplace_as_recorded: Martinique
-  residence_as_recorded: Martinique
-  subject_of_as_recorded: King of France
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_3832
-- id: occ_crew_3833
-  source_record_id: sr_imlm_crew_3833
-  ship_occurrence_id: occ_ship_imlm_1516
-  first_name: Etienne
-  last_name: Dupont
-  rank_as_recorded: charpentier
-  birthplace_as_recorded: Nantes
-  residence_as_recorded: Martinique
-  subject_of_as_recorded: King of France
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_3833
-- id: occ_crew_3145
-  source_record_id: sr_imlm_crew_3145
-  ship_occurrence_id: occ_ship_imlm_1278
-  first_name: Michel
-  last_name: Bouyer
-  rank_as_recorded: second capitaine
-  birthplace_as_recorded: Nantes
+  last_name: Bonduell
+  rank_as_recorded: naut
+  birthplace_as_recorded: Dunkirke
   residence_as_recorded: Nantes
-  subject_of_as_recorded: King of France
   signature_recorded: Signed
   assertion_ids:
-  - ast_crew_3145
-- id: occ_crew_3146
-  source_record_id: sr_imlm_crew_3146
-  ship_occurrence_id: occ_ship_imlm_1278
-  first_name: Antoine
-  last_name: Richard
-  rank_as_recorded: matelot
-  birthplace_as_recorded: Rennes
-  residence_as_recorded: Nantes
-  subject_of_as_recorded: King of France
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_3146
-- id: occ_crew_4001
-  source_record_id: sr_imlm_crew_4001
+  - ast_crew_3223
+- id: occ_crew_3996
+  source_record_id: sr_imlm_crew_3996
   ship_occurrence_id: occ_ship_imlm_1582
-  first_name: Juan
-  last_name: Rodriguez
-  rank_as_recorded: patron
-  birthplace_as_recorded: San Agustin
-  residence_as_recorded: San Agustin
-  subject_of_as_recorded: King of Spain
-  signature_recorded: Signed
+  first_name: Salvador
+  last_name: do Morales
+  age_as_recorded: 40
+  rank_as_recorded: nauta
+  birthplace_as_recorded: Teueriss
+  residence_as_recorded: West indies
+  subject_of_as_recorded: king of Spain
+  signature_recorded: Cross
   assertion_ids:
-  - ast_crew_4001
-- id: occ_crew_4002
-  source_record_id: sr_imlm_crew_4002
+  - ast_crew_3996
+- id: occ_crew_3997
+  source_record_id: sr_imlm_crew_3997
   ship_occurrence_id: occ_ship_imlm_1582
-  first_name: Manuel
-  last_name: Gomez
-  rank_as_recorded: marinero
-  birthplace_as_recorded: La Habana
-  residence_as_recorded: San Agustin
-  subject_of_as_recorded: King of Spain
-  signature_recorded: Signed
+  first_name: Sebastian
+  last_name: Hernandez
+  age_as_recorded: 25
+  birthplace_as_recorded: Havanna
+  residence_as_recorded: Havanna
+  subject_of_as_recorded: king of Spain
+  signature_recorded: Mark
   assertion_ids:
-  - ast_crew_4002
-- id: occ_crew_4821
-  source_record_id: sr_imlm_crew_4821
+  - ast_crew_3997
+- id: occ_crew_4845
+  source_record_id: sr_imlm_crew_4845
   ship_occurrence_id: occ_ship_imlm_1964
-  first_name: Honoré
-  last_name: Sauveur
-  rank_as_recorded: capitaine
+  first_name: Abat
+  last_name: Sabature
+  rank_as_recorded: second captain
+  birthplace_as_recorded: Toulon
+  residence_as_recorded: Toulon
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4845
+- id: occ_crew_4846
+  source_record_id: sr_imlm_crew_4846
+  ship_occurrence_id: occ_ship_imlm_1964
+  first_name: Charles
+  last_name: Pourveniere
+  rank_as_recorded: mate
   birthplace_as_recorded: Marseille
   residence_as_recorded: Marseille
-  subject_of_as_recorded: King of France
+  subject_of_as_recorded: french king
   signature_recorded: Signed
   assertion_ids:
-  - ast_crew_4821
-- id: occ_crew_4822
-  source_record_id: sr_imlm_crew_4822
-  ship_occurrence_id: occ_ship_imlm_1964
-  first_name: Laurent
-  last_name: Blanc
-  rank_as_recorded: pilote
-  birthplace_as_recorded: Toulon
-  residence_as_recorded: Marseille
-  subject_of_as_recorded: King of France
-  signature_recorded: Signed
-  assertion_ids:
-  - ast_crew_4822
-- id: occ_crew_4873
-  source_record_id: sr_imlm_crew_4873
+  - ast_crew_4846
+- id: occ_crew_4882
+  source_record_id: sr_imlm_crew_4882
   ship_occurrence_id: occ_ship_imlm_1982
-  first_name: William
-  last_name: Horwood
-  rank_as_recorded: master
-  birthplace_as_recorded: Bideford
-  residence_as_recorded: Bideford
+  first_name: Richard
+  last_name: Pearle
+  rank_as_recorded: magister navis
+  birthplace_as_recorded: three miles from Borustable in Devon
+  residence_as_recorded: near Biddeford
   subject_of_as_recorded: Queen of Great Britain
   signature_recorded: Signed
   assertion_ids:
-  - ast_crew_4873
-- id: occ_crew_4874
-  source_record_id: sr_imlm_crew_4874
+  - ast_crew_4882
+- id: occ_crew_4883
+  source_record_id: sr_imlm_crew_4883
   ship_occurrence_id: occ_ship_imlm_1982
   first_name: John
-  last_name: Dennis
-  rank_as_recorded: naut
-  birthplace_as_recorded: Appledore
-  residence_as_recorded: Bideford
+  last_name: Whitson
+  age_as_recorded: 30
+  rank_as_recorded: nauta
+  birthplace_as_recorded: Biddeford
+  residence_as_recorded: Biddeford
   subject_of_as_recorded: Queen of Great Britain
   signature_recorded: Signed
   assertion_ids:
-  - ast_crew_4874
+  - ast_crew_4883
 - id: occ_crew_2450
   source_record_id: sr_imlm_crew_2450
   ship_occurrence_id: occ_ship_imlm_961
