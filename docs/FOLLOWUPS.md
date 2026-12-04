@@ -13,8 +13,8 @@
 ## Data
 - [x] design place-alias authority table (Completed in Packet 13: `data/mapping/place_aliases.yml`);
 - [x] design ship-resolution evidence rubric (Completed in Packet 13: `docs/SHIP_RESOLUTION_RUBRIC.md` & `data/pipeline/resolution/ship_rubric.py`);
-- [x] define source-coverage schema (Completed in Packet 5; expanded to 3 sources in Packet 14);
-- define field/component-level rights storage;
+- [x] define source-coverage schema (Completed in Packet 5; expanded to 3 sources in Packet 14 and surfaced in UI in Packet 15);
+- [x] define field/component-level rights storage (Completed in Packet 17: structured `component_rights` on all 12 sources + validator/negative-test enforcement);
 - when material-afterlife work begins, formalize `ship_loss_event`, `wreck_site`, `ship_wreck_resolution`, `archaeological_investigation`, `museum_object`, and custody/ownership distinctions;
 - ensure wreck geometry supports separate private/source precision and public/generalized/withheld precision.
 

@@ -197,6 +197,30 @@ export interface PublishedRouteFeatureCollection {
   archival_routes?: PublishedArchivalRoute[];
 }
 
+export interface ComponentRightsEntry {
+  component:
+    | "finding_aid_metadata"
+    | "dataset_factual_rows"
+    | "digitized_scans"
+    | "cartographic_raster"
+    | "archival_manuscript"
+    | "published_transcription";
+  rights_state:
+    | "cc0_public_domain"
+    | "public_domain"
+    | "open_data_commons_dbcl"
+    | "open_access_research"
+    | "non_commercial_link_only"
+    | "restricted_upstream";
+  hosting_policy:
+    | "publish_derived"
+    | "host_public_domain"
+    | "link_only_do_not_host"
+    | "upstream_reference_only";
+  license_url?: string;
+  notes?: string;
+}
+
 export interface PublishedSource {
   id: string;
   title: string;
@@ -208,6 +232,7 @@ export interface PublishedSource {
   public_use_basis: string;
   attribution_required: boolean;
   credit_line: string;
+  component_rights?: ComponentRightsEntry[];
   notes?: string;
 }
 

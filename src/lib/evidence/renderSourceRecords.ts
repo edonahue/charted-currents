@@ -201,6 +201,26 @@ export function renderSourceRecords(
     rowRights.append(dtRights, ddRights);
     dl.appendChild(rowRights);
 
+    // Component-level Rights Breakdown (when published)
+    if (source.component_rights && source.component_rights.length > 0) {
+      const rowCompRights = document.createElement("div");
+      rowCompRights.className = "inspector-meta__row";
+      const dtComp = document.createElement("dt");
+      dtComp.textContent = "Component rights";
+      const ddComp = document.createElement("dd");
+      ddComp.setAttribute("data-source-component-rights", String(source.component_rights.length));
+      ddComp.textContent = source.component_rights
+        .map((cr) => {
+          const compLabel = cr.component.replace(/_/g, " ");
+          const stateLabel = cr.rights_state.replace(/_/g, " ");
+          const policyLabel = cr.hosting_policy.replace(/_/g, " ");
+          return `${compLabel}: ${stateLabel} (${policyLabel})`;
+        })
+        .join(" · ");
+      rowCompRights.append(dtComp, ddComp);
+      dl.appendChild(rowCompRights);
+    }
+
     // Source / Record Permalink Row
     if (record?.record_url) {
       const rowLink = document.createElement("div");

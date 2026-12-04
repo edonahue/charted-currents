@@ -11,7 +11,21 @@
       "public_use_basis": "maintainer_approved_small_derived_factual_publication",
       "attribution_required": true,
       "credit_line": "Van Lottum, Jelle. The international maritime labour market in Europe, relational database 1650-1815. UK Data Service SN 852135",
-      "notes": "Directly accessed research dataset; bulk mirroring is outside approved Packet 3 use."
+      "notes": "Directly accessed research dataset; bulk mirroring is outside approved Packet 3 use.",
+      "component_rights": [
+        {
+          "component": "dataset_factual_rows",
+          "rights_state": "open_access_research",
+          "hosting_policy": "publish_derived",
+          "notes": "Small reviewed factual extracts derived from open-access UKDA 852135 CSVs; bulk mirroring excluded."
+        },
+        {
+          "component": "archival_manuscript",
+          "rights_state": "public_domain",
+          "hosting_policy": "upstream_reference_only",
+          "notes": "Underlying TNA HCA 32 manuscripts cited upstream; not independently examined."
+        }
+      ]
     },
     {
       "id": "src_tna_hca_32",
@@ -24,7 +38,15 @@
       "public_use_basis": "open_public_domain",
       "attribution_required": true,
       "credit_line": "The National Archives, Kew",
-      "notes": "Primary legal repository holding original prize manuscripts and papers seized by English privateers and naval vessels. Cited upstream by IMLM (UK Data Service SN 852135) and held in photographic duplicate custody / digital surrogate format by Nationaal Archief, Den Haag (Archive 2.22.24). Physical manuscripts at Kew were not independently examined by Charted Currents."
+      "notes": "Primary legal repository holding original prize manuscripts and papers seized by English privateers and naval vessels. Cited upstream by IMLM (UK Data Service SN 852135) and held in photographic duplicate custody / digital surrogate format by Nationaal Archief, Den Haag (Archive 2.22.24). Physical manuscripts at Kew were not independently examined by Charted Currents.",
+      "component_rights": [
+        {
+          "component": "archival_manuscript",
+          "rights_state": "public_domain",
+          "hosting_policy": "upstream_reference_only",
+          "notes": "Physical manuscripts held at The National Archives, Kew; cited upstream only."
+        }
+      ]
     },
     {
       "id": "src_csp_colonial_vol22",
@@ -37,7 +59,15 @@
       "public_use_basis": "open_public_domain_published_calendar",
       "attribution_required": true,
       "credit_line": "Calendar of State Papers, Colonial Series, America and West Indies, Vol. 22 (1704–1705), ed. Cecil Headlam (London: HMSO, 1916)",
-      "notes": "Published archival calendar entries (Item 1352, 23 Sept 1705, Merchants trading to Jamaica petition to Queen Anne; Item 1361, 5 Oct 1705, Council of Trade and Plantations to Secretary Robert Harley) relating to the privateering capture, petition concerning the Queen's one-eighth share, and naval recapture of the ship Richard and Sarah. Digital content inspected via British History Online. Physical manuscript volumes cited upstream."
+      "notes": "Published archival calendar entries (Item 1352, 23 Sept 1705, Merchants trading to Jamaica petition to Queen Anne; Item 1361, 5 Oct 1705, Council of Trade and Plantations to Secretary Robert Harley) relating to the privateering capture, petition concerning the Queen's one-eighth share, and naval recapture of the ship Richard and Sarah. Digital content inspected via British History Online. Physical manuscript volumes cited upstream.",
+      "component_rights": [
+        {
+          "component": "published_transcription",
+          "rights_state": "public_domain",
+          "hosting_policy": "publish_derived",
+          "notes": "Published 1916 HMSO calendar entries inspected via British History Online."
+        }
+      ]
     },
     {
       "id": "src_tna_co_137",
@@ -50,7 +80,15 @@
       "public_use_basis": "open_public_domain",
       "attribution_required": true,
       "credit_line": "The National Archives, Kew (CO 137)",
-      "notes": "Board of Trade original correspondence for Jamaica. CO 137/7, Nos. 12, 12.i is cited upstream in CSP Colonial Vol. 22, Item 1352. Physical manuscript at Kew was not independently inspected by Charted Currents."
+      "notes": "Board of Trade original correspondence for Jamaica. CO 137/7, Nos. 12, 12.i is cited upstream in CSP Colonial Vol. 22, Item 1352. Physical manuscript at Kew was not independently inspected by Charted Currents.",
+      "component_rights": [
+        {
+          "component": "archival_manuscript",
+          "rights_state": "public_domain",
+          "hosting_policy": "upstream_reference_only",
+          "notes": "Physical Colonial Office correspondence at Kew; cited upstream via CSP Colonial."
+        }
+      ]
     },
     {
       "id": "src_tna_co_138",
@@ -63,7 +101,15 @@
       "public_use_basis": "open_public_domain",
       "attribution_required": true,
       "credit_line": "The National Archives, Kew (CO 138)",
-      "notes": "Board of Trade entry books and correspondence for Jamaica. CO 138/11, pp. 415–419 is cited upstream in CSP Colonial Vol. 22, Items 1352 and 1361. Physical manuscript at Kew was not independently inspected by Charted Currents."
+      "notes": "Board of Trade entry books and correspondence for Jamaica. CO 138/11, pp. 415–419 is cited upstream in CSP Colonial Vol. 22, Items 1352 and 1361. Physical manuscript at Kew was not independently inspected by Charted Currents.",
+      "component_rights": [
+        {
+          "component": "archival_manuscript",
+          "rights_state": "public_domain",
+          "hosting_policy": "upstream_reference_only",
+          "notes": "Physical Colonial Office entry books at Kew; cited upstream via CSP Colonial."
+        }
+      ]
     },
     {
       "id": "src_royal_society_el_l5_117",
@@ -76,7 +122,15 @@
       "public_use_basis": "open_public_domain",
       "attribution_required": true,
       "credit_line": "The Royal Society Archives (EL/L5/117)",
-      "notes": "Contemporary manuscript letter dated 27 June 1692 containing eyewitness observations of the Port Royal earthquake."
+      "notes": "Contemporary manuscript letter dated 27 June 1692 containing eyewitness observations of the Port Royal earthquake.",
+      "component_rights": [
+        {
+          "component": "archival_manuscript",
+          "rights_state": "public_domain",
+          "hosting_policy": "link_only_do_not_host",
+          "notes": "Contemporary 1692 manuscript letter catalogued at the Royal Society Archives."
+        }
+      ]
     },
     {
       "id": "src_royal_society_phil_trans_1694",
@@ -89,7 +143,15 @@
       "public_use_basis": "open_public_domain",
       "attribution_required": true,
       "credit_line": "Philosophical Transactions of the Royal Society, Vol. 18 (1694)",
-      "notes": "Published contemporary letters on the 7 June 1692 earthquake printed in London (DOI: 10.1098/rstl.1694.0017)."
+      "notes": "Published contemporary letters on the 7 June 1692 earthquake printed in London (DOI: 10.1098/rstl.1694.0017).",
+      "component_rights": [
+        {
+          "component": "published_transcription",
+          "rights_state": "public_domain",
+          "hosting_policy": "publish_derived",
+          "notes": "Published 1694 Philosophical Transactions letters (DOI: 10.1098/rstl.1694.0017)."
+        }
+      ]
     },
     {
       "id": "src_loc_g4960_1684",
@@ -102,7 +164,15 @@
       "public_use_basis": "open_public_domain",
       "attribution_required": true,
       "credit_line": "Library of Congress, Geography and Map Division",
-      "notes": "Engraved map created [1684?]; no known copyright restrictions in digitized collection."
+      "notes": "Engraved map created [1684?]; no known copyright restrictions in digitized collection.",
+      "component_rights": [
+        {
+          "component": "cartographic_raster",
+          "rights_state": "public_domain",
+          "hosting_policy": "host_public_domain",
+          "notes": "Library of Congress Geography and Map Division public-domain engraved map [1684?]."
+        }
+      ]
     },
     {
       "id": "src_loc_g4390_1715",
@@ -116,7 +186,15 @@
       "public_use_basis": "open_public_domain",
       "attribution_required": true,
       "credit_line": "Library of Congress, Geography and Map Division",
-      "notes": "Engraved regional chart of the Greater Caribbean, trade winds, and Spanish fleet tracks, [1715?]. Imprint: Printed for Tho: Bowles in St. Pauls Church Yard and Iohn Bowles at the Black Horse in Cornhill."
+      "notes": "Engraved regional chart of the Greater Caribbean, trade winds, and Spanish fleet tracks, [1715?]. Imprint: Printed for Tho: Bowles in St. Pauls Church Yard and Iohn Bowles at the Black Horse in Cornhill.",
+      "component_rights": [
+        {
+          "component": "cartographic_raster",
+          "rights_state": "public_domain",
+          "hosting_policy": "host_public_domain",
+          "notes": "Library of Congress Geography and Map Division public-domain Herman Moll chart [1715?]."
+        }
+      ]
     },
     {
       "id": "src_crespo_dyncoopnet",
@@ -129,7 +207,22 @@
       "public_use_basis": "maintainer_approved_small_derived_factual_publication",
       "attribution_required": true,
       "credit_line": "Crespo Solana, Ana. CrespoDynCoopNet DATA Collections. Digital.CSIC, doi:10.20350/digitalCSIC/212 (ODC-DbCL)",
-      "notes": "Directly accessed research database on Spanish Atlantic trade networks. Upstream archival citations reference the Archivo General de Indias."
+      "notes": "Directly accessed research database on Spanish Atlantic trade networks. Upstream archival citations reference the Archivo General de Indias.",
+      "component_rights": [
+        {
+          "component": "dataset_factual_rows",
+          "rights_state": "open_data_commons_dbcl",
+          "hosting_policy": "publish_derived",
+          "license_url": "http://opendatacommons.org/licenses/dbcl/1.0/",
+          "notes": "Small reviewed factual extracts derived from CrespoDynCoopNet MDB under ODC-DbCL 1.0."
+        },
+        {
+          "component": "archival_manuscript",
+          "rights_state": "public_domain",
+          "hosting_policy": "upstream_reference_only",
+          "notes": "Underlying AGI CONTRATACION registers cited upstream."
+        }
+      ]
     },
     {
       "id": "src_pares_agi",
@@ -142,7 +235,15 @@
       "public_use_basis": "open_public_domain_spanish_state_archives",
       "attribution_required": true,
       "credit_line": "Ministerio de Cultura / Archivo General de Indias / Portal de Archivos Españoles (PARES)",
-      "notes": "Upstream Spanish archival holding preserving Casa de la Contratación fleet registers and dispatch records."
+      "notes": "Upstream Spanish archival holding preserving Casa de la Contratación fleet registers and dispatch records.",
+      "component_rights": [
+        {
+          "component": "archival_manuscript",
+          "rights_state": "public_domain",
+          "hosting_policy": "upstream_reference_only",
+          "notes": "Upstream Spanish State Archives (AGI / PARES) holding."
+        }
+      ]
     },
     {
       "id": "src_na_2_22_24_sailing_letters",
@@ -155,7 +256,22 @@
       "public_use_basis": "open_metadata_and_persistent_handle_surrogates",
       "attribution_required": true,
       "credit_line": "Nationaal Archief, Den Haag / The National Archives, Kew, Archive 2.22.24 (High Court of Admiralty: Prize Papers / Sailing Letters)",
-      "notes": "Digital photographic duplicate collection and finding aid created by Nationaal Archief in cooperation with The National Archives (UK). EAD finding aid metadata is CC0; digital scans carry an institutional non-commercial use restriction and are accessed via persistent handle rather than hosted. Underlying manuscripts are 17th-century High Court of Admiralty records seized in prize causes."
+      "notes": "Digital photographic duplicate collection and finding aid created by Nationaal Archief in cooperation with The National Archives (UK). EAD finding aid metadata is CC0; digital scans carry an institutional non-commercial use restriction and are accessed via persistent handle rather than hosted. Underlying manuscripts are 17th-century High Court of Admiralty records seized in prize causes.",
+      "component_rights": [
+        {
+          "component": "finding_aid_metadata",
+          "rights_state": "cc0_public_domain",
+          "hosting_policy": "publish_derived",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "notes": "Nationaal Archief 2.22.24 EAD XML finding-aid metadata released under CC0 1.0."
+        },
+        {
+          "component": "digitized_scans",
+          "rights_state": "non_commercial_link_only",
+          "hosting_policy": "link_only_do_not_host",
+          "notes": "Digitized TNA HCA 32 scans carry an institutional non-commercial use restriction; linked via persistent hdl.handle.net handles and never hosted locally."
+        }
+      ]
     }
   ],
   "source_records": [

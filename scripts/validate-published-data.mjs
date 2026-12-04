@@ -59,6 +59,31 @@ const VALID_ATTESTATION_RELATIONSHIPS = new Set([
   "catalogue_title_variant",
 ]);
 
+const VALID_RIGHTS_COMPONENTS = new Set([
+  "finding_aid_metadata",
+  "dataset_factual_rows",
+  "digitized_scans",
+  "cartographic_raster",
+  "archival_manuscript",
+  "published_transcription",
+]);
+
+const VALID_COMPONENT_RIGHTS_STATES = new Set([
+  "cc0_public_domain",
+  "public_domain",
+  "open_data_commons_dbcl",
+  "open_access_research",
+  "non_commercial_link_only",
+  "restricted_upstream",
+]);
+
+const VALID_HOSTING_POLICIES = new Set([
+  "publish_derived",
+  "host_public_domain",
+  "link_only_do_not_host",
+  "upstream_reference_only",
+]);
+
 export function validatePublishedData(dataDir = targetDir, isSilent = false) {
   let errorCount = 0;
 
@@ -100,6 +125,20 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     assert(typeof src.holding_institution === "string", `Source ${src.id} missing holding_institution`);
     assert(typeof src.rights_posture === "string", `Source ${src.id} missing rights_posture`);
     assert(src.rights_posture !== "unknown_review_required", `Source ${src.id} cannot be unknown_review_required`);
+    if (src.component_rights !== undefined) {
+      assert(Array.isArray(src.component_rights) && src.component_rights.length > 0, `Source ${src.id} component_rights must be a non-empty array`);
+      for (const cr of src.component_rights || []) {
+        assert(VALID_RIGHTS_COMPONENTS.has(cr.component), `Source ${src.id} has invalid component_rights component: ${cr.component}`);
+        assert(VALID_COMPONENT_RIGHTS_STATES.has(cr.rights_state), `Source ${src.id} has invalid component_rights rights_state: ${cr.rights_state}`);
+        assert(VALID_HOSTING_POLICIES.has(cr.hosting_policy), `Source ${src.id} has invalid component_rights hosting_policy: ${cr.hosting_policy}`);
+        if (cr.rights_state === "non_commercial_link_only" || cr.rights_state === "restricted_upstream") {
+          assert(
+            cr.hosting_policy === "link_only_do_not_host" || cr.hosting_policy === "upstream_reference_only",
+            `Source ${src.id} component '${cr.component}' with rights_state '${cr.rights_state}' cannot use hosting_policy '${cr.hosting_policy}'`
+          );
+        }
+      }
+    }
   }
 
   const sourceRecordIds = new Set();
