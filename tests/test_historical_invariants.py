@@ -256,9 +256,9 @@ class TestHistoricalInvariants(unittest.TestCase):
         for sid in expected_ship_ids:
             self.assertNotIn(sid, route_vessel_ids, f"Packet 14 ship must not have fabricated route: {sid}")
 
-        # Verify 21 total persons (17 prior + 4 Packet 21 Crespo masters)
+        # Verify 31 total persons (21 prior + 10 Packet 22 Crew.csv-verified IMLM masters/captains)
         persons = self.entities.get("persons", [])
-        self.assertEqual(len(persons), 21, f"Expected 21 persons, found {len(persons)}")
+        self.assertEqual(len(persons), 31, f"Expected 31 persons, found {len(persons)}")
         persons_by_id = {p["id"]: p for p in persons}
         for pid in (
             "person_marvin_chantreau_1705",
