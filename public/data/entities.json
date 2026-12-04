@@ -1705,6 +1705,174 @@
       "raw_construction_place": "french built",
       "reported_owner_residence": "Martinicoe",
       "recorded_capture_location": "Guernsey"
+    },
+    {
+      "id": "occ_ship_crespo_4494",
+      "source_record_id": "sr_crespo_navio_4494",
+      "raw_name": "Eyland Curaçao",
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "Curaçao",
+      "recorded_voyage_destination": "Amsterdam",
+      "recorded_year": 1716,
+      "recorded_master": "Elías Pietersz",
+      "recorded_goods_summary": "22150 libras de madera, 64 libras de madera de Sta. Marta y 20000 libras de Coro ; 984 zurrones y 127 sacos de cacao ; 209 canastass de tabaco de Barinas, 25 de Puerto Rico y 8 canasta más ; 186 pipas de azúcar moscabado y 79 pipas de azúcar ; 59 balas de algodón ; 34 vat, 1 caja, 1 pipam y 4 cajas de añil ; 2 pipas de limón ; 1 caja de carey ; 3 vat. De cobre-estaño ; 1 vat de cobre ; 3 balas de zarzaparrila",
+      "recorded_goods_value_text": null,
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_3392",
+        "occ_goods_crespo_3393",
+        "occ_goods_crespo_3394",
+        "occ_goods_crespo_3395",
+        "occ_goods_crespo_3396",
+        "occ_goods_crespo_3397",
+        "occ_goods_crespo_3398",
+        "occ_goods_crespo_3399",
+        "occ_goods_crespo_3400",
+        "occ_goods_crespo_3401",
+        "occ_goods_crespo_3402",
+        "occ_goods_crespo_3403",
+        "occ_goods_crespo_3404",
+        "occ_goods_crespo_3405",
+        "occ_goods_crespo_3406",
+        "occ_goods_crespo_3407",
+        "occ_goods_crespo_3408",
+        "occ_goods_crespo_3409",
+        "occ_goods_crespo_3410",
+        "occ_goods_crespo_3411"
+      ],
+      "assertion_ids": [
+        "ast_crespo_4494_name",
+        "ast_crespo_4494_year",
+        "ast_crespo_4494_master",
+        "ast_crespo_4494_dep",
+        "ast_crespo_4494_arr",
+        "ast_crespo_4494_fuente",
+        "ast_crespo_4494_goods_summary"
+      ],
+      "fleet_convoy": {
+        "native_fleet_id": 189,
+        "source_record_id": "sr_crespo_flota_189",
+        "assertion_ids": [
+          "ast_crespo_flota_189_title"
+        ],
+        "fleet_title": "Barco Holandés",
+        "commander_display": "Dutch Carrier Context",
+        "fleet_origin": "Curazao",
+        "fleet_destination": "Amsterdam",
+        "year": 1716
+      },
+      "fleet_convoy_display": "Barco Holandés (Dutch Transatlantic Trade)"
+    },
+    {
+      "id": "occ_ship_crespo_4495",
+      "source_record_id": "sr_crespo_navio_4495",
+      "raw_name": "Vrouw Maria",
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "Curaçao",
+      "recorded_voyage_destination": "Amsterdam",
+      "recorded_year": 1727,
+      "recorded_master": "Steven van  Lyst",
+      "recorded_goods_summary": "120030 libras de madera de Río Hacha ; 212 vigas ; 991 zurrones y 39 sacos de cacao ; 257 canastas tabaco y 233 paquetes y 23 pipas de tabaco de Puerto Rico ; 2069 cueros de Caracas y 3370 piezas más ; 19 balas de Algodón de Curaçao y 3 balas más ; 4 vat de añil ; 18 pipas de jugo de limón ; 1 vat. De carey",
+      "recorded_goods_value_text": null,
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_3933",
+        "occ_goods_crespo_3934",
+        "occ_goods_crespo_3935",
+        "occ_goods_crespo_3936",
+        "occ_goods_crespo_3937",
+        "occ_goods_crespo_3938",
+        "occ_goods_crespo_3939",
+        "occ_goods_crespo_3940",
+        "occ_goods_crespo_3941",
+        "occ_goods_crespo_3942",
+        "occ_goods_crespo_3943",
+        "occ_goods_crespo_3944",
+        "occ_goods_crespo_3945",
+        "occ_goods_crespo_3946"
+      ],
+      "assertion_ids": [
+        "ast_crespo_4495_name",
+        "ast_crespo_4495_year",
+        "ast_crespo_4495_master",
+        "ast_crespo_4495_dep",
+        "ast_crespo_4495_arr",
+        "ast_crespo_4495_fuente",
+        "ast_crespo_4495_goods_summary"
+      ],
+      "fleet_convoy": {
+        "native_fleet_id": 189,
+        "source_record_id": "sr_crespo_flota_189",
+        "assertion_ids": [
+          "ast_crespo_flota_189_title"
+        ],
+        "fleet_title": "Barco Holandés",
+        "commander_display": "Dutch Carrier Context",
+        "fleet_origin": "Curazao",
+        "fleet_destination": "Amsterdam",
+        "year": 1727
+      },
+      "fleet_convoy_display": "Barco Holandés (Dutch Transatlantic Trade)"
+    },
+    {
+      "id": "occ_ship_crespo_5007",
+      "source_record_id": "sr_crespo_navio_5007",
+      "raw_name": "Catalina*",
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "Curaçao",
+      "recorded_voyage_destination": "Amsterdam",
+      "recorded_year": 1718,
+      "recorded_master": "Juan Apkens",
+      "recorded_goods_summary": "780 cueros ; dos barricas, un toonel y 150 zurrones de cacao ; 35 sacos de tabaco en polvo ; un barril de tabaco en hojas ; 27 barriles de azúcar parda ; 10000 libras de palo brasilete",
+      "recorded_goods_value_text": null,
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_1261",
+        "occ_goods_crespo_1262",
+        "occ_goods_crespo_1263",
+        "occ_goods_crespo_1264",
+        "occ_goods_crespo_1265",
+        "occ_goods_crespo_1266",
+        "occ_goods_crespo_1267",
+        "occ_goods_crespo_1268"
+      ],
+      "assertion_ids": [
+        "ast_crespo_5007_name",
+        "ast_crespo_5007_year",
+        "ast_crespo_5007_master",
+        "ast_crespo_5007_dep",
+        "ast_crespo_5007_arr",
+        "ast_crespo_5007_fuente",
+        "ast_crespo_5007_goods_summary",
+        "ast_crespo_5007_capture"
+      ],
+      "recorded_capture_location": "entre las islas Catalina y la Saona",
+      "recorded_capture_date": "1718"
+    },
+    {
+      "id": "occ_ship_crespo_4998",
+      "source_record_id": "sr_crespo_navio_4998",
+      "raw_name": "Nuestra Señora de la Esperanza, San Antonio y las Animas*",
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "Caracas",
+      "recorded_voyage_destination": "Cádiz",
+      "recorded_year": 1725,
+      "recorded_master": "Antonio Chávez",
+      "recorded_goods_summary": "2499 fanegas y 19 libras de cacao en grano ; 27 cajones de pasta de chocolate ; 1042 pesos y 4 reales de plata acuñada",
+      "recorded_goods_value_text": null,
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_3200",
+        "occ_goods_crespo_3201",
+        "occ_goods_crespo_3202",
+        "occ_goods_crespo_3203",
+        "occ_goods_crespo_3204"
+      ],
+      "assertion_ids": [
+        "ast_crespo_4998_name",
+        "ast_crespo_4998_year",
+        "ast_crespo_4998_master",
+        "ast_crespo_4998_dep",
+        "ast_crespo_4998_arr",
+        "ast_crespo_4998_fuente",
+        "ast_crespo_4998_goods_summary"
+      ]
     }
   ],
   "crew_occurrences": [
@@ -2910,6 +3078,78 @@
         "ast_crespo_6087_arr"
       ],
       "year_end_as_recorded": 1675
+    },
+    {
+      "id": "occ_person_crespo_4494_master",
+      "source_record_id": "sr_crespo_navio_4494",
+      "raw_name": "Elías Pietersz",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "vessel_name_raw": "Eyland Curaçao",
+      "year_as_recorded": 1716,
+      "departure_place_raw": "Curaçao",
+      "arrival_place_raw": "Amsterdam",
+      "assertion_ids": [
+        "ast_crespo_4494_name",
+        "ast_crespo_4494_year",
+        "ast_crespo_4494_master",
+        "ast_crespo_4494_dep",
+        "ast_crespo_4494_arr"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_4495_master",
+      "source_record_id": "sr_crespo_navio_4495",
+      "raw_name": "Steven van  Lyst",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "vessel_name_raw": "Vrouw Maria",
+      "year_as_recorded": 1727,
+      "departure_place_raw": "Curaçao",
+      "arrival_place_raw": "Amsterdam",
+      "assertion_ids": [
+        "ast_crespo_4495_name",
+        "ast_crespo_4495_year",
+        "ast_crespo_4495_master",
+        "ast_crespo_4495_dep",
+        "ast_crespo_4495_arr"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_5007_master",
+      "source_record_id": "sr_crespo_navio_5007",
+      "raw_name": "Juan Apkens",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "vessel_name_raw": "Catalina*",
+      "year_as_recorded": 1718,
+      "departure_place_raw": "Curaçao",
+      "arrival_place_raw": "Amsterdam",
+      "assertion_ids": [
+        "ast_crespo_5007_name",
+        "ast_crespo_5007_year",
+        "ast_crespo_5007_master",
+        "ast_crespo_5007_dep",
+        "ast_crespo_5007_arr"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_4998_master",
+      "source_record_id": "sr_crespo_navio_4998",
+      "raw_name": "Antonio Chávez",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_4998",
+      "vessel_name_raw": "Nuestra Señora de la Esperanza, San Antonio y las Animas*",
+      "year_as_recorded": 1725,
+      "departure_place_raw": "Caracas",
+      "arrival_place_raw": "Cádiz",
+      "assertion_ids": [
+        "ast_crespo_4998_name",
+        "ast_crespo_4998_year",
+        "ast_crespo_4998_master",
+        "ast_crespo_4998_dep",
+        "ast_crespo_4998_arr"
+      ]
     }
   ],
   "goods_occurrences": [
@@ -6557,6 +6797,1028 @@
         "ast_crespo_merc_4785_measure",
         "ast_crespo_merc_4785_facet"
       ]
+    },
+    {
+      "id": "occ_goods_crespo_3392",
+      "source_record_id": "sr_crespo_merc_3392",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 458,
+      "recorded_commodity_label": "Madera",
+      "commodity_facet": null,
+      "raw_quantity": 22150,
+      "parsed_quantity": 22150,
+      "measure_ref_key": 36,
+      "recorded_measure_label": "Libra",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3392_fk",
+        "ast_crespo_merc_3392_qty",
+        "ast_crespo_merc_3392_meas",
+        "ast_crespo_merc_3392_commodity",
+        "ast_crespo_merc_3392_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3393",
+      "source_record_id": "sr_crespo_merc_3393",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 238,
+      "recorded_commodity_label": "Madera de Sta. Marta",
+      "commodity_facet": null,
+      "raw_quantity": 64,
+      "parsed_quantity": 64,
+      "measure_ref_key": 36,
+      "recorded_measure_label": "Libra",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3393_fk",
+        "ast_crespo_merc_3393_qty",
+        "ast_crespo_merc_3393_meas",
+        "ast_crespo_merc_3393_commodity",
+        "ast_crespo_merc_3393_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3394",
+      "source_record_id": "sr_crespo_merc_3394",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 509,
+      "recorded_commodity_label": "Madera de Coro",
+      "commodity_facet": null,
+      "raw_quantity": 20000,
+      "parsed_quantity": 20000,
+      "measure_ref_key": 36,
+      "recorded_measure_label": "Libra",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3394_fk",
+        "ast_crespo_merc_3394_qty",
+        "ast_crespo_merc_3394_meas",
+        "ast_crespo_merc_3394_commodity",
+        "ast_crespo_merc_3394_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3395",
+      "source_record_id": "sr_crespo_merc_3395",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 984,
+      "parsed_quantity": 984,
+      "measure_ref_key": 90,
+      "recorded_measure_label": "Zurrón",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3395_fk",
+        "ast_crespo_merc_3395_qty",
+        "ast_crespo_merc_3395_meas",
+        "ast_crespo_merc_3395_commodity",
+        "ast_crespo_merc_3395_measure",
+        "ast_crespo_merc_3395_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3396",
+      "source_record_id": "sr_crespo_merc_3396",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 127,
+      "parsed_quantity": 127,
+      "measure_ref_key": 62,
+      "recorded_measure_label": "Saco",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3396_fk",
+        "ast_crespo_merc_3396_qty",
+        "ast_crespo_merc_3396_meas",
+        "ast_crespo_merc_3396_commodity",
+        "ast_crespo_merc_3396_measure",
+        "ast_crespo_merc_3396_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3397",
+      "source_record_id": "sr_crespo_merc_3397",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 372,
+      "recorded_commodity_label": "Tabaco de Barinas",
+      "commodity_facet": "tobacco",
+      "raw_quantity": 209,
+      "parsed_quantity": 209,
+      "measure_ref_key": 20,
+      "recorded_measure_label": "Canasta",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3397_fk",
+        "ast_crespo_merc_3397_qty",
+        "ast_crespo_merc_3397_meas",
+        "ast_crespo_merc_3397_commodity",
+        "ast_crespo_merc_3397_measure",
+        "ast_crespo_merc_3397_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3398",
+      "source_record_id": "sr_crespo_merc_3398",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 373,
+      "recorded_commodity_label": "Tabaco de Puerto Rico",
+      "commodity_facet": "tobacco",
+      "raw_quantity": 25,
+      "parsed_quantity": 25,
+      "measure_ref_key": 20,
+      "recorded_measure_label": "Canasta",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3398_fk",
+        "ast_crespo_merc_3398_qty",
+        "ast_crespo_merc_3398_meas",
+        "ast_crespo_merc_3398_commodity",
+        "ast_crespo_merc_3398_measure",
+        "ast_crespo_merc_3398_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3399",
+      "source_record_id": "sr_crespo_merc_3399",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 371,
+      "recorded_commodity_label": "Tabaco",
+      "commodity_facet": "tobacco",
+      "raw_quantity": 8,
+      "parsed_quantity": 8,
+      "measure_ref_key": 20,
+      "recorded_measure_label": "Canasta",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3399_fk",
+        "ast_crespo_merc_3399_qty",
+        "ast_crespo_merc_3399_meas",
+        "ast_crespo_merc_3399_commodity",
+        "ast_crespo_merc_3399_measure",
+        "ast_crespo_merc_3399_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3400",
+      "source_record_id": "sr_crespo_merc_3400",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 46,
+      "recorded_commodity_label": "Azúcar moscabado",
+      "commodity_facet": "sugar",
+      "raw_quantity": 186,
+      "parsed_quantity": 186,
+      "measure_ref_key": 55,
+      "recorded_measure_label": "Pipa",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3400_fk",
+        "ast_crespo_merc_3400_qty",
+        "ast_crespo_merc_3400_meas",
+        "ast_crespo_merc_3400_commodity",
+        "ast_crespo_merc_3400_measure",
+        "ast_crespo_merc_3400_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3401",
+      "source_record_id": "sr_crespo_merc_3401",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 40,
+      "recorded_commodity_label": "Azúcar",
+      "commodity_facet": "sugar",
+      "raw_quantity": 79,
+      "parsed_quantity": 79,
+      "measure_ref_key": 55,
+      "recorded_measure_label": "Pipa",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3401_fk",
+        "ast_crespo_merc_3401_qty",
+        "ast_crespo_merc_3401_meas",
+        "ast_crespo_merc_3401_commodity",
+        "ast_crespo_merc_3401_measure",
+        "ast_crespo_merc_3401_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3402",
+      "source_record_id": "sr_crespo_merc_3402",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 440,
+      "recorded_commodity_label": "Algodón",
+      "commodity_facet": "cotton",
+      "raw_quantity": 59,
+      "parsed_quantity": 59,
+      "measure_ref_key": 6,
+      "recorded_measure_label": "Bala",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3402_fk",
+        "ast_crespo_merc_3402_qty",
+        "ast_crespo_merc_3402_meas",
+        "ast_crespo_merc_3402_commodity",
+        "ast_crespo_merc_3402_measure",
+        "ast_crespo_merc_3402_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3403",
+      "source_record_id": "sr_crespo_merc_3403",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 29,
+      "recorded_commodity_label": "Añil",
+      "commodity_facet": "indigo",
+      "raw_quantity": 34,
+      "parsed_quantity": 34,
+      "measure_ref_key": 102,
+      "recorded_measure_label": "Vat.",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3403_fk",
+        "ast_crespo_merc_3403_qty",
+        "ast_crespo_merc_3403_meas",
+        "ast_crespo_merc_3403_commodity",
+        "ast_crespo_merc_3403_measure",
+        "ast_crespo_merc_3403_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3404",
+      "source_record_id": "sr_crespo_merc_3404",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 29,
+      "recorded_commodity_label": "Añil",
+      "commodity_facet": "indigo",
+      "raw_quantity": 1,
+      "parsed_quantity": 1,
+      "measure_ref_key": 16,
+      "recorded_measure_label": "Caja",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3404_fk",
+        "ast_crespo_merc_3404_qty",
+        "ast_crespo_merc_3404_meas",
+        "ast_crespo_merc_3404_commodity",
+        "ast_crespo_merc_3404_measure",
+        "ast_crespo_merc_3404_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3405",
+      "source_record_id": "sr_crespo_merc_3405",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 29,
+      "recorded_commodity_label": "Añil",
+      "commodity_facet": "indigo",
+      "raw_quantity": 1,
+      "parsed_quantity": 1,
+      "measure_ref_key": 55,
+      "recorded_measure_label": "Pipa",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3405_fk",
+        "ast_crespo_merc_3405_qty",
+        "ast_crespo_merc_3405_meas",
+        "ast_crespo_merc_3405_commodity",
+        "ast_crespo_merc_3405_measure",
+        "ast_crespo_merc_3405_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3406",
+      "source_record_id": "sr_crespo_merc_3406",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 29,
+      "recorded_commodity_label": "Añil",
+      "commodity_facet": "indigo",
+      "raw_quantity": 4,
+      "parsed_quantity": 4,
+      "measure_ref_key": 16,
+      "recorded_measure_label": "Caja",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3406_fk",
+        "ast_crespo_merc_3406_qty",
+        "ast_crespo_merc_3406_meas",
+        "ast_crespo_merc_3406_commodity",
+        "ast_crespo_merc_3406_measure",
+        "ast_crespo_merc_3406_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3407",
+      "source_record_id": "sr_crespo_merc_3407",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 221,
+      "recorded_commodity_label": "Limón",
+      "commodity_facet": null,
+      "raw_quantity": 2,
+      "parsed_quantity": 2,
+      "measure_ref_key": 55,
+      "recorded_measure_label": "Pipa",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3407_fk",
+        "ast_crespo_merc_3407_qty",
+        "ast_crespo_merc_3407_meas",
+        "ast_crespo_merc_3407_commodity",
+        "ast_crespo_merc_3407_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3408",
+      "source_record_id": "sr_crespo_merc_3408",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 88,
+      "recorded_commodity_label": "Carey",
+      "commodity_facet": "tortoiseshell",
+      "raw_quantity": 1,
+      "parsed_quantity": 1,
+      "measure_ref_key": 16,
+      "recorded_measure_label": "Caja",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3408_fk",
+        "ast_crespo_merc_3408_qty",
+        "ast_crespo_merc_3408_meas",
+        "ast_crespo_merc_3408_commodity",
+        "ast_crespo_merc_3408_measure",
+        "ast_crespo_merc_3408_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3409",
+      "source_record_id": "sr_crespo_merc_3409",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 113,
+      "recorded_commodity_label": "Cobre-estaño",
+      "commodity_facet": "copper",
+      "raw_quantity": 3,
+      "parsed_quantity": 3,
+      "measure_ref_key": 102,
+      "recorded_measure_label": "Vat.",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3409_fk",
+        "ast_crespo_merc_3409_qty",
+        "ast_crespo_merc_3409_meas",
+        "ast_crespo_merc_3409_commodity",
+        "ast_crespo_merc_3409_measure",
+        "ast_crespo_merc_3409_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3410",
+      "source_record_id": "sr_crespo_merc_3410",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 111,
+      "recorded_commodity_label": "Cobre",
+      "commodity_facet": "copper",
+      "raw_quantity": 1,
+      "parsed_quantity": 1,
+      "measure_ref_key": 102,
+      "recorded_measure_label": "Vat.",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3410_fk",
+        "ast_crespo_merc_3410_qty",
+        "ast_crespo_merc_3410_meas",
+        "ast_crespo_merc_3410_commodity",
+        "ast_crespo_merc_3410_measure",
+        "ast_crespo_merc_3410_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3411",
+      "source_record_id": "sr_crespo_merc_3411",
+      "ship_occurrence_id": "occ_ship_crespo_4494",
+      "commodity_ref_key": 411,
+      "recorded_commodity_label": "Zarzaparrilla",
+      "commodity_facet": null,
+      "raw_quantity": 3,
+      "parsed_quantity": 3,
+      "measure_ref_key": 6,
+      "recorded_measure_label": "Bala",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3411_fk",
+        "ast_crespo_merc_3411_qty",
+        "ast_crespo_merc_3411_meas",
+        "ast_crespo_merc_3411_commodity",
+        "ast_crespo_merc_3411_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3933",
+      "source_record_id": "sr_crespo_merc_3933",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 235,
+      "recorded_commodity_label": "Madera de Río Hacha",
+      "commodity_facet": null,
+      "raw_quantity": 120030,
+      "parsed_quantity": 120030,
+      "measure_ref_key": 36,
+      "recorded_measure_label": "Libra",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3933_fk",
+        "ast_crespo_merc_3933_qty",
+        "ast_crespo_merc_3933_meas",
+        "ast_crespo_merc_3933_commodity",
+        "ast_crespo_merc_3933_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3934",
+      "source_record_id": "sr_crespo_merc_3934",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 405,
+      "recorded_commodity_label": "Vigas",
+      "commodity_facet": null,
+      "raw_quantity": 212,
+      "parsed_quantity": 212,
+      "measure_ref_key": 96,
+      "recorded_measure_label": "Unidades",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3934_fk",
+        "ast_crespo_merc_3934_qty",
+        "ast_crespo_merc_3934_meas",
+        "ast_crespo_merc_3934_commodity",
+        "ast_crespo_merc_3934_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3935",
+      "source_record_id": "sr_crespo_merc_3935",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 991,
+      "parsed_quantity": 991,
+      "measure_ref_key": 90,
+      "recorded_measure_label": "Zurrón",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3935_fk",
+        "ast_crespo_merc_3935_qty",
+        "ast_crespo_merc_3935_meas",
+        "ast_crespo_merc_3935_commodity",
+        "ast_crespo_merc_3935_measure",
+        "ast_crespo_merc_3935_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3936",
+      "source_record_id": "sr_crespo_merc_3936",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 39,
+      "parsed_quantity": 39,
+      "measure_ref_key": 62,
+      "recorded_measure_label": "Saco",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3936_fk",
+        "ast_crespo_merc_3936_qty",
+        "ast_crespo_merc_3936_meas",
+        "ast_crespo_merc_3936_commodity",
+        "ast_crespo_merc_3936_measure",
+        "ast_crespo_merc_3936_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3937",
+      "source_record_id": "sr_crespo_merc_3937",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 371,
+      "recorded_commodity_label": "Tabaco",
+      "commodity_facet": "tobacco",
+      "raw_quantity": 257,
+      "parsed_quantity": 257,
+      "measure_ref_key": 20,
+      "recorded_measure_label": "Canasta",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3937_fk",
+        "ast_crespo_merc_3937_qty",
+        "ast_crespo_merc_3937_meas",
+        "ast_crespo_merc_3937_commodity",
+        "ast_crespo_merc_3937_measure",
+        "ast_crespo_merc_3937_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3938",
+      "source_record_id": "sr_crespo_merc_3938",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 373,
+      "recorded_commodity_label": "Tabaco de Puerto Rico",
+      "commodity_facet": "tobacco",
+      "raw_quantity": 233,
+      "parsed_quantity": 233,
+      "measure_ref_key": 75,
+      "recorded_measure_label": "Paquete",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3938_fk",
+        "ast_crespo_merc_3938_qty",
+        "ast_crespo_merc_3938_meas",
+        "ast_crespo_merc_3938_commodity",
+        "ast_crespo_merc_3938_measure",
+        "ast_crespo_merc_3938_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3939",
+      "source_record_id": "sr_crespo_merc_3939",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 373,
+      "recorded_commodity_label": "Tabaco de Puerto Rico",
+      "commodity_facet": "tobacco",
+      "raw_quantity": 23,
+      "parsed_quantity": 23,
+      "measure_ref_key": 55,
+      "recorded_measure_label": "Pipa",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3939_fk",
+        "ast_crespo_merc_3939_qty",
+        "ast_crespo_merc_3939_meas",
+        "ast_crespo_merc_3939_commodity",
+        "ast_crespo_merc_3939_measure",
+        "ast_crespo_merc_3939_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3940",
+      "source_record_id": "sr_crespo_merc_3940",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 137,
+      "recorded_commodity_label": "Cueros de Caracas",
+      "commodity_facet": null,
+      "raw_quantity": 2069,
+      "parsed_quantity": 2069,
+      "measure_ref_key": 96,
+      "recorded_measure_label": "Unidades",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3940_fk",
+        "ast_crespo_merc_3940_qty",
+        "ast_crespo_merc_3940_meas",
+        "ast_crespo_merc_3940_commodity",
+        "ast_crespo_merc_3940_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3941",
+      "source_record_id": "sr_crespo_merc_3941",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 137,
+      "recorded_commodity_label": "Cueros de Caracas",
+      "commodity_facet": null,
+      "raw_quantity": 3370,
+      "parsed_quantity": 3370,
+      "measure_ref_key": 96,
+      "recorded_measure_label": "Unidades",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3941_fk",
+        "ast_crespo_merc_3941_qty",
+        "ast_crespo_merc_3941_meas",
+        "ast_crespo_merc_3941_commodity",
+        "ast_crespo_merc_3941_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3942",
+      "source_record_id": "sr_crespo_merc_3942",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 21,
+      "recorded_commodity_label": "Algodón de Curaçao",
+      "commodity_facet": "cotton",
+      "raw_quantity": 19,
+      "parsed_quantity": 19,
+      "measure_ref_key": 6,
+      "recorded_measure_label": "Bala",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3942_fk",
+        "ast_crespo_merc_3942_qty",
+        "ast_crespo_merc_3942_meas",
+        "ast_crespo_merc_3942_commodity",
+        "ast_crespo_merc_3942_measure",
+        "ast_crespo_merc_3942_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3943",
+      "source_record_id": "sr_crespo_merc_3943",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 21,
+      "recorded_commodity_label": "Algodón de Curaçao",
+      "commodity_facet": "cotton",
+      "raw_quantity": 3,
+      "parsed_quantity": 3,
+      "measure_ref_key": 6,
+      "recorded_measure_label": "Bala",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3943_fk",
+        "ast_crespo_merc_3943_qty",
+        "ast_crespo_merc_3943_meas",
+        "ast_crespo_merc_3943_commodity",
+        "ast_crespo_merc_3943_measure",
+        "ast_crespo_merc_3943_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3944",
+      "source_record_id": "sr_crespo_merc_3944",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 29,
+      "recorded_commodity_label": "Añil",
+      "commodity_facet": "indigo",
+      "raw_quantity": 4,
+      "parsed_quantity": 4,
+      "measure_ref_key": 102,
+      "recorded_measure_label": "Vat.",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3944_fk",
+        "ast_crespo_merc_3944_qty",
+        "ast_crespo_merc_3944_meas",
+        "ast_crespo_merc_3944_commodity",
+        "ast_crespo_merc_3944_measure",
+        "ast_crespo_merc_3944_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3945",
+      "source_record_id": "sr_crespo_merc_3945",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 201,
+      "recorded_commodity_label": "Jugo de limón",
+      "commodity_facet": null,
+      "raw_quantity": 18,
+      "parsed_quantity": 18,
+      "measure_ref_key": 55,
+      "recorded_measure_label": "Pipa",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3945_fk",
+        "ast_crespo_merc_3945_qty",
+        "ast_crespo_merc_3945_meas",
+        "ast_crespo_merc_3945_commodity",
+        "ast_crespo_merc_3945_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3946",
+      "source_record_id": "sr_crespo_merc_3946",
+      "ship_occurrence_id": "occ_ship_crespo_4495",
+      "commodity_ref_key": 88,
+      "recorded_commodity_label": "Carey",
+      "commodity_facet": "tortoiseshell",
+      "raw_quantity": 1,
+      "parsed_quantity": 1,
+      "measure_ref_key": 102,
+      "recorded_measure_label": "Vat.",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3946_fk",
+        "ast_crespo_merc_3946_qty",
+        "ast_crespo_merc_3946_meas",
+        "ast_crespo_merc_3946_commodity",
+        "ast_crespo_merc_3946_measure",
+        "ast_crespo_merc_3946_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1261",
+      "source_record_id": "sr_crespo_merc_1261",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "commodity_ref_key": 392,
+      "recorded_commodity_label": "Cuero",
+      "commodity_facet": null,
+      "raw_quantity": 780,
+      "parsed_quantity": 780,
+      "measure_ref_key": 54,
+      "recorded_measure_label": "Pieza",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1261_fk",
+        "ast_crespo_merc_1261_qty",
+        "ast_crespo_merc_1261_meas",
+        "ast_crespo_merc_1261_commodity",
+        "ast_crespo_merc_1261_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1262",
+      "source_record_id": "sr_crespo_merc_1262",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 2,
+      "parsed_quantity": 2,
+      "measure_ref_key": 8,
+      "recorded_measure_label": "Barrica",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1262_fk",
+        "ast_crespo_merc_1262_qty",
+        "ast_crespo_merc_1262_meas",
+        "ast_crespo_merc_1262_commodity",
+        "ast_crespo_merc_1262_measure",
+        "ast_crespo_merc_1262_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1263",
+      "source_record_id": "sr_crespo_merc_1263",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 150,
+      "parsed_quantity": 150,
+      "measure_ref_key": 90,
+      "recorded_measure_label": "Zurrón",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1263_fk",
+        "ast_crespo_merc_1263_qty",
+        "ast_crespo_merc_1263_meas",
+        "ast_crespo_merc_1263_commodity",
+        "ast_crespo_merc_1263_measure",
+        "ast_crespo_merc_1263_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1264",
+      "source_record_id": "sr_crespo_merc_1264",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 1,
+      "parsed_quantity": 1,
+      "measure_ref_key": 71,
+      "recorded_measure_label": "Tonel",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1264_fk",
+        "ast_crespo_merc_1264_qty",
+        "ast_crespo_merc_1264_meas",
+        "ast_crespo_merc_1264_commodity",
+        "ast_crespo_merc_1264_measure",
+        "ast_crespo_merc_1264_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1265",
+      "source_record_id": "sr_crespo_merc_1265",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "commodity_ref_key": 375,
+      "recorded_commodity_label": "Tabaco en Polvo",
+      "commodity_facet": "tobacco",
+      "raw_quantity": 35,
+      "parsed_quantity": 35,
+      "measure_ref_key": 62,
+      "recorded_measure_label": "Saco",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1265_fk",
+        "ast_crespo_merc_1265_qty",
+        "ast_crespo_merc_1265_meas",
+        "ast_crespo_merc_1265_commodity",
+        "ast_crespo_merc_1265_measure",
+        "ast_crespo_merc_1265_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1266",
+      "source_record_id": "sr_crespo_merc_1266",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "commodity_ref_key": 451,
+      "recorded_commodity_label": "Tabaco en Hojas",
+      "commodity_facet": "tobacco",
+      "raw_quantity": 1,
+      "parsed_quantity": 1,
+      "measure_ref_key": 9,
+      "recorded_measure_label": "Barril",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1266_fk",
+        "ast_crespo_merc_1266_qty",
+        "ast_crespo_merc_1266_meas",
+        "ast_crespo_merc_1266_commodity",
+        "ast_crespo_merc_1266_measure",
+        "ast_crespo_merc_1266_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1267",
+      "source_record_id": "sr_crespo_merc_1267",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "commodity_ref_key": 480,
+      "recorded_commodity_label": "Azúcar parda",
+      "commodity_facet": "sugar",
+      "raw_quantity": 27,
+      "parsed_quantity": 27,
+      "measure_ref_key": 9,
+      "recorded_measure_label": "Barril",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1267_fk",
+        "ast_crespo_merc_1267_qty",
+        "ast_crespo_merc_1267_meas",
+        "ast_crespo_merc_1267_commodity",
+        "ast_crespo_merc_1267_measure",
+        "ast_crespo_merc_1267_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1268",
+      "source_record_id": "sr_crespo_merc_1268",
+      "ship_occurrence_id": "occ_ship_crespo_5007",
+      "commodity_ref_key": 481,
+      "recorded_commodity_label": "Palo Brasilete",
+      "commodity_facet": null,
+      "raw_quantity": 1000,
+      "parsed_quantity": 1000,
+      "measure_ref_key": 36,
+      "recorded_measure_label": "Libra",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1268_fk",
+        "ast_crespo_merc_1268_qty",
+        "ast_crespo_merc_1268_meas",
+        "ast_crespo_merc_1268_commodity",
+        "ast_crespo_merc_1268_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3200",
+      "source_record_id": "sr_crespo_merc_3200",
+      "ship_occurrence_id": "occ_ship_crespo_4998",
+      "commodity_ref_key": 506,
+      "recorded_commodity_label": "Cacao en grano",
+      "commodity_facet": "cacao",
+      "raw_quantity": 2499,
+      "parsed_quantity": 2499,
+      "measure_ref_key": 30,
+      "recorded_measure_label": "Fanega",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3200_fk",
+        "ast_crespo_merc_3200_qty",
+        "ast_crespo_merc_3200_meas",
+        "ast_crespo_merc_3200_commodity",
+        "ast_crespo_merc_3200_measure",
+        "ast_crespo_merc_3200_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3201",
+      "source_record_id": "sr_crespo_merc_3201",
+      "ship_occurrence_id": "occ_ship_crespo_4998",
+      "commodity_ref_key": 506,
+      "recorded_commodity_label": "Cacao en grano",
+      "commodity_facet": "cacao",
+      "raw_quantity": 19,
+      "parsed_quantity": 19,
+      "measure_ref_key": 36,
+      "recorded_measure_label": "Libra",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3201_fk",
+        "ast_crespo_merc_3201_qty",
+        "ast_crespo_merc_3201_meas",
+        "ast_crespo_merc_3201_commodity",
+        "ast_crespo_merc_3201_measure",
+        "ast_crespo_merc_3201_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3202",
+      "source_record_id": "sr_crespo_merc_3202",
+      "ship_occurrence_id": "occ_ship_crespo_4998",
+      "commodity_ref_key": 465,
+      "recorded_commodity_label": "Pasta de Chocolate",
+      "commodity_facet": "cacao",
+      "raw_quantity": 27,
+      "parsed_quantity": 27,
+      "measure_ref_key": 17,
+      "recorded_measure_label": "Cajón",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3202_fk",
+        "ast_crespo_merc_3202_qty",
+        "ast_crespo_merc_3202_meas",
+        "ast_crespo_merc_3202_commodity",
+        "ast_crespo_merc_3202_measure",
+        "ast_crespo_merc_3202_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3203",
+      "source_record_id": "sr_crespo_merc_3203",
+      "ship_occurrence_id": "occ_ship_crespo_4998",
+      "commodity_ref_key": 329,
+      "recorded_commodity_label": "Plata acuñada",
+      "commodity_facet": "specie",
+      "raw_quantity": 1042,
+      "parsed_quantity": 1042,
+      "measure_ref_key": 52,
+      "recorded_measure_label": "Peso",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3203_fk",
+        "ast_crespo_merc_3203_qty",
+        "ast_crespo_merc_3203_meas",
+        "ast_crespo_merc_3203_commodity",
+        "ast_crespo_merc_3203_measure",
+        "ast_crespo_merc_3203_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3204",
+      "source_record_id": "sr_crespo_merc_3204",
+      "ship_occurrence_id": "occ_ship_crespo_4998",
+      "commodity_ref_key": 329,
+      "recorded_commodity_label": "Plata acuñada",
+      "commodity_facet": "specie",
+      "raw_quantity": 4,
+      "parsed_quantity": 4,
+      "measure_ref_key": 79,
+      "recorded_measure_label": "Reales",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3204_fk",
+        "ast_crespo_merc_3204_qty",
+        "ast_crespo_merc_3204_meas",
+        "ast_crespo_merc_3204_commodity",
+        "ast_crespo_merc_3204_measure",
+        "ast_crespo_merc_3204_facet"
+      ]
     }
   ],
   "ships": [
@@ -7406,6 +8668,66 @@
       "capture_display": "Guernsey (November 1710)",
       "construction_display": "French built",
       "owner_display": "Martinicoe"
+    },
+    {
+      "id": "ship_crespo_4494",
+      "canonical_name": "Eyland Curaçao (1716)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_4494"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Curaçao → Amsterdam (1716)",
+      "master_display": "Elías Pietersz",
+      "fleet_display": "Barco Holandés",
+      "capture_display": null,
+      "goods_summary_display": "22150 libras de madera, 64 libras de madera de Sta. Marta y 20000 libras de Coro ; 984 zurrones y 127 sacos de cacao ; 209 canastass de tabaco de Barinas, 25 de Puerto Rico y 8 canasta más ; 186 pipas de azúcar moscabado y 79 pipas de azúcar ; 59 balas de algodón ; 34 vat, 1 caja, 1 pipam y 4 cajas de añil ; 2 pipas de limón ; 1 caja de carey ; 3 vat. De cobre-estaño ; 1 vat de cobre ; 3 balas de zarzaparrila",
+      "goods_value_display": null
+    },
+    {
+      "id": "ship_crespo_4495",
+      "canonical_name": "Vrouw Maria (1727)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_4495"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Curaçao → Amsterdam (1727)",
+      "master_display": "Steven van Lyst",
+      "fleet_display": "Barco Holandés",
+      "capture_display": null,
+      "goods_summary_display": "120030 libras de madera de Río Hacha ; 212 vigas ; 991 zurrones y 39 sacos de cacao ; 257 canastas tabaco y 233 paquetes y 23 pipas de tabaco de Puerto Rico ; 2069 cueros de Caracas y 3370 piezas más ; 19 balas de Algodón de Curaçao y 3 balas más ; 4 vat de añil ; 18 pipas de jugo de limón ; 1 vat. De carey",
+      "goods_value_display": null
+    },
+    {
+      "id": "ship_crespo_5007",
+      "canonical_name": "Catalina (1718)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_5007"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Curaçao → Amsterdam (1718)",
+      "master_display": "Juan Apkens",
+      "fleet_display": "Registro Suelto",
+      "capture_display": "Capturada por el corsaio José Gil en diciembre de 1718, entre las islas Catalina y la Saona. Siendo más tarde devuelto todo a sus dueños por orden de la Corona.",
+      "goods_summary_display": "780 cueros ; dos barricas, un toonel y 150 zurrones de cacao ; 35 sacos de tabaco en polvo ; un barril de tabaco en hojas ; 27 barriles de azúcar parda ; 10000 libras de palo brasilete",
+      "goods_value_display": null
+    },
+    {
+      "id": "ship_crespo_4998",
+      "canonical_name": "Nuestra Señora de la Esperanza, San Antonio y las Animas (1725)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_4998"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Caracas → Cádiz (1725)",
+      "master_display": "Antonio Chávez",
+      "fleet_display": "Registro suelto ilegal",
+      "capture_display": null,
+      "goods_summary_display": "2499 fanegas y 19 libras de cacao en grano ; 27 cajones de pasta de chocolate ; 1042 pesos y 4 reales de plata acuñada",
+      "goods_value_display": null
     }
   ],
   "persons": [
@@ -8056,6 +9378,118 @@
         }
       ],
       "notes": "Master of the Santo Cristo de Zalamea y Nuestra Señora de Altagracia (1674–1675, Cádiz -> Santo Domingo) in CrespoDynCoopNet (AGI CONTRATACION, 1225, N.1)."
+    },
+    {
+      "id": "person_crespo_4494_master",
+      "canonical_name": "Elías Pietersz",
+      "raw_source_name": "Elías Pietersz",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1716,
+        1716
+      ],
+      "occurrence_year_range": [
+        1716,
+        1716
+      ],
+      "member_occurrence_years": [
+        1716
+      ],
+      "active_year_range": [
+        1716,
+        1716
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_4494_master"
+      ],
+      "notes": "Documented as master of Eyland Curaçao (Curaçao → Amsterdam, recorded 1716 (23 de diciembre)) in CrespoDynCoopNet TODOSNAVIOS ID 4494 (cited source: Curazao y la Costa de Caracas…/Aizpurua, R. p. 393)."
+    },
+    {
+      "id": "person_crespo_4495_master",
+      "canonical_name": "Steven van Lyst",
+      "raw_source_name": "Steven van  Lyst",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1727,
+        1727
+      ],
+      "occurrence_year_range": [
+        1727,
+        1727
+      ],
+      "member_occurrence_years": [
+        1727
+      ],
+      "active_year_range": [
+        1727,
+        1727
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_4495_master"
+      ],
+      "notes": "Documented as master of Vrouw Maria (Curaçao → Amsterdam, recorded 1727 (30 de noviembre)) in CrespoDynCoopNet TODOSNAVIOS ID 4495 (cited source: Curazao y la Costa de Caracas…/Aizpurua, R. p. 393)."
+    },
+    {
+      "id": "person_crespo_5007_master",
+      "canonical_name": "Juan Apkens",
+      "raw_source_name": "Juan Apkens",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1718,
+        1718
+      ],
+      "occurrence_year_range": [
+        1718,
+        1718
+      ],
+      "member_occurrence_years": [
+        1718
+      ],
+      "active_year_range": [
+        1718,
+        1718
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_5007_master"
+      ],
+      "notes": "Documented as master of Catalina* (Curaçao → Amsterdam, recorded 1718) in CrespoDynCoopNet TODOSNAVIOS ID 5007 (cited source: El contrabando holandés en el Caribe…/ Arauz Monfante, C.A. vol.I, p. 297-298)."
+    },
+    {
+      "id": "person_crespo_4998_master",
+      "canonical_name": "Antonio Chávez",
+      "raw_source_name": "Antonio Chávez",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1725,
+        1725
+      ],
+      "occurrence_year_range": [
+        1725,
+        1725
+      ],
+      "member_occurrence_years": [
+        1725
+      ],
+      "active_year_range": [
+        1725,
+        1725
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_4998_master"
+      ],
+      "notes": "Documented as master of Nuestra Señora de la Esperanza, San Antonio y las Animas* (Caracas → Cádiz, recorded 1725 (Noviembre)) in CrespoDynCoopNet TODOSNAVIOS ID 4998 (cited source: El Contrabando holandés en el Caribe…/ Arauz Monfante, C.A. vol. 1, p. 240)."
     }
   ],
   "entity_resolution_edges": [
@@ -8891,6 +10325,98 @@
         "ast_crespo_6087_master",
         "ast_crespo_6087_dep",
         "ast_crespo_6087_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_4494_master",
+      "target_entity_id": "person_crespo_4494_master",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_crespo_commodity_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4494_name",
+        "ast_crespo_4494_year",
+        "ast_crespo_4494_master",
+        "ast_crespo_4494_dep",
+        "ast_crespo_4494_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_4494",
+      "target_entity_id": "ship_crespo_4494",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_crespo_commodity_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4494_name",
+        "ast_crespo_4494_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_4495_master",
+      "target_entity_id": "person_crespo_4495_master",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_crespo_commodity_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4495_name",
+        "ast_crespo_4495_year",
+        "ast_crespo_4495_master",
+        "ast_crespo_4495_dep",
+        "ast_crespo_4495_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_4495",
+      "target_entity_id": "ship_crespo_4495",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_crespo_commodity_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4495_name",
+        "ast_crespo_4495_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_5007_master",
+      "target_entity_id": "person_crespo_5007_master",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_crespo_commodity_promotion",
+      "evidence_assertions": [
+        "ast_crespo_5007_name",
+        "ast_crespo_5007_year",
+        "ast_crespo_5007_master",
+        "ast_crespo_5007_dep",
+        "ast_crespo_5007_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_5007",
+      "target_entity_id": "ship_crespo_5007",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_crespo_commodity_promotion",
+      "evidence_assertions": [
+        "ast_crespo_5007_name",
+        "ast_crespo_5007_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_4998_master",
+      "target_entity_id": "person_crespo_4998_master",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_crespo_commodity_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4998_name",
+        "ast_crespo_4998_year",
+        "ast_crespo_4998_master",
+        "ast_crespo_4998_dep",
+        "ast_crespo_4998_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_4998",
+      "target_entity_id": "ship_crespo_4998",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_crespo_commodity_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4998_name",
+        "ast_crespo_4998_year"
       ]
     }
   ],
@@ -10603,6 +12129,102 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Martinique → La Rochelle voyage relationship from IMLM 2121; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_4494",
+      "vessel_id": "ship_crespo_4494",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "",
+      "associated_record_year": null,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4494_dep",
+        "ast_crespo_4494_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4495",
+      "vessel_id": "ship_crespo_4495",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "",
+      "associated_record_year": null,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4495_dep",
+        "ast_crespo_4495_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_5007",
+      "vessel_id": "ship_crespo_5007",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "",
+      "associated_record_year": 1718,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "capture_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_5007_dep",
+        "ast_crespo_5007_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4998",
+      "vessel_id": "ship_crespo_4998",
+      "origin_place_id": "place_venezuela",
+      "destination_place_id": "place_cadiz",
+      "date_display": "",
+      "associated_record_year": null,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4998_dep",
+        "ast_crespo_4998_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
     }
   ],
   "visuals": [
@@ -10742,11 +12364,15 @@
           1695,
           1700,
           1706,
+          1716,
+          1718,
           1721,
+          1725,
+          1727,
           1729
         ],
-        "record_count": 16,
-        "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 16 records); non-continuous sample."
+        "record_count": 20,
+        "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 20 records); non-continuous sample."
       }
     },
     {

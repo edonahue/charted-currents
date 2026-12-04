@@ -33,6 +33,10 @@ Begin passively flagging canonical vessels with plausible documented loss/wreck/
 ## Phase 3 — broader Greater Caribbean
 Additional imperial/source traditions, person/merchant networks, commodities, capture/privateering data, richer context.
 
+*Completed Phase 3 Milestones*:
+- Packet 19 (`93bcb70`, PR #21): Multi-Tradition Master & Captain Person Network Expansion — 10 verified masters across IMLM `Crew.csv` and Crespo Carrera registers (corpus `1.2.0`: 17 persons, 21 person occurrences, 75 entity resolution edges). Accepted, merged, and hosted-verified on `https://charted-currents.com/`.
+- Packet 20 (`ae3ce9c`, PR #22, `CORR-20261204-01`): Full 63-row IMLM `crew_occurrences` audit & remediation replacing all 22 mismatched pre-Packet-16 Phase 1 legacy crew rows across 13 ships with exact pinned `Crew.csv` rows, plus `1674–1675` recorded date-range preservation on `person_occurrences` and `tests/test_imlm_crew_fidelity.py` (corpus `1.2.1`). Accepted, merged, and hosted-verified on `https://charted-currents.com/`.
+
 **Secondary material-afterlife lane:** for selected evidence-rich vessels, validate ship-loss events, archaeological wreck-site identities, investigations, recovered objects, and museum/repository links. Prefer a small number of deep examples over comprehensive wreck coverage. `Henrietta Marie` is the preferred first proof if it enters the corpus naturally.
 
 ## Phase 4 — analytical scale

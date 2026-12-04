@@ -686,36 +686,49 @@
         "route_group_id": "route_group_place_curacao_place_amsterdam",
         "constituent_vessel_ids": [
           "ship_crespo_4493",
-          "ship_crespo_4501"
+          "ship_crespo_4501",
+          "ship_crespo_4494",
+          "ship_crespo_4495",
+          "ship_crespo_5007"
         ],
         "constituent_route_ids": [
           "route_crespo_4493",
-          "route_crespo_4501"
+          "route_crespo_4501",
+          "route_crespo_4494",
+          "route_crespo_4495",
+          "route_crespo_5007"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_4493_dep",
           "ast_crespo_4493_arr",
           "ast_crespo_4501_dep",
-          "ast_crespo_4501_arr"
+          "ast_crespo_4501_arr",
+          "ast_crespo_4494_dep",
+          "ast_crespo_4494_arr",
+          "ast_crespo_4495_dep",
+          "ast_crespo_4495_arr",
+          "ast_crespo_5007_dep",
+          "ast_crespo_5007_arr"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
-        "record_count": 2,
+        "record_count": 5,
         "member_years": [
-          1700
+          1700,
+          1718
         ],
         "associated_record_year": 1700,
         "temporal_extent": {
           "start_year": 1700,
-          "end_year": 1700,
+          "end_year": 1718,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Curaçao and Amsterdam."
+        "notes": "Aggregated display edge for 5 documented transatlantic vessel voyages between Curaçao and Amsterdam."
       }
     },
     {
@@ -1540,6 +1553,57 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Saint-Domingue (Hispaniola) and La Rochelle."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_venezuela_place_cadiz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -66.9036,
+            10.4806
+          ],
+          [
+            -6.2886,
+            36.5298
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_venezuela_place_cadiz",
+        "origin_place_id": "place_venezuela",
+        "destination_place_id": "place_cadiz",
+        "origin_name": "Venezuela",
+        "destination_name": "Cádiz",
+        "route_group_id": "route_group_place_venezuela_place_cadiz",
+        "constituent_vessel_ids": [
+          "ship_crespo_4998"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_4998"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_4998_dep",
+          "ast_crespo_4998_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [],
+        "associated_record_year": 1700,
+        "temporal_extent": {
+          "start_year": null,
+          "end_year": null,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Venezuela and Cádiz."
       }
     },
     {
@@ -2712,6 +2776,102 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Martinique → La Rochelle voyage relationship from IMLM 2121; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_4494",
+      "vessel_id": "ship_crespo_4494",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "",
+      "associated_record_year": null,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4494_dep",
+        "ast_crespo_4494_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4495",
+      "vessel_id": "ship_crespo_4495",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "",
+      "associated_record_year": null,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4495_dep",
+        "ast_crespo_4495_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_5007",
+      "vessel_id": "ship_crespo_5007",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "",
+      "associated_record_year": 1718,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "capture_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_5007_dep",
+        "ast_crespo_5007_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4998",
+      "vessel_id": "ship_crespo_4998",
+      "origin_place_id": "place_venezuela",
+      "destination_place_id": "place_cadiz",
+      "date_display": "",
+      "associated_record_year": null,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4998_dep",
+        "ast_crespo_4998_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
     }
   ]
 }
