@@ -1,0 +1,82 @@
+# Packet 18 — Class D Ship Resolution Dossiers (IMLM UKDA 852135 — French Antilles & Saint-Domingue)
+# Evaluated against all 48 existing ship_occurrences in data/reviewed_corpus.yml via
+# data/pipeline/resolution/ship_rubric.py and data/pipeline/resolution/workbench.py.
+
+packet: packet18-multi-tradition-expansion
+rubric_module: data/pipeline/resolution/ship_rubric.py
+source_rows_fixture: data/candidates/imlm/source_rows.json
+automated_exact_name_collisions: 0
+evaluated_against_existing_ship_occurrences: 48
+
+candidate_decisions:
+  - candidate_id: occ_ship_imlm_1332
+    source_record_id: sr_imlm_ship_1332
+    native_identifier: IdShip 1332
+    raw_vessel_name: St Germain de Nantes
+    recorded_year: 1712
+    origin_place_id: place_martinique
+    destination_place_id: place_nantes
+    proposed_canonical_ship_id: ship_st_germain_de_nantes_1712
+    proposed_resolution_state: distinct_occurrence
+    human_review_required: true
+    rationale: No exact-name or near-name match in corpus; promoted as a distinct documented vessel.
+
+  - candidate_id: occ_ship_imlm_1394
+    source_record_id: sr_imlm_ship_1394
+    native_identifier: IdShip 1394
+    raw_vessel_name: Hardie La Rochelle
+    recorded_year: 1709
+    origin_place_id: place_rochelle
+    destination_place_id: place_st_domingo
+    proposed_canonical_ship_id: ship_hardie_la_rochelle_1709
+    proposed_resolution_state: distinct_occurrence
+    human_review_required: true
+    rationale: No exact-name or near-name match in corpus; promoted as a distinct documented vessel.
+
+  - candidate_id: occ_ship_imlm_1407
+    source_record_id: sr_imlm_ship_1407
+    native_identifier: IdShip 1407
+    raw_vessel_name: Hope of Peace de Nantes
+    recorded_year: 1707
+    origin_place_id: place_st_domingo
+    destination_place_id: place_nantes
+    proposed_canonical_ship_id: ship_hope_of_peace_de_nantes_1707
+    proposed_resolution_state: distinct_occurrence
+    human_review_required: true
+    rationale: No exact-name or near-name match in corpus; adds verified 1707 Saint-Domingue -> Nantes coverage.
+
+  - candidate_id: occ_ship_imlm_1678
+    source_record_id: sr_imlm_ship_1678
+    native_identifier: IdShip 1678
+    raw_vessel_name: Le Michael Galere de Rochelle
+    recorded_year: 1704
+    origin_place_id: place_st_domingo
+    destination_place_id: place_rochelle
+    proposed_canonical_ship_id: ship_le_michael_galere_de_rochelle_1704
+    proposed_resolution_state: distinct_occurrence
+    human_review_required: true
+    rationale: No exact-name or near-name match in corpus; promoted as a distinct documented vessel.
+
+  - candidate_id: occ_ship_imlm_2073
+    source_record_id: sr_imlm_ship_2073
+    native_identifier: IdShip 2073
+    raw_vessel_name: Royal of Nantes
+    recorded_year: 1709
+    origin_place_id: place_st_domingo
+    destination_place_id: place_nantes
+    proposed_canonical_ship_id: ship_royal_of_nantes_1709
+    proposed_resolution_state: distinct_occurrence
+    human_review_required: true
+    rationale: No exact-name or near-name match in corpus; promoted as a distinct documented vessel.
+
+  - candidate_id: occ_ship_imlm_2121
+    source_record_id: sr_imlm_ship_2121
+    native_identifier: IdShip 2121
+    raw_vessel_name: Strong de Curacau
+    recorded_year: 1710
+    origin_place_id: place_martinique
+    destination_place_id: place_rochelle
+    proposed_canonical_ship_id: ship_strong_de_curacau_1710
+    proposed_resolution_state: distinct_occurrence
+    human_review_required: true
+    rationale: No exact-name or near-name match in corpus; raw vessel designation 'Strong de Curacau' preserved verbatim.

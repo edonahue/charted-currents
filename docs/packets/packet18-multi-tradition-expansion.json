@@ -1,0 +1,45 @@
+{
+  "packet": 18,
+  "title": "Phase 2 Expansion: French Antilles & Saint-Domingue IMLM Expansion (corpus 1.1.0)",
+  "status": "review_pending",
+  "base_commit": "d4460f3",
+  "working_branch": "packet18-multi-tradition-expansion",
+  "objective": "Expand the reviewed IMLM UKDA 852135 corpus by 6 high-evidence French Antilles and Saint-Domingue vessels (1704-1712, adding 1707 coverage) with 18 crew depositions and 6 schematic endpoints_only routes into corpus 1.1.0 (51 ships, 54 ship occurrences, 63 crew occurrences, 45 routes, 30 display edges, 32 places), preserving the strict French Saint-Domingue vs Spanish Santo Domingo jurisdictional boundary.",
+  "acceptance": [
+    {
+      "id": "P18-A01",
+      "requirement": "PlaceAliasResolver resolves historical HCA 32 spellings ('St Domingo', 'In the Creeks in St Domingo in the west indies' -> place_st_domingo; 'Fort Royal in Martinico' -> place_martinique) while preserving the strict exclusion of Spanish Santo Domingo (LUGARES 858).",
+      "proof_class": "structural",
+      "required_command": "PYTHONPATH=. python3 -m unittest tests/test_place_aliases.py tests/test_imlm_adapter.py -v"
+    },
+    {
+      "id": "P18-A02",
+      "requirement": "All 6 new vessels (IdShip 1332, 1394, 1407, 1678, 2073, 2121) and 18 crew depositions are extracted into data/candidates/imlm/source_rows.json, evaluated via ship_rubric.py and workbench.py (0 merged contradictions), promoted into corpus 1.1.0, and deterministically compiled and validated into public/data/.",
+      "proof_class": "source",
+      "required_command": "npm run data:verify-imlm-acquisition && npm run data:build && npm run data:validate && npm run data:resolution-workbench && npm run data:test && npm run data:test-negative"
+    },
+    {
+      "id": "P18-A03",
+      "requirement": "Full application build, interaction/cartographic suites, behavioral assertions, 7-viewport accessibility/layout audit, native navigation, and native spatial reviews pass with zero regressions and zero workstation path leaks.",
+      "proof_class": "behavioral",
+      "required_command": "npm run preflight && npm run verify && npm run test:interaction && npm run test:cartographic && npm run review:behavioral && npm run review:quality:full && npm run review:navigation && npm run review:spatial"
+    }
+  ],
+  "required_commands": [
+    "npm run preflight",
+    "npm run data:verify-imlm-acquisition",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:resolution-workbench",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run verify",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run review:behavioral",
+    "npm run review:quality:full",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run packet:report"
+  ]
+}
