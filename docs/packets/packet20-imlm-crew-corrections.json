@@ -1,0 +1,40 @@
+{
+  "packet_id": "packet20-imlm-crew-corrections",
+  "title": "Packet 20 — Historical Corrections (CORR-20261204-01): Legacy Phase 1 IMLM Crew Remediation & Person Occurrence Date-Range Fidelity",
+  "status": "REVIEW_PENDING",
+  "branch": "packet20-imlm-crew-corrections",
+  "corpus_version": "1.2.1",
+  "depends_on": [
+    "packet19-person-networks"
+  ],
+  "scope": [
+    "Issue formal docs/CORRECTIONS_POLICY.md correction CORR-20261204-01 in docs/CORRECTIONS_LOG.md.",
+    "Replace all 22 mismatched pre-Packet-16 Phase 1 IMLM crew_occurrences (and their paired source_records and assertions) across 13 ships with the exact 22 real rows from pinned data/raw/imlm_ukda_852135/Crew.csv and Ship.csv, achieving 63/63 100% Crew.csv fidelity.",
+    "Preserve the 1674-1675 recorded year range on occ_person_crespo_6087_master via year_end_as_recorded and render ranges in src/lib/inspector/controller.ts.",
+    "Enforce person_occurrence date-range fidelity in scripts/validate-published-data.mjs and tests/test_validator_negative.mjs.",
+    "Add machine-checkable regression suite tests/test_imlm_crew_fidelity.py verifying both structural invariants and row-for-row Crew.csv fidelity."
+  ],
+  "acceptance_evidence": {
+    "structural": [
+      "npm run data:build",
+      "npm run data:validate",
+      "npm run data:test",
+      "npm run data:test-negative",
+      "npm run verify",
+      "npm run preflight",
+      "npm run packet:report"
+    ],
+    "source": [
+      "tests/test_imlm_crew_fidelity.py verifies 63/63 crew_occurrences against pinned data/raw/imlm_ukda_852135/Crew.csv",
+      "Independent read-only historical integrity audit confirms CORR-20261204-01 trail and zero unverified values"
+    ],
+    "behavioral": [
+      "npm run review:behavioral",
+      "npm run review:spatial",
+      "npm run review:navigation"
+    ],
+    "hosted": [
+      "Post-merge main CI verify + Cloudflare Pages production deployment serving corpus 1.2.1"
+    ]
+  }
+}

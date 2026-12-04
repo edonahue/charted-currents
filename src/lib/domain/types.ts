@@ -316,6 +316,7 @@ export interface PublishedPersonOccurrence {
   ship_occurrence_id?: string;
   vessel_name_raw?: string;
   year_as_recorded?: number;
+  year_end_as_recorded?: number;
   departure_place_raw?: string;
   arrival_place_raw?: string;
   origin_descriptor_raw?: string;

@@ -120,3 +120,57 @@ This log records substantive historical, provenance, and cartographic correction
   checked the existing published record/source metadata. This is process QA, not
   new historical corroboration or a new archival inspection.
 - **First corrected public version:** pending external acceptance and publication.
+
+---
+
+## Correction Entry: `CORR-20261204-01`
+
+* **Date**: 2026-12-04
+* **Status**: `implemented — review_pending` (Packet 20 feature branch `packet20-imlm-crew-corrections`; external review and acceptance required before merge/publication)
+* **First Corrected Corpus Version**: `1.2.1` (supersedes `0.1.0`–`1.2.0` for affected legacy IMLM crew entries and `1.2.0` for `occ_person_crespo_6087_master`)
+* **Category**: Source transcription / dataset-row fidelity (Class A) and recorded date-range preservation
+* **Supporting Source & Manifest**:
+  * Pinned acquisition manifest: `data/acquisition/imlm_ukda_852135.json` (UK Data Service ReShare SN 852135, `Crew.csv` and `Ship.csv`)
+  * Crespo DynCoopNet `NAVIOS` row `6087` (`sr_crespo_navio_6087`, `ast_crespo_6087_year: "1674-1675"`)
+* **Impacted Objects**:
+  * `data/reviewed_corpus.yml` (22 `crew_occurrences`, 22 `source_records`, 22 `assertions`, and `occ_person_crespo_6087_master`)
+  * Published outputs regenerated via `npm run data:build`: `public/data/entities.json`, `public/data/sources.json`, `public/data/manifest.json`
+  * Inspector & domain types: `src/lib/domain/types.ts`, `src/lib/inspector/controller.ts`
+  * Validators & regression tests: `scripts/validate-published-data.mjs`, `tests/test_imlm_crew_fidelity.py`, `tests/test_validator_negative.mjs`
+
+### 1. Previous Claimed State (`0.1.0`–`1.2.0`)
+1. **Legacy Phase 1 IMLM `crew_occurrences` (22 records across 13 ships):** Prior to Packet 16's acquisition and SHA-256 pinning of the real UK Data Service ReShare `852135` `Crew.csv` table, 22 early Phase 1 `crew_occurrences` (`occ_crew_5320`, `5321`, `5301`, `5189`, `5190`, `5174`, `3816`, `3817`, `3037`, `3038`, `4901`, `4902`, `3832`, `3833`, `3145`, `3146`, `4001`, `4002`, `4821`, `4822`, `4873`, `4874`) and their paired `sr_imlm_crew_*` / `ast_crew_*` entries carried mismatched `IdCrew` identifiers and non-matching personal names, ranks, birthplaces, and residences relative to `Crew.csv`. None of those 22 legacy `crew_occurrences` were ever promoted to `persons` or `person_occurrences`.
+2. **Crespo `occ_person_crespo_6087_master` (`1.2.0`):** Recorded `year_as_recorded: 1674` without an end year, even though `ast_crespo_6087_year` preserves `raw_value: "1674-1675"`, causing `renderPerson()` to display `1674 Master` instead of `1674–1675 Master`.
+
+### 2. Nature of Challenge & Empirical Audit Findings
+* **Discovery:** During Packet 19's independent read-only historical integrity audit, 3 candidate masters (`occ_crew_5301`, `occ_crew_3816`, `occ_crew_4873`) were checked against pinned `data/raw/imlm_ukda_852135/Crew.csv` and found not to exist under those `IdCrew`/vessel pairings. A full corpus-wide audit in Packet 20 verified:
+  * **29/29** IMLM `ship_occurrences` matched `Ship.csv` 100%;
+  * **41/63** `crew_occurrences` (the 4 original `Richard & Sarah` / `William` rows `5035`, `5036`, `5037`, `5508` plus all 37 Packet 16 and Packet 18 adapter-extracted rows) matched `Crew.csv` 100%;
+  * **22/63** legacy Phase 1 `crew_occurrences` across 13 ships (`1245`, `1278`, `1511`, `1516`, `1582`, `1964`, `1982`, `1993`, `2098`, `2106`, `2144`, `2154`, `2155`) did not match `Crew.csv`.
+* **Post-PR #21 Codex Review Finding:** `chatgpt-codex-connector[bot]` flagged that `occ_person_crespo_6087_master` truncated `1674-1675` to `1674` in the person inspector's archival-occurrence list.
+
+### 3. Corrected State & Rationale
+* **Exact 1-to-1 Replacement from Pinned `Crew.csv` (22 records):** Every one of the 13 affected ships has the exact same crew row count in `Crew.csv` (22 real rows total). All 22 mismatched legacy `occ_crew_*`, `sr_imlm_crew_*`, and `ast_crew_*` entries were replaced deterministically from pinned `data/raw/imlm_ukda_852135/Crew.csv` and `Ship.csv`:
+  * `occ_ship_imlm_2154` (*Sarah Galley of London*): `5320` → `5302` (*William Jacobs*, `passenger`)
+  * `occ_ship_imlm_2155` (*Stapleton*): `5321` → `5303` (*Jacob Warren*)
+  * `occ_ship_imlm_2144` (*Thomas & John of Bristoll*): `5301` → `5273` (*Henry Purser*, `master`)
+  * `occ_ship_imlm_2106` (*Samuel of London*): `5189`, `5190` → `5194` (*Daniel Dayley*, `mate`), `5195` (*John Gardener*)
+  * `occ_ship_imlm_2098` (*Success of Boston*): `5174` → `5169` (*John Thompson*, `Saylor`)
+  * `occ_ship_imlm_1511` (*John & Susanna of Bristoll*): `3816`, `3817` → `3871` (*Peter Bush*, `mate`), `3872` (*John Felleton*, `Surgeon`)
+  * `occ_ship_imlm_1245` (*St Francis de Rochelle*): `3037`, `3038` → `3155` (*Abraham Carou*, `magister navis`), `3156` (*Jean Dautreau*, `naut`)
+  * `occ_ship_imlm_1993` (*St Peter Galley*): `4901`, `4902` → `4905` (*Jean de la Roche*, `magister navis`), `4906` (*Jean Merlane*, `nauta`)
+  * `occ_ship_imlm_1516` (*John & James de Rochell*): `3832`, `3833` → `3882` (*Stephan Monsieur*, `magister navis`), `3883` (*Daniel Gounaund*, `carpenter`)
+  * `occ_ship_imlm_1278` (*Francis Ameriquain de Nantes*): `3145`, `3146` → `3222` (*Allain Bredet*, `magister navis`), `3223` (*Pierre Bonduell*, `naut`)
+  * `occ_ship_imlm_1582` (*St John Baptiste of St Augustine*): `4001`, `4002` → `3996` (*Salvador do Morales*, `nauta`), `3997` (*Sebastian Hernandez*)
+  * `occ_ship_imlm_1964` (*St Patrick & St Paul*): `4821`, `4822` → `4845` (*Abat Sabature*, `second captain`), `4846` (*Charles Pourveniere*, `mate`)
+  * `occ_ship_imlm_1982` (*Port Royal of Biddeford*): `4873`, `4874` → `4882` (*Richard Pearle*, `magister navis`), `4883` (*John Whitson*, `nauta`)
+* **Result:** **63/63** `crew_occurrences` now match pinned `Crew.csv` 100% on `IdCrew`, `IdSchipVerwijzing`, `CrewFirstName`, `CrewLastName`, and raw `CrewRank`.
+* **Recorded Date-Range Preservation:** Added `year_end_as_recorded: 1675` to `occ_person_crespo_6087_master` and updated `renderPerson()` in `src/lib/inspector/controller.ts` to render `1674–1675 Master`.
+
+### 4. Machine-Checkable Regression Invariants
+* `tests/test_imlm_crew_fidelity.py`:
+  * Enforces that none of the 22 withdrawn legacy `occ_crew_*` / `sr_imlm_crew_*` / `ast_crew_*` IDs remain in `data/reviewed_corpus.yml`.
+  * Enforces that `occ_person_crespo_6087_master` preserves both `year_as_recorded: 1674` and `year_end_as_recorded: 1675`, and that all `person_occurrences` linked to a `YYYY-YYYY` `year` assertion preserve both bounds.
+  * When pinned `data/raw/imlm_ukda_852135/Crew.csv` is present locally, verifies 100% row-for-row fidelity across all 63 `crew_occurrences` against `Crew.csv` (`IdCrew`, `IdSchipVerwijzing`, `CrewFirstName`, `CrewLastName`, `CrewRank`).
+* `scripts/validate-published-data.mjs` + `tests/test_validator_negative.mjs`:
+  * Rejects any published `person_occurrence` whose linked `year` assertion carries a `YYYY-YYYY` range without matching `year_as_recorded` and `year_end_as_recorded`.

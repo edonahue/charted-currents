@@ -1238,7 +1238,12 @@ export function initializeInspector(): void {
 
       for (const occ of personOccs) {
         const roleTitle = (occ.role || "master").charAt(0).toUpperCase() + (occ.role || "master").slice(1);
-        const roleStr = `${occ.year_as_recorded} ${roleTitle}`;
+        const yearLabel = occ.year_as_recorded != null
+          ? (occ.year_end_as_recorded != null && occ.year_end_as_recorded !== occ.year_as_recorded
+              ? `${occ.year_as_recorded}–${occ.year_end_as_recorded}`
+              : `${occ.year_as_recorded}`)
+          : "";
+        const roleStr = yearLabel ? `${yearLabel} ${roleTitle}` : roleTitle;
         let originDisplay = "Origin not recorded in finding aid";
         if (occ.origin_descriptor_raw) {
           originDisplay = occ.origin_descriptor_raw === "van Cadiz"
