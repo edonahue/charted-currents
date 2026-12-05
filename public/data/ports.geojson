@@ -988,6 +988,142 @@
         ],
         "notes": "Primary Caribbean seaport serving Caracas, recorded as destination in CrespoDynCoopNet TODOSNAVIOS IDs 4570, 4572, 4577, and 4579 (1724–1725). Kept distinct from inland place_caracas and regional place_venezuela."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_campeche",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.5349,
+          19.8301
+        ]
+      },
+      "properties": {
+        "id": "place_campeche",
+        "canonical_name": "Campeche",
+        "raw_source_name": "Campeche",
+        "endonym": "Campeche",
+        "attestations": [
+          {
+            "raw_name": "Campeche",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_3302",
+            "normalized_search_key": "campeche"
+          }
+        ],
+        "region": "Gulf of Mexico / Yucatán",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_crespo_3302_dep"
+        ],
+        "notes": "Port of Campeche on the Yucatán peninsula, recorded as departure port for La Paloma (1660, Campeche → Amsterdam) in CrespoDynCoopNet TODOSNAVIOS ID 3302 (A.G.S.: Estado 8386, f. 272 via Klooster)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_maracaibo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.6125,
+          10.6427
+        ]
+      },
+      "properties": {
+        "id": "place_maracaibo",
+        "canonical_name": "Maracaibo",
+        "raw_source_name": "Maracaibo",
+        "endonym": "Maracaibo",
+        "attestations": [
+          {
+            "raw_name": "Maracaibo",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_7862",
+            "normalized_search_key": "maracaibo"
+          }
+        ],
+        "region": "Tierra Firme / Western Venezuela",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_crespo_7862_dep"
+        ],
+        "notes": "Port of Maracaibo, recorded as departure port for San Pedro (1664–1665, Maracaibo → Ameland) in CrespoDynCoopNet TODOSNAVIOS ID 7862 (Klooster, Illicit Riches p. 220)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_texel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7977,
+          53.0544
+        ]
+      },
+      "properties": {
+        "id": "place_texel",
+        "canonical_name": "Texel",
+        "raw_source_name": "Texel",
+        "endonym": "Texel",
+        "attestations": [
+          {
+            "raw_name": "Texel",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "nl",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_7566",
+            "normalized_search_key": "texel"
+          }
+        ],
+        "region": "Dutch Republic / North Sea",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_crespo_7566_arr"
+        ],
+        "notes": "Dutch North Sea roadstead of Texel, recorded as arrival port for La Caridad (1660, Caracas → Texel) in CrespoDynCoopNet TODOSNAVIOS ID 7566 (A.G.S.: Estado 8386, f. 295 via Klooster)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_ameland",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7586,
+          53.45
+        ]
+      },
+      "properties": {
+        "id": "place_ameland",
+        "canonical_name": "Ameland",
+        "raw_source_name": "Ameland",
+        "endonym": "Ameland",
+        "attestations": [
+          {
+            "raw_name": "Ameland",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "nl",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_7862",
+            "normalized_search_key": "ameland"
+          }
+        ],
+        "region": "Dutch Republic / North Sea",
+        "geographic_precision": "colony_or_island",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_crespo_7862_arr"
+        ],
+        "notes": "West Frisian island of Ameland, recorded as arrival location for San Pedro (1664–1665, Maracaibo → Ameland) in CrespoDynCoopNet TODOSNAVIOS ID 7862 (Klooster, Illicit Riches p. 220)."
+      }
     }
   ]
 }

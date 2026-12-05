@@ -177,6 +177,40 @@ places:
       - "La Guayra"
     explicit_exclusions: []
 
+  - canonical_place_id: "place_campeche"
+    canonical_name: "Campeche"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 202
+    aliases:
+      - "Campeche"
+      - "San Francisco de Campeche"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_maracaibo"
+    canonical_name: "Maracaibo"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 589
+    aliases:
+      - "Maracaibo"
+      - "Maracaybo"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_texel"
+    canonical_name: "Texel"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 924
+    aliases:
+      - "Texel"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_ameland"
+    canonical_name: "Ameland"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: 37
+    aliases:
+      - "Ameland"
+    explicit_exclusions: []
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     geographic_precision: "port_city"

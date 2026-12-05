@@ -50,7 +50,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Antigua and Bristol."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Antigua and Bristol."
       }
     },
     {
@@ -102,7 +102,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Antigua and London."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Antigua and London."
       }
     },
     {
@@ -155,7 +155,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Barbados and La Guaira."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Barbados and La Guaira."
       }
     },
     {
@@ -207,7 +207,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Barbados and London."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Barbados and London."
       }
     },
     {
@@ -259,7 +259,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Bristol and Antigua."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Bristol and Antigua."
       }
     },
     {
@@ -311,7 +311,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Bristol and Barbados."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Bristol and Barbados."
       }
     },
     {
@@ -365,7 +365,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cádiz and Cartagena."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Cartagena."
       }
     },
     {
@@ -437,7 +437,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 4 documented transatlantic vessel voyages between Cádiz and Havana."
+        "notes": "Aggregated display edge for 4 documented maritime vessel voyages between Cádiz and Havana."
       }
     },
     {
@@ -491,7 +491,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cádiz and Portobelo."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Portobelo."
       }
     },
     {
@@ -551,7 +551,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Cádiz and Santo Domingo."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Cádiz and Santo Domingo."
       }
     },
     {
@@ -605,7 +605,60 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cádiz and Veracruz."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Veracruz."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_campeche_place_amsterdam",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.5349,
+            19.8301
+          ],
+          [
+            4.9041,
+            52.3676
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_campeche_place_amsterdam",
+        "origin_place_id": "place_campeche",
+        "destination_place_id": "place_amsterdam",
+        "origin_name": "Campeche",
+        "destination_name": "Amsterdam",
+        "route_group_id": "route_group_place_campeche_place_amsterdam",
+        "constituent_vessel_ids": [
+          "ship_crespo_3302"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_3302"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_3302_dep",
+          "ast_crespo_3302_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1660
+        ],
+        "associated_record_year": 1660,
+        "temporal_extent": {
+          "start_year": 1660,
+          "end_year": 1660,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Campeche and Amsterdam."
       }
     },
     {
@@ -658,7 +711,60 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Caracas and Cádiz."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Caracas and Cádiz."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_caracas_place_texel",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -66.9036,
+            10.4806
+          ],
+          [
+            4.7977,
+            53.0544
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_caracas_place_texel",
+        "origin_place_id": "place_caracas",
+        "destination_place_id": "place_texel",
+        "origin_name": "Caracas",
+        "destination_name": "Texel",
+        "route_group_id": "route_group_place_caracas_place_texel",
+        "constituent_vessel_ids": [
+          "ship_crespo_7566"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_7566"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7566_dep",
+          "ast_crespo_7566_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1660
+        ],
+        "associated_record_year": 1660,
+        "temporal_extent": {
+          "start_year": 1660,
+          "end_year": 1660,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Caracas and Texel."
       }
     },
     {
@@ -710,7 +816,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cartagena and Marseille."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cartagena and Marseille."
       }
     },
     {
@@ -764,7 +870,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Cartagena and Portobelo."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cartagena and Portobelo."
       }
     },
     {
@@ -795,14 +901,16 @@
           "ship_crespo_4501",
           "ship_crespo_4494",
           "ship_crespo_4495",
-          "ship_crespo_5007"
+          "ship_crespo_5007",
+          "ship_crespo_7782"
         ],
         "constituent_route_ids": [
           "route_crespo_4493",
           "route_crespo_4501",
           "route_crespo_4494",
           "route_crespo_4495",
-          "route_crespo_5007"
+          "route_crespo_5007",
+          "route_crespo_7782"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_4493_dep",
@@ -814,22 +922,25 @@
           "ast_crespo_4495_dep",
           "ast_crespo_4495_arr",
           "ast_crespo_5007_dep",
-          "ast_crespo_5007_arr"
+          "ast_crespo_5007_arr",
+          "ast_crespo_7782_dep",
+          "ast_crespo_7782_arr"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
-        "record_count": 5,
+        "record_count": 6,
         "member_years": [
+          1665,
           1700,
           1706,
           1716,
           1718,
           1727
         ],
-        "associated_record_year": 1700,
+        "associated_record_year": 1665,
         "temporal_extent": {
-          "start_year": 1700,
+          "start_year": 1665,
           "end_year": 1727,
           "temporal_basis": "historical_record"
         },
@@ -837,7 +948,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 5 documented transatlantic vessel voyages between Curaçao and Amsterdam."
+        "notes": "Aggregated display edge for 6 documented maritime vessel voyages between Curaçao and Amsterdam."
       }
     },
     {
@@ -900,7 +1011,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Curaçao and La Guaira."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Curaçao and La Guaira."
       }
     },
     {
@@ -952,7 +1063,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Havana and St Augustine."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Havana and St Augustine."
       }
     },
     {
@@ -1008,7 +1119,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Jamaica and London."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Jamaica and London."
       }
     },
     {
@@ -1060,7 +1171,60 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between London and Antigua."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between London and Antigua."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_maracaibo_place_ameland",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.6125,
+            10.6427
+          ],
+          [
+            5.7586,
+            53.45
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_maracaibo_place_ameland",
+        "origin_place_id": "place_maracaibo",
+        "destination_place_id": "place_ameland",
+        "origin_name": "Maracaibo",
+        "destination_name": "Ameland",
+        "route_group_id": "route_group_place_maracaibo_place_ameland",
+        "constituent_vessel_ids": [
+          "ship_crespo_7862"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_7862"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7862_dep",
+          "ast_crespo_7862_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1664
+        ],
+        "associated_record_year": 1664,
+        "temporal_extent": {
+          "start_year": 1664,
+          "end_year": 1665,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Maracaibo and Ameland."
       }
     },
     {
@@ -1120,7 +1284,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Martinique and Nantes."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Martinique and Nantes."
       }
     },
     {
@@ -1184,7 +1348,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 4 documented transatlantic vessel voyages between Martinique and La Rochelle."
+        "notes": "Aggregated display edge for 4 documented maritime vessel voyages between Martinique and La Rochelle."
       }
     },
     {
@@ -1236,7 +1400,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Montserrat and London."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Montserrat and London."
       }
     },
     {
@@ -1292,7 +1456,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Nantes and Martinique."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Nantes and Martinique."
       }
     },
     {
@@ -1344,7 +1508,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Nevis and Bristol."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Nevis and Bristol."
       }
     },
     {
@@ -1398,7 +1562,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Portobelo and Cádiz."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Portobelo and Cádiz."
       }
     },
     {
@@ -1452,7 +1616,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Puerto Rico and Havana."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Puerto Rico and Havana."
       }
     },
     {
@@ -1504,7 +1668,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between La Rochelle and Saint-Domingue (Hispaniola)."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between La Rochelle and Saint-Domingue (Hispaniola)."
       }
     },
     {
@@ -1556,7 +1720,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between South Carolina and Bideford, Devon."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between South Carolina and Bideford, Devon."
       }
     },
     {
@@ -1608,7 +1772,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between St Christopher (St Kitts) and London."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between St Christopher (St Kitts) and London."
       }
     },
     {
@@ -1664,7 +1828,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented transatlantic vessel voyages between Saint-Domingue (Hispaniola) and Nantes."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Saint-Domingue (Hispaniola) and Nantes."
       }
     },
     {
@@ -1724,7 +1888,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Saint-Domingue (Hispaniola) and La Rochelle."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Saint-Domingue (Hispaniola) and La Rochelle."
       }
     },
     {
@@ -1777,7 +1941,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Venezuela and Sevilla."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Venezuela and Sevilla."
       }
     },
     {
@@ -1831,7 +1995,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Veracruz and Cádiz."
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Veracruz and Cádiz."
       }
     }
   ],
@@ -3086,6 +3250,102 @@
       "source_assertion_ids": [
         "ast_crespo_4579_dep",
         "ast_crespo_4579_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_3302",
+      "vessel_id": "ship_crespo_3302",
+      "origin_place_id": "place_campeche",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3302_dep",
+        "ast_crespo_3302_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_7566",
+      "vessel_id": "ship_crespo_7566",
+      "origin_place_id": "place_caracas",
+      "destination_place_id": "place_texel",
+      "date_display": "",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7566_dep",
+        "ast_crespo_7566_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_7862",
+      "vessel_id": "ship_crespo_7862",
+      "origin_place_id": "place_maracaibo",
+      "destination_place_id": "place_ameland",
+      "date_display": "",
+      "associated_record_year": 1664,
+      "associated_record_year_end": 1665,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year_range",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7862_dep",
+        "ast_crespo_7862_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_7782",
+      "vessel_id": "ship_crespo_7782",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "",
+      "associated_record_year": 1665,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7782_dep",
+        "ast_crespo_7782_arr"
       ],
       "source_ids": [
         "src_crespo_dyncoopnet"

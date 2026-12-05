@@ -190,13 +190,13 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 59 verified vessels (55 prior + 4 Packet 23 La Guaira) and 53 archival routes across 33 display edges."""
+        """Corpus must contain exactly 63 verified vessels (59 prior + 4 Packet 24 1660-1665) and 57 archival routes across 36 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 59, f"Expected 59 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 63, f"Expected 63 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
-        self.assertEqual(len(archival_routes), 53, f"Expected 53 archival routes, found {len(archival_routes)}")
+        self.assertEqual(len(archival_routes), 57, f"Expected 57 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
-        self.assertEqual(len(display_edges), 33, f"Expected 33 display edges, found {len(display_edges)}")
+        self.assertEqual(len(display_edges), 36, f"Expected 36 display edges, found {len(display_edges)}")
 
     def test_packet16_imlm_expansion_invariants(self):
         """Packet 16 IMLM UKDA 852135 vessels must preserve raw spellings, TNA HCA 32 citations, and crew depositions."""
@@ -292,9 +292,9 @@ class TestHistoricalInvariants(unittest.TestCase):
             )
 
     def test_packet6_recorded_goods_invariants(self):
-        """Packet 6 + Packet 21 + Packet 23 Recorded Goods occurrences must preserve exact counts, provenance, and ethical boundaries."""
+        """Packet 6 + Packet 21 + Packet 23 + Packet 24 Recorded Goods occurrences must preserve exact counts, provenance, and ethical boundaries."""
         goods = self.entities.get("goods_occurrences", [])
-        self.assertEqual(len(goods), 232, f"Expected exactly 232 goods occurrences (160 Packet 6 + 47 Packet 21 + 25 Packet 23), found {len(goods)}")
+        self.assertEqual(len(goods), 247, f"Expected exactly 247 goods occurrences (160 Packet 6 + 47 Packet 21 + 25 Packet 23 + 15 Packet 24), found {len(goods)}")
 
         # Vessel 5890: 135 lines of Cacao, 86 distinct nonblank consignees
         v5890_goods = [g for g in goods if g["ship_occurrence_id"] == "occ_ship_crespo_5890"]
