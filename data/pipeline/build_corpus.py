@@ -219,7 +219,7 @@ def main():
                 "evidence_state": "documented",
                 "is_track_observed": False,
                 "geometry_provenance": "project visualization between resolved endpoint references",
-                "notes": f"Aggregated display edge for {rec_count} documented transatlantic vessel voyage{'s' if rec_count > 1 else ''} between {orig_name} and {dest_name}."
+                "notes": f"Aggregated display edge for {rec_count} documented maritime vessel voyage{'s' if rec_count > 1 else ''} between {orig_name} and {dest_name}."
             }
         })
 

@@ -1,0 +1,44 @@
+{
+  "packet_id": "packet24-early-dutch-caribbean",
+  "title": "Packet 24 — Phase 3: Early 1660s Dutch-Spanish Caribbean Commodity Voyages (Campeche, Maracaibo, Caracas, Curaçao → Amsterdam/Texel/Ameland)",
+  "status": "REVIEW_PENDING",
+  "branch": "packet24-early-dutch-caribbean",
+  "corpus_version": "1.6.0",
+  "depends_on": [
+    "packet23-la-guaira-trade"
+  ],
+  "scope": [
+    "Add 4 dedicated mapped canonical places (places 34 -> 38, mapped 24 -> 28): place_campeche (LUGARES 202), place_maracaibo (LUGARES 589), place_texel (LUGARES 924), and place_ameland (LUGARES 37).",
+    "Promote 4 early-period (1660–1665) Dutch-Spanish Caribbean commodity voyages extracted deterministically from pinned CrespoDynCoopNetDATASETS.mdb (A.G.S. Estado 8386/8395 & Klooster, Illicit Riches): La Paloma (3302, 1660, Campeche -> Amsterdam), La Caridad (7566, 1660, Caracas -> Texel), San Pedro (7862, 1664–1665, Maracaibo -> Ameland), and La Paz (7782, 1665, Curaçao -> Amsterdam).",
+    "Ingest all 15 linked MERCANCIAS cargo occurrences (goods_occurrences 232 -> 247) preserving exact raw quantities (including 0 where unquantified), specie/tobacco/indigo facets, verbatim raw_notes, and zero enslaved-person rows.",
+    "Preserve the 1664–1665 recorded year range on route_crespo_7862 (year: 1664, year_end: 1665) and preserve INCIDENCIAS arrival-date notes without capture coercion.",
+    "Update display-edge notes template in data/pipeline/build_corpus.py from 'transatlantic' to 'maritime' so intra-Caribbean display edges (such as Curaçao/Barbados -> La Guaira) are described accurately.",
+    "Update Crespo source_coverages to 28 reviewed records across 22 discrete years (adding 1660, 1664, 1665), sync docs/ROADMAP.md, and add tests/test_packet24_early_dutch_caribbean.py."
+  ],
+  "acceptance_evidence": {
+    "structural": [
+      "npm run data:audit-places",
+      "npm run data:build",
+      "npm run data:validate",
+      "npm run data:test",
+      "npm run data:test-negative",
+      "npm run test:interaction",
+      "npm run test:cartographic",
+      "npm run verify",
+      "npm run preflight",
+      "npm run packet:report"
+    ],
+    "source": [
+      "All 4 TODOSNAVIOS rows, 15 MERCANCIAS rows, and 4 LUGARES IDs verified against pinned CrespoDynCoopNetDATASETS.mdb",
+      "Independent read-only historical integrity audit confirms zero fabricated masters, zero capture coercion, exact 1664-1665 range preservation, and 100% raw-value fidelity"
+    ],
+    "behavioral": [
+      "npm run review:behavioral",
+      "npm run review:spatial",
+      "npm run review:navigation"
+    ],
+    "hosted": [
+      "Post-merge main CI verify + Cloudflare Pages production deployment serving corpus 1.6.0"
+    ]
+  }
+}
