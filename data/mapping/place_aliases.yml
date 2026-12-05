@@ -168,6 +168,15 @@ places:
       - "Caracas"
     explicit_exclusions: []
 
+  - canonical_place_id: "place_la_guaira"
+    canonical_name: "La Guaira"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 497
+    aliases:
+      - "La Guaira"
+      - "La Guayra"
+    explicit_exclusions: []
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     geographic_precision: "port_city"

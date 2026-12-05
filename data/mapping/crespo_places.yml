@@ -95,6 +95,15 @@ mappings:
     rationale: "Direct reviewed toponym resolution: canonical 'Caracas' ↔ Crespo 'Caracas' LUGARES 210; kept distinct from regional 'Venezuela' (LUGARES 985)."
     editorial_review: "pending_external_review"
 
+  - canonical_place_id: "place_la_guaira"
+    canonical_name: "La Guaira"
+    status: "mapped"
+    crespo_lugar_id: 497
+    crespo_source_label: "La Guaira"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'La Guaira' ↔ Crespo 'La Guaira' LUGARES 497; primary Caribbean seaport of Caracas kept distinct from inland Caracas (210) and regional Venezuela (985)."
+    editorial_review: "pending_external_review"
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     status: "mapped"

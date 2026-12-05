@@ -73,7 +73,7 @@ class TestPacket21CrespoCommodities(unittest.TestCase):
             if c["source_id"] == "src_crespo_dyncoopnet"
         )
         prs = sc["project_reviewed_sample"]
-        self.assertEqual(prs["record_count"], 20)
+        self.assertGreaterEqual(prs["record_count"], 20)
         for yr in (1716, 1718, 1725, 1727):
             self.assertIn(yr, prs["discrete_years"])
 

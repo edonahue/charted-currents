@@ -107,6 +107,59 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_barbados_place_la_guaira",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -59.5432,
+            13.1939
+          ],
+          [
+            -66.9331,
+            10.6
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_barbados_place_la_guaira",
+        "origin_place_id": "place_barbados",
+        "destination_place_id": "place_la_guaira",
+        "origin_name": "Barbados",
+        "destination_name": "La Guaira",
+        "route_group_id": "route_group_place_barbados_place_la_guaira",
+        "constituent_vessel_ids": [
+          "ship_crespo_4579"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_4579"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_4579_dep",
+          "ast_crespo_4579_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1725
+        ],
+        "associated_record_year": 1725,
+        "temporal_extent": {
+          "start_year": 1725,
+          "end_year": 1725,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented transatlantic vessel voyage between Barbados and La Guaira."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_barbados_place_london",
       "geometry": {
         "type": "LineString",
@@ -785,6 +838,69 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 5 documented transatlantic vessel voyages between Curaçao and Amsterdam."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_curacao_place_la_guaira",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -68.9333,
+            12.1167
+          ],
+          [
+            -66.9331,
+            10.6
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_curacao_place_la_guaira",
+        "origin_place_id": "place_curacao",
+        "destination_place_id": "place_la_guaira",
+        "origin_name": "Curaçao",
+        "destination_name": "La Guaira",
+        "route_group_id": "route_group_place_curacao_place_la_guaira",
+        "constituent_vessel_ids": [
+          "ship_crespo_4570",
+          "ship_crespo_4577",
+          "ship_crespo_4572"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_4570",
+          "route_crespo_4577",
+          "route_crespo_4572"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_4570_dep",
+          "ast_crespo_4570_arr",
+          "ast_crespo_4577_dep",
+          "ast_crespo_4577_arr",
+          "ast_crespo_4572_dep",
+          "ast_crespo_4572_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 3,
+        "member_years": [
+          1724,
+          1724,
+          1725
+        ],
+        "associated_record_year": 1724,
+        "temporal_extent": {
+          "start_year": 1724,
+          "end_year": 1725,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 3 documented transatlantic vessel voyages between Curaçao and La Guaira."
       }
     },
     {
@@ -2874,6 +2990,102 @@
       "source_assertion_ids": [
         "ast_crespo_4998_dep",
         "ast_crespo_4998_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4570",
+      "vessel_id": "ship_crespo_4570",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_la_guaira",
+      "date_display": "",
+      "associated_record_year": 1724,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4570_dep",
+        "ast_crespo_4570_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4577",
+      "vessel_id": "ship_crespo_4577",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_la_guaira",
+      "date_display": "",
+      "associated_record_year": 1725,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4577_dep",
+        "ast_crespo_4577_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4572",
+      "vessel_id": "ship_crespo_4572",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_la_guaira",
+      "date_display": "",
+      "associated_record_year": 1724,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4572_dep",
+        "ast_crespo_4572_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4579",
+      "vessel_id": "ship_crespo_4579",
+      "origin_place_id": "place_barbados",
+      "destination_place_id": "place_la_guaira",
+      "date_display": "",
+      "associated_record_year": 1725,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4579_dep",
+        "ast_crespo_4579_arr"
       ],
       "source_ids": [
         "src_crespo_dyncoopnet"

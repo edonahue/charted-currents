@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "54bc765a6dc733b5989eb2d2d4bc7df176770562b9e7cc1ce9470910843f93f8",
+    "mapping_file_sha256": "53f214c800bca4ef87af580321d8f86ac5ac18839c3f376ec5d53468037d1d3e",
     "generator_version": "1.1.0",
     "generator_sha256": "2af5f3cd1cc2a4921dc7d3fa60392646556e9aa2fa1ca13cc03046f686123dec",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -1078,6 +1078,108 @@
               "total_records": 1,
               "recorded_as_destination": 1,
               "recorded_as_origin": 0
+            }
+          ]
+        }
+      }
+    },
+    "place_la_guaira": {
+      "canonical_place_id": "place_la_guaira",
+      "canonical_name": "La Guaira",
+      "status": "mapped",
+      "crespo_lugar_id": 497,
+      "source_native_label": "La Guaira",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 29,
+          "records_with_origin": 10,
+          "records_with_destination": 19,
+          "both_endpoint_records": 0,
+          "departure_records": 10,
+          "arrival_records": 19,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 210,
+              "source_label": "Caracas",
+              "total_records": 14,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 14
+            },
+            {
+              "crespo_lugar_id": 282,
+              "source_label": "Curaçao",
+              "total_records": 4,
+              "recorded_as_destination": 4,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 4,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 3
+            },
+            {
+              "crespo_lugar_id": 921,
+              "source_label": "Tenerife",
+              "total_records": 2,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 924,
+              "source_label": "Texel",
+              "total_records": 2,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 2,
+          "records_with_origin": 0,
+          "records_with_destination": 2,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 2,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 210,
+              "source_label": "Caracas",
+              "total_records": 2,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 2
+            }
+          ]
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 1,
+          "records_with_origin": 0,
+          "records_with_destination": 1,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 1,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 210,
+              "source_label": "Caracas",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
             }
           ]
         }

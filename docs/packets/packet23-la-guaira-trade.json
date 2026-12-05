@@ -1,0 +1,45 @@
+{
+  "packet_id": "packet23-la-guaira-trade",
+  "title": "Packet 23 — Phase 3: Inter-Imperial La Guaira Intra-Caribbean Trade & Multi-Voyage Masters",
+  "status": "REVIEW_PENDING",
+  "branch": "packet23-la-guaira-trade",
+  "corpus_version": "1.5.0",
+  "depends_on": [
+    "packet21-crespo-commodities",
+    "packet22-imlm-masters"
+  ],
+  "scope": [
+    "Add dedicated canonical place_la_guaira (LUGARES 497, port_city, 34 places / 24 mapped) distinct from inland place_caracas (210) and regional place_venezuela (985).",
+    "Promote 4 inter-imperial English sloop voyages (Balandra, Barco inglés, South Sea Company ?) trading between Curaçao/Barbados and La Guaira (1724–1725) deterministically from pinned CrespoDynCoopNetDATASETS.mdb: La Bendición (4570, 4577), San Esteban y Sta. Catalina (4572), and San Esteban (4579).",
+    "Ingest all 25 linked inbound MERCANCIAS cargo rows (goods_occurrences 207 -> 232) with exact raw quantities, TIPOMERCANCIA/TIPOMEDIDA relational joins, and verbatim raw_notes, without coercing non-staple provisions/manufactures into export-crop facets.",
+    "Add 2 new intra-Caribbean inter-imperial display edges: place_curacao -> place_la_guaira and place_barbados -> place_la_guaira (display_edges 31 -> 33).",
+    "Promote 2 multi-voyage probable_match masters (Joseph Weste across 4570+4577 and Carlos Strahen across 4572+4579; persons 31 -> 33, person_occurrences 35 -> 39, entity_resolution_edges 93 -> 101).",
+    "Update Crespo source_coverages to 24 reviewed records across 19 discrete years (adding 1724), sync docs/ROADMAP.md, and add tests/test_packet23_la_guaira_trade.py."
+  ],
+  "acceptance_evidence": {
+    "structural": [
+      "npm run data:audit-places",
+      "npm run data:build",
+      "npm run data:validate",
+      "npm run data:test",
+      "npm run data:test-negative",
+      "npm run test:interaction",
+      "npm run test:cartographic",
+      "npm run verify",
+      "npm run preflight",
+      "npm run packet:report"
+    ],
+    "source": [
+      "All 4 TODOSNAVIOS rows, 25 MERCANCIAS rows, and LUGARES 497 verified against pinned CrespoDynCoopNetDATASETS.mdb",
+      "Independent read-only historical integrity audit confirms probable_match discipline, zero capture/facet coercion, and 100% raw-value fidelity"
+    ],
+    "behavioral": [
+      "npm run review:behavioral",
+      "npm run review:spatial",
+      "npm run review:navigation"
+    ],
+    "hosted": [
+      "Post-merge main CI verify + Cloudflare Pages production deployment serving corpus 1.5.0"
+    ]
+  }
+}
