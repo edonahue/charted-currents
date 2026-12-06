@@ -1237,8 +1237,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(cadizHavanaCheck?.result?.value?.title === "Cádiz → Havana", "Cádiz → Havana route selected in inspector");
-    assert(cadizHavanaCheck?.result?.value?.subtitle?.includes("4 documented vessel voyages"), "Cádiz → Havana route subtitle indicates 4 documented vessel voyages in corpus");
-    assert(cadizHavanaCheck?.result?.value?.rowCount === 4, "Cádiz → Havana route lists all 4 constituent voyages (1673, 1684, 1695, 1706)");
+    assert(cadizHavanaCheck?.result?.value?.subtitle?.includes("5 documented vessel voyages"), "Cádiz → Havana route subtitle indicates 5 documented vessel voyages in corpus");
+    assert(cadizHavanaCheck?.result?.value?.rowCount === 5, "Cádiz → Havana route lists all 5 constituent voyages (1673, 1678, 1684, 1695, 1706)");
 
     // Test dynamic filter subtitle update on multi-period edge
     await send("Runtime.evaluate", {
@@ -1257,7 +1257,7 @@ async function runReviewSuite() {
       })()`,
       returnByValue: true,
     });
-    assert(cadizFilteredCheck?.result?.value?.subtitle?.includes("2 of 4 documented voyages in current period focus"), "Cádiz → Havana subtitle dynamically evaluates active constituent count (2 of 4) under 1684–1695 period focus");
+    assert(cadizFilteredCheck?.result?.value?.subtitle?.includes("2 of 5 documented voyages in current period focus"), "Cádiz → Havana subtitle dynamically evaluates active constituent count (2 of 5) under 1684–1695 period focus");
     assert(cadizFilteredCheck?.result?.value?.hasOutOfPeriodBadge, "1706 voyage correctly displays 'Outside Focus' badge under 1684–1695 period focus");
 
     // Capture Cádiz -> Havana route screenshot
@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 6, `Timeline renders 6 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 22, `Timeline renders 22 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 25, `Timeline renders 25 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape

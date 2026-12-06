@@ -190,13 +190,13 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 74 verified vessels (69 prior + 5 Packet 26 IMLM 1706/1708) and 68 archival routes across 40 display edges."""
+        """Corpus must contain exactly 80 verified vessels (74 prior + 6 Packet 27 Carrera/La Guaira) and 74 archival routes across 44 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 74, f"Expected 74 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 80, f"Expected 80 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
-        self.assertEqual(len(archival_routes), 68, f"Expected 68 archival routes, found {len(archival_routes)}")
+        self.assertEqual(len(archival_routes), 74, f"Expected 74 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
-        self.assertEqual(len(display_edges), 40, f"Expected 40 display edges, found {len(display_edges)}")
+        self.assertEqual(len(display_edges), 44, f"Expected 44 display edges, found {len(display_edges)}")
 
     def test_packet16_imlm_expansion_invariants(self):
         """Packet 16 IMLM UKDA 852135 vessels must preserve raw spellings, TNA HCA 32 citations, and crew depositions."""
@@ -256,9 +256,9 @@ class TestHistoricalInvariants(unittest.TestCase):
         for sid in expected_ship_ids:
             self.assertNotIn(sid, route_vessel_ids, f"Packet 14 ship must not have fabricated route: {sid}")
 
-        # Verify 43 total persons (39 prior + 4 Packet 26 IMLM 1706/1708 captains)
+        # Verify 46 total persons (43 prior + 3 Packet 27 multi-voyage probable_match masters)
         persons = self.entities.get("persons", [])
-        self.assertEqual(len(persons), 43, f"Expected 43 persons, found {len(persons)}")
+        self.assertEqual(len(persons), 46, f"Expected 46 persons, found {len(persons)}")
         persons_by_id = {p["id"]: p for p in persons}
         for pid in (
             "person_marvin_chantreau_1705",
@@ -292,9 +292,9 @@ class TestHistoricalInvariants(unittest.TestCase):
             )
 
     def test_packet6_recorded_goods_invariants(self):
-        """Packet 6 + Packet 21 + Packet 23 + Packet 24 Recorded Goods occurrences must preserve exact counts, provenance, and ethical boundaries."""
+        """Packet 6 + Packet 21 + Packet 23 + Packet 24 + Packet 27 Recorded Goods occurrences must preserve exact counts, provenance, and ethical boundaries."""
         goods = self.entities.get("goods_occurrences", [])
-        self.assertEqual(len(goods), 247, f"Expected exactly 247 goods occurrences (160 Packet 6 + 47 Packet 21 + 25 Packet 23 + 15 Packet 24), found {len(goods)}")
+        self.assertEqual(len(goods), 249, f"Expected exactly 249 goods occurrences (247 prior + 2 Packet 27 cacao), found {len(goods)}")
 
         # Vessel 5890: 135 lines of Cacao, 86 distinct nonblank consignees
         v5890_goods = [g for g in goods if g["ship_occurrence_id"] == "occ_ship_crespo_5890"]
@@ -378,10 +378,10 @@ class TestHistoricalInvariants(unittest.TestCase):
 
         self.assertIn("display_edge_place_cadiz_place_havana", edges_by_id)
         ch = edges_by_id["display_edge_place_cadiz_place_havana"]
-        self.assertEqual(ch["record_count"], 4)
-        self.assertEqual(len(ch["constituent_vessel_ids"]), 4)
-        self.assertEqual(len(ch["constituent_route_ids"]), 4)
-        self.assertEqual(ch["member_years"], [1673, 1684, 1695, 1706])
+        self.assertEqual(ch["record_count"], 5)
+        self.assertEqual(len(ch["constituent_vessel_ids"]), 5)
+        self.assertEqual(len(ch["constituent_route_ids"]), 5)
+        self.assertEqual(ch["member_years"], [1673, 1678, 1684, 1695, 1706])
 
         # Crespo 6087 (1674-1675) must preserve year_range in machine-readable route metadata
         r6087 = next(r for r in self.entities["routes"] if r["id"] == "route_crespo_6087_cadiz_santo_domingo")

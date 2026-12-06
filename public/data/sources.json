@@ -4410,6 +4410,72 @@
       "parent_ship_record_id": "sr_imlm_ship_1970",
       "upstream_archive_source_id": "src_tna_hca_32",
       "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_crespo_navio_6108",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "6108",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "A.G.I.: CONTRATACION, 1232, N. 1"
+    },
+    {
+      "id": "sr_crespo_navio_7159",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "7159",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "A.G.I.: CONTRATACION, 1232, N. 1"
+    },
+    {
+      "id": "sr_crespo_navio_4540",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "4540",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "El contrabando holandés en el Caribe…/Arauz Monfante, C.A. vol. I, p. 161 ; A.G.I.: Contaduria, 1633 A"
+    },
+    {
+      "id": "sr_crespo_merc_3738",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "3738",
+      "parent_ship_record_id": "sr_crespo_navio_4540",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_4551",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "4551",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "El contrabando holandés en el Caribe…/Arauz Monfante, C.A. vol. I, p. 162 ; A.G.I.: Contaduria, 1633 A"
+    },
+    {
+      "id": "sr_crespo_merc_1376",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1376",
+      "parent_ship_record_id": "sr_crespo_navio_4551",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_2810",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "2810",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "``Pliegos y reglamentos de ida´´: A.G.I. CONTRATACION,2916"
+    },
+    {
+      "id": "sr_crespo_navio_3010",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "3010",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "``Registros de Ida a Campeche´´: A.G.I. CONTRATACION,1613"
     }
   ],
   "assertions": [
@@ -21360,6 +21426,410 @@
       "source_record_id": "sr_imlm_crew_4858",
       "field": "crew_deposition_row",
       "raw_value": "Jean Baptiste Louis Bouyre (second captainus navis)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6108_name",
+      "source_record_id": "sr_crespo_navio_6108",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Nuestra Señora del Pilar de Zaragoza y las Animas",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6108_year",
+      "source_record_id": "sr_crespo_navio_6108",
+      "field": "AÑO",
+      "raw_value": "1678",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6108_master",
+      "source_record_id": "sr_crespo_navio_6108",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Mateo Núñez de Loarca",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6108_dep",
+      "source_record_id": "sr_crespo_navio_6108",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6108_arr",
+      "source_record_id": "sr_crespo_navio_6108",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "La Habana",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6108_fuente",
+      "source_record_id": "sr_crespo_navio_6108",
+      "field": "FUENTE",
+      "raw_value": "A.G.I.: CONTRATACION, 1232, N. 1",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6108_ton",
+      "source_record_id": "sr_crespo_navio_6108",
+      "field": "TONELAJE",
+      "raw_value": "129",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7159_name",
+      "source_record_id": "sr_crespo_navio_7159",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Nuestra Señora del Pilar de Zaragoza y las Animas",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7159_year",
+      "source_record_id": "sr_crespo_navio_7159",
+      "field": "AÑO",
+      "raw_value": "1678",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7159_master",
+      "source_record_id": "sr_crespo_navio_7159",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Mateo Núñez de Loarca",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7159_dep",
+      "source_record_id": "sr_crespo_navio_7159",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "La Habana",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7159_arr",
+      "source_record_id": "sr_crespo_navio_7159",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Puerto Rico",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7159_fuente",
+      "source_record_id": "sr_crespo_navio_7159",
+      "field": "FUENTE",
+      "raw_value": "A.G.I.: CONTRATACION, 1232, N. 1",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7159_ton",
+      "source_record_id": "sr_crespo_navio_7159",
+      "field": "TONELAJE",
+      "raw_value": "129",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_name",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "La Real",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_year",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "AÑO",
+      "raw_value": "1714 (1 de agosto)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_master",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Jean Petti",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_dep",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "La Guaira",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_arr",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Curaçao",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_fuente",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "FUENTE",
+      "raw_value": "El contrabando holandés en el Caribe…/Arauz Monfante, C.A. vol. I, p. 161 ; A.G.I.: Contaduria, 1633 A",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_goods_summary",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "100 fanegas de cacao",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_goods_value",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "VALOR DE LA MERCANCIA",
+      "raw_value": "852 reales de derecho",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4540_incidencias",
+      "source_record_id": "sr_crespo_navio_4540",
+      "field": "INCIDENCIAS",
+      "raw_value": "La fecha indicada, corresponde a su salida de La Guaira",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3738_fk",
+      "source_record_id": "sr_crespo_merc_3738",
+      "field": "MERCANCIA",
+      "raw_value": "68",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3738_qty",
+      "source_record_id": "sr_crespo_merc_3738",
+      "field": "CANTIDAD",
+      "raw_value": "100",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3738_meas",
+      "source_record_id": "sr_crespo_merc_3738",
+      "field": "MEDIDAS",
+      "raw_value": "30",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3738_commodity",
+      "source_record_id": "sr_crespo_merc_3738",
+      "field": "recorded_commodity_label",
+      "derived_value": "Cacao",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_3738_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_3738_measure",
+      "source_record_id": "sr_crespo_merc_3738",
+      "field": "recorded_measure_label",
+      "derived_value": "Fanega",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_3738_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_3738_facet",
+      "source_record_id": "sr_crespo_merc_3738",
+      "field": "commodity_facet",
+      "derived_value": "cacao",
+      "derivation_method": "deterministic_facet_mapping",
+      "source_assertion_id": "ast_crespo_merc_3738_commodity",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_crespo_4551_name",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "La Real",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4551_year",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "AÑO",
+      "raw_value": "1715 (20 de octubre)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4551_master",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Jean Petti",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4551_dep",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "La Guaira",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4551_arr",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Curaçao",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4551_fuente",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "FUENTE",
+      "raw_value": "El contrabando holandés en el Caribe…/Arauz Monfante, C.A. vol. I, p. 162 ; A.G.I.: Contaduria, 1633 A",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4551_goods_summary",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "690 fanegas de cacao",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4551_goods_value",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "VALOR DE LA MERCANCIA",
+      "raw_value": "6009 reales, 20 maravedíes y 45 libras",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4551_incidencias",
+      "source_record_id": "sr_crespo_navio_4551",
+      "field": "INCIDENCIAS",
+      "raw_value": "La fecha indicada, corresponde a su salida de La Guaira",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1376_fk",
+      "source_record_id": "sr_crespo_merc_1376",
+      "field": "MERCANCIA",
+      "raw_value": "68",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1376_qty",
+      "source_record_id": "sr_crespo_merc_1376",
+      "field": "CANTIDAD",
+      "raw_value": "690",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1376_meas",
+      "source_record_id": "sr_crespo_merc_1376",
+      "field": "MEDIDAS",
+      "raw_value": "30",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1376_commodity",
+      "source_record_id": "sr_crespo_merc_1376",
+      "field": "recorded_commodity_label",
+      "derived_value": "Cacao",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1376_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1376_measure",
+      "source_record_id": "sr_crespo_merc_1376",
+      "field": "recorded_measure_label",
+      "derived_value": "Fanega",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1376_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1376_facet",
+      "source_record_id": "sr_crespo_merc_1376",
+      "field": "commodity_facet",
+      "derived_value": "cacao",
+      "derivation_method": "deterministic_facet_mapping",
+      "source_assertion_id": "ast_crespo_merc_1376_commodity",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_crespo_2810_name",
+      "source_record_id": "sr_crespo_navio_2810",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Nuestra señora de la Bendición de Dios",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_2810_year",
+      "source_record_id": "sr_crespo_navio_2810",
+      "field": "AÑO",
+      "raw_value": "1701",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_2810_master",
+      "source_record_id": "sr_crespo_navio_2810",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Juan de Gante",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_2810_dep",
+      "source_record_id": "sr_crespo_navio_2810",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_2810_arr",
+      "source_record_id": "sr_crespo_navio_2810",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Puerto Rico",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_2810_fuente",
+      "source_record_id": "sr_crespo_navio_2810",
+      "field": "FUENTE",
+      "raw_value": "``Pliegos y reglamentos de ida´´: A.G.I. CONTRATACION,2916",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_3010_name",
+      "source_record_id": "sr_crespo_navio_3010",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "La Bendición de Dios (Antes San Juan Bautista y Santa Clara)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_3010_year",
+      "source_record_id": "sr_crespo_navio_3010",
+      "field": "AÑO",
+      "raw_value": "1701",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_3010_master",
+      "source_record_id": "sr_crespo_navio_3010",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Juan de Gante",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_3010_dep",
+      "source_record_id": "sr_crespo_navio_3010",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_3010_arr",
+      "source_record_id": "sr_crespo_navio_3010",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Campeche",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_3010_fuente",
+      "source_record_id": "sr_crespo_navio_3010",
+      "field": "FUENTE",
+      "raw_value": "``Registros de Ida a Campeche´´: A.G.I. CONTRATACION,1613",
       "risk_class": "A"
     }
   ]
