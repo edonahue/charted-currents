@@ -47,8 +47,10 @@ class TestPacket26ImlmContinuousCoverage(unittest.TestCase):
         self.assertIn("place_le_havre", places_by_id)
 
         occ_by_id = {o["id"]: o for o in self.entities["ship_occurrences"]}
-        # IdShip 1847 had literal '[unknown]' ShipTakenLocation -> omitted
+        # IdShip 1847 had literal '[unknown]' ShipTakenLocation -> omitted on normalized occurrence, preserved on Class A assertion
         self.assertNotIn("recorded_capture_location", occ_by_id["occ_ship_imlm_1847"])
+        ast_1847 = next(a for a in self.corpus["assertions"] if a["id"] == "ast_1847_capture")
+        self.assertEqual(ast_1847["location_raw"], "[unknown]")
         # IdShip 1734 had blank tonnage & no examined captain
         ships_by_id = {s["id"]: s for s in self.entities["ships"]}
         self.assertEqual(ships_by_id["ship_marquis_de_nantes_1708"]["reported_burden_display"], "Tonnage unrecorded")
