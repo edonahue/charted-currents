@@ -36,6 +36,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1703
@@ -88,6 +90,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1705
@@ -141,6 +145,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1725
@@ -193,6 +199,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1703
@@ -248,6 +256,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 2,
         "member_years": [
           1706,
@@ -301,6 +311,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1709
@@ -353,6 +365,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1705
@@ -406,6 +420,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1701
@@ -460,6 +476,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1729
@@ -533,6 +551,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 5,
         "member_years": [
           1673,
@@ -591,6 +611,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1678
@@ -644,6 +666,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1701
@@ -703,10 +727,13 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 2,
         "member_years": [
           1650,
-          1674
+          1674,
+          1675
         ],
         "associated_record_year": 1650,
         "temporal_extent": {
@@ -758,6 +785,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1721
@@ -811,6 +840,10 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [
+          "specie"
+        ],
+        "commodity_vessel_count": 1,
         "record_count": 1,
         "member_years": [
           1660
@@ -864,6 +897,11 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [
+          "cacao",
+          "specie"
+        ],
+        "commodity_vessel_count": 1,
         "record_count": 1,
         "member_years": [
           1725
@@ -917,6 +955,10 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [
+          "tobacco"
+        ],
+        "commodity_vessel_count": 1,
         "record_count": 1,
         "member_years": [
           1660
@@ -969,6 +1011,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1709
@@ -1023,6 +1067,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1661
@@ -1096,6 +1142,17 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [
+          "cacao",
+          "copper",
+          "cotton",
+          "indigo",
+          "specie",
+          "sugar",
+          "tobacco",
+          "tortoiseshell"
+        ],
+        "commodity_vessel_count": 6,
         "record_count": 6,
         "member_years": [
           1665,
@@ -1162,9 +1219,10 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 3,
         "member_years": [
-          1724,
           1724,
           1725
         ],
@@ -1217,6 +1275,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1678
@@ -1269,6 +1329,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1712
@@ -1321,6 +1383,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1709
@@ -1376,6 +1440,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 2,
         "member_years": [
           1702,
@@ -1434,6 +1500,10 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [
+          "cacao"
+        ],
+        "commodity_vessel_count": 2,
         "record_count": 2,
         "member_years": [
           1714,
@@ -1487,6 +1557,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1708
@@ -1539,6 +1611,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1703
@@ -1592,9 +1666,16 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [
+          "indigo",
+          "specie",
+          "tobacco"
+        ],
+        "commodity_vessel_count": 1,
         "record_count": 1,
         "member_years": [
-          1664
+          1664,
+          1665
         ],
         "associated_record_year": 1664,
         "temporal_extent": {
@@ -1644,6 +1725,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1702
@@ -1708,6 +1791,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 5,
         "member_years": [
           1702,
@@ -1773,6 +1858,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 4,
         "member_years": [
           1704,
@@ -1831,6 +1918,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 2,
         "member_years": [
           1703,
@@ -1896,12 +1985,12 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 5,
         "member_years": [
           1702,
           1706,
-          1706,
-          1710,
           1710
         ],
         "associated_record_year": 1702,
@@ -1952,6 +2041,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1702
@@ -2006,6 +2097,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1678
@@ -2060,6 +2153,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1675
@@ -2088,8 +2183,8 @@
             46.1603
           ],
           [
-            -69.9312,
-            18.4861
+            -72.5333,
+            18.5108
           ]
         ]
       },
@@ -2112,6 +2207,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1709
@@ -2164,6 +2261,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1709
@@ -2216,6 +2315,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1704
@@ -2240,8 +2341,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            -69.9312,
-            18.4861
+            -72.5333,
+            18.5108
           ],
           [
             -1.5536,
@@ -2271,6 +2372,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 2,
         "member_years": [
           1707,
@@ -2296,8 +2399,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            -69.9312,
-            18.4861
+            -72.5333,
+            18.5108
           ],
           [
             -1.1511,
@@ -2330,6 +2433,8 @@
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 3,
         "member_years": [
           1704,
@@ -2385,6 +2490,10 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [
+          "cacao"
+        ],
+        "commodity_vessel_count": 1,
         "record_count": 1,
         "member_years": [
           1694
@@ -2439,6 +2548,8 @@
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
+        "commodity_facets": [],
+        "commodity_vessel_count": 0,
         "record_count": 1,
         "member_years": [
           1686
@@ -2469,6 +2580,7 @@
       "associated_record_month": 5,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2492,6 +2604,7 @@
       "associated_record_month": 9,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2515,6 +2628,7 @@
       "associated_record_month": 5,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2538,6 +2652,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2561,6 +2676,7 @@
       "associated_record_month": 8,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2584,6 +2700,7 @@
       "associated_record_month": 8,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2607,6 +2724,7 @@
       "associated_record_month": 9,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2630,6 +2748,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2653,6 +2772,7 @@
       "associated_record_month": 12,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2676,6 +2796,7 @@
       "associated_record_month": 3,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2699,6 +2820,7 @@
       "associated_record_month": 4,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2722,6 +2844,7 @@
       "associated_record_month": 10,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2745,6 +2868,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2768,6 +2892,7 @@
       "associated_record_month": 8,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2791,6 +2916,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2814,6 +2940,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2839,6 +2966,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2864,6 +2992,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2889,6 +3018,9 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2913,6 +3045,12 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao",
+        "cotton",
+        "sugar",
+        "tobacco"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2937,6 +3075,14 @@
       "associated_record_month": null,
       "temporal_basis": "capture_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao",
+        "copper",
+        "indigo",
+        "specie",
+        "tobacco",
+        "tortoiseshell"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2961,6 +3107,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -2986,6 +3133,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3011,6 +3159,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3036,6 +3185,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3061,6 +3211,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3086,6 +3237,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3111,6 +3263,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3136,6 +3289,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3161,6 +3315,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3186,6 +3341,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year_range",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3211,6 +3367,7 @@
       "associated_record_month": 1,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3234,6 +3391,7 @@
       "associated_record_month": 4,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3257,6 +3415,7 @@
       "associated_record_month": 10,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3280,6 +3439,7 @@
       "associated_record_month": 11,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3303,6 +3463,7 @@
       "associated_record_month": 1,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3326,6 +3487,7 @@
       "associated_record_month": 8,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3349,6 +3511,7 @@
       "associated_record_month": 1,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3372,6 +3535,7 @@
       "associated_record_month": 8,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3395,6 +3559,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3418,6 +3583,7 @@
       "associated_record_month": 10,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3441,6 +3607,7 @@
       "associated_record_month": 12,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3464,6 +3631,7 @@
       "associated_record_month": 5,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3487,6 +3655,7 @@
       "associated_record_month": 8,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3510,6 +3679,7 @@
       "associated_record_month": 11,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3533,6 +3703,15 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao",
+        "copper",
+        "cotton",
+        "indigo",
+        "sugar",
+        "tobacco",
+        "tortoiseshell"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3557,6 +3736,13 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao",
+        "cotton",
+        "indigo",
+        "tobacco",
+        "tortoiseshell"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3581,6 +3767,11 @@
       "associated_record_month": null,
       "temporal_basis": "capture_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao",
+        "sugar",
+        "tobacco"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3605,6 +3796,10 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao",
+        "specie"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3629,6 +3824,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3653,6 +3849,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3677,6 +3874,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3701,6 +3899,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3725,6 +3924,9 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "specie"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3749,6 +3951,9 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "tobacco"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3773,6 +3978,11 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year_range",
+      "commodity_facets": [
+        "indigo",
+        "specie",
+        "tobacco"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3797,6 +4007,10 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "specie",
+        "tobacco"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3821,6 +4035,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3844,6 +4059,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3867,6 +4083,7 @@
       "associated_record_month": 12,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3890,6 +4107,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3913,6 +4131,7 @@
       "associated_record_month": 11,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3936,6 +4155,7 @@
       "associated_record_month": 5,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3959,6 +4179,7 @@
       "associated_record_month": 11,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -3982,6 +4203,7 @@
       "associated_record_month": 6,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4005,6 +4227,7 @@
       "associated_record_month": 7,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4028,6 +4251,7 @@
       "associated_record_month": 5,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4051,6 +4275,7 @@
       "associated_record_month": 8,
       "temporal_basis": "capture_record",
       "date_precision": "year_month",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4074,6 +4299,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4098,6 +4324,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4122,6 +4349,9 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4146,6 +4376,9 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [
+        "cacao"
+      ],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4170,6 +4403,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,
@@ -4194,6 +4428,7 @@
       "associated_record_month": null,
       "temporal_basis": "register_record",
       "date_precision": "year",
+      "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",
       "is_track_observed": false,

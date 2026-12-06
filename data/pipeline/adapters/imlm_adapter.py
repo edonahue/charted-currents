@@ -72,6 +72,29 @@ class IMLMAdapter:
         dest_place_id, dest_status = (
             resolver.resolve(raw_dest) if raw_dest else (None, "absent")
         )
+        owner_place_id, _ = (
+            resolver.resolve(raw_owner) if raw_owner else (None, "absent")
+        )
+
+        # Derive polity context strictly from authority-resolved counterpart/owner places
+        # (never from embedded adapter string constants).
+        inferred_contexts = {
+            resolver.polity_context_for_place(pid)
+            for pid in (origin_place_id, dest_place_id, owner_place_id)
+            if pid
+        }
+        voyage_context = (
+            "imlm_french_voyage" if "french_atlantic" in inferred_contexts else None
+        )
+        if voyage_context:
+            if origin_status == "ambiguous_requires_context" and raw_origin:
+                origin_place_id, origin_status = resolver.resolve(
+                    raw_origin, context=voyage_context
+                )
+            if dest_status == "ambiguous_requires_context" and raw_dest:
+                dest_place_id, dest_status = resolver.resolve(
+                    raw_dest, context=voyage_context
+                )
 
         sr_id = f"sr_imlm_ship_{ship_id}"
         occ_id = f"occ_ship_imlm_{ship_id}"

@@ -20,6 +20,7 @@
         "region": "Greater Antilles",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2052_voyage",
           "ast_2228_voyage",
@@ -47,6 +48,7 @@
         "region": "Jamaica",
         "geographic_precision": "populated_place",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_loc_map_port_royal",
           "ast_eq_location",
@@ -74,6 +76,7 @@
         "region": "England",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2052_voyage",
           "ast_2228_voyage",
@@ -103,6 +106,7 @@
         "region": "England",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2155_voyage",
           "ast_2144_voyage",
@@ -130,6 +134,7 @@
         "region": "England",
         "geographic_precision": "port_town",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2052_capture"
         ],
@@ -155,6 +160,7 @@
         "region": "England",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2228_capture",
           "ast_2154_capture",
@@ -191,6 +197,7 @@
         "region": "Windward Islands",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2154_voyage",
           "ast_1511_voyage"
@@ -217,6 +224,7 @@
         "region": "Leeward Islands",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2155_voyage"
         ],
@@ -242,6 +250,7 @@
         "region": "Leeward Islands",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2144_voyage"
         ],
@@ -267,6 +276,7 @@
         "region": "Leeward Islands",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2106_voyage"
         ],
@@ -292,6 +302,7 @@
         "region": "Leeward Islands",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2098_voyage"
         ],
@@ -304,8 +315,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -69.9312,
-          18.4861
+          -72.5333,
+          18.5108
         ]
       },
       "properties": {
@@ -317,11 +328,16 @@
         "region": "Greater Antilles",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1245_voyage",
-          "ast_1993_voyage"
+          "ast_1394_voyage",
+          "ast_1407_voyage",
+          "ast_1678_voyage",
+          "ast_1993_voyage",
+          "ast_2073_voyage"
         ],
-        "notes": "Caribbean colonial reference recorded as voyage origin for IMLM Ship 1245 and 1993."
+        "notes": "French colonial reference on western Hispaniola (generalized navigation reference at Léogâne / Gulf of Gonâve coast, early colonial seat of Saint-Domingue during 1694–1711), recorded across French La Rochelle and Nantes voyages in IMLM Ships 1245, 1394, 1407, 1678, 1993, and 2073; kept distinct from Spanish Santo Domingo (place_santo_domingo) on southeastern Hispaniola."
       }
     },
     {
@@ -343,6 +359,7 @@
         "region": "Windward Islands",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1516_voyage",
           "ast_1278_voyage"
@@ -386,6 +403,7 @@
         "region": "Cuba",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_crespo_6156_arr",
           "ast_1582_voyage",
@@ -414,6 +432,7 @@
         "region": "Florida",
         "geographic_precision": "populated_place",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1582_voyage"
         ],
@@ -439,6 +458,7 @@
         "region": "Spanish Main",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1964_voyage"
         ],
@@ -464,6 +484,7 @@
         "region": "France",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1964_voyage"
         ],
@@ -489,6 +510,7 @@
         "region": "France",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1245_voyage",
           "ast_1993_voyage",
@@ -516,6 +538,7 @@
         "region": "France",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1278_voyage"
         ],
@@ -541,6 +564,7 @@
         "region": "North America",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1982_voyage"
         ],
@@ -566,6 +590,7 @@
         "region": "England",
         "geographic_precision": "port_town",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1982_voyage"
         ],
@@ -591,6 +616,7 @@
         "region": "Channel Islands",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2098_capture"
         ],
@@ -616,6 +642,7 @@
         "region": "Mediterranean",
         "geographic_precision": "port_town",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1964_capture"
         ],
@@ -650,6 +677,10 @@
         "region": "Spain",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [
+          "cacao",
+          "specie"
+        ],
         "source_assertion_ids": [
           "ast_crespo_6156_dep",
           "ast_crespo_6587_dep",
@@ -696,6 +727,16 @@
         "region": "Southern Caribbean",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [
+          "cacao",
+          "copper",
+          "cotton",
+          "indigo",
+          "specie",
+          "sugar",
+          "tobacco",
+          "tortoiseshell"
+        ],
         "source_assertion_ids": [
           "ast_crespo_4493_dep",
           "ast_crespo_4501_dep"
@@ -731,6 +772,16 @@
         "region": "Netherlands",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [
+          "cacao",
+          "copper",
+          "cotton",
+          "indigo",
+          "specie",
+          "sugar",
+          "tobacco",
+          "tortoiseshell"
+        ],
         "source_assertion_ids": [
           "ast_crespo_4493_arr",
           "ast_crespo_4501_arr"
@@ -766,6 +817,9 @@
         "region": "Spain",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [
+          "cacao"
+        ],
         "source_assertion_ids": [
           "ast_crespo_5890_arr"
         ],
@@ -800,6 +854,9 @@
         "region": "Tierra Firme / Southern Caribbean",
         "geographic_precision": "province_or_region",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [
+          "cacao"
+        ],
         "source_assertion_ids": [
           "ast_crespo_5890_dep"
         ],
@@ -834,6 +891,7 @@
         "region": "Greater Antilles",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_crespo_4501_capture"
         ],
@@ -859,6 +917,7 @@
         "region": "New Spain",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_crespo_2841_arr",
           "ast_crespo_6951_dep"
@@ -885,6 +944,7 @@
         "region": "Spanish Main",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_crespo_6100_arr",
           "ast_crespo_6949_dep"
@@ -911,6 +971,7 @@
         "region": "Greater Antilles",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_crespo_5921_arr",
           "ast_crespo_6087_arr"
@@ -946,6 +1007,11 @@
         "region": "Tierra Firme / Southern Caribbean",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [
+          "cacao",
+          "specie",
+          "tobacco"
+        ],
         "source_assertion_ids": [
           "ast_crespo_4998_dep"
         ],
@@ -980,6 +1046,9 @@
         "region": "Tierra Firme / Southern Caribbean",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [
+          "cacao"
+        ],
         "source_assertion_ids": [
           "ast_crespo_4570_arr",
           "ast_crespo_4572_arr",
@@ -1017,6 +1086,9 @@
         "region": "Gulf of Mexico / Yucatán",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [
+          "specie"
+        ],
         "source_assertion_ids": [
           "ast_crespo_3302_dep"
         ],
@@ -1051,6 +1123,11 @@
         "region": "Tierra Firme / Western Venezuela",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [
+          "indigo",
+          "specie",
+          "tobacco"
+        ],
         "source_assertion_ids": [
           "ast_crespo_7862_dep"
         ],
@@ -1085,6 +1162,9 @@
         "region": "Dutch Republic / North Sea",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [
+          "tobacco"
+        ],
         "source_assertion_ids": [
           "ast_crespo_7566_arr"
         ],
@@ -1119,6 +1199,11 @@
         "region": "Dutch Republic / North Sea",
         "geographic_precision": "colony_or_island",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [
+          "indigo",
+          "specie",
+          "tobacco"
+        ],
         "source_assertion_ids": [
           "ast_crespo_7862_arr"
         ],
@@ -1153,6 +1238,7 @@
         "region": "Atlantic France / Brittany",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2210_voyage"
         ],
@@ -1187,6 +1273,7 @@
         "region": "Atlantic France / Aquitaine",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_2145_voyage",
           "ast_1997_voyage"
@@ -1222,6 +1309,7 @@
         "region": "Atlantic France / Normandy",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
         "source_assertion_ids": [
           "ast_1970_voyage"
         ],

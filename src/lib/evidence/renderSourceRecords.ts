@@ -28,7 +28,10 @@ export function renderSourceRecords(
       case "open_access_no_registration_required":
         return "Open access · No registration required";
       case "open_public_domain":
-        return "Open public domain";
+      case "public_domain":
+        return "Public domain";
+      case "open_data_commons_dbcl":
+        return "Open Data Commons Database Contents License (ODC-DbCL 1.0)";
       case "cc0_and_public_domain":
         return "CC0 1.0 Universal / Public Domain";
       case "cc_by_4_0":
@@ -40,6 +43,66 @@ export function renderSourceRecords(
     }
   }
 
+  function humanizeAssertionField(field: string): string {
+    switch (field) {
+      case "ESPECTRO DEL NAVIO":
+        return "Recorded vessel name (ESPECTRO DEL NAVIO)";
+      case "PUERTO DE SALIDA":
+        return "Recorded departure port (PUERTO DE SALIDA)";
+      case "PUERTO DE LLEGADA":
+        return "Recorded arrival port (PUERTO DE LLEGADA)";
+      case "CAPITAN / MAESTRE":
+        return "Recorded captain / master (CAPITAN / MAESTRE)";
+      case "AÑO":
+        return "Recorded register year (AÑO)";
+      case "TONELAJE":
+        return "Reported tonnage (TONELAJE)";
+      case "FUENTE":
+      case "fuente":
+        return "Recorded source citation (FUENTE)";
+      case "MERCANCIA":
+      case "tipoMercancia":
+        return "Recorded commodity (MERCANCIA)";
+      case "MERCANCIA (VER ANEXO EN TODOS)":
+        return "Vessel goods summary";
+      case "CANTIDAD":
+        return "Recorded quantity (CANTIDAD)";
+      case "MEDIDAS":
+      case "tipoMedida":
+        return "Recorded unit of measure (MEDIDAS)";
+      case "CONSIGNATARIO":
+        return "Recorded consignee (CONSIGNATARIO)";
+      case "VALOR DE LA MERCANCIA":
+        return "Recorded goods valuation";
+      case "FLOTA":
+        return "Fleet register key (FLOTA)";
+      case "INCIDENCIAS":
+        return "Recorded voyage note (INCIDENCIAS)";
+      case "ShipName":
+        return "Recorded vessel name (ShipName)";
+      case "ShipJournBegin_End":
+        return "Recorded voyage endpoints";
+      case "ShipDate_TakenLocation":
+        return "Capture date & location";
+      case "ShipConstrPlace":
+        return "Construction origin (ShipConstrPlace)";
+      case "ShipOwnRes":
+        return "Owner residence (ShipOwnRes)";
+      case "ShipTonnage":
+        return "Reported burden (ShipTonnage)";
+      case "ShipSource":
+        return "Upstream HCA 32 reference";
+      case "crew_deposition_row":
+      case "crew_examination":
+        return "Crew deposition record";
+      case "archival_catalogue_title":
+      case "archival_finding_aid_title":
+        return "Archival finding-aid title";
+      default:
+        return field.replace(/_/g, " ");
+    }
+  }
+
   function formatAssertionValue(ast: PublishedAssertion): string {
     const field = ast.field;
 
@@ -48,28 +111,95 @@ export function renderSourceRecords(
       return `${ast.derived_value} [Project-derived${method}]`;
     }
 
-    if (field === "ship_name") return String(ast.raw_value || "");
-    if (field === "archival_finding_aid_title") return `"${ast.raw_value}" [Archival Finding Aid]`;
+    if (field === "ship_name" || field === "ShipName" || field === "vessel_name" || field === "ESPECTRO DEL NAVIO") {
+      return String(ast.raw_value || "");
+    }
+    if (field === "archival_finding_aid_title" || field === "archival_catalogue_title") {
+      return `"${ast.raw_value}" [Archival Finding Aid]`;
+    }
     if (field === "prize_cause") return String(ast.raw_value || "");
-    if (field === "tonnage") return `${ast.raw_value} tons reported burden`;
-    if (field === "construction_place") {
+    if (field === "tonnage" || field === "ShipTonnage") return `${ast.raw_value} tons reported burden`;
+    if (field === "TONELAJE") return `${ast.raw_value} toneladas`;
+    if (field === "construction_place" || field === "ShipConstrPlace") {
       const ageStr = ast.reported_age_years ? ` (reported age: ${ast.reported_age_years})` : "";
       return `${ast.raw_value}${ageStr}`;
     }
-    if (field === "owner_residence") return `Owner resident at ${ast.raw_value}`;
-    if (field === "voyage") {
-      const musterStr = ast.muster_raw ? ` (muster: ${ast.muster_raw})` : "";
-      return `${ast.origin_raw || "Unknown"} → ${ast.destination_raw || "Unknown"}${musterStr}`;
+    if (field === "owner_residence" || field === "ShipOwnRes") return `Owner resident at ${ast.raw_value}`;
+    if (field === "voyage" || field === "ShipJournBegin_End") {
+      if (ast.origin_raw || ast.destination_raw) {
+        const musterStr = ast.muster_raw ? ` (muster: ${ast.muster_raw})` : "";
+        return `${ast.origin_raw || "Unrecorded"} → ${ast.destination_raw || "Unrecorded"}${musterStr}`;
+      }
+      return String(ast.raw_value || "");
     }
-    if (field === "capture") {
-      const dateStr = ast.display ? ` (${ast.display})` : "";
-      return `${ast.location_raw || "Unrecorded location"}${dateStr}`;
+    if (field === "capture" || field === "ShipDate_TakenLocation") {
+      if (ast.location_raw || ast.display) {
+        const dateStr = ast.display ? ` (${ast.display})` : "";
+        return `${ast.location_raw || "Unrecorded location"}${dateStr}`;
+      }
+      return String(ast.raw_value || "");
     }
     if (field === "recorded_origin_descriptor") {
       return `"${ast.raw_value}" [Recorded Origin Descriptor]`;
     }
-    if (field === "upstream_archive_reference") {
+    if (field === "upstream_archive_reference" || field === "ShipSource") {
       return `Cited in upstream archival series: ${ast.raw_value}`;
+    }
+    if (field === "FUENTE" || field === "fuente") {
+      return String(ast.raw_value || "");
+    }
+    if (field === "crew_examination" || field === "crew_deposition_row") {
+      const parts: string[] = [];
+      if (ast.first_name || ast.last_name) parts.push(`${ast.first_name || ""} ${ast.last_name || ""}`.trim());
+      if (ast.age) parts.push(`age ${ast.age}`);
+      if (ast.rank) parts.push(String(ast.rank));
+      if (ast.birthplace) parts.push(`b. ${ast.birthplace}`);
+      if (ast.residence) parts.push(`res. ${ast.residence}`);
+      if (ast.subject_of) parts.push(`subject of ${ast.subject_of}`);
+      if (ast.signature) parts.push(`[${ast.signature}]`);
+      if (parts.length > 0) return parts.join(" · ");
+      return String(ast.raw_value || "");
+    }
+    if (
+      field === "MERCANCIA" ||
+      field === "MERCANCIA (VER ANEXO EN TODOS)" ||
+      field === "CANTIDAD" ||
+      field === "MEDIDAS" ||
+      field === "CONSIGNATARIO" ||
+      field === "VALOR DE LA MERCANCIA" ||
+      field === "PUERTO DE SALIDA" ||
+      field === "PUERTO DE LLEGADA" ||
+      field === "CAPITAN / MAESTRE" ||
+      field === "AÑO" ||
+      field === "FLOTA" ||
+      field === "INCIDENCIAS" ||
+      field === "tipoMercancia" ||
+      field === "tipoMedida" ||
+      field === "recorded_commodity_label" ||
+      field === "recorded_measure_label" ||
+      field === "commodity_facet" ||
+      field === "departure_port" ||
+      field === "arrival_port" ||
+      field === "master" ||
+      field === "master_name" ||
+      field === "maritime_role" ||
+      field === "year" ||
+      field === "voyage_year" ||
+      field === "fleet_title" ||
+      field === "fleet_commander" ||
+      field === "fleet_origin" ||
+      field === "fleet_destination" ||
+      field === "fleet_year" ||
+      field === "fleet_compound_description" ||
+      field === "fleet_merchants_recorded" ||
+      field === "place_mapping" ||
+      field === "petition_date" ||
+      field === "salvage_petition" ||
+      field === "vessel_recapture"
+    ) {
+      if (ast.raw_value !== undefined && ast.raw_value !== null && String(ast.raw_value).length > 0) {
+        return String(ast.raw_value);
+      }
     }
     if (field === "battle_engagement") return String(ast.raw_value || "");
     if (field === "crew_resistance") return String(ast.raw_value || "");
@@ -394,7 +524,7 @@ export function renderSourceRecords(
         const tr = document.createElement("tr");
         tr.dataset.assertionId = ast.id;
         const tdField = document.createElement("td");
-        tdField.textContent = ast.field.replace(/_/g, " ");
+        tdField.textContent = humanizeAssertionField(ast.field);
 
         const tdVal = document.createElement("td");
         tdVal.className = "inspector-mono";
@@ -463,7 +593,7 @@ export function renderSourceRecords(
       }
     }
 
-    if (titleEl) titleEl.textContent = "Evidence & provenance";
+    if (titleEl) titleEl.textContent = "Evidence & Provenance";
     if (subtitleEl) {
       const assertionCount = [...astByRecordId.values()].reduce((count, assertions) => count + assertions.length, 0);
       subtitleEl.textContent = `${assertionCount} published ${assertionCount === 1 ? "assertion" : "assertions"} · ${astByRecordId.size} source ${astByRecordId.size === 1 ? "record" : "records"}.`;

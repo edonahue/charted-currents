@@ -1,0 +1,43 @@
+{
+  "packet_id": "packet28-commodity-discovery-and-hispaniola",
+  "title": "Packet 28 — Phase 3 Synthesis & UI Consistency: Commodity-Facet Discovery, Hispaniola Disambiguation & Inspector/Drawer Scaling (corpus 2.0.0)",
+  "status": "REVIEW_PENDING",
+  "branch": "packet28-commodity-discovery-and-hispaniola",
+  "corpus_version": "2.0.0",
+  "depends_on": [
+    "packet27-carrera-multi-leg-circuits"
+  ],
+  "scope": [
+    "Compile deterministic commodity_facets onto routes.geojson display edges, archival_routes, and ports.geojson features across all 17 cargo-manifest vessels (13 faceted + 4 non-faceted) and 8 canonical facets, with validator and negative-test enforcement.",
+    "Add URL-synced commodityFilterStore (?commodity=<facet>), restrained Cargo Focus control in TimelineRail with epistemic absence-of-manifest wording, commodity-term search indexing in AtlasSearch, and MapLibre route/port focus styling.",
+    "Relocate place_st_domingo reference coordinate to western Hispaniola (Léogâne / Gulf of Gonâve, [-72.5333, 18.5108]) logged as CORR-20261206-01 in docs/CORRECTIONS_LOG.md, and scope bare 'St Domingo' in data/mapping/place_aliases.yml (v1.1.0) + PlaceAliasResolver to explicit French Atlantic context.",
+    "Remediate 9 UI and consistency issues across the 80-vessel corpus: dynamic ship provenance title & accurate upstream archive vs secondary citation subtitle, generalized itemized goods cards across all 17 cargo-manifest ships, multi-period interval overlap on Route Connection focus banners, human-readable Phase 2 assertions & ODC-DbCL 1.0 rights postures in SourceDrawer, clickable endpoints + Archival Provenance button on Voyage View, Carrera-gated data-driven Person View across all 46 people, alphabetical + diacritic-folded Browse Places (41), build-time masthead record span (1650–1729), and --cc-sand / :focus-visible CSS token cleanup."
+  ],
+  "acceptance_evidence": {
+    "structural": [
+      "npm run data:build",
+      "npm run data:validate",
+      "npm run data:test",
+      "npm run data:test-negative",
+      "npm run test:interaction",
+      "npm run test:cartographic",
+      "npm run verify",
+      "npm run preflight",
+      "npm run packet:report"
+    ],
+    "source": [
+      "CORR-20261206-01 documents western Hispaniola coordinate disambiguation and French Atlantic context-scoped 'St Domingo' resolution",
+      "Independent read-only historical integrity audit confirms epistemic wording on commodity filtering, source provenance accuracy, and raw-value preservation"
+    ],
+    "behavioral": [
+      "npm run review:behavioral",
+      "npm run review:navigation",
+      "npm run review:quality",
+      "npm run review:spatial",
+      "npm run review:stability"
+    ],
+    "hosted": [
+      "Cloudflare Pages PR preview deployment + post-acceptance main deployment serving corpus 2.0.0"
+    ]
+  }
+}

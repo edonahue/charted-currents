@@ -7,8 +7,8 @@
 # - Records explicit homonym exclusions so ambiguous or foreign-empire toponyms are never silently merged.
 # - Source-native IDs (e.g. Crespo LUGARES IDs) take precedence over string aliases when present.
 
-version: "1.0.0"
-review_status: "packet13_review_pending"
+version: "1.1.0"
+review_status: "reviewed_for_publication"
 
 places:
   - canonical_place_id: "place_cadiz"
@@ -111,13 +111,21 @@ places:
   - canonical_place_id: "place_st_domingo"
     canonical_name: "Saint-Domingue (Hispaniola)"
     geographic_precision: "colony_or_island"
+    polity_context: "french_atlantic"
     crespo_lugar_id: null
     aliases:
       - "Saint-Domingue"
       - "Saint-Domingue (Hispaniola)"
       - "St Domingue"
-      - "St Domingo"
+      - "St Domingo on the island of Hispaniola"
       - "In the Creeks in St Domingo in the west indies"
+    context_scoped_aliases:
+      - alias: "St Domingo"
+        allowed_contexts:
+          - "imlm_french_voyage"
+          - "french_atlantic"
+        fallback_status: "ambiguous_requires_context"
+        reason: "English Admiralty clerks frequently wrote 'St Domingo' for French Saint-Domingue on Nantes/La Rochelle voyages, but bare 'St Domingo' without French Atlantic context is ambiguous with Spanish Santo Domingo."
     explicit_exclusions:
       - label: "Santo Domingo"
         crespo_lugar_id: 858
@@ -214,6 +222,7 @@ places:
   - canonical_place_id: "place_st_malo"
     canonical_name: "Saint-Malo"
     geographic_precision: "port_city"
+    polity_context: "french_atlantic"
     crespo_lugar_id: null
     aliases:
       - "Saint-Malo"
@@ -224,6 +233,7 @@ places:
   - canonical_place_id: "place_bordeaux"
     canonical_name: "Bordeaux"
     geographic_precision: "port_city"
+    polity_context: "french_atlantic"
     crespo_lugar_id: null
     aliases:
       - "Bordeaux"
@@ -234,6 +244,7 @@ places:
   - canonical_place_id: "place_le_havre"
     canonical_name: "Le Havre"
     geographic_precision: "port_city"
+    polity_context: "french_atlantic"
     crespo_lugar_id: null
     aliases:
       - "Le Havre"
@@ -280,6 +291,7 @@ places:
   - canonical_place_id: "place_martinique"
     canonical_name: "Martinique"
     geographic_precision: "colony_or_island"
+    polity_context: "french_atlantic"
     crespo_lugar_id: 596
     aliases:
       - "Martinique"
@@ -302,6 +314,7 @@ places:
   - canonical_place_id: "place_marseille"
     canonical_name: "Marseille"
     geographic_precision: "port_city"
+    polity_context: "french_atlantic"
     crespo_lugar_id: 595
     aliases:
       - "Marseille"
@@ -320,6 +333,7 @@ places:
   - canonical_place_id: "place_rochelle"
     canonical_name: "La Rochelle"
     geographic_precision: "port_city"
+    polity_context: "french_atlantic"
     crespo_lugar_id: 503
     aliases:
       - "La Rochelle"
@@ -330,6 +344,7 @@ places:
   - canonical_place_id: "place_nantes"
     canonical_name: "Nantes"
     geographic_precision: "port_city"
+    polity_context: "french_atlantic"
     crespo_lugar_id: 654
     aliases:
       - "Nantes"

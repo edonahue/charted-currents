@@ -2,6 +2,7 @@ import type { PublishedDatasetContext, PublishedEntities, PublishedEvent, Publis
 import { loadPublishedEntities, loadPublishedEvents, loadPublishedJson, loadPublishedRoutes, loadPublishedSources } from "../data/loadPublished";
 import { formatCoordinates } from "../geo/format";
 import { CURRENT_SELECTION_FOCUS_EVENT, consumeSelectionTrigger, recordSelectionTrigger } from "../map/interactionState";
+import { commodityFilterStore, type CommodityFilterState } from "../state/commodityFilter";
 import { selectionStore } from "../state/selection";
 import { timeFilterStore, type TimeFilterState } from "../state/timeFilter";
 
@@ -58,6 +59,7 @@ export function initializeInspector(): void {
   const shipRegister = document.querySelector<HTMLElement>("[data-ship-register]");
   const shipCrewSection = document.querySelector<HTMLElement>("[data-ship-crew-section]");
   const shipCrewTbody = document.querySelector<HTMLElement>("[data-ship-crew-tbody]");
+  const shipProvenanceTitle = document.querySelector<HTMLElement>("[data-ship-provenance-title]");
   const shipUpstreamRef = document.querySelector<HTMLElement>("[data-ship-upstream-ref]");
   const shipFleetContext = document.querySelector<HTMLElement>("[data-ship-fleet-context]");
   const fleetTitle = document.querySelector<HTMLElement>("[data-fleet-title]");
@@ -108,6 +110,7 @@ export function initializeInspector(): void {
   const voyageDest = document.querySelector<HTMLElement>("[data-voyage-destination]");
   const voyageCount = document.querySelector<HTMLElement>("[data-voyage-count]");
   const voyageVesselsList = document.querySelector<HTMLElement>("[data-voyage-vessels-list]");
+  const voyageEvidenceBtn = document.querySelector<HTMLButtonElement>("[data-voyage-evidence-btn]");
 
   const viewPerson = document.querySelector<HTMLElement>("[data-view-person]");
   const personRole = document.querySelector<HTMLElement>("[data-person-role]");
@@ -124,6 +127,7 @@ export function initializeInspector(): void {
   let datasetContextCache: PublishedDatasetContext | null = null;
   let currentReturnTarget: HTMLElement | null = null;
   let activeTimeFilter = timeFilterStore.get();
+  let activeCommodityFilter: CommodityFilterState = commodityFilterStore.get();
   let lastInspectorModality: "pointer" | "keyboard" = "pointer";
   window.addEventListener(
     "keydown",
@@ -251,27 +255,47 @@ export function initializeInspector(): void {
     return btn;
   }
 
-  function checkPeriodFocus(years?: number | number[] | null) {
+  function checkPeriodFocus(
+    years?: number | number[] | Array<[number, number]> | null,
+    hasActiveCommodity?: boolean,
+  ) {
     if (!periodNotice || !periodNoticeText) return;
-    if (activeTimeFilter.id !== "all") {
+    let outOfPeriod = false;
+    if (activeTimeFilter.id !== "all" && years != null) {
       if (Array.isArray(years)) {
         if (years.length > 0) {
-          const hasMemberInFocus = years.some(
-            (y) => y >= activeTimeFilter.startYear && y <= activeTimeFilter.endYear
+          const intervals: Array<[number, number]> = typeof years[0] === "number"
+            ? (years as number[]).map((y) => [y, y])
+            : (years as Array<[number, number]>);
+          const hasMemberInFocus = intervals.some(
+            ([yStart, yEnd]) => yEnd >= activeTimeFilter.startYear && yStart <= activeTimeFilter.endYear
           );
-          if (!hasMemberInFocus) {
-            periodNotice.hidden = false;
-            periodNoticeText.textContent = `Outside current period focus (${activeTimeFilter.label})`;
-            return;
-          }
+          if (!hasMemberInFocus) outOfPeriod = true;
         }
       } else if (typeof years === "number") {
         if (years < activeTimeFilter.startYear || years > activeTimeFilter.endYear) {
-          periodNotice.hidden = false;
-          periodNoticeText.textContent = `Outside current period focus (${activeTimeFilter.label})`;
-          return;
+          outOfPeriod = true;
         }
       }
+    }
+
+    const missingCommodity =
+      activeCommodityFilter.id !== "all" && hasActiveCommodity === false;
+
+    if (outOfPeriod && missingCommodity) {
+      periodNotice.hidden = false;
+      periodNoticeText.textContent = `Outside ${activeTimeFilter.label} · No reviewed ${activeCommodityFilter.shortLabel} manifest on this record`;
+      return;
+    }
+    if (outOfPeriod) {
+      periodNotice.hidden = false;
+      periodNoticeText.textContent = `Outside current period focus (${activeTimeFilter.label})`;
+      return;
+    }
+    if (missingCommodity) {
+      periodNotice.hidden = false;
+      periodNoticeText.textContent = `No reviewed ${activeCommodityFilter.shortLabel} manifest on this record (source may not itemize cargo)`;
+      return;
     }
     periodNotice.hidden = true;
   }
@@ -281,7 +305,19 @@ export function initializeInspector(): void {
     const place = entitiesCache.places.find((p) => p.id === placeId);
     if (!place) return;
 
-    checkPeriodFocus(null);
+    const placeConnectedRoutes = routesCache?.features.filter(
+      (r) => r.properties.origin_place_id === place.id || r.properties.destination_place_id === place.id
+    ) || [];
+    const placeHasCommodity =
+      activeCommodityFilter.id === "all" ||
+      placeConnectedRoutes.some((r) => (r.properties.commodity_facets || []).includes(activeCommodityFilter.id as any)) ||
+      (entitiesCache.ship_occurrences || []).some((occ) =>
+        occ.recorded_origin_place_id === place.id &&
+        (entitiesCache?.goods_occurrences || []).some(
+          (g) => g.ship_occurrence_id === occ.id && g.commodity_facet === activeCommodityFilter.id
+        )
+      );
+    checkPeriodFocus(null, placeHasCommodity);
 
     if (kickerEl) kickerEl.textContent = "Geographic Place";
     if (badgeWrap && badgeEl) {
@@ -543,7 +579,20 @@ export function initializeInspector(): void {
 
     const capYearMatch = shipOcc?.recorded_capture_date?.match(/^(\d{4})/);
     const capYear = capYearMatch ? parseInt(capYearMatch[1], 10) : shipOcc?.recorded_year || null;
-    checkPeriodFocus(capYear);
+    const shipArchivalRoutes = (entitiesCache.routes || []).filter((ar) => ar.vessel_id === ship.id);
+    const shipIntervals: Array<[number, number]> = shipArchivalRoutes
+      .filter((ar) => typeof ar.associated_record_year === "number")
+      .map((ar) => [ar.associated_record_year!, ar.associated_record_year_end ?? ar.associated_record_year!]);
+    if (shipIntervals.length === 0 && capYear != null) {
+      shipIntervals.push([capYear, capYear]);
+    }
+    const shipLinkedGoodsForFocus = (entitiesCache.goods_occurrences || []).filter(
+      (g) => ship.occurrence_ids.includes(g.ship_occurrence_id)
+    );
+    const shipHasCommodity =
+      activeCommodityFilter.id === "all" ||
+      shipLinkedGoodsForFocus.some((g) => g.commodity_facet === activeCommodityFilter.id);
+    checkPeriodFocus(shipIntervals.length ? shipIntervals : null, shipHasCommodity);
 
     if (kickerEl) kickerEl.textContent = ship.evidence_state === "probable_match" ? "Vessel" : "Documented Vessel";
     if (badgeWrap && badgeEl) {
@@ -715,11 +764,11 @@ export function initializeInspector(): void {
       }
     }
 
-    // Recorded Goods Section (Packet 6)
+    // Recorded Goods Section (Packet 6 / Packet 28 generalized across all cargo-manifest vessels)
     if (shipGoodsSection) {
-      const linkedGoods = (entitiesCache as any).goods_occurrences?.filter(
-        (g: any) => g.ship_occurrence_id === occId
-      ) || [];
+      const linkedGoods = (entitiesCache.goods_occurrences || []).filter(
+        (g) => ship.occurrence_ids.includes(g.ship_occurrence_id)
+      );
 
       if (linkedGoods.length > 0 || shipOcc?.recorded_goods_summary) {
         shipGoodsSection.hidden = false;
@@ -747,87 +796,126 @@ export function initializeInspector(): void {
           }
         }
 
-        // Render Grouped Badges
+        // Render Grouped Badges cleanly across all cargo-manifest vessels
         if (shipGoodsBadges) {
           shipGoodsBadges.replaceChildren();
 
           if (ship.id === "ship_crespo_5890") {
             const card = document.createElement("div");
             card.className = "inspector-goods-card";
-            card.innerHTML = `
-              <div class="inspector-goods-card__header">
-                <span class="inspector-goods-facet-tag">cacao</span>
-                <strong class="inspector-goods-title">Cacao</strong>
-              </div>
-              <div class="inspector-goods-card__stats">
-                <span class="inspector-goods-line-count">135 recorded goods lines</span>
-                <span class="inspector-goods-quantities">(3,930 Fanegas, 2,026 Libras itemized)</span>
-              </div>
-            `;
-            shipGoodsBadges.appendChild(card);
+            if (activeCommodityFilter.id === "cacao") card.classList.add("is-commodity-match");
 
-            const distinctConsignees = Array.from(new Set(
-              linkedGoods.map((g: any) => g.recorded_consignee?.trim()).filter(Boolean)
-            ));
-            if (shipGoodsConsigneesNote && shipGoodsConsigneesText) {
+            const header = document.createElement("div");
+            header.className = "inspector-goods-card__header";
+            const tag = document.createElement("span");
+            tag.className = "inspector-goods-facet-tag";
+            tag.textContent = "cacao";
+            const strong = document.createElement("strong");
+            strong.className = "inspector-goods-title";
+            strong.textContent = "Cacao";
+            header.append(tag, strong);
+
+            const stats = document.createElement("div");
+            stats.className = "inspector-goods-card__stats";
+            const lineCount = document.createElement("span");
+            lineCount.className = "inspector-goods-line-count";
+            lineCount.textContent = "135 recorded goods lines";
+            const qty = document.createElement("span");
+            qty.className = "inspector-goods-quantities";
+            qty.textContent = "(3,930 Fanegas, 2,026 Libras itemized)";
+            stats.append(lineCount, qty);
+
+            card.append(header, stats);
+            shipGoodsBadges.appendChild(card);
+          } else {
+            const grouped = new Map<string, { facet?: string; label: string; items: typeof linkedGoods }>();
+            for (const g of linkedGoods) {
+              const key = `${g.commodity_facet || ""}::${g.recorded_commodity_label}`;
+              const existing = grouped.get(key);
+              if (existing) existing.items.push(g);
+              else grouped.set(key, { facet: g.commodity_facet, label: g.recorded_commodity_label, items: [g] });
+            }
+
+            for (const group of grouped.values()) {
+              const itemized = group.items.filter(
+                (it) => (typeof it.raw_quantity === "number" && it.raw_quantity > 0) || Boolean(it.recorded_measure_label)
+              );
+              const card = document.createElement("div");
+              card.className = itemized.length === 0
+                ? "inspector-goods-card inspector-goods-card--unitemized"
+                : "inspector-goods-card";
+              if (group.facet && group.facet === activeCommodityFilter.id) {
+                card.classList.add("is-commodity-match");
+              }
+
+              const header = document.createElement("div");
+              header.className = "inspector-goods-card__header";
+              if (group.facet) {
+                const tag = document.createElement("span");
+                tag.className = "inspector-goods-facet-tag";
+                tag.textContent = group.facet;
+                header.appendChild(tag);
+              }
+              const strong = document.createElement("strong");
+              strong.className = "inspector-goods-title";
+              strong.textContent = group.label;
+              header.appendChild(strong);
+
+              const stats = document.createElement("div");
+              stats.className = "inspector-goods-card__stats";
+              if (itemized.length > 0) {
+                const measuresText = itemized
+                  .map((it) =>
+                    it.raw_quantity > 0
+                      ? `${it.raw_quantity.toLocaleString()} ${it.recorded_measure_label || "units"}`
+                      : `${it.recorded_measure_label}`
+                  )
+                  .join(", ");
+                const qtySpan = document.createElement("span");
+                qtySpan.className = "inspector-goods-quantities";
+                qtySpan.textContent = measuresText;
+                stats.appendChild(qtySpan);
+              } else {
+                const unitemizedSpan = document.createElement("span");
+                unitemizedSpan.className = "inspector-goods-unitemized-note";
+                unitemizedSpan.textContent = "Quantity unitemized";
+                stats.appendChild(unitemizedSpan);
+              }
+
+              card.append(header, stats);
+              shipGoodsBadges.appendChild(card);
+            }
+          }
+
+          // Consignee summary note (when nonblank consignees are recorded)
+          const distinctConsignees = Array.from(
+            new Set(linkedGoods.map((g) => g.recorded_consignee?.trim()).filter((c): c is string => Boolean(c)))
+          );
+          if (shipGoodsConsigneesNote && shipGoodsConsigneesText) {
+            if (ship.id === "ship_crespo_5890") {
               shipGoodsConsigneesNote.hidden = false;
               const preview = distinctConsignees.slice(0, 5).join(", ");
               const remaining = distinctConsignees.length - 5;
               shipGoodsConsigneesText.textContent = `${distinctConsignees.length} distinct nonblank consignees recorded in Seville, including: ${preview}, and ${remaining} others.`;
+            } else if (distinctConsignees.length > 0) {
+              shipGoodsConsigneesNote.hidden = false;
+              const preview = distinctConsignees.slice(0, 4).join(", ");
+              const extra = distinctConsignees.length > 4 ? `, and ${distinctConsignees.length - 4} others` : "";
+              shipGoodsConsigneesText.textContent = `Recorded consignee${distinctConsignees.length === 1 ? "" : "s"}: ${preview}${extra}.`;
+            } else {
+              shipGoodsConsigneesNote.hidden = true;
             }
-            if (shipGoodsMeasureNote) shipGoodsMeasureNote.hidden = true;
+          }
 
-          } else if (ship.id === "ship_crespo_4493") {
-            const byCommodity: Record<string, any[]> = {};
-            for (const g of linkedGoods) {
-              const label = g.recorded_commodity_label;
-              if (!byCommodity[label]) byCommodity[label] = [];
-              byCommodity[label].push(g);
-            }
-
-            for (const [label, items] of Object.entries(byCommodity)) {
-              const card = document.createElement("div");
-              card.className = "inspector-goods-card";
-              const facetTag = items[0].commodity_facet ? `<span class="inspector-goods-facet-tag">${items[0].commodity_facet}</span>` : "";
-              const measuresText = items.map((it: any) => `${it.raw_quantity.toLocaleString()} ${it.recorded_measure_label || "units"}`).join(", ");
-              card.innerHTML = `
-                <div class="inspector-goods-card__header">
-                  ${facetTag}
-                  <strong class="inspector-goods-title">${label}</strong>
-                </div>
-                <div class="inspector-goods-card__stats">
-                  <span class="inspector-goods-quantities">${measuresText}</span>
-                </div>
-              `;
-              shipGoodsBadges.appendChild(card);
-            }
-
-            if (shipGoodsConsigneesNote) shipGoodsConsigneesNote.hidden = true;
-            if (shipGoodsMeasureNote && shipGoodsMeasureText) {
+          if (shipGoodsMeasureNote && shipGoodsMeasureText) {
+            if (ship.id === "ship_crespo_4493") {
               shipGoodsMeasureNote.hidden = false;
               shipGoodsMeasureText.textContent = "Source measurement caveat: Dutch container measure 'vat' in the vessel summary is keyed as ID 95 'Vara' in the source database measure reference table.";
-            }
-
-          } else if (ship.id === "ship_crespo_4501") {
-            for (const g of linkedGoods) {
-              const card = document.createElement("div");
-              card.className = "inspector-goods-card inspector-goods-card--unitemized";
-              const facetTag = g.commodity_facet ? `<span class="inspector-goods-facet-tag">${g.commodity_facet}</span>` : "";
-              card.innerHTML = `
-                <div class="inspector-goods-card__header">
-                  ${facetTag}
-                  <strong class="inspector-goods-title">${g.recorded_commodity_label}</strong>
-                </div>
-                <div class="inspector-goods-card__stats">
-                  <span class="inspector-goods-unitemized-note">Quantity unitemized</span>
-                </div>
-              `;
-              shipGoodsBadges.appendChild(card);
-            }
-            if (shipGoodsConsigneesNote) shipGoodsConsigneesNote.hidden = true;
-            if (shipGoodsMeasureNote && shipGoodsMeasureText) {
+            } else if (ship.id === "ship_crespo_4501") {
               shipGoodsMeasureNote.hidden = false;
               shipGoodsMeasureText.textContent = "Prize capture context: Goods seized off Puerto Rico by corsair Manuel Duarte. Valuation recorded as vessel lump sum.";
+            } else {
+              shipGoodsMeasureNote.hidden = true;
             }
           }
         }
@@ -897,9 +985,36 @@ export function initializeInspector(): void {
       }
     }
 
+    if (shipProvenanceTitle) {
+      const primarySrc = sourcesCache?.sources.find((s) => s.id === primarySourceId);
+      if (primarySourceId === "src_imlm_ukda_852135") {
+        shipProvenanceTitle.textContent = "UK Data Service SN 852135 (IMLM)";
+      } else if (primarySourceId === "src_crespo_dyncoopnet") {
+        shipProvenanceTitle.textContent = "CrespoDynCoopNet Database · Digital.CSIC (10.20350/digitalCSIC/212)";
+      } else if (primarySourceId === "src_na_2_22_24_sailing_letters") {
+        shipProvenanceTitle.textContent = "Nationaal Archief · Archive 2.22.24 (Sailing Letters)";
+      } else if (primarySrc) {
+        shipProvenanceTitle.textContent = `${primarySrc.title} (${primarySrc.stable_identifier})`;
+      } else {
+        shipProvenanceTitle.textContent = primarySourceId;
+      }
+    }
+
     if (shipUpstreamRef) {
       if (sr?.source_id === "src_crespo_dyncoopnet") {
-        shipUpstreamRef.textContent = `Upstream Archive: Archivo General de Indias (${sr.upstream_archive_reference || "PARES"})`;
+        const upRef = sr.upstream_archive_reference || "";
+        if (sr.upstream_archive_source_id === "src_pares_agi" || /^(A\.?G\.?I\.?|AGI)\b/i.test(upRef)) {
+          shipUpstreamRef.textContent = `Upstream Archive: Archivo General de Indias (${upRef || "PARES"})`;
+        } else if (upRef) {
+          shipUpstreamRef.textContent = `Upstream Citation: ${upRef}`;
+        } else {
+          const fuenteAst = sourcesCache?.assertions.find(
+            (a) => a.source_record_id === sr.id && (a.field === "FUENTE" || a.field === "fuente") && a.raw_value
+          );
+          shipUpstreamRef.textContent = fuenteAst?.raw_value
+            ? `Recorded Source Citation: ${fuenteAst.raw_value}`
+            : "Recorded in CrespoDynCoopNet dataset (inspect source record for citation)";
+        }
       } else if (sr?.source_id === "src_na_2_22_24_sailing_letters") {
         shipUpstreamRef.textContent = `Upstream Archive: TNA High Court of Admiralty Prize Papers (via Nationaal Archief)`;
       } else {
@@ -914,8 +1029,10 @@ export function initializeInspector(): void {
       ) || [];
       const connectedEvents = eventsCache?.filter((ev) => ev.vessel_id === ship.id) || [];
 
-      // Connected persons (e.g. master, crew)
-      const shipPersonOccs = entitiesCache.person_occurrences?.filter((po) => occId && po.ship_occurrence_id === occId) || [];
+      // Connected persons (e.g. master, crew) across all occurrences of this ship
+      const shipPersonOccs = entitiesCache.person_occurrences?.filter(
+        (po) => po.ship_occurrence_id && ship.occurrence_ids.includes(po.ship_occurrence_id)
+      ) || [];
       const connectedPersons: { person: any; role: string }[] = [];
       for (const po of shipPersonOccs) {
         const edge = entitiesCache.entity_resolution_edges.find((e) => e.occurrence_id === po.id);
@@ -941,18 +1058,34 @@ export function initializeInspector(): void {
       if (connectedEdges.length > 0 || connectedEvents.length > 0 || connectedPersons.length > 0 || unroutedOrigin) {
         shipConnectionsWrap.hidden = false;
 
+        const seenLocations = new Set<string>();
         for (const edge of connectedEdges) {
           const originPlace = entitiesCache.places.find((p) => p.id === edge.properties.origin_place_id);
           const destPlace = entitiesCache.places.find((p) => p.id === edge.properties.destination_place_id);
-          if (originPlace) {
+          if (connectedEdges.length > 1) {
+            const routeGroupId = edge.properties.route_group_id || edge.properties.id;
+            const legLabel = `${originPlace?.canonical_name || edge.properties.origin_name} → ${destPlace?.canonical_name || edge.properties.destination_name}`;
             shipConnectionsList.appendChild(
-              createRelationshipRow("LOCATION", "Voyage Origin", originPlace.canonical_name, "port", originPlace.id)
+              createRelationshipRow("ROUTE", "Documented Trajectory", legLabel, "voyage", routeGroupId)
             );
           }
+          if (originPlace) {
+            const locKey = `origin:${originPlace.id}`;
+            if (!seenLocations.has(locKey)) {
+              seenLocations.add(locKey);
+              shipConnectionsList.appendChild(
+                createRelationshipRow("LOCATION", "Voyage Origin", originPlace.canonical_name, "port", originPlace.id)
+              );
+            }
+          }
           if (destPlace) {
-            shipConnectionsList.appendChild(
-              createRelationshipRow("LOCATION", "Voyage Destination", destPlace.canonical_name, "port", destPlace.id)
-            );
+            const locKey = `dest:${destPlace.id}`;
+            if (!seenLocations.has(locKey)) {
+              seenLocations.add(locKey);
+              shipConnectionsList.appendChild(
+                createRelationshipRow("LOCATION", "Voyage Destination", destPlace.canonical_name, "port", destPlace.id)
+              );
+            }
           }
         }
 
@@ -1088,6 +1221,7 @@ export function initializeInspector(): void {
     const dest = entitiesCache.places.find((p) => p.id === firstRoute.properties.destination_place_id);
 
     const filterActive = activeTimeFilter.id !== "all";
+    const commodityActive = activeCommodityFilter.id !== "all";
     const startY = activeTimeFilter.startYear;
     const endY = activeTimeFilter.endYear;
 
@@ -1096,16 +1230,25 @@ export function initializeInspector(): void {
       firstRoute.properties.constituent_route_ids.includes(ar.id)
     );
 
-    const activeMembers = filterActive
-      ? constituentRouteObjs.filter(
-          (ar: any) =>
-            ar.associated_record_year &&
-            ar.associated_record_year >= startY &&
-            ar.associated_record_year <= endY
-        )
-      : constituentRouteObjs;
+    const activeMembers = constituentRouteObjs.filter((ar: any) => {
+      if (filterActive) {
+        const arStart = ar.associated_record_year;
+        const arEnd = ar.associated_record_year_end ?? arStart;
+        if (arStart == null || arEnd == null || arEnd < startY || arStart > endY) return false;
+      }
+      if (commodityActive) {
+        const facets = ar.commodity_facets || [];
+        if (!facets.includes(activeCommodityFilter.id)) return false;
+      }
+      return true;
+    });
 
-    checkPeriodFocus(firstRoute.properties.associated_record_year);
+    const routeIntervals: Array<[number, number]> = constituentRouteObjs
+      .filter((ar: any) => typeof ar.associated_record_year === "number")
+      .map((ar: any) => [ar.associated_record_year, ar.associated_record_year_end ?? ar.associated_record_year]);
+    const routeHasCommodity =
+      !commodityActive || (firstRoute.properties.commodity_facets || []).includes(activeCommodityFilter.id as any);
+    checkPeriodFocus(routeIntervals.length ? routeIntervals : firstRoute.properties.member_years, routeHasCommodity);
 
     if (kickerEl) kickerEl.textContent = "Route Connection";
     if (badgeWrap && badgeEl) {
@@ -1119,15 +1262,41 @@ export function initializeInspector(): void {
 
     if (titleEl) titleEl.textContent = `${originName} → ${destName}`;
     if (subtitleEl) {
-      if (filterActive && firstRoute.properties.record_count > 1) {
+      if (commodityActive) {
+        const periodClause = filterActive ? ` in ${activeTimeFilter.startYear}–${activeTimeFilter.endYear}` : "";
+        subtitleEl.textContent = `${activeMembers.length} of ${firstRoute.properties.record_count} documented voyages carry reviewed ${activeCommodityFilter.shortLabel} manifests${periodClause}`;
+      } else if (filterActive && firstRoute.properties.record_count > 1) {
         subtitleEl.textContent = `${activeMembers.length} of ${firstRoute.properties.record_count} documented voyages in current period focus (${activeTimeFilter.label})`;
       } else {
         subtitleEl.textContent = `${firstRoute.properties.record_count} documented vessel voyage${firstRoute.properties.record_count > 1 ? "s" : ""} in current corpus`;
       }
     }
 
-    if (voyageOrigin) voyageOrigin.textContent = originName;
-    if (voyageDest) voyageDest.textContent = destName;
+    const createPlaceLink = (placeObj: typeof origin, fallbackName: string) => {
+      if (!placeObj) return document.createTextNode(fallbackName);
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "inspector-link-btn";
+      btn.textContent = `${placeObj.canonical_name} ↗`;
+      btn.addEventListener("click", () => {
+        const modality = lastInspectorModality;
+        recordSelectionTrigger({
+          origin: "inspector_connection",
+          modality,
+          returnTarget: btn,
+        });
+        lastInspectorModality = "pointer";
+        selectionStore.set({ kind: "port", id: placeObj.id });
+      });
+      return btn;
+    };
+
+    if (voyageOrigin) {
+      voyageOrigin.replaceChildren(createPlaceLink(origin, originName));
+    }
+    if (voyageDest) {
+      voyageDest.replaceChildren(createPlaceLink(dest, destName));
+    }
     if (voyageCount) voyageCount.textContent = `${firstRoute.properties.record_count} vessel records`;
 
     if (voyageVesselsList) {
@@ -1142,11 +1311,31 @@ export function initializeInspector(): void {
           : "Unknown Year";
         const arEndYear = ar.associated_record_year_end ?? ar.associated_record_year;
         const isOutOfPeriod = filterActive && (ar.associated_record_year == null || arEndYear == null || arEndYear < startY || ar.associated_record_year > endY);
-        const label = `${shipName} (${yearDisplay})${isOutOfPeriod ? " · Outside Focus" : ""}`;
+        const arFacets: string[] = ar.commodity_facets || [];
+        const cargoSuffix = commodityActive
+          ? (arFacets.includes(activeCommodityFilter.id)
+              ? ` · ${activeCommodityFilter.shortLabel} manifest`
+              : ` · No ${activeCommodityFilter.shortLabel.toLowerCase()} manifest`)
+          : "";
+        const label = `${shipName} (${yearDisplay})${cargoSuffix}${isOutOfPeriod ? " · Outside Focus" : ""}`;
         voyageVesselsList.appendChild(
           createRelationshipRow("VESSEL", "Documented Voyage", label, "ship", ar.vessel_id)
         );
       }
+    }
+
+    if (voyageEvidenceBtn) {
+      voyageEvidenceBtn.onclick = () => {
+        window.dispatchEvent(
+          new CustomEvent("cc:open-source", {
+            detail: {
+              sourceId: firstRoute.properties.constituent_source_ids?.[0],
+              assertionIds: firstRoute.properties.constituent_assertion_ids,
+              triggerEl: voyageEvidenceBtn,
+            },
+          })
+        );
+      };
     }
 
     viewVoyage?.removeAttribute("hidden");
@@ -1181,46 +1370,63 @@ export function initializeInspector(): void {
     if (titleEl) titleEl.textContent = person.canonical_name;
 
     const yr = person.recorded_year_range || person.active_year_range;
+    const occCount = person.occurrence_ids ? person.occurrence_ids.length : 1;
+    const primaryPersonSr = person.source_record_ids?.[0]
+      ? sourcesCache?.source_records.find((sr) => sr.id === person.source_record_ids[0])
+      : undefined;
+    const isCrespoPerson = primaryPersonSr?.source_id === "src_crespo_dyncoopnet";
+    const isCarreraPerson = Boolean(
+      isCrespoPerson &&
+      (primaryPersonSr?.upstream_archive_source_id === "src_pares_agi" ||
+        /CONTRATACION/i.test(String(primaryPersonSr?.upstream_archive_reference || "")))
+    );
+    const isNaPerson = primaryPersonSr?.source_id === "src_na_2_22_24_sailing_letters";
+    const rolesDisplay = person.roles?.map((r) => r.charAt(0).toUpperCase() + r.slice(1)).join(", ") || "Documented Role";
+
     if (subtitleEl) {
       const yrStr = yr ? (yr[0] === yr[1] ? ` · ${yr[0]}` : ` · ${yr[0]}–${yr[1]}`) : "";
-      if (person.id === "person_bartolome_antonio_garrote") {
-        subtitleEl.textContent = `Probable recurring Carrera master${yrStr}`;
+      if (state === "probable_match" && occCount > 1 && isCarreraPerson) {
+        subtitleEl.textContent = `Probable recurring Carrera ${person.roles?.[0] || "master"}${yrStr}`;
+      } else if (state === "probable_match" && occCount > 1) {
+        subtitleEl.textContent = `Probable recurring ${person.roles?.[0] || "master"}${yrStr}`;
       } else {
-        const rolesDisplay = person.roles?.map((r) => r.charAt(0).toUpperCase() + r.slice(1)).join(", ") || "Documented Person";
         subtitleEl.textContent = `${rolesDisplay}${yrStr}`;
       }
     }
 
     if (personRole) {
-      if (person.id === "person_bartolome_antonio_garrote") {
-        personRole.textContent = "Master (Carrera de Indias)";
-      } else {
-        personRole.textContent = person.roles?.map((r) => r.charAt(0).toUpperCase() + r.slice(1)).join(", ") || "Documented Role";
-      }
+      personRole.textContent = isCarreraPerson && person.roles?.includes("master")
+        ? "Master (Carrera de Indias)"
+        : rolesDisplay;
     }
     const personVoyagesKicker = document.querySelector<HTMLElement>("[data-person-voyages-kicker]");
     if (personVoyagesKicker) {
-      personVoyagesKicker.textContent = person.id === "person_bartolome_antonio_garrote"
+      personVoyagesKicker.textContent = occCount > 1 && person.roles?.includes("master")
         ? "Recorded Master Voyages"
         : "Archival Occurrences";
     }
 
     if (personActiveYears) {
-      const occCount = person.occurrence_ids ? person.occurrence_ids.length : 1;
       const yrLabel = yr ? (yr[0] === yr[1] ? `${yr[0]}` : `${yr[0]}–${yr[1]}`) : "";
-      if (person.id === "person_bartolome_antonio_garrote") {
-        personActiveYears.textContent = yrLabel ? `${yrLabel} (${occCount} recorded voyages)` : "";
-      } else {
-        personActiveYears.textContent = yrLabel ? `${yrLabel} (${occCount} archival occurrence${occCount === 1 ? "" : "s"})` : "";
-      }
+      const unitLabel = isCrespoPerson
+        ? `recorded voyage${occCount === 1 ? "" : "s"}`
+        : `archival occurrence${occCount === 1 ? "" : "s"}`;
+      personActiveYears.textContent = yrLabel ? `${yrLabel} (${occCount} ${unitLabel})` : "";
     }
     if (personResolutionStatus) {
-      if (person.id === "person_bartolome_antonio_garrote") {
-        personResolutionStatus.textContent = "Probable match across four Crespo voyage records";
-      } else if (person.id === "person_antonio_de_witte_1666") {
+      const countWords: Record<number, string> = { 2: "two", 3: "three", 4: "four", 5: "five", 6: "six" };
+      const countWord = countWords[occCount] || String(occCount);
+      if (person.id === "person_antonio_de_witte_1666") {
         personResolutionStatus.textContent = "Probable match across two Nationaal Archief inventory items (HCA 32-11.380 / 11.391)";
+      } else if (state === "probable_match" && occCount > 1) {
+        const sourceLabel = isCrespoPerson
+          ? "Crespo voyage records"
+          : isNaPerson
+            ? "Nationaal Archief records"
+            : "Prize Papers voyage records";
+        personResolutionStatus.textContent = `Probable match across ${countWord} ${sourceLabel}`;
       } else {
-        personResolutionStatus.textContent = person.evidence_state === "probable_match" ? "Probable match across archival occurrences" : "Documented archival occurrence";
+        personResolutionStatus.textContent = state === "probable_match" ? "Probable match across archival occurrences" : "Documented archival occurrence";
       }
     }
     if (personNotes) {
@@ -1265,7 +1471,7 @@ export function initializeInspector(): void {
             );
           } else {
             personVoyagesList.appendChild(
-              createRelationshipRow("VESSEL", roleStr, labelStr, "voyage", "route_cadiz_havana_crespo")
+              createRelationshipRow("VESSEL", roleStr, labelStr, "voyage", "route_group_place_cadiz_place_havana")
             );
           }
         } else {
@@ -1295,11 +1501,12 @@ export function initializeInspector(): void {
           contentSpan.append(roleSpan, sepSpan, labelSpan);
           btn.append(typeSpan, contentSpan);
 
+          const occSourceId = sourcesCache?.source_records.find((sr) => sr.id === occ.source_record_id)?.source_id || "src_crespo_dyncoopnet";
           btn.addEventListener("click", () => {
             window.dispatchEvent(
               new CustomEvent("cc:open-source", {
                 detail: {
-                  sourceId: "src_crespo_dyncoopnet",
+                  sourceId: occSourceId,
                   assertionIds: occ.assertion_ids,
                   triggerEl: btn,
                 },
@@ -1437,11 +1644,18 @@ export function initializeInspector(): void {
     if (!firstPeriodCallback && selection) void renderSelected(selection);
     firstPeriodCallback = false;
   });
+  let firstCommodityCallback = true;
+  const stopCommodity = commodityFilterStore.subscribe((commodity) => {
+    activeCommodityFilter = commodity;
+    const selection = selectionStore.get();
+    if (!firstCommodityCallback && selection) void renderSelected(selection);
+    firstCommodityCallback = false;
+  });
   retry?.addEventListener("click", () => {
     const selection = selectionStore.get();
     if (selection) void renderSelected(selection);
   }, { signal });
-  const cleanup = () => { lifecycle.abort(); stopSelection(); stopTime(); renderGeneration++; };
+  const cleanup = () => { lifecycle.abort(); stopSelection(); stopTime(); stopCommodity(); renderGeneration++; };
   document.addEventListener("astro:before-swap", cleanup, { once: true });
   window.addEventListener("pagehide", (event) => { if (!event.persisted) cleanup(); }, { signal });
   syncInspector(selectionStore.get());

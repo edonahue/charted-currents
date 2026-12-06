@@ -1,14 +1,23 @@
 import { ENTITY_KINDS } from "../domain/types.ts";
 import type { EntityKind, PublishedEntities, PublishedEvent, PublishedRouteFeatureCollection, Selection } from "../domain/types.ts";
+import { COMMODITY_FILTER_PRESETS, CommodityFilterStore } from "./commodityFilter.ts";
+import type { CommodityFilterId, CommodityFilterStore as CommodityFilterStoreType } from "./commodityFilter.ts";
 import type { SelectionStore } from "./selection.ts";
 import { TIME_FILTER_PRESETS } from "./timeFilter.ts";
 import type { TimeFilterState, TimeFilterStore } from "./timeFilter.ts";
 
-/** Only durable record selection and period focus belong here. Camera and hover
+/** Durable record selection, period focus, and cargo focus belong here. Camera and hover
  * have independent lifecycles; their query parameters, if any, are preserved. */
 export interface NavigationState {
   selection: Selection;
   period: TimeFilterState["id"];
+  commodity: CommodityFilterId;
+}
+
+export interface NavigationStateInput {
+  selection: Selection;
+  period: TimeFilterState["id"];
+  commodity?: CommodityFilterId;
 }
 
 export type SelectionValidator = (selection: NonNullable<Selection>) => boolean;
@@ -56,16 +65,22 @@ export function readNavigationState(url: URL, isSupported: SelectionValidator): 
   const period = periods.length === 1 && Object.hasOwn(TIME_FILTER_PRESETS, periods[0])
     ? TIME_FILTER_PRESETS[periods[0]].id
     : "all";
-  return { selection, period };
+  const commodities = url.searchParams.getAll("commodity");
+  const commodity = commodities.length === 1 && Object.hasOwn(COMMODITY_FILTER_PRESETS, commodities[0])
+    ? COMMODITY_FILTER_PRESETS[commodities[0] as CommodityFilterId].id
+    : "all";
+  return { selection, period, commodity };
 }
 
 /** Copy, never rebuild the URL: base paths, unrelated parameters and hash survive. */
-export function writeNavigationState(url: URL, state: NavigationState): URL {
+export function writeNavigationState(url: URL, state: NavigationStateInput): URL {
   const next = new URL(url);
   next.searchParams.delete("select");
   next.searchParams.delete("period");
+  next.searchParams.delete("commodity");
   if (state.selection) next.searchParams.set("select", `${state.selection.kind}:${state.selection.id}`);
   if (state.period !== "all") next.searchParams.set("period", state.period);
+  if (state.commodity && state.commodity !== "all") next.searchParams.set("commodity", state.commodity);
   return next;
 }
 
@@ -77,23 +92,26 @@ interface NavigationBrowser {
 }
 
 /** Start once published data is available. Hydration/history restoration never
- * writes history, while each meaningful user selection/period change pushes once. */
-export function startNavigationState({ browser, selection, timeFilter, isSupported, onRestore, pendingState }: {
+ * writes history, while each meaningful user selection/period/commodity change pushes once. */
+export function startNavigationState({ browser, selection, timeFilter, commodityFilter: providedCommodityFilter, isSupported, onRestore, pendingState }: {
   browser: NavigationBrowser;
   selection: SelectionStore;
   timeFilter: Pick<TimeFilterStore, "get" | "set" | "subscribe">;
+  commodityFilter?: Pick<CommodityFilterStoreType, "get" | "set" | "subscribe">;
   isSupported: SelectionValidator;
   onRestore?: () => void;
   /** User input that arrived while the published-ID index was loading. */
   pendingState?: Partial<NavigationState>;
 }): () => void {
+  const commodityFilter = providedCommodityFilter ?? new CommodityFilterStore();
   let restoring = true;
   let disposed = false;
   const apply = (state: NavigationState) => {
     restoring = true;
     try {
-      // Period first so the restored record renders with the right context.
+      // Period and commodity first so the restored record renders with the right context.
       timeFilter.set(state.period);
+      commodityFilter.set(state.commodity);
       selection.set(state.selection);
     } finally {
       restoring = false;
@@ -107,6 +125,7 @@ export function startNavigationState({ browser, selection, timeFilter, isSupport
     initial.selection = candidate && isSupported(candidate) ? candidate : null;
   }
   if (pendingState?.period !== undefined) initial.period = pendingState.period;
+  if (pendingState?.commodity !== undefined) initial.commodity = pendingState.commodity;
   apply(initial);
   restoring = true;
   const publish = () => {
@@ -115,25 +134,30 @@ export function startNavigationState({ browser, selection, timeFilter, isSupport
     const state: NavigationState = {
       selection: current && isSupported(current) ? current : null,
       period: timeFilter.get().id,
+      commodity: commodityFilter.get().id,
     };
     const url = new URL(browser.location.href);
     // Semantic comparison avoids duplicate entries for defaults or URL encoding.
     const previous = readNavigationState(url, isSupported);
     if (previous.selection?.kind === state.selection?.kind &&
-        previous.selection?.id === state.selection?.id && previous.period === state.period) return;
+        previous.selection?.id === state.selection?.id &&
+        previous.period === state.period &&
+        previous.commodity === state.commodity) return;
     browser.history.pushState(browser.history.state, "", writeNavigationState(url, state));
   };
   const stopSelection = selection.subscribe(publish);
   const stopTime = timeFilter.subscribe(publish);
+  const stopCommodity = commodityFilter.subscribe(publish);
   browser.addEventListener("popstate", restore);
   restoring = false;
   // Initial URL hydration stays silent. A real action made during data loading
-  // earns one entry, with the final validated selection and period together.
+  // earns one entry, with the final validated selection, period, and commodity together.
   if (pendingState) publish();
   return () => {
     disposed = true;
     stopSelection();
     stopTime();
+    stopCommodity();
     browser.removeEventListener("popstate", restore);
   };
 }

@@ -8,7 +8,43 @@
  */
 import eventsData from "../../../public/data/events.json";
 import coverageData from "../../../public/data/coverage.json";
+import entitiesData from "../../../public/data/entities.json";
+import routesRaw from "../../../public/data/routes.geojson?raw";
+import { COMMODITY_FACETS, type CommodityFacet, type PublishedRouteFeatureCollection } from "../../lib/domain/types";
+import { COMMODITY_FILTER_PRESETS } from "../../lib/state/commodityFilter";
 import { TIMELINE_RANGE } from "../../lib/time/config";
+
+const routesData = JSON.parse(routesRaw) as PublishedRouteFeatureCollection;
+const shipOccToShipId = new Map<string, string>();
+for (const ship of entitiesData.ships || []) {
+  for (const occId of ship.occurrence_ids || []) {
+    shipOccToShipId.set(occId, ship.id);
+  }
+}
+const facetVesselSets = new Map<CommodityFacet, Set<string>>();
+for (const facet of COMMODITY_FACETS) facetVesselSets.set(facet, new Set());
+for (const g of entitiesData.goods_occurrences || []) {
+  const facet = g.commodity_facet as CommodityFacet | undefined;
+  const shipId = shipOccToShipId.get(g.ship_occurrence_id);
+  if (facet && shipId && facetVesselSets.has(facet)) {
+    facetVesselSets.get(facet)!.add(shipId);
+  }
+}
+const commodityOptions = COMMODITY_FACETS.map((facet) => {
+  const vesselCount = facetVesselSets.get(facet)?.size || 0;
+  const routeCount = (routesData.features || []).filter((f) => (f.properties.commodity_facets || []).includes(facet)).length;
+  return {
+    id: facet,
+    label: COMMODITY_FILTER_PRESETS[facet].label,
+    shortLabel: COMMODITY_FILTER_PRESETS[facet].shortLabel,
+    vesselCount,
+    routeCount,
+  };
+}).sort((a, b) => b.vesselCount - a.vesselCount || a.label.localeCompare(b.label, "en"));
+const routeFacetMeta = (routesData.features || []).map((f) => ({
+  facets: f.properties.commodity_facets || [],
+  years: f.properties.member_years || [],
+}));
 
 const majorYears = [1650, 1670, 1690, 1710, 1730] as const;
 const allDecades = [1650, 1660, 1670, 1680, 1690, 1700, 1710, 1720, 1730] as const;
@@ -112,17 +148,20 @@ const rawDiscreteCoverages = (coverageData as any[]).filter(
   }));
 }).sort((a, b) => a.year - b.year || a.sourceId.localeCompare(b.sourceId));
 
+const lastYearInTier = [-Infinity, -Infinity, -Infinity];
 let lastLabeledYear = -Infinity;
-let lastStaggered = false;
 const discreteCoverages = rawDiscreteCoverages.map((item) => {
   const isDuplicateYear = item.year === lastLabeledYear;
   const showLabel = !isDuplicateYear;
-  const isClose = showLabel && (item.year - lastLabeledYear <= 2) && !lastStaggered;
+  let staggerTier = 0;
   if (showLabel) {
     lastLabeledYear = item.year;
-    lastStaggered = isClose;
+    // Choose the highest tier with >= 3 years (~3.75% width) of horizontal clearance
+    const availableTier = [0, 1, 2].find((t) => item.year - lastYearInTier[t] >= 3);
+    staggerTier = availableTier !== undefined ? availableTier : (item.year % 3);
+    lastYearInTier[staggerTier] = item.year;
   }
-  return { ...item, showLabel, isClose };
+  return { ...item, showLabel, staggerTier };
 });
 ---
 
@@ -168,7 +207,36 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
         </button>
       </div>
     </div>
+
+    <div class="timeline-cargo-focus">
+      <label class="panel-kicker" for="timeline-commodity-select">Cargo Focus</label>
+      <div class="timeline-cargo-focus__controls">
+        <select
+          id="timeline-commodity-select"
+          class="timeline-commodity-select"
+          data-commodity-filter
+          aria-label="Filter map routes and ports by reviewed cargo manifest facet"
+        >
+          <option value="all">All records ({entitiesData.ships.length} vessels)</option>
+          {commodityOptions.map((opt) => (
+            <option value={opt.id} data-route-count={opt.routeCount} data-vessel-count={opt.vesselCount}>
+              {opt.label} ({opt.vesselCount} {opt.vesselCount === 1 ? "vessel" : "vessels"})
+            </option>
+          ))}
+        </select>
+        <button
+          type="button"
+          class="timeline-commodity-reset"
+          data-commodity-reset
+          hidden
+          aria-label="Reset cargo focus to all records"
+        >
+          Reset
+        </button>
+      </div>
+    </div>
   </div>
+  <script is:inline type="application/json" data-timeline-route-facets set:html={JSON.stringify(routeFacetMeta).replace(/</g, "\\u003c")} />
 
   <p class="timeline-record-count" data-timeline-record-count role="status">{formattedEvents.length} dated events · Select a mark to read its evidence</p>
 
@@ -200,7 +268,7 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
           >
             <span class="timeline-coverage-marker-line"></span>
             {marker.showLabel && (
-              <span class={`timeline-coverage-label ${marker.isClose ? "timeline-coverage-label--staggered" : ""}`}>
+              <span class={`timeline-coverage-label timeline-coverage-label--tier-${marker.staggerTier}`}>
                 {marker.year}
               </span>
             )}
@@ -285,13 +353,19 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
 <script>
   import { recordSelectionTrigger, requestCurrentSelectionFocus } from "../../lib/map/interactionState";
   import type { SelectionTrigger } from "../../lib/map/interactionState";
+  import { commodityFilterStore, type CommodityFilterId } from "../../lib/state/commodityFilter";
   import { selectionStore } from "../../lib/state/selection";
   import { timeFilterStore } from "../../lib/state/timeFilter";
 
   const markers = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-timeline-event]"));
   const listEvents = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-timeline-list-event]"));
   const filterBtns = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-time-filter]"));
+  const commoditySelect = document.querySelector<HTMLSelectElement>("[data-commodity-filter]");
+  const commodityReset = document.querySelector<HTMLButtonElement>("[data-commodity-reset]");
   const coverageBtn = document.querySelector<HTMLButtonElement>("[data-open-coverage]");
+  const routeFacetMeta = JSON.parse(
+    document.querySelector("[data-timeline-route-facets]")?.textContent || "[]"
+  ) as Array<{ facets: string[]; years: number[] }>;
 
   const lifecycle = new AbortController();
   const count = document.querySelector<HTMLElement>("[data-timeline-record-count]");
@@ -331,6 +405,42 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
     }, { signal: lifecycle.signal });
   });
 
+  commoditySelect?.addEventListener("change", () => {
+    commodityFilterStore.set(commoditySelect.value as CommodityFilterId);
+  }, { signal: lifecycle.signal });
+
+  commodityReset?.addEventListener("click", () => {
+    commodityFilterStore.set("all");
+    commoditySelect?.focus();
+  }, { signal: lifecycle.signal });
+
+  function syncStatusReadout(): void {
+    const filter = timeFilterStore.get();
+    const commodity = commodityFilterStore.get();
+    let visibleCount = 0;
+    markers.forEach((btn) => {
+      const year = Number(btn.getAttribute("data-event-year"));
+      const inPeriod = filter.id === "all" || (year >= filter.startYear && year <= filter.endYear);
+      if (inPeriod) visibleCount++;
+    });
+
+    if (!count) return;
+    if (commodity.id !== "all") {
+      const matchingRoutes = routeFacetMeta.filter((r) => {
+        const hasCargo = r.facets.includes(commodity.id);
+        if (!hasCargo) return false;
+        if (filter.id === "all") return true;
+        return r.years.some((yr) => yr >= filter.startYear && yr <= filter.endYear);
+      }).length;
+      const periodClause = filter.id !== "all" ? ` in ${filter.startYear}–${filter.endYear}` : "";
+      count.textContent = `${matchingRoutes} of ${routeFacetMeta.length} route edges carry reviewed ${commodity.shortLabel} manifests${periodClause} · Dimmed records lack reviewed ${commodity.shortLabel.toLowerCase()} manifests, not cargo`;
+    } else if (filter.id !== "all") {
+      count.textContent = `${visibleCount} of ${markers.length} dated events in focus · Gaps do not establish inactivity`;
+    } else {
+      count.textContent = `${markers.length} dated events · Select a mark to read its evidence`;
+    }
+  }
+
   const stopTime = timeFilterStore.subscribe((filter) => {
     filterBtns.forEach((btn) => {
       const key = btn.getAttribute("data-time-filter");
@@ -343,14 +453,12 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
       }
     });
 
-    let visibleCount = 0;
     markers.forEach((btn) => {
       const year = Number(btn.getAttribute("data-event-year"));
       const inPeriod = filter.id === "all" || (year >= filter.startYear && year <= filter.endYear);
       btn.disabled = !inPeriod;
       btn.style.opacity = inPeriod ? "1" : "0.15";
       btn.style.pointerEvents = inPeriod ? "auto" : "none";
-      if (inPeriod) visibleCount++;
     });
     listEvents.forEach((btn) => {
       const year = Number(btn.getAttribute("data-event-year"));
@@ -358,7 +466,20 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
       btn.disabled = !inPeriod;
       btn.closest("li")!.hidden = !inPeriod;
     });
-    if (count) count.textContent = `${visibleCount} of ${markers.length} dated events in focus · Gaps do not establish inactivity`;
+    syncStatusReadout();
+  });
+
+  const stopCommodity = commodityFilterStore.subscribe((commodity) => {
+    if (commoditySelect && commoditySelect.value !== commodity.id) {
+      commoditySelect.value = commodity.id;
+    }
+    if (commoditySelect) {
+      commoditySelect.classList.toggle("is-active", commodity.id !== "all");
+    }
+    if (commodityReset) {
+      commodityReset.hidden = commodity.id === "all";
+    }
+    syncStatusReadout();
   });
 
   const stopSelection = selectionStore.subscribe((selection) => {
@@ -371,7 +492,7 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
       }
     });
   });
-  const cleanup = () => { lifecycle.abort(); stopTime(); stopSelection(); };
+  const cleanup = () => { lifecycle.abort(); stopTime(); stopCommodity(); stopSelection(); };
   document.addEventListener("astro:before-swap", cleanup, { once: true });
   window.addEventListener("pagehide", (event) => { if (!event.persisted) cleanup(); }, { once: true });
 </script>
@@ -451,6 +572,11 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
     flex-wrap: wrap;
   }
 
+  .timeline-shell__heading > .panel-kicker,
+  .timeline-cargo-focus > .panel-kicker {
+    min-width: 5.5rem;
+  }
+
   .timeline-filters {
     display: flex;
     align-items: center;
@@ -483,9 +609,74 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
     font-weight: 500;
   }
 
+  .timeline-cargo-focus {
+    display: flex;
+    align-items: center;
+    gap: var(--cc-space-3);
+    flex-wrap: wrap;
+  }
+
+  .timeline-cargo-focus__controls {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--cc-space-1);
+  }
+
+  .timeline-commodity-select {
+    min-height: 1.85rem;
+    padding: 0.2rem 0.55rem;
+    background: var(--cc-paper);
+    border: var(--cc-rule-thin) solid var(--cc-line-strong);
+    border-radius: var(--cc-radius-xs);
+    color: var(--cc-ink);
+    font-family: var(--cc-font-sans);
+    font-size: 0.6875rem;
+    cursor: pointer;
+    transition: border-color var(--cc-duration-fast) var(--cc-ease-standard);
+  }
+
+  .timeline-commodity-select:hover {
+    border-color: var(--cc-atlantic);
+  }
+
+  .timeline-commodity-select:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
+  }
+
+  .timeline-commodity-select.is-active {
+    border-color: var(--cc-atlantic);
+    font-weight: 600;
+    color: var(--cc-atlantic);
+    background: var(--cc-paper-raised);
+  }
+
+  .timeline-commodity-reset {
+    appearance: none;
+    min-height: 1.85rem;
+    padding: 0.2rem 0.5rem;
+    background: transparent;
+    border: var(--cc-rule-thin) solid var(--cc-line-strong);
+    border-radius: var(--cc-radius-xs);
+    color: var(--cc-ink-soft);
+    font-family: var(--cc-font-sans);
+    font-size: 0.6875rem;
+    cursor: pointer;
+  }
+
+  .timeline-commodity-reset:hover {
+    color: var(--cc-ink);
+    border-color: var(--cc-atlantic);
+  }
+
+  .timeline-commodity-reset:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
+  }
+
   .timeline-shell__rail {
     position: relative;
-    height: 4.5rem;
+    height: 4.85rem;
     margin: 0.25rem 0;
   }
 
@@ -499,10 +690,10 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
 
   .timeline-coverage-layer {
     position: absolute;
-    top: 3.45rem;
+    top: 3.4rem;
     left: 0;
     right: 0;
-    height: 1.25rem;
+    height: 1.45rem;
     pointer-events: none;
   }
 
@@ -549,8 +740,16 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
     opacity: 1;
   }
 
-  .timeline-coverage-label--staggered {
-    top: 0.65rem;
+  .timeline-coverage-label--tier-0 {
+    top: 0;
+  }
+
+  .timeline-coverage-label--tier-1 {
+    top: 0.44rem;
+  }
+
+  .timeline-coverage-label--tier-2 {
+    top: 0.88rem;
   }
 
   .timeline-shell__rule {
@@ -733,6 +932,15 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
 
     .timeline-shell__footer {
       font-size: 0.625rem;
+    }
+
+    .timeline-shell__heading > .panel-kicker,
+    .timeline-cargo-focus > .panel-kicker {
+      min-width: 4.85rem;
+    }
+
+    .timeline-cargo-focus {
+      gap: var(--cc-space-2);
     }
   }
 </style>

@@ -43,6 +43,8 @@ class PlaceAliasResolver:
         self.by_crespo_id: Dict[int, str] = {}
         self.excluded_crespo_ids: Dict[int, str] = {}
         self.by_alias_key: Dict[str, str] = {}
+        self.context_scoped_by_key: Dict[str, List[Dict[str, Any]]] = {}
+        self.polity_context_by_place_id: Dict[str, str] = {}
         self.excluded_alias_keys: Dict[str, str] = {}
         self._load()
 
@@ -54,9 +56,13 @@ class PlaceAliasResolver:
 
         places = doc.get("places", [])
 
-        # Pass 1: register all canonical source IDs and aliases
+        # Pass 1: register all canonical source IDs, polity contexts, and aliases
         for entry in places:
             canonical_id = entry["canonical_place_id"]
+            polity_ctx = entry.get("polity_context")
+            if polity_ctx:
+                self.polity_context_by_place_id[canonical_id] = str(polity_ctx)
+
             crespo_id = entry.get("crespo_lugar_id")
             if crespo_id is not None:
                 self.by_crespo_id[int(crespo_id)] = canonical_id
@@ -65,6 +71,16 @@ class PlaceAliasResolver:
                 key = normalize_search_key(alias)
                 if key:
                     self.by_alias_key[key] = canonical_id
+
+            for scoped in entry.get("context_scoped_aliases", []):
+                alias_str = scoped.get("alias")
+                key = normalize_search_key(alias_str)
+                if key:
+                    self.context_scoped_by_key.setdefault(key, []).append({
+                        "canonical_place_id": canonical_id,
+                        "allowed_contexts": set(scoped.get("allowed_contexts", [])),
+                        "fallback_status": str(scoped.get("fallback_status", "ambiguous_requires_context")),
+                    })
 
         # Pass 2: register global homonym exclusions (only for IDs/labels not owned by another canonical place)
         for entry in places:
@@ -76,18 +92,29 @@ class PlaceAliasResolver:
                 excl_label = excl.get("label")
                 if excl_label:
                     excl_key = normalize_search_key(excl_label)
-                    if excl_key and excl_key not in self.by_alias_key:
+                    if (
+                        excl_key
+                        and excl_key not in self.by_alias_key
+                        and excl_key not in self.context_scoped_by_key
+                    ):
                         self.excluded_alias_keys[excl_key] = reason
+
+    def polity_context_for_place(self, place_id: Optional[str]) -> Optional[str]:
+        if not place_id:
+            return None
+        return self.polity_context_by_place_id.get(place_id)
 
     def resolve(
         self,
         raw_label: Optional[str],
         crespo_lugar_id: Optional[Any] = None,
+        context: Optional[str] = None,
     ) -> Tuple[Optional[str], str]:
         """
-        Resolve a raw place label and optional Crespo LUGARES ID.
+        Resolve a raw place label and optional Crespo LUGARES ID and voyage/polity context.
         Returns (canonical_place_id | None, resolution_status).
-        Status values: 'mapped_by_source_id', 'mapped_by_alias', 'excluded_homonym', 'unresolved_candidate', 'absent'.
+        Status values: 'mapped_by_source_id', 'mapped_by_alias', 'mapped_by_context_alias',
+        'ambiguous_requires_context', 'excluded_homonym', 'unresolved_candidate', 'absent'.
         """
         if not raw_label and crespo_lugar_id is None:
             return None, "absent"
@@ -114,6 +141,13 @@ class PlaceAliasResolver:
             return None, "excluded_homonym"
         if key in self.by_alias_key:
             return self.by_alias_key[key], "mapped_by_alias"
+        if key in self.context_scoped_by_key:
+            rules = self.context_scoped_by_key[key]
+            if context:
+                for rule in rules:
+                    if context in rule["allowed_contexts"]:
+                        return rule["canonical_place_id"], "mapped_by_context_alias"
+            return None, rules[0]["fallback_status"]
 
         return None, "unresolved_candidate"
 
