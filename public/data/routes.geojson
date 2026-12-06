@@ -234,24 +234,28 @@
         "destination_name": "Martinique",
         "route_group_id": "route_group_place_bordeaux_place_martinique",
         "constituent_vessel_ids": [
-          "ship_providence_de_bordeuax_1711"
+          "ship_providence_de_bordeuax_1711",
+          "ship_ameriquain_1706"
         ],
         "constituent_route_ids": [
-          "route_providence_de_bordeuax_1711"
+          "route_providence_de_bordeuax_1711",
+          "route_ameriquain_1706"
         ],
         "constituent_assertion_ids": [
-          "ast_1997_voyage"
+          "ast_1997_voyage",
+          "ast_929_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
+          1706,
           1711
         ],
-        "associated_record_year": 1711,
+        "associated_record_year": 1706,
         "temporal_extent": {
-          "start_year": 1711,
+          "start_year": 1706,
           "end_year": 1711,
           "temporal_basis": "historical_record"
         },
@@ -259,7 +263,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Bordeaux and Martinique."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Bordeaux and Martinique."
       }
     },
     {
@@ -1228,6 +1232,58 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_le_havre_place_martinique",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.1079,
+            49.4944
+          ],
+          [
+            -61.0242,
+            14.6415
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_le_havre_place_martinique",
+        "origin_place_id": "place_le_havre",
+        "destination_place_id": "place_martinique",
+        "origin_name": "Le Havre",
+        "destination_name": "Martinique",
+        "route_group_id": "route_group_place_le_havre_place_martinique",
+        "constituent_vessel_ids": [
+          "ship_parfait_1708"
+        ],
+        "constituent_route_ids": [
+          "route_parfait_1708"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1970_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1708
+        ],
+        "associated_record_year": 1708,
+        "temporal_extent": {
+          "start_year": 1708,
+          "end_year": 1708,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Le Havre and Martinique."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_london_place_antigua",
       "geometry": {
         "type": "LineString",
@@ -1410,28 +1466,32 @@
           "ship_benjamin_1705",
           "ship_st_lewis_de_nantes_1703",
           "ship_st_germain_de_nantes_1712",
-          "ship_welcome_1702"
+          "ship_welcome_1702",
+          "ship_marquis_de_nantes_1708"
         ],
         "constituent_route_ids": [
           "route_benjamin_1705",
           "route_st_lewis_de_nantes_1703",
           "route_st_germain_de_nantes_1712",
-          "route_welcome_1702"
+          "route_welcome_1702",
+          "route_marquis_de_nantes_1708"
         ],
         "constituent_assertion_ids": [
           "ast_1043_voyage",
           "ast_1612_voyage",
           "ast_1332_voyage",
-          "ast_2215_voyage"
+          "ast_2215_voyage",
+          "ast_1734_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
-        "record_count": 4,
+        "record_count": 5,
         "member_years": [
           1702,
           1703,
           1705,
+          1708,
           1712
         ],
         "associated_record_year": 1702,
@@ -1444,7 +1504,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 4 documented maritime vessel voyages between Martinique and Nantes."
+        "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Martinique and Nantes."
       }
     },
     {
@@ -1593,24 +1653,32 @@
         "constituent_vessel_ids": [
           "ship_francis_ameriquain_1710",
           "ship_st_marke_of_nantes_1702",
-          "ship_union_de_nantes_1710"
+          "ship_union_de_nantes_1710",
+          "ship_st_paul_de_nantes_1706",
+          "ship_notre_dame_de_bon_secur_1706"
         ],
         "constituent_route_ids": [
           "route_francis_ameriquain_1710",
           "route_st_marke_of_nantes_1702",
-          "route_union_de_nantes_1710"
+          "route_union_de_nantes_1710",
+          "route_st_paul_de_nantes_1706",
+          "route_notre_dame_de_bon_secur_1706"
         ],
         "constituent_assertion_ids": [
           "ast_1278_voyage",
           "ast_1699_voyage",
-          "ast_2211_voyage"
+          "ast_2211_voyage",
+          "ast_1960_voyage",
+          "ast_1847_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
         ],
-        "record_count": 3,
+        "record_count": 5,
         "member_years": [
           1702,
+          1706,
+          1706,
           1710,
           1710
         ],
@@ -1624,7 +1692,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Nantes and Martinique."
+        "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Nantes and Martinique."
       }
     },
     {
@@ -3657,6 +3725,121 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Bordeaux → Martinique voyage relationship from IMLM 1997; rendered line is schematic."
+    },
+    {
+      "id": "route_ameriquain_1706",
+      "vessel_id": "ship_ameriquain_1706",
+      "origin_place_id": "place_bordeaux",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with November 1706 capture record",
+      "associated_record_year": 1706,
+      "associated_record_year_end": null,
+      "associated_record_month": 11,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_929_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Bordeaux → Martinique voyage relationship from IMLM 929; rendered line is schematic."
+    },
+    {
+      "id": "route_st_paul_de_nantes_1706",
+      "vessel_id": "ship_st_paul_de_nantes_1706",
+      "origin_place_id": "place_nantes",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with June 1706 capture record",
+      "associated_record_year": 1706,
+      "associated_record_year_end": null,
+      "associated_record_month": 6,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1960_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Nantes → Martinique voyage relationship from IMLM 1960; rendered line is schematic."
+    },
+    {
+      "id": "route_notre_dame_de_bon_secur_1706",
+      "vessel_id": "ship_notre_dame_de_bon_secur_1706",
+      "origin_place_id": "place_nantes",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with July 1706 capture record",
+      "associated_record_year": 1706,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1847_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Nantes → Martinique voyage relationship from IMLM 1847; rendered line is schematic."
+    },
+    {
+      "id": "route_marquis_de_nantes_1708",
+      "vessel_id": "ship_marquis_de_nantes_1708",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with May 1708 capture record",
+      "associated_record_year": 1708,
+      "associated_record_year_end": null,
+      "associated_record_month": 5,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1734_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinique → Nantes voyage relationship from IMLM 1734; rendered line is schematic."
+    },
+    {
+      "id": "route_parfait_1708",
+      "vessel_id": "ship_parfait_1708",
+      "origin_place_id": "place_le_havre",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with August 1708 capture record",
+      "associated_record_year": 1708,
+      "associated_record_year_end": null,
+      "associated_record_month": 8,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1970_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Le Havre → Martinique voyage relationship from IMLM 1970; rendered line is schematic."
     }
   ]
 }

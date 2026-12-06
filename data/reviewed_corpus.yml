@@ -1,7 +1,7 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 1.7.0
+  version: 1.8.0
   reviewed_at: '2026-12-05'
   review_status: reviewed_for_publication
 sources:
@@ -3378,6 +3378,121 @@ source_records:
   parent_ship_record_id: sr_imlm_ship_1997
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/79
+- id: sr_imlm_ship_929
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 929
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/49
+- id: sr_imlm_crew_2359
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 2359
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_929
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/49
+- id: sr_imlm_crew_2360
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 2360
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_929
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/49
+- id: sr_imlm_ship_1960
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 1960
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
+- id: sr_imlm_crew_4837
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4837
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1960
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
+- id: sr_imlm_crew_4838
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4838
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1960
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
+- id: sr_imlm_ship_1847
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 1847
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/73
+- id: sr_imlm_crew_4575
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4575
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1847
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/73
+- id: sr_imlm_crew_4576
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4576
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1847
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/73
+- id: sr_imlm_ship_1734
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 1734
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/72
+- id: sr_imlm_crew_4374
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4374
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1734
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/72
+- id: sr_imlm_crew_4375
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4375
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1734
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/72
+- id: sr_imlm_ship_1970
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 1970
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
+- id: sr_imlm_crew_4857
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4857
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1970
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
+- id: sr_imlm_crew_4858
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4858
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1970
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/78
 assertions:
 - id: ast_2052_name
   source_record_id: sr_imlm_ship_2052
@@ -15674,6 +15789,246 @@ assertions:
   field: crew_deposition_row
   raw_value: Jean Rimiere (sailler)
   risk_class: A
+- id: ast_929_name
+  source_record_id: sr_imlm_ship_929
+  field: ship_name
+  raw_value: Ameriquain
+  risk_class: A
+- id: ast_929_voyage
+  source_record_id: sr_imlm_ship_929
+  field: voyage
+  origin_raw: Bordeaux
+  destination_raw: Martinique
+  risk_class: A
+- id: ast_929_capture
+  source_record_id: sr_imlm_ship_929
+  field: capture
+  location_raw: ''
+  year_as_recorded: 1706
+  month_as_recorded: 11
+  precision: month
+  display: November 1706
+  risk_class: A
+- id: ast_929_upstream_hca
+  source_record_id: sr_imlm_ship_929
+  field: upstream_archive_reference
+  raw_value: HCA 32/49
+  risk_class: A
+- id: ast_929_tonnage
+  source_record_id: sr_imlm_ship_929
+  field: tonnage
+  raw_value: '150'
+  risk_class: A
+- id: ast_929_construction
+  source_record_id: sr_imlm_ship_929
+  field: construction_place
+  raw_value: French
+  risk_class: A
+- id: ast_929_owner
+  source_record_id: sr_imlm_ship_929
+  field: owner_residence
+  raw_value: Bordeaux and Martinique
+  risk_class: A
+- id: ast_crew_2359
+  source_record_id: sr_imlm_crew_2359
+  field: crew_deposition_row
+  raw_value: Symon Breton (Capitane)
+  risk_class: A
+- id: ast_crew_2360
+  source_record_id: sr_imlm_crew_2360
+  field: crew_deposition_row
+  raw_value: Michael Lacombey (first mate)
+  risk_class: A
+- id: ast_1960_name
+  source_record_id: sr_imlm_ship_1960
+  field: ship_name
+  raw_value: St Paul de Nantes
+  risk_class: A
+- id: ast_1960_voyage
+  source_record_id: sr_imlm_ship_1960
+  field: voyage
+  origin_raw: Nantes
+  destination_raw: Martinicoe
+  risk_class: A
+- id: ast_1960_capture
+  source_record_id: sr_imlm_ship_1960
+  field: capture
+  location_raw: Gibraltar
+  year_as_recorded: 1706
+  month_as_recorded: 6
+  precision: month
+  display: June 1706
+  risk_class: A
+- id: ast_1960_upstream_hca
+  source_record_id: sr_imlm_ship_1960
+  field: upstream_archive_reference
+  raw_value: HCA 32/78
+  risk_class: A
+- id: ast_1960_tonnage
+  source_record_id: sr_imlm_ship_1960
+  field: tonnage
+  raw_value: '150'
+  risk_class: A
+- id: ast_1960_construction
+  source_record_id: sr_imlm_ship_1960
+  field: construction_place
+  raw_value: French built
+  risk_class: A
+- id: ast_1960_owner
+  source_record_id: sr_imlm_ship_1960
+  field: owner_residence
+  raw_value: Nantes
+  risk_class: A
+- id: ast_crew_4837
+  source_record_id: sr_imlm_crew_4837
+  field: crew_deposition_row
+  raw_value: Jean Tourneau (capetan navis)
+  risk_class: A
+- id: ast_crew_4838
+  source_record_id: sr_imlm_crew_4838
+  field: crew_deposition_row
+  raw_value: Jean Garibond (second capetan navis)
+  risk_class: A
+- id: ast_1847_name
+  source_record_id: sr_imlm_ship_1847
+  field: ship_name
+  raw_value: Notre Dame de Bon Secur
+  risk_class: A
+- id: ast_1847_voyage
+  source_record_id: sr_imlm_ship_1847
+  field: voyage
+  origin_raw: Nantes
+  destination_raw: Martinico
+  risk_class: A
+- id: ast_1847_capture
+  source_record_id: sr_imlm_ship_1847
+  field: capture
+  location_raw: '[unknown]'
+  year_as_recorded: 1706
+  month_as_recorded: 7
+  precision: month
+  display: July 1706
+  risk_class: A
+- id: ast_1847_upstream_hca
+  source_record_id: sr_imlm_ship_1847
+  field: upstream_archive_reference
+  raw_value: HCA 32/73
+  risk_class: A
+- id: ast_1847_tonnage
+  source_record_id: sr_imlm_ship_1847
+  field: tonnage
+  raw_value: '90'
+  risk_class: A
+- id: ast_1847_construction
+  source_record_id: sr_imlm_ship_1847
+  field: construction_place
+  raw_value: French built
+  risk_class: A
+- id: ast_1847_owner
+  source_record_id: sr_imlm_ship_1847
+  field: owner_residence
+  raw_value: Nantes
+  risk_class: A
+- id: ast_crew_4575
+  source_record_id: sr_imlm_crew_4575
+  field: crew_deposition_row
+  raw_value: Jacob Marjean (captani navis)
+  risk_class: A
+- id: ast_crew_4576
+  source_record_id: sr_imlm_crew_4576
+  field: crew_deposition_row
+  raw_value: John Marjean (second capetan navis)
+  risk_class: A
+- id: ast_1734_name
+  source_record_id: sr_imlm_ship_1734
+  field: ship_name
+  raw_value: Marquis de Nantes
+  risk_class: A
+- id: ast_1734_voyage
+  source_record_id: sr_imlm_ship_1734
+  field: voyage
+  origin_raw: Martinicoe
+  destination_raw: Nantes
+  risk_class: A
+- id: ast_1734_capture
+  source_record_id: sr_imlm_ship_1734
+  field: capture
+  location_raw: St Johns´, Newfoundland
+  year_as_recorded: 1708
+  month_as_recorded: 5
+  precision: month
+  display: May 1708
+  risk_class: A
+- id: ast_1734_upstream_hca
+  source_record_id: sr_imlm_ship_1734
+  field: upstream_archive_reference
+  raw_value: HCA 32/72
+  risk_class: A
+- id: ast_1734_owner
+  source_record_id: sr_imlm_ship_1734
+  field: owner_residence
+  raw_value: Nantes
+  risk_class: A
+- id: ast_crew_4374
+  source_record_id: sr_imlm_crew_4374
+  field: crew_deposition_row
+  raw_value: Jean Dichan (boatswain)
+  risk_class: A
+- id: ast_crew_4375
+  source_record_id: sr_imlm_crew_4375
+  field: crew_deposition_row
+  raw_value: Pierre Degunnore (mate)
+  risk_class: A
+- id: ast_1970_name
+  source_record_id: sr_imlm_ship_1970
+  field: ship_name
+  raw_value: Parfait
+  risk_class: A
+- id: ast_1970_voyage
+  source_record_id: sr_imlm_ship_1970
+  field: voyage
+  origin_raw: Havre de Grace
+  destination_raw: Martinicoe
+  risk_class: A
+- id: ast_1970_capture
+  source_record_id: sr_imlm_ship_1970
+  field: capture
+  location_raw: Plymouth, Devon
+  year_as_recorded: 1708
+  month_as_recorded: 8
+  precision: month
+  display: August 1708
+  risk_class: A
+- id: ast_1970_upstream_hca
+  source_record_id: sr_imlm_ship_1970
+  field: upstream_archive_reference
+  raw_value: HCA 32/78
+  risk_class: A
+- id: ast_1970_tonnage
+  source_record_id: sr_imlm_ship_1970
+  field: tonnage
+  raw_value: '200'
+  risk_class: A
+- id: ast_1970_construction
+  source_record_id: sr_imlm_ship_1970
+  field: construction_place
+  raw_value: English built
+  risk_class: A
+- id: ast_1970_owner
+  source_record_id: sr_imlm_ship_1970
+  field: owner_residence
+  raw_value: Havre de Grace
+  risk_class: A
+- id: ast_crew_4857
+  source_record_id: sr_imlm_crew_4857
+  field: crew_deposition_row
+  raw_value: Ludovic Doupere (captainus navis)
+  risk_class: A
+- id: ast_crew_4858
+  source_record_id: sr_imlm_crew_4858
+  field: crew_deposition_row
+  raw_value: Jean Baptiste Louis Bouyre (second captainus navis)
+  risk_class: A
 places:
 - id: place_jamaica
   canonical_name: Jamaica
@@ -16364,6 +16719,28 @@ places:
     attestation_relationship: source_transcription
     source_record_id: sr_imlm_ship_2145
     normalized_search_key: bordeaux
+- id: place_le_havre
+  canonical_name: Le Havre
+  raw_source_name: Havre de Grace
+  endonym: Le Havre
+  region: Atlantic France / Normandy
+  geographic_precision: port_city
+  coordinates:
+  - 0.1079
+  - 49.4944
+  geometry_provenance: modern_generalized_navigation_reference
+  notes: Norman Atlantic port of Le Havre (recorded as Havre de Grace), departure
+    port and owner residence for Parfait (August 1708, Havre de Grace → Martinicoe)
+    in UKDA 852135 (IdShip 1970, TNA HCA 32/78).
+  source_assertion_ids:
+  - ast_1970_voyage
+  attestations:
+  - raw_name: Havre de Grace
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1970
+    normalized_search_key: havre de grace
 ship_occurrences:
 - id: occ_ship_imlm_2052
   source_record_id: sr_imlm_ship_2052
@@ -18317,6 +18694,126 @@ ship_occurrences:
   raw_construction_place: french built
   reported_owner_residence: Bordeaux
   recorded_capture_location: Guernsey
+- id: occ_ship_imlm_929
+  source_record_id: sr_imlm_ship_929
+  raw_name: Ameriquain
+  attestations:
+  - raw_name: Ameriquain
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_929
+    normalized_search_key: ameriquain
+  raw_tonnage: '150'
+  recorded_voyage_origin: Bordeaux
+  recorded_voyage_destination: Martinique
+  recorded_capture_date: 1706-11
+  assertion_ids:
+  - ast_929_name
+  - ast_929_voyage
+  - ast_929_capture
+  - ast_929_upstream_hca
+  - ast_929_tonnage
+  - ast_929_construction
+  - ast_929_owner
+  raw_construction_place: French
+  reported_owner_residence: Bordeaux and Martinique
+- id: occ_ship_imlm_1960
+  source_record_id: sr_imlm_ship_1960
+  raw_name: St Paul de Nantes
+  attestations:
+  - raw_name: St Paul de Nantes
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1960
+    normalized_search_key: st paul de nantes
+  raw_tonnage: '150'
+  recorded_voyage_origin: Nantes
+  recorded_voyage_destination: Martinicoe
+  recorded_capture_date: 1706-06
+  assertion_ids:
+  - ast_1960_name
+  - ast_1960_voyage
+  - ast_1960_capture
+  - ast_1960_upstream_hca
+  - ast_1960_tonnage
+  - ast_1960_construction
+  - ast_1960_owner
+  raw_construction_place: French built
+  reported_owner_residence: Nantes
+  recorded_capture_location: Gibraltar
+- id: occ_ship_imlm_1847
+  source_record_id: sr_imlm_ship_1847
+  raw_name: Notre Dame de Bon Secur
+  attestations:
+  - raw_name: Notre Dame de Bon Secur
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1847
+    normalized_search_key: notre dame de bon secur
+  raw_tonnage: '90'
+  recorded_voyage_origin: Nantes
+  recorded_voyage_destination: Martinico
+  recorded_capture_date: 1706-07
+  assertion_ids:
+  - ast_1847_name
+  - ast_1847_voyage
+  - ast_1847_capture
+  - ast_1847_upstream_hca
+  - ast_1847_tonnage
+  - ast_1847_construction
+  - ast_1847_owner
+  raw_construction_place: French built
+  reported_owner_residence: Nantes
+- id: occ_ship_imlm_1734
+  source_record_id: sr_imlm_ship_1734
+  raw_name: Marquis de Nantes
+  attestations:
+  - raw_name: Marquis de Nantes
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1734
+    normalized_search_key: marquis de nantes
+  raw_tonnage: null
+  recorded_voyage_origin: Martinicoe
+  recorded_voyage_destination: Nantes
+  recorded_capture_date: 1708-05
+  assertion_ids:
+  - ast_1734_name
+  - ast_1734_voyage
+  - ast_1734_capture
+  - ast_1734_upstream_hca
+  - ast_1734_owner
+  reported_owner_residence: Nantes
+  recorded_capture_location: St Johns´, Newfoundland
+- id: occ_ship_imlm_1970
+  source_record_id: sr_imlm_ship_1970
+  raw_name: Parfait
+  attestations:
+  - raw_name: Parfait
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1970
+    normalized_search_key: parfait
+  raw_tonnage: '200'
+  recorded_voyage_origin: Havre de Grace
+  recorded_voyage_destination: Martinicoe
+  recorded_capture_date: 1708-08
+  assertion_ids:
+  - ast_1970_name
+  - ast_1970_voyage
+  - ast_1970_capture
+  - ast_1970_upstream_hca
+  - ast_1970_tonnage
+  - ast_1970_construction
+  - ast_1970_owner
+  raw_construction_place: English built
+  reported_owner_residence: Havre de Grace
+  recorded_capture_location: Plymouth, Devon
 person_occurrences:
 - id: occ_person_crespo_6627_master
   source_record_id: sr_crespo_navio_6627
@@ -18884,6 +19381,50 @@ person_occurrences:
   arrival_place_raw: Martinicoe
   assertion_ids:
   - ast_crew_4911
+- id: occ_person_occ_crew_2359
+  source_record_id: sr_imlm_crew_2359
+  raw_name: Symon Breton
+  role: master
+  ship_occurrence_id: occ_ship_imlm_929
+  vessel_name_raw: Ameriquain
+  year_as_recorded: 1706
+  departure_place_raw: Bordeaux
+  arrival_place_raw: Martinique
+  assertion_ids:
+  - ast_crew_2359
+- id: occ_person_occ_crew_4837
+  source_record_id: sr_imlm_crew_4837
+  raw_name: Jean Tourneau
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1960
+  vessel_name_raw: St Paul de Nantes
+  year_as_recorded: 1706
+  departure_place_raw: Nantes
+  arrival_place_raw: Martinicoe
+  assertion_ids:
+  - ast_crew_4837
+- id: occ_person_occ_crew_4575
+  source_record_id: sr_imlm_crew_4575
+  raw_name: Jacob Marjean
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1847
+  vessel_name_raw: Notre Dame de Bon Secur
+  year_as_recorded: 1706
+  departure_place_raw: Nantes
+  arrival_place_raw: Martinico
+  assertion_ids:
+  - ast_crew_4575
+- id: occ_person_occ_crew_4857
+  source_record_id: sr_imlm_crew_4857
+  raw_name: Ludovic Doupere
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1970
+  vessel_name_raw: Parfait
+  year_as_recorded: 1708
+  departure_place_raw: Havre de Grace
+  arrival_place_raw: Martinicoe
+  assertion_ids:
+  - ast_crew_4857
 crew_occurrences:
 - id: occ_crew_5035
   source_record_id: sr_imlm_crew_5035
@@ -19815,6 +20356,128 @@ crew_occurrences:
   signature_recorded: Signed by clerk
   assertion_ids:
   - ast_crew_4913
+- id: occ_crew_2359
+  source_record_id: sr_imlm_crew_2359
+  ship_occurrence_id: occ_ship_imlm_929
+  first_name: Symon
+  last_name: Breton
+  rank_as_recorded: Capitane
+  birthplace_as_recorded: Near the River of Bordeaux
+  residence_as_recorded: Bordeaux
+  subject_of_as_recorded: French King
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_2359
+- id: occ_crew_2360
+  source_record_id: sr_imlm_crew_2360
+  ship_occurrence_id: occ_ship_imlm_929
+  first_name: Michael
+  last_name: Lacombey
+  rank_as_recorded: first mate
+  birthplace_as_recorded: Bordeaux
+  residence_as_recorded: Bordeaux
+  subject_of_as_recorded: French King
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_2360
+- id: occ_crew_4837
+  source_record_id: sr_imlm_crew_4837
+  ship_occurrence_id: occ_ship_imlm_1960
+  first_name: Jean
+  last_name: Tourneau
+  age_as_recorded: 48
+  rank_as_recorded: capetan navis
+  birthplace_as_recorded: Nantes
+  residence_as_recorded: Nantes
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4837
+- id: occ_crew_4838
+  source_record_id: sr_imlm_crew_4838
+  ship_occurrence_id: occ_ship_imlm_1960
+  first_name: Jean
+  last_name: Garibond
+  age_as_recorded: 40
+  rank_as_recorded: second capetan navis
+  birthplace_as_recorded: Nantes
+  residence_as_recorded: Nantes
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4838
+- id: occ_crew_4575
+  source_record_id: sr_imlm_crew_4575
+  ship_occurrence_id: occ_ship_imlm_1847
+  first_name: Jacob
+  last_name: Marjean
+  rank_as_recorded: captani navis
+  birthplace_as_recorded: France
+  residence_as_recorded: Nantes
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4575
+- id: occ_crew_4576
+  source_record_id: sr_imlm_crew_4576
+  ship_occurrence_id: occ_ship_imlm_1847
+  first_name: John
+  last_name: Marjean
+  rank_as_recorded: second capetan navis
+  birthplace_as_recorded: Nantes
+  residence_as_recorded: Nantes
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4576
+- id: occ_crew_4374
+  source_record_id: sr_imlm_crew_4374
+  ship_occurrence_id: occ_ship_imlm_1734
+  first_name: Jean
+  last_name: Dichan
+  rank_as_recorded: boatswain
+  birthplace_as_recorded: Bloyn
+  residence_as_recorded: Bloyn
+  subject_of_as_recorded: king of France
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4374
+- id: occ_crew_4375
+  source_record_id: sr_imlm_crew_4375
+  ship_occurrence_id: occ_ship_imlm_1734
+  first_name: Pierre
+  last_name: Degunnore
+  rank_as_recorded: mate
+  birthplace_as_recorded: Province of Poitou
+  residence_as_recorded: Province of Poitou
+  subject_of_as_recorded: king of France
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4375
+- id: occ_crew_4857
+  source_record_id: sr_imlm_crew_4857
+  ship_occurrence_id: occ_ship_imlm_1970
+  first_name: Ludovic
+  last_name: Doupere
+  rank_as_recorded: captainus navis
+  birthplace_as_recorded: Havre de Grace
+  residence_as_recorded: Havre de Grace
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4857
+- id: occ_crew_4858
+  source_record_id: sr_imlm_crew_4858
+  ship_occurrence_id: occ_ship_imlm_1970
+  first_name: Jean Baptiste Louis
+  last_name: Bouyre
+  rank_as_recorded: second captainus navis
+  birthplace_as_recorded: Havre de Grace
+  residence_as_recorded: Havre de Grace
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4858
 ships:
 - id: ship_richard_and_sarah_1705
   canonical_name: Richard & Sarah of London
@@ -20638,6 +21301,56 @@ ships:
   capture_display: Guernsey (May 1711)
   construction_display: french built
   owner_display: Bordeaux
+- id: ship_ameriquain_1706
+  canonical_name: Ameriquain
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_929
+  reported_burden_display: 150 tons reported burden
+  voyage_display: Bordeaux → Martinique
+  capture_display: November 1706
+  construction_display: French
+  owner_display: Bordeaux and Martinique
+- id: ship_st_paul_de_nantes_1706
+  canonical_name: St Paul de Nantes
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_1960
+  reported_burden_display: 150 tons reported burden
+  voyage_display: Nantes → Martinique
+  capture_display: Gibraltar (June 1706)
+  construction_display: French built
+  owner_display: Nantes
+- id: ship_notre_dame_de_bon_secur_1706
+  canonical_name: Notre Dame de Bon Secur
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_1847
+  reported_burden_display: 90 tons reported burden
+  voyage_display: Nantes → Martinique
+  capture_display: July 1706
+  construction_display: French built
+  owner_display: Nantes
+- id: ship_marquis_de_nantes_1708
+  canonical_name: Marquis de Nantes
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_1734
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Martinique → Nantes
+  capture_display: St Johns´, Newfoundland (May 1708)
+  construction_display: null
+  owner_display: Nantes
+- id: ship_parfait_1708
+  canonical_name: Parfait
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_1970
+  reported_burden_display: 200 tons reported burden
+  voyage_display: Le Havre → Martinique
+  capture_display: Plymouth, Devon (August 1708)
+  construction_display: English built
+  owner_display: Havre de Grace
 persons:
 - id: person_bartolome_antonio_garrote
   canonical_name: Bartolomé Antonio Garrote
@@ -21730,6 +22443,114 @@ persons:
     normalized_search_key: jean planeau
   notes: 'Recorded as captain of Providence de Bordeuax (1711, Bordeaux -> Martinicoe)
     in UKDA 852135 (IdCrew 4911; cited archive: TNA HCA 32/79).'
+- id: person_symon_breton_1706
+  canonical_name: Symon Breton
+  raw_source_name: Symon Breton
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1706
+  - 1706
+  member_occurrence_years:
+  - 1706
+  active_year_range:
+  - 1706
+  - 1706
+  occurrence_ids:
+  - occ_person_occ_crew_2359
+  source_record_ids:
+  - sr_imlm_crew_2359
+  attestations:
+  - raw_name: Symon Breton
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_2359
+    normalized_search_key: symon breton
+  notes: 'Recorded as Capitane of Ameriquain (1706, Bordeaux -> Martinique) in UKDA
+    852135 (IdCrew 2359; cited archive: TNA HCA 32/49).'
+- id: person_jean_tourneau_1706
+  canonical_name: Jean Tourneau
+  raw_source_name: Jean Tourneau
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1706
+  - 1706
+  member_occurrence_years:
+  - 1706
+  active_year_range:
+  - 1706
+  - 1706
+  occurrence_ids:
+  - occ_person_occ_crew_4837
+  source_record_ids:
+  - sr_imlm_crew_4837
+  attestations:
+  - raw_name: Jean Tourneau
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4837
+    normalized_search_key: jean tourneau
+  notes: 'Recorded as capetan navis of St Paul de Nantes (1706, Nantes -> Martinicoe)
+    in UKDA 852135 (IdCrew 4837; cited archive: TNA HCA 32/78).'
+- id: person_jacob_marjean_1706
+  canonical_name: Jacob Marjean
+  raw_source_name: Jacob Marjean
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1706
+  - 1706
+  member_occurrence_years:
+  - 1706
+  active_year_range:
+  - 1706
+  - 1706
+  occurrence_ids:
+  - occ_person_occ_crew_4575
+  source_record_ids:
+  - sr_imlm_crew_4575
+  attestations:
+  - raw_name: Jacob Marjean
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4575
+    normalized_search_key: jacob marjean
+  notes: 'Recorded as captani navis of Notre Dame de Bon Secur (1706, Nantes -> Martinico)
+    in UKDA 852135 (IdCrew 4575; cited archive: TNA HCA 32/73).'
+- id: person_ludovic_doupere_1708
+  canonical_name: Ludovic Doupere
+  raw_source_name: Ludovic Doupere
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1708
+  - 1708
+  member_occurrence_years:
+  - 1708
+  active_year_range:
+  - 1708
+  - 1708
+  occurrence_ids:
+  - occ_person_occ_crew_4857
+  source_record_ids:
+  - sr_imlm_crew_4857
+  attestations:
+  - raw_name: Ludovic Doupere
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4857
+    normalized_search_key: ludovic doupere
+  notes: 'Recorded as captainus navis of Parfait (1708, Havre de Grace -> Martinicoe)
+    in UKDA 852135 (IdCrew 4857; cited archive: TNA HCA 32/78).'
 entity_resolution_edges:
 - occurrence_id: occ_ship_imlm_2052
   target_entity_id: ship_richard_and_sarah_1705
@@ -22602,6 +23423,65 @@ entity_resolution_edges:
   resolver: project_phase3_imlm_caribbean_expansion
   evidence_assertions:
   - ast_crew_4911
+- occurrence_id: occ_ship_imlm_929
+  target_entity_id: ship_ameriquain_1706
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_929_name
+  - ast_929_capture
+- occurrence_id: occ_person_occ_crew_2359
+  target_entity_id: person_symon_breton_1706
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_crew_2359
+- occurrence_id: occ_ship_imlm_1960
+  target_entity_id: ship_st_paul_de_nantes_1706
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_1960_name
+  - ast_1960_capture
+- occurrence_id: occ_person_occ_crew_4837
+  target_entity_id: person_jean_tourneau_1706
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_crew_4837
+- occurrence_id: occ_ship_imlm_1847
+  target_entity_id: ship_notre_dame_de_bon_secur_1706
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_1847_name
+  - ast_1847_capture
+- occurrence_id: occ_person_occ_crew_4575
+  target_entity_id: person_jacob_marjean_1706
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_crew_4575
+- occurrence_id: occ_ship_imlm_1734
+  target_entity_id: ship_marquis_de_nantes_1708
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_1734_name
+  - ast_1734_capture
+- occurrence_id: occ_ship_imlm_1970
+  target_entity_id: ship_parfait_1708
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_1970_name
+  - ast_1970_capture
+- occurrence_id: occ_person_occ_crew_4857
+  target_entity_id: person_ludovic_doupere_1708
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_1706_1708_coverage
+  evidence_assertions:
+  - ast_crew_4857
 routes:
 - id: route_richard_and_sarah_1705
   vessel_id: ship_richard_and_sarah_1705
@@ -23431,6 +24311,81 @@ routes:
   source_assertion_ids:
   - ast_1997_voyage
   month: 5
+- id: route_ameriquain_1706
+  vessel_id: ship_ameriquain_1706
+  origin_place_id: place_bordeaux
+  destination_place_id: place_martinique
+  year: 1706
+  date_display: Associated with November 1706 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Bordeaux → Martinique voyage relationship from IMLM 929; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_929_voyage
+  month: 11
+- id: route_st_paul_de_nantes_1706
+  vessel_id: ship_st_paul_de_nantes_1706
+  origin_place_id: place_nantes
+  destination_place_id: place_martinique
+  year: 1706
+  date_display: Associated with June 1706 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Nantes → Martinique voyage relationship from IMLM 1960; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_1960_voyage
+  month: 6
+- id: route_notre_dame_de_bon_secur_1706
+  vessel_id: ship_notre_dame_de_bon_secur_1706
+  origin_place_id: place_nantes
+  destination_place_id: place_martinique
+  year: 1706
+  date_display: Associated with July 1706 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Nantes → Martinique voyage relationship from IMLM 1847; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_1847_voyage
+  month: 7
+- id: route_marquis_de_nantes_1708
+  vessel_id: ship_marquis_de_nantes_1708
+  origin_place_id: place_martinique
+  destination_place_id: place_nantes
+  year: 1708
+  date_display: Associated with May 1708 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Martinique → Nantes voyage relationship from IMLM 1734; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_1734_voyage
+  month: 5
+- id: route_parfait_1708
+  vessel_id: ship_parfait_1708
+  origin_place_id: place_le_havre
+  destination_place_id: place_martinique
+  year: 1708
+  date_display: Associated with August 1708 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Le Havre → Martinique voyage relationship from IMLM 1970; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_1970_voyage
+  month: 8
 events:
 - id: event_port_royal_earthquake_1692
   title: The Port Royal Earthquake of 1692
@@ -23787,10 +24742,10 @@ source_coverages:
     start_year: 1702
     end_year: 1712
     sample_type: continuous_chronological_sample
-    record_count: 35
-    caveat: Reviewed Queen Anne’s War prize sample (35 vessels across 1702–1705, 1707,
-      and 1709–1712; 0 reviewed vessels in 1706 and 1708) from English High Court
-      of Admiralty examinations (TNA HCA 32).
+    record_count: 40
+    caveat: Reviewed Queen Anne’s War prize sample (40 vessels spanning every year
+      1702–1712 continuously) from English High Court of Admiralty examinations (TNA
+      HCA 32).
 - source_id: src_crespo_dyncoopnet
   short_label: Crespo Spanish Atlantic
   sample_type: discrete_carrera_records

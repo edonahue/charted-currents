@@ -1193,6 +1193,40 @@
         ],
         "notes": "French Atlantic port of Bordeaux, recorded in UKDA 852135 for Two Brothers of Bordeaux (1702, IdShip 2145) and Providence de Bordeuax (1711, IdShip 1997)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_le_havre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1079,
+          49.4944
+        ]
+      },
+      "properties": {
+        "id": "place_le_havre",
+        "canonical_name": "Le Havre",
+        "raw_source_name": "Havre de Grace",
+        "endonym": "Le Havre",
+        "attestations": [
+          {
+            "raw_name": "Havre de Grace",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_1970",
+            "normalized_search_key": "havre de grace"
+          }
+        ],
+        "region": "Atlantic France / Normandy",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_1970_voyage"
+        ],
+        "notes": "Norman Atlantic port of Le Havre (recorded as Havre de Grace), departure port and owner residence for Parfait (August 1708, Havre de Grace → Martinicoe) in UKDA 852135 (IdShip 1970, TNA HCA 32/78)."
+      }
     }
   ]
 }

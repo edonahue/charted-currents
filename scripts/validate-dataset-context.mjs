@@ -81,7 +81,7 @@ console.log(`[PASS] Input provenance hashes verified for mapping (${meta.mapping
 assert(audit.all_mapped_ids_verified === true, "place_mapping_audit.json must confirm all_mapped_ids_verified");
 assert(audit.all_labels_verified === true, "place_mapping_audit.json must confirm all_labels_verified");
 assert(audit.mapped_places_count === 28, `Audit must report exactly 28 mapped places (got ${audit.mapped_places_count})`);
-assert(audit.unmapped_places_count === 12, `Audit must report exactly 12 unmapped places (got ${audit.unmapped_places_count})`);
+assert(audit.unmapped_places_count === 13, `Audit must report exactly 13 unmapped places (got ${audit.unmapped_places_count})`);
 
 // Bind audit to exact inputs
 assert(
@@ -96,12 +96,12 @@ assert(
   audit.mapping_version === meta.mapping_version,
   `Audit mapping_version (${audit.mapping_version}) must match artifact mapping_version (${meta.mapping_version})`
 );
-console.log(`[PASS] Place mapping source-QA audit verified: 28 mapped, 12 unmapped, bound to exact inputs.`);
+console.log(`[PASS] Place mapping source-QA audit verified: 28 mapped, 13 unmapped, bound to exact inputs.`);
 
 // 5. Mapped vs. Unmapped & Arithmetic Validation
 const places = datasetContext.places || {};
 const placeIds = Object.keys(places);
-assert(placeIds.length === 40, `Exactly 40 canonical places must be present (got ${placeIds.length})`);
+assert(placeIds.length === 41, `Exactly 41 canonical places must be present (got ${placeIds.length})`);
 
 let mappedCount = 0;
 let unmappedCount = 0;
@@ -158,8 +158,8 @@ for (const [canId, place] of Object.entries(places)) {
 }
 
 assert(mappedCount === 28, `Must have exactly 28 mapped places (got ${mappedCount})`);
-assert(unmappedCount === 12, `Must have exactly 12 unmapped places (got ${unmappedCount})`);
-console.log(`[PASS] All 40 places verified for mapped/unmapped semantics and union arithmetic.`);
+assert(unmappedCount === 13, `Must have exactly 13 unmapped places (got ${unmappedCount})`);
+console.log(`[PASS] All 41 places verified for mapped/unmapped semantics and union arithmetic.`);
 
 // 6. Prohibited Lexicon Check across entire published artifact
 const rawJson = JSON.stringify(datasetContext);

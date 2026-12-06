@@ -1,0 +1,44 @@
+{
+  "packet_id": "packet26-imlm-1706-1708-coverage",
+  "title": "Packet 26 — Phase 3: Continuous 1702–1712 Queen Anne's War IMLM Prize Papers Coverage (1706 & 1708 Vessels, Le Havre, 10 Crew, 4 Captains)",
+  "status": "REVIEW_PENDING",
+  "branch": "packet26-imlm-1706-1708-coverage",
+  "corpus_version": "1.8.0",
+  "depends_on": [
+    "packet25-imlm-caribbean-expansion"
+  ],
+  "scope": [
+    "Close the 1706 and 1708 coverage gaps in the reviewed UKDA 852135 (IMLM / TNA HCA 32) Queen Anne's War prize sample so every single year from 1702 through 1712 has >= 1 reviewed vessel (40 IMLM vessels total, achieving true continuous year-by-year reviewed coverage).",
+    "Add canonical port place_le_havre (Le Havre / Havre de Grace; places 40 -> 41, 28 mapped / 13 unmapped in Crespo, noting unmerged Crespo LUGARES 439 and 1283).",
+    "Promote 5 Greater Caribbean IMLM vessels from 1706 and 1708 extracted deterministically from pinned Ship.csv and Crew.csv: Ameriquain (929, Nov 1706, Bordeaux -> Martinique), St Paul de Nantes (1960, June 1706, Nantes -> Martinicoe), Notre Dame de Bon Secur (1847, July 1706, Nantes -> Martinico), Marquis de Nantes (1734, May 1708, Martinicoe -> Nantes), and Parfait (1970, Aug 1708, Havre de Grace -> Martinicoe).",
+    "Ingest all 10 linked Crew.csv depositions (crew_occurrences 83 -> 93, 100% verified by tests/test_imlm_crew_fidelity.py) and promote all 4 documented captains (Symon Breton, Jean Tourneau, Jacob Marjean, Ludovic Doupere; persons 39 -> 43; honest zero captain on 1734 where only boatswain and mate were examined).",
+    "Add 5 schematic routes (routes 63 -> 68, display_edges 39 -> 40, adding Le Havre -> Martinique), update source_coverages[src_imlm_ukda_852135] to 40 vessels continuously spanning 1702–1712, sync docs/ROADMAP.md, and add tests/test_packet26_imlm_continuous.py."
+  ],
+  "acceptance_evidence": {
+    "structural": [
+      "npm run data:audit-places",
+      "npm run data:build",
+      "npm run data:validate",
+      "npm run data:test",
+      "npm run data:test-negative",
+      "npm run test:interaction",
+      "npm run test:cartographic",
+      "npm run verify",
+      "npm run preflight",
+      "npm run packet:report"
+    ],
+    "source": [
+      "All 5 Ship.csv rows and 10 Crew.csv rows verified 100% against pinned data/raw/imlm_ukda_852135/ (93/93 crew fidelity)",
+      "tests/test_packet26_imlm_continuous.py proves every year 1702-1712 has >= 1 reviewed IMLM vessel",
+      "Independent read-only historical integrity audit confirms zero synthetic '[unknown]' fields, zero invented captains, and 100% raw-value fidelity"
+    ],
+    "behavioral": [
+      "npm run review:behavioral",
+      "npm run review:spatial",
+      "npm run review:navigation"
+    ],
+    "hosted": [
+      "Post-merge main CI verify + Cloudflare Pages production deployment serving corpus 1.8.0"
+    ]
+  }
+}
