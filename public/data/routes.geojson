@@ -372,6 +372,59 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_cadiz_place_campeche",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -90.5349,
+            19.8301
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_campeche",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_campeche",
+        "origin_name": "Cádiz",
+        "destination_name": "Campeche",
+        "route_group_id": "route_group_place_cadiz_place_campeche",
+        "constituent_vessel_ids": [
+          "ship_crespo_3010"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_3010"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_3010_dep",
+          "ast_crespo_3010_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1701
+        ],
+        "associated_record_year": 1701,
+        "temporal_extent": {
+          "start_year": 1701,
+          "end_year": 1701,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Campeche."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_cadiz_place_cartagena",
       "geometry": {
         "type": "LineString",
@@ -451,13 +504,15 @@
           "ship_nuestra_senora_de_la_estrella_1684",
           "ship_remedios_y_animas_1695",
           "ship_jesus_nazareno_guadalupe_1706",
-          "ship_nuestra_senora_del_rosario_y_san_antonio_1673"
+          "ship_nuestra_senora_del_rosario_y_san_antonio_1673",
+          "ship_crespo_6108"
         ],
         "constituent_route_ids": [
           "route_crespo_6156_cadiz_havana",
           "route_crespo_6587_cadiz_havana",
           "route_crespo_6627_cadiz_havana",
-          "route_crespo_6431_cadiz_havana"
+          "route_crespo_6431_cadiz_havana",
+          "route_crespo_6108"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_6156_dep",
@@ -471,14 +526,17 @@
           "ast_crespo_6627_fuente",
           "ast_crespo_6431_dep",
           "ast_crespo_6431_arr",
-          "ast_crespo_6431_fuente"
+          "ast_crespo_6431_fuente",
+          "ast_crespo_6108_dep",
+          "ast_crespo_6108_arr"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
-        "record_count": 4,
+        "record_count": 5,
         "member_years": [
           1673,
+          1678,
           1684,
           1695,
           1706
@@ -493,7 +551,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 4 documented maritime vessel voyages between Cádiz and Havana."
+        "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Cádiz and Havana."
       }
     },
     {
@@ -548,6 +606,59 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Portobelo."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_cadiz_place_puerto_rico",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -66.1057,
+            18.4655
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_puerto_rico",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_puerto_rico",
+        "origin_name": "Cádiz",
+        "destination_name": "Puerto Rico",
+        "route_group_id": "route_group_place_cadiz_place_puerto_rico",
+        "constituent_vessel_ids": [
+          "ship_crespo_2810"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_2810"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_2810_dep",
+          "ast_crespo_2810_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1701
+        ],
+        "associated_record_year": 1701,
+        "temporal_extent": {
+          "start_year": 1701,
+          "end_year": 1701,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Puerto Rico."
       }
     },
     {
@@ -1072,6 +1183,59 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_havana_place_puerto_rico",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -82.3666,
+            23.1136
+          ],
+          [
+            -66.1057,
+            18.4655
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_havana_place_puerto_rico",
+        "origin_place_id": "place_havana",
+        "destination_place_id": "place_puerto_rico",
+        "origin_name": "Havana",
+        "destination_name": "Puerto Rico",
+        "route_group_id": "route_group_place_havana_place_puerto_rico",
+        "constituent_vessel_ids": [
+          "ship_crespo_7159"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_7159"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7159_dep",
+          "ast_crespo_7159_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 1,
+        "member_years": [
+          1678
+        ],
+        "associated_record_year": 1678,
+        "temporal_extent": {
+          "start_year": 1678,
+          "end_year": 1678,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Havana and Puerto Rico."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_havana_place_st_augustine",
       "geometry": {
         "type": "LineString",
@@ -1228,6 +1392,64 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Jamaica and London."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_la_guaira_place_curacao",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -66.9331,
+            10.6
+          ],
+          [
+            -68.9333,
+            12.1167
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_la_guaira_place_curacao",
+        "origin_place_id": "place_la_guaira",
+        "destination_place_id": "place_curacao",
+        "origin_name": "La Guaira",
+        "destination_name": "Curaçao",
+        "route_group_id": "route_group_place_la_guaira_place_curacao",
+        "constituent_vessel_ids": [
+          "ship_crespo_4540",
+          "ship_crespo_4551"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_4540",
+          "route_crespo_4551"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_4540_dep",
+          "ast_crespo_4540_arr",
+          "ast_crespo_4551_dep",
+          "ast_crespo_4551_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "record_count": 2,
+        "member_years": [
+          1714,
+          1715
+        ],
+        "associated_record_year": 1714,
+        "temporal_extent": {
+          "start_year": 1714,
+          "end_year": 1715,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between La Guaira and Curaçao."
       }
     },
     {
@@ -3840,6 +4062,150 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Le Havre → Martinique voyage relationship from IMLM 1970; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6108",
+      "vessel_id": "ship_crespo_6108",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_havana",
+      "date_display": "",
+      "associated_record_year": 1678,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6108_dep",
+        "ast_crespo_6108_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_7159",
+      "vessel_id": "ship_crespo_7159",
+      "origin_place_id": "place_havana",
+      "destination_place_id": "place_puerto_rico",
+      "date_display": "",
+      "associated_record_year": 1678,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7159_dep",
+        "ast_crespo_7159_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4540",
+      "vessel_id": "ship_crespo_4540",
+      "origin_place_id": "place_la_guaira",
+      "destination_place_id": "place_curacao",
+      "date_display": "",
+      "associated_record_year": 1714,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4540_dep",
+        "ast_crespo_4540_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4551",
+      "vessel_id": "ship_crespo_4551",
+      "origin_place_id": "place_la_guaira",
+      "destination_place_id": "place_curacao",
+      "date_display": "",
+      "associated_record_year": 1715,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4551_dep",
+        "ast_crespo_4551_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_2810",
+      "vessel_id": "ship_crespo_2810",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_puerto_rico",
+      "date_display": "",
+      "associated_record_year": 1701,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_2810_dep",
+        "ast_crespo_2810_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_3010",
+      "vessel_id": "ship_crespo_3010",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_campeche",
+      "date_display": "",
+      "associated_record_year": 1701,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3010_dep",
+        "ast_crespo_3010_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
     }
   ]
 }

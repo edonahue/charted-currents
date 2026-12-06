@@ -1,0 +1,42 @@
+{
+  "packet_id": "packet27-carrera-multi-leg-circuits",
+  "title": "Packet 27 — Phase 3: Multi-Leg Carrera de Indias & Bidirectional La Guaira–Curaçao Circuits (6 Voyages, 3 Probable-Match Masters, 4 New Display Edges)",
+  "status": "REVIEW_PENDING",
+  "branch": "packet27-carrera-multi-leg-circuits",
+  "corpus_version": "1.9.0",
+  "depends_on": [
+    "packet26-imlm-1706-1708-coverage"
+  ],
+  "scope": [
+    "Promote 6 documented A.G.I. Carrera de Indias and La Guaira–Curaçao voyages extracted deterministically from pinned CrespoDynCoopNetDATASETS.mdb using existing canonical places (places remains 41): Nuestra Señora del Pilar de Zaragoza y las Animas (6108, 7159; 1678; Cádiz -> La Habana -> Puerto Rico), La Real (4540, 4551; 1714–1715; La Guaira -> Curaçao), and Nuestra señora de la Bendición de Dios / La Bendición de Dios (2810, 3010; 1701; Cádiz -> Puerto Rico & Cádiz -> Campeche).",
+    "Add 4 new display edges (display_edges 40 -> 44): place_la_guaira -> place_curacao (completing the bidirectional La Guaira <-> Curaçao circuit), place_havana -> place_puerto_rico, place_cadiz -> place_puerto_rico, and place_cadiz -> place_campeche.",
+    "Ingest 2 linked MERCANCIAS cacao cargo rows on La Real (3738: 100 fanegas cacao; 1376: 690 fanegas cacao; goods_occurrences 247 -> 249), excluding zero-commodity (MERCANCIA=0) currency-overflow rows 1378/1379 while preserving the full compound VALOR DE LA MERCANCIA verbatim.",
+    "Promote 3 multi-voyage probable_match masters (Mateo Núñez de Loarca across 6108+7159, Jean Petti across 4540+4551, Juan de Gante across 2810+3010; persons 43 -> 46, person_occurrences 49 -> 55, entity_resolution_edges 126 -> 138).",
+    "Update Crespo source_coverages to 34 reviewed records across 25 discrete years (adding 1701, 1714, 1715), sync docs/ROADMAP.md, and add tests/test_packet27_carrera_circuits.py."
+  ],
+  "acceptance_evidence": {
+    "structural": [
+      "npm run data:build",
+      "npm run data:validate",
+      "npm run data:test",
+      "npm run data:test-negative",
+      "npm run test:interaction",
+      "npm run test:cartographic",
+      "npm run verify",
+      "npm run preflight",
+      "npm run packet:report"
+    ],
+    "source": [
+      "All 6 TODOSNAVIOS rows and 2 MERCANCIAS cacao rows verified 100% against pinned CrespoDynCoopNetDATASETS.mdb",
+      "Independent read-only historical integrity audit confirms probable_match discipline, zero capture coercion, and 100% raw-value fidelity"
+    ],
+    "behavioral": [
+      "npm run review:behavioral",
+      "npm run review:spatial",
+      "npm run review:navigation"
+    ],
+    "hosted": [
+      "Post-merge main CI verify + Cloudflare Pages production deployment serving corpus 1.9.0"
+    ]
+  }
+}

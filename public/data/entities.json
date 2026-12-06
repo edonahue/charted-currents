@@ -2434,6 +2434,140 @@
       "raw_construction_place": "English built",
       "reported_owner_residence": "Havre de Grace",
       "recorded_capture_location": "Plymouth, Devon"
+    },
+    {
+      "id": "occ_ship_crespo_6108",
+      "source_record_id": "sr_crespo_navio_6108",
+      "raw_name": "Nuestra Señora del Pilar de Zaragoza y las Animas",
+      "raw_tonnage": "129",
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "La Habana",
+      "recorded_year": 1678,
+      "recorded_master": "Mateo Núñez de Loarca",
+      "recorded_goods_summary": null,
+      "recorded_goods_value_text": null,
+      "assertion_ids": [
+        "ast_crespo_6108_name",
+        "ast_crespo_6108_year",
+        "ast_crespo_6108_master",
+        "ast_crespo_6108_dep",
+        "ast_crespo_6108_arr",
+        "ast_crespo_6108_fuente",
+        "ast_crespo_6108_ton"
+      ]
+    },
+    {
+      "id": "occ_ship_crespo_7159",
+      "source_record_id": "sr_crespo_navio_7159",
+      "raw_name": "Nuestra Señora del Pilar de Zaragoza y las Animas",
+      "raw_tonnage": "129",
+      "recorded_voyage_origin": "La Habana",
+      "recorded_voyage_destination": "Puerto Rico",
+      "recorded_year": 1678,
+      "recorded_master": "Mateo Núñez de Loarca",
+      "recorded_goods_summary": null,
+      "recorded_goods_value_text": null,
+      "assertion_ids": [
+        "ast_crespo_7159_name",
+        "ast_crespo_7159_year",
+        "ast_crespo_7159_master",
+        "ast_crespo_7159_dep",
+        "ast_crespo_7159_arr",
+        "ast_crespo_7159_fuente",
+        "ast_crespo_7159_ton"
+      ]
+    },
+    {
+      "id": "occ_ship_crespo_4540",
+      "source_record_id": "sr_crespo_navio_4540",
+      "raw_name": "La Real",
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "La Guaira",
+      "recorded_voyage_destination": "Curaçao",
+      "recorded_year": 1714,
+      "recorded_master": "Jean Petti",
+      "recorded_goods_summary": "100 fanegas de cacao",
+      "recorded_goods_value_text": "852 reales de derecho",
+      "assertion_ids": [
+        "ast_crespo_4540_name",
+        "ast_crespo_4540_year",
+        "ast_crespo_4540_master",
+        "ast_crespo_4540_dep",
+        "ast_crespo_4540_arr",
+        "ast_crespo_4540_fuente",
+        "ast_crespo_4540_goods_summary",
+        "ast_crespo_4540_goods_value",
+        "ast_crespo_4540_incidencias"
+      ],
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_3738"
+      ]
+    },
+    {
+      "id": "occ_ship_crespo_4551",
+      "source_record_id": "sr_crespo_navio_4551",
+      "raw_name": "La Real",
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "La Guaira",
+      "recorded_voyage_destination": "Curaçao",
+      "recorded_year": 1715,
+      "recorded_master": "Jean Petti",
+      "recorded_goods_summary": "690 fanegas de cacao",
+      "recorded_goods_value_text": "6009 reales, 20 maravedíes y 45 libras",
+      "assertion_ids": [
+        "ast_crespo_4551_name",
+        "ast_crespo_4551_year",
+        "ast_crespo_4551_master",
+        "ast_crespo_4551_dep",
+        "ast_crespo_4551_arr",
+        "ast_crespo_4551_fuente",
+        "ast_crespo_4551_goods_summary",
+        "ast_crespo_4551_goods_value",
+        "ast_crespo_4551_incidencias"
+      ],
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_1376"
+      ]
+    },
+    {
+      "id": "occ_ship_crespo_2810",
+      "source_record_id": "sr_crespo_navio_2810",
+      "raw_name": "Nuestra señora de la Bendición de Dios",
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Puerto Rico",
+      "recorded_year": 1701,
+      "recorded_master": "Juan de Gante",
+      "recorded_goods_summary": null,
+      "recorded_goods_value_text": null,
+      "assertion_ids": [
+        "ast_crespo_2810_name",
+        "ast_crespo_2810_year",
+        "ast_crespo_2810_master",
+        "ast_crespo_2810_dep",
+        "ast_crespo_2810_arr",
+        "ast_crespo_2810_fuente"
+      ]
+    },
+    {
+      "id": "occ_ship_crespo_3010",
+      "source_record_id": "sr_crespo_navio_3010",
+      "raw_name": "La Bendición de Dios (Antes San Juan Bautista y Santa Clara)",
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Campeche",
+      "recorded_year": 1701,
+      "recorded_master": "Juan de Gante",
+      "recorded_goods_summary": null,
+      "recorded_goods_value_text": null,
+      "assertion_ids": [
+        "ast_crespo_3010_name",
+        "ast_crespo_3010_year",
+        "ast_crespo_3010_master",
+        "ast_crespo_3010_dep",
+        "ast_crespo_3010_arr",
+        "ast_crespo_3010_fuente"
+      ]
     }
   ],
   "crew_occurrences": [
@@ -4525,6 +4659,114 @@
       "arrival_place_raw": "Martinicoe",
       "assertion_ids": [
         "ast_crew_4857"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_6108_master",
+      "source_record_id": "sr_crespo_navio_6108",
+      "raw_name": "Mateo Núñez de Loarca",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_6108",
+      "vessel_name_raw": "Nuestra Señora del Pilar de Zaragoza y las Animas",
+      "year_as_recorded": 1678,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "La Habana",
+      "assertion_ids": [
+        "ast_crespo_6108_name",
+        "ast_crespo_6108_year",
+        "ast_crespo_6108_master",
+        "ast_crespo_6108_dep",
+        "ast_crespo_6108_arr"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_7159_master",
+      "source_record_id": "sr_crespo_navio_7159",
+      "raw_name": "Mateo Núñez de Loarca",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_7159",
+      "vessel_name_raw": "Nuestra Señora del Pilar de Zaragoza y las Animas",
+      "year_as_recorded": 1678,
+      "departure_place_raw": "La Habana",
+      "arrival_place_raw": "Puerto Rico",
+      "assertion_ids": [
+        "ast_crespo_7159_name",
+        "ast_crespo_7159_year",
+        "ast_crespo_7159_master",
+        "ast_crespo_7159_dep",
+        "ast_crespo_7159_arr"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_4540_master",
+      "source_record_id": "sr_crespo_navio_4540",
+      "raw_name": "Jean Petti",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_4540",
+      "vessel_name_raw": "La Real",
+      "year_as_recorded": 1714,
+      "departure_place_raw": "La Guaira",
+      "arrival_place_raw": "Curaçao",
+      "assertion_ids": [
+        "ast_crespo_4540_name",
+        "ast_crespo_4540_year",
+        "ast_crespo_4540_master",
+        "ast_crespo_4540_dep",
+        "ast_crespo_4540_arr"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_4551_master",
+      "source_record_id": "sr_crespo_navio_4551",
+      "raw_name": "Jean Petti",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_4551",
+      "vessel_name_raw": "La Real",
+      "year_as_recorded": 1715,
+      "departure_place_raw": "La Guaira",
+      "arrival_place_raw": "Curaçao",
+      "assertion_ids": [
+        "ast_crespo_4551_name",
+        "ast_crespo_4551_year",
+        "ast_crespo_4551_master",
+        "ast_crespo_4551_dep",
+        "ast_crespo_4551_arr"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_2810_master",
+      "source_record_id": "sr_crespo_navio_2810",
+      "raw_name": "Juan de Gante",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_2810",
+      "vessel_name_raw": "Nuestra señora de la Bendición de Dios",
+      "year_as_recorded": 1701,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Puerto Rico",
+      "assertion_ids": [
+        "ast_crespo_2810_name",
+        "ast_crespo_2810_year",
+        "ast_crespo_2810_master",
+        "ast_crespo_2810_dep",
+        "ast_crespo_2810_arr"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_3010_master",
+      "source_record_id": "sr_crespo_navio_3010",
+      "raw_name": "Juan de Gante",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_crespo_3010",
+      "vessel_name_raw": "La Bendición de Dios (Antes San Juan Bautista y Santa Clara)",
+      "year_as_recorded": 1701,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Campeche",
+      "assertion_ids": [
+        "ast_crespo_3010_name",
+        "ast_crespo_3010_year",
+        "ast_crespo_3010_master",
+        "ast_crespo_3010_dep",
+        "ast_crespo_3010_arr"
       ]
     }
   ],
@@ -10033,6 +10275,50 @@
         "ast_crespo_merc_5117_commodity",
         "ast_crespo_merc_5117_facet"
       ]
+    },
+    {
+      "id": "occ_goods_crespo_3738",
+      "source_record_id": "sr_crespo_merc_3738",
+      "ship_occurrence_id": "occ_ship_crespo_4540",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 100,
+      "parsed_quantity": 100,
+      "measure_ref_key": 30,
+      "recorded_measure_label": "Fanega",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3738_fk",
+        "ast_crespo_merc_3738_qty",
+        "ast_crespo_merc_3738_meas",
+        "ast_crespo_merc_3738_commodity",
+        "ast_crespo_merc_3738_measure",
+        "ast_crespo_merc_3738_facet"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1376",
+      "source_record_id": "sr_crespo_merc_1376",
+      "ship_occurrence_id": "occ_ship_crespo_4551",
+      "commodity_ref_key": 68,
+      "recorded_commodity_label": "Cacao",
+      "commodity_facet": "cacao",
+      "raw_quantity": 690,
+      "parsed_quantity": 690,
+      "measure_ref_key": 30,
+      "recorded_measure_label": "Fanega",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_1376_fk",
+        "ast_crespo_merc_1376_qty",
+        "ast_crespo_merc_1376_meas",
+        "ast_crespo_merc_1376_commodity",
+        "ast_crespo_merc_1376_measure",
+        "ast_crespo_merc_1376_facet"
+      ]
     }
   ],
   "ships": [
@@ -11205,6 +11491,96 @@
       "capture_display": "Plymouth, Devon (August 1708)",
       "construction_display": "English built",
       "owner_display": "Havre de Grace"
+    },
+    {
+      "id": "ship_crespo_6108",
+      "canonical_name": "Nuestra Señora del Pilar de Zaragoza y las Animas (1678)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_6108"
+      ],
+      "reported_burden_display": "129 toneladas (recorded)",
+      "voyage_display": "Cádiz → La Habana (1678)",
+      "master_display": "Mateo Núñez de Loarca",
+      "fleet_display": null,
+      "capture_display": null,
+      "goods_summary_display": null,
+      "goods_value_display": null
+    },
+    {
+      "id": "ship_crespo_7159",
+      "canonical_name": "Nuestra Señora del Pilar de Zaragoza y las Animas (1678)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_7159"
+      ],
+      "reported_burden_display": "129 toneladas (recorded)",
+      "voyage_display": "La Habana → Puerto Rico (1678)",
+      "master_display": "Mateo Núñez de Loarca",
+      "fleet_display": null,
+      "capture_display": null,
+      "goods_summary_display": null,
+      "goods_value_display": null
+    },
+    {
+      "id": "ship_crespo_4540",
+      "canonical_name": "La Real (1714)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_4540"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "La Guaira → Curaçao (1714)",
+      "master_display": "Jean Petti",
+      "fleet_display": null,
+      "capture_display": null,
+      "goods_summary_display": "100 fanegas de cacao",
+      "goods_value_display": "852 reales de derecho"
+    },
+    {
+      "id": "ship_crespo_4551",
+      "canonical_name": "La Real (1715)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_4551"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "La Guaira → Curaçao (1715)",
+      "master_display": "Jean Petti",
+      "fleet_display": null,
+      "capture_display": null,
+      "goods_summary_display": "690 fanegas de cacao",
+      "goods_value_display": "6009 reales, 20 maravedíes y 45 libras"
+    },
+    {
+      "id": "ship_crespo_2810",
+      "canonical_name": "Nuestra señora de la Bendición de Dios (1701)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_2810"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Cádiz → Puerto Rico (1701)",
+      "master_display": "Juan de Gante",
+      "fleet_display": "Registros Sueltos",
+      "capture_display": null,
+      "goods_summary_display": null,
+      "goods_value_display": null
+    },
+    {
+      "id": "ship_crespo_3010",
+      "canonical_name": "La Bendición de Dios (Antes San Juan Bautista y Santa Clara) (1701)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_crespo_3010"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Cádiz → Campeche (1701)",
+      "master_display": "Juan de Gante",
+      "fleet_display": "Registros Sueltos",
+      "capture_display": null,
+      "goods_summary_display": null,
+      "goods_value_display": null
     }
   ],
   "persons": [
@@ -12811,6 +13187,160 @@
         }
       ],
       "notes": "Recorded as captainus navis of Parfait (1708, Havre de Grace -> Martinicoe) in UKDA 852135 (IdCrew 4857; cited archive: TNA HCA 32/78)."
+    },
+    {
+      "id": "person_mateo_nunez_de_loarca_1678",
+      "canonical_name": "Mateo Núñez de Loarca",
+      "raw_source_name": "Mateo Núñez de Loarca",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "probable_match",
+      "recorded_year_range": [
+        1678,
+        1678
+      ],
+      "occurrence_year_range": [
+        1678,
+        1678
+      ],
+      "member_occurrence_years": [
+        1678
+      ],
+      "active_year_range": [
+        1678,
+        1678
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_6108_master",
+        "occ_person_crespo_7159_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_6108",
+        "sr_crespo_navio_7159"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Mateo Núñez de Loarca",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6108",
+          "normalized_search_key": "mateo núñez de loarca"
+        },
+        {
+          "raw_name": "Mateo Núñez de Loarca",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7159",
+          "normalized_search_key": "mateo núñez de loarca"
+        }
+      ],
+      "notes": "Probable match across two reviewed CrespoDynCoopNet voyage records: Nuestra Señora del Pilar de Zaragoza y las Animas (Cádiz → La Habana, 1678, ID 6108); Nuestra Señora del Pilar de Zaragoza y las Animas (La Habana → Puerto Rico, 1678, ID 7159) (cited: A.G.I.: CONTRATACION, 1232, N. 1). Identity across separate voyage rows is rated probable_match pending independent biographical corroboration."
+    },
+    {
+      "id": "person_jean_petti_1714_1715",
+      "canonical_name": "Jean Petti",
+      "raw_source_name": "Jean Petti",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "probable_match",
+      "recorded_year_range": [
+        1714,
+        1715
+      ],
+      "occurrence_year_range": [
+        1714,
+        1715
+      ],
+      "member_occurrence_years": [
+        1714,
+        1715
+      ],
+      "active_year_range": [
+        1714,
+        1715
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_4540_master",
+        "occ_person_crespo_4551_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_4540",
+        "sr_crespo_navio_4551"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Jean Petti",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_4540",
+          "normalized_search_key": "jean petti"
+        },
+        {
+          "raw_name": "Jean Petti",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_4551",
+          "normalized_search_key": "jean petti"
+        }
+      ],
+      "notes": "Probable match across two reviewed CrespoDynCoopNet voyage records: La Real (La Guaira → Curaçao, 1714, ID 4540); La Real (La Guaira → Curaçao, 1715, ID 4551) (cited: El contrabando holandés en el Caribe…/Arauz Monfante, C.A. vol. I, p. 161 ; A.G.I.: Contaduria, 1633 A; El contrabando holandés en el Caribe…/Arauz Monfante, C.A. vol. I, p. 162 ; A.G.I.: Contaduria, 1633 A). Identity across separate voyage rows is rated probable_match pending independent biographical corroboration."
+    },
+    {
+      "id": "person_juan_de_gante_1701",
+      "canonical_name": "Juan de Gante",
+      "raw_source_name": "Juan de Gante",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "probable_match",
+      "recorded_year_range": [
+        1701,
+        1701
+      ],
+      "occurrence_year_range": [
+        1701,
+        1701
+      ],
+      "member_occurrence_years": [
+        1701
+      ],
+      "active_year_range": [
+        1701,
+        1701
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_2810_master",
+        "occ_person_crespo_3010_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_2810",
+        "sr_crespo_navio_3010"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Juan de Gante",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_2810",
+          "normalized_search_key": "juan de gante"
+        },
+        {
+          "raw_name": "Juan de Gante",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_3010",
+          "normalized_search_key": "juan de gante"
+        }
+      ],
+      "notes": "Probable match across two reviewed CrespoDynCoopNet voyage records: Nuestra señora de la Bendición de Dios (Cádiz → Puerto Rico, 1701, ID 2810); La Bendición de Dios (Antes San Juan Bautista y Santa Clara) (Cádiz → Campeche, 1701, ID 3010) (cited: ``Pliegos y reglamentos de ida´´: A.G.I. CONTRATACION,2916; ``Registros de Ida a Campeche´´: A.G.I. CONTRATACION,1613). Identity across separate voyage rows is rated probable_match pending independent biographical corroboration."
     }
   ],
   "entity_resolution_edges": [
@@ -14160,6 +14690,144 @@
       "resolver": "project_phase3_imlm_1706_1708_coverage",
       "evidence_assertions": [
         "ast_crew_4857"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_6108",
+      "target_entity_id": "ship_crespo_6108",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_6108_name",
+        "ast_crespo_6108_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_7159",
+      "target_entity_id": "ship_crespo_7159",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_7159_name",
+        "ast_crespo_7159_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_4540",
+      "target_entity_id": "ship_crespo_4540",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4540_name",
+        "ast_crespo_4540_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_4551",
+      "target_entity_id": "ship_crespo_4551",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4551_name",
+        "ast_crespo_4551_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_2810",
+      "target_entity_id": "ship_crespo_2810",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_2810_name",
+        "ast_crespo_2810_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_crespo_3010",
+      "target_entity_id": "ship_crespo_3010",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_3010_name",
+        "ast_crespo_3010_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_6108_master",
+      "target_entity_id": "person_mateo_nunez_de_loarca_1678",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_6108_name",
+        "ast_crespo_6108_year",
+        "ast_crespo_6108_master",
+        "ast_crespo_6108_dep",
+        "ast_crespo_6108_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_7159_master",
+      "target_entity_id": "person_mateo_nunez_de_loarca_1678",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_7159_name",
+        "ast_crespo_7159_year",
+        "ast_crespo_7159_master",
+        "ast_crespo_7159_dep",
+        "ast_crespo_7159_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_4540_master",
+      "target_entity_id": "person_jean_petti_1714_1715",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4540_name",
+        "ast_crespo_4540_year",
+        "ast_crespo_4540_master",
+        "ast_crespo_4540_dep",
+        "ast_crespo_4540_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_4551_master",
+      "target_entity_id": "person_jean_petti_1714_1715",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_4551_name",
+        "ast_crespo_4551_year",
+        "ast_crespo_4551_master",
+        "ast_crespo_4551_dep",
+        "ast_crespo_4551_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_2810_master",
+      "target_entity_id": "person_juan_de_gante_1701",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_2810_name",
+        "ast_crespo_2810_year",
+        "ast_crespo_2810_master",
+        "ast_crespo_2810_dep",
+        "ast_crespo_2810_arr"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_3010_master",
+      "target_entity_id": "person_juan_de_gante_1701",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_carrera_multi_leg_promotion",
+      "evidence_assertions": [
+        "ast_crespo_3010_name",
+        "ast_crespo_3010_year",
+        "ast_crespo_3010_master",
+        "ast_crespo_3010_dep",
+        "ast_crespo_3010_arr"
       ]
     }
   ],
@@ -16660,6 +17328,150 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Le Havre → Martinique voyage relationship from IMLM 1970; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6108",
+      "vessel_id": "ship_crespo_6108",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_havana",
+      "date_display": "",
+      "associated_record_year": 1678,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6108_dep",
+        "ast_crespo_6108_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_7159",
+      "vessel_id": "ship_crespo_7159",
+      "origin_place_id": "place_havana",
+      "destination_place_id": "place_puerto_rico",
+      "date_display": "",
+      "associated_record_year": 1678,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7159_dep",
+        "ast_crespo_7159_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4540",
+      "vessel_id": "ship_crespo_4540",
+      "origin_place_id": "place_la_guaira",
+      "destination_place_id": "place_curacao",
+      "date_display": "",
+      "associated_record_year": 1714,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4540_dep",
+        "ast_crespo_4540_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_4551",
+      "vessel_id": "ship_crespo_4551",
+      "origin_place_id": "place_la_guaira",
+      "destination_place_id": "place_curacao",
+      "date_display": "",
+      "associated_record_year": 1715,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4551_dep",
+        "ast_crespo_4551_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_2810",
+      "vessel_id": "ship_crespo_2810",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_puerto_rico",
+      "date_display": "",
+      "associated_record_year": 1701,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_2810_dep",
+        "ast_crespo_2810_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_3010",
+      "vessel_id": "ship_crespo_3010",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_campeche",
+      "date_display": "",
+      "associated_record_year": 1701,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3010_dep",
+        "ast_crespo_3010_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
     }
   ],
   "visuals": [
@@ -16801,7 +17613,10 @@
           1694,
           1695,
           1700,
+          1701,
           1706,
+          1714,
+          1715,
           1716,
           1718,
           1721,
@@ -16810,8 +17625,8 @@
           1727,
           1729
         ],
-        "record_count": 28,
-        "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 28 records); non-continuous sample."
+        "record_count": 34,
+        "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 34 records); non-continuous sample."
       }
     },
     {
