@@ -2827,6 +2827,45 @@ async function runReviewSuite() {
     assert(p28Voy?.hasOrigBtn && p28Voy?.hasDestBtn, "Voyage View renders interactive clickable endpoint buttons");
     assert(p28Voy?.hasProvBtn, "Voyage View exposes Archival Provenance button");
 
+    // Regression proof (Codex PR #30 P2): Period + Commodity filter must match on the SAME constituent voyage
+    // (Curaçao -> Amsterdam has 1706 voyage + 1700/1716/1727 indigo voyages, so 1702-1712 + indigo = 0 matching routes/voyages)
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-filter-time", { detail: "1702-1712" }));
+        window.dispatchEvent(new CustomEvent("cc:test-filter-commodity", { detail: "indigo" }));
+        window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "voyage", id: "route_group_place_curacao_place_amsterdam" } }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+
+    const p28CrossVoyageCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const railStatus = document.querySelector("[data-timeline-record-count]")?.textContent?.trim() || "";
+        const subText = document.querySelector("[data-inspector-subtitle]")?.textContent?.trim() || "";
+        const noticeHidden = document.querySelector("[data-period-notice]")?.hidden ?? true;
+        const noticeText = document.querySelector("[data-period-notice-text]")?.textContent?.trim() || "";
+        return { railStatus, subText, noticeHidden, noticeText };
+      })()`,
+      returnByValue: true,
+    });
+    const p28Cv = p28CrossVoyageCheck?.result?.value;
+    assert(
+      p28Cv?.railStatus?.startsWith("0 of 44 route edges carry reviewed Indigo manifests in 1702–1712"),
+      `Combined period+commodity filter avoids cross-voyage false match in TimelineRail (got "${p28Cv?.railStatus}")`
+    );
+    assert(
+      p28Cv?.subText?.startsWith("0 of ") && p28Cv?.noticeHidden === false && p28Cv?.noticeText?.includes("No single voyage"),
+      `Inspector explains disjoint constituent period/cargo on Curaçao -> Amsterdam (subtitle="${p28Cv?.subText}", notice="${p28Cv?.noticeText}")`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-filter-time", { detail: "all" }));
+        window.dispatchEvent(new CustomEvent("cc:test-filter-commodity", { detail: "all" }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 200));
+
     // 29. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 

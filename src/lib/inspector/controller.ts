@@ -258,8 +258,14 @@ export function initializeInspector(): void {
   function checkPeriodFocus(
     years?: number | number[] | Array<[number, number]> | null,
     hasActiveCommodity?: boolean,
+    customCombinedNotice?: string | null,
   ) {
     if (!periodNotice || !periodNoticeText) return;
+    if (customCombinedNotice) {
+      periodNotice.hidden = false;
+      periodNoticeText.textContent = customCombinedNotice;
+      return;
+    }
     let outOfPeriod = false;
     if (activeTimeFilter.id !== "all" && years != null) {
       if (Array.isArray(years)) {
@@ -308,15 +314,35 @@ export function initializeInspector(): void {
     const placeConnectedRoutes = routesCache?.features.filter(
       (r) => r.properties.origin_place_id === place.id || r.properties.destination_place_id === place.id
     ) || [];
+    const filterActiveForPlace = activeTimeFilter.id !== "all";
     const placeHasCommodity =
       activeCommodityFilter.id === "all" ||
-      placeConnectedRoutes.some((r) => (r.properties.commodity_facets || []).includes(activeCommodityFilter.id as any)) ||
-      (entitiesCache.ship_occurrences || []).some((occ) =>
-        occ.recorded_origin_place_id === place.id &&
-        (entitiesCache?.goods_occurrences || []).some(
-          (g) => g.ship_occurrence_id === occ.id && g.commodity_facet === activeCommodityFilter.id
-        )
-      );
+      (filterActiveForPlace
+        ? placeConnectedRoutes.some((r) =>
+            (r.properties.commodity_year_tokens || []).some((tok) => {
+              const sep = tok.indexOf(":");
+              if (sep === -1) return false;
+              const fct = tok.slice(0, sep);
+              const yr = Number(tok.slice(sep + 1));
+              return fct === activeCommodityFilter.id && yr >= activeTimeFilter.startYear && yr <= activeTimeFilter.endYear;
+            })
+          ) ||
+          (entitiesCache.ship_occurrences || []).some((occ) =>
+            occ.recorded_origin_place_id === place.id &&
+            typeof occ.recorded_year === "number" &&
+            occ.recorded_year >= activeTimeFilter.startYear &&
+            occ.recorded_year <= activeTimeFilter.endYear &&
+            (entitiesCache?.goods_occurrences || []).some(
+              (g) => g.ship_occurrence_id === occ.id && g.commodity_facet === activeCommodityFilter.id
+            )
+          )
+        : placeConnectedRoutes.some((r) => (r.properties.commodity_facets || []).includes(activeCommodityFilter.id as any)) ||
+          (entitiesCache.ship_occurrences || []).some((occ) =>
+            occ.recorded_origin_place_id === place.id &&
+            (entitiesCache?.goods_occurrences || []).some(
+              (g) => g.ship_occurrence_id === occ.id && g.commodity_facet === activeCommodityFilter.id
+            )
+          ));
     checkPeriodFocus(null, placeHasCommodity);
 
     if (kickerEl) kickerEl.textContent = "Geographic Place";
@@ -1246,9 +1272,19 @@ export function initializeInspector(): void {
     const routeIntervals: Array<[number, number]> = constituentRouteObjs
       .filter((ar: any) => typeof ar.associated_record_year === "number")
       .map((ar: any) => [ar.associated_record_year, ar.associated_record_year_end ?? ar.associated_record_year]);
-    const routeHasCommodity =
+    const routeHasAnyCommodity =
       !commodityActive || (firstRoute.properties.commodity_facets || []).includes(activeCommodityFilter.id as any);
-    checkPeriodFocus(routeIntervals.length ? routeIntervals : firstRoute.properties.member_years, routeHasCommodity);
+    const routeHasAnyInPeriod =
+      !filterActive || routeIntervals.some(([s, e]) => e >= startY && s <= endY);
+    const combinedDisjointNotice =
+      filterActive && commodityActive && activeMembers.length === 0 && routeHasAnyCommodity && routeHasAnyInPeriod
+        ? `No single voyage on this route combines reviewed ${activeCommodityFilter.shortLabel} manifest and ${startY}–${endY}`
+        : null;
+    checkPeriodFocus(
+      routeIntervals.length ? routeIntervals : firstRoute.properties.member_years,
+      routeHasAnyCommodity,
+      combinedDisjointNotice,
+    );
 
     if (kickerEl) kickerEl.textContent = "Route Connection";
     if (badgeWrap && badgeEl) {

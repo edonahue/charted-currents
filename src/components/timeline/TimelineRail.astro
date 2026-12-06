@@ -43,7 +43,7 @@ const commodityOptions = COMMODITY_FACETS.map((facet) => {
 }).sort((a, b) => b.vesselCount - a.vesselCount || a.label.localeCompare(b.label, "en"));
 const routeFacetMeta = (routesData.features || []).map((f) => ({
   facets: f.properties.commodity_facets || [],
-  years: f.properties.member_years || [],
+  tokens: f.properties.commodity_year_tokens || [],
 }));
 
 const majorYears = [1650, 1670, 1690, 1710, 1730] as const;
@@ -365,7 +365,7 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
   const coverageBtn = document.querySelector<HTMLButtonElement>("[data-open-coverage]");
   const routeFacetMeta = JSON.parse(
     document.querySelector("[data-timeline-route-facets]")?.textContent || "[]"
-  ) as Array<{ facets: string[]; years: number[] }>;
+  ) as Array<{ facets: string[]; tokens: string[] }>;
 
   const lifecycle = new AbortController();
   const count = document.querySelector<HTMLElement>("[data-timeline-record-count]");
@@ -427,10 +427,14 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
     if (!count) return;
     if (commodity.id !== "all") {
       const matchingRoutes = routeFacetMeta.filter((r) => {
-        const hasCargo = r.facets.includes(commodity.id);
-        if (!hasCargo) return false;
-        if (filter.id === "all") return true;
-        return r.years.some((yr) => yr >= filter.startYear && yr <= filter.endYear);
+        if (filter.id === "all") return r.facets.includes(commodity.id);
+        return r.tokens.some((tok) => {
+          const sep = tok.indexOf(":");
+          if (sep === -1) return false;
+          const fct = tok.slice(0, sep);
+          const yr = Number(tok.slice(sep + 1));
+          return fct === commodity.id && yr >= filter.startYear && yr <= filter.endYear;
+        });
       }).length;
       const periodClause = filter.id !== "all" ? ` in ${filter.startYear}–${filter.endYear}` : "";
       count.textContent = `${matchingRoutes} of ${routeFacetMeta.length} route edges carry reviewed ${commodity.shortLabel} manifests${periodClause} · Dimmed records lack reviewed ${commodity.shortLabel.toLowerCase()} manifests, not cargo`;

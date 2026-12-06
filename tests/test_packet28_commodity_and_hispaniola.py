@@ -91,6 +91,19 @@ class TestPacket28CommodityAndHispaniola(unittest.TestCase):
         self.assertIn(1674, edge["properties"]["member_years"])
         self.assertIn(1675, edge["properties"]["member_years"])
 
+    def test_constituent_paired_commodity_year_tokens_prevent_cross_voyage_false_match(self):
+        edges_by_id = {f["id"]: f for f in self.routes_geo["features"]}
+        # Curaçao -> Amsterdam has a 1706 voyage (no indigo) and 1700/1716/1727 indigo voyages.
+        # Edge-level commodity_facets has 'indigo' and member_years has 1706,
+        # but commodity_year_tokens must NOT pair indigo with any 1702–1712 year.
+        cur_ams = edges_by_id["display_edge_place_curacao_place_amsterdam"]["properties"]
+        self.assertIn("indigo", cur_ams["commodity_facets"])
+        self.assertIn(1706, cur_ams["member_years"])
+        tokens = set(cur_ams["commodity_year_tokens"])
+        self.assertIn("indigo:1716", tokens)
+        for yr in range(1702, 1713):
+            self.assertNotIn(f"indigo:{yr}", tokens)
+
 
 if __name__ == "__main__":
     unittest.main()

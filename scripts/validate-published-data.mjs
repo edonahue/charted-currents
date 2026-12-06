@@ -446,6 +446,8 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
   assert(routes.type === "FeatureCollection", "routes.geojson must be a FeatureCollection");
   assert(Array.isArray(routes.features) && routes.features.length > 0, "routes.geojson has no features");
 
+  const archivalRoutesById = new Map((entities.routes || routes.archival_routes || []).map((ar) => [ar.id, ar]));
+
   for (const f of routes.features || []) {
     assert(f.type === "Feature", `Display edge ${f.id} is not a Feature`);
     assert(f.geometry && f.geometry.type === "LineString", `Display edge ${f.id} geometry must be LineString`);
@@ -473,6 +475,31 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
       assert(
         actualSorted === expectedSorted,
         `Display edge ${f.id} commodity_facets mismatch: expected [${expectedSorted}], got [${actualSorted}]`
+      );
+    }
+    if (f.properties.commodity_year_tokens !== undefined) {
+      assert(Array.isArray(f.properties.commodity_year_tokens), `Display edge ${f.id} commodity_year_tokens must be an array`);
+      const expectedEdgeTokens = new Set();
+      for (const rid of f.properties.constituent_route_ids || []) {
+        const ar = archivalRoutesById.get(rid);
+        if (!ar) continue;
+        const rFacets = expectedShipFacets.get(ar.vessel_id) || [];
+        const yStart = ar.associated_record_year;
+        const yEnd = ar.associated_record_year_end;
+        if (typeof yStart === "number" && rFacets.length > 0) {
+          const rMax = typeof yEnd === "number" && yEnd >= yStart ? yEnd : yStart;
+          for (const fct of rFacets) {
+            for (let yr = yStart; yr <= rMax; yr++) {
+              expectedEdgeTokens.add(`${fct}:${yr}`);
+            }
+          }
+        }
+      }
+      const actualTokens = [...(f.properties.commodity_year_tokens || [])].sort().join(",");
+      const expectedTokens = [...expectedEdgeTokens].sort().join(",");
+      assert(
+        actualTokens === expectedTokens,
+        `Display edge ${f.id} commodity_year_tokens cross-voyage mismatch: expected [${expectedTokens}], got [${actualTokens}]`
       );
     }
     assert(Array.isArray(f.properties.constituent_assertion_ids) && f.properties.constituent_assertion_ids.length > 0, `Display edge ${f.id} missing constituent_assertion_ids`);

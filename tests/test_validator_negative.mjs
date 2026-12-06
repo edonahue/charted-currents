@@ -473,5 +473,17 @@ function createTempDataCopy() {
   fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
+// Test 36: Cross-voyage fabricated commodity_year_tokens (e.g. indigo:1706 on Curaçao -> Amsterdam) fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const routes = JSON.parse(fs.readFileSync(path.join(tmpDir, "routes.geojson"), "utf8"));
+  const curAms = routes.features.find((f) => f.id === "display_edge_place_curacao_place_amsterdam");
+  curAms.properties.commodity_year_tokens = [...(curAms.properties.commodity_year_tokens || []), "indigo:1706"];
+  fs.writeFileSync(path.join(tmpDir, "routes.geojson"), JSON.stringify(routes));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when commodity_year_tokens conflate period and cargo from different constituent voyages");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
 console.log(`\nNegative Test Summary: ${passedTests} passed, ${failedTests} failed.`);
 process.exit(failedTests > 0 ? 1 : 0);

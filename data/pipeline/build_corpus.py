@@ -149,12 +149,18 @@ def main():
             pair_groups[pair_key] = []
         pair_groups[pair_key].append(r)
 
-    # Track place -> commodity_facets across connected routes and direct origin occurrences
+    # Track place -> commodity_facets and commodity_year_tokens across connected routes and direct origin occurrences
     place_to_facets = {p["id"]: set() for p in places}
+    place_to_tokens = {p["id"]: set() for p in places}
     for occ in ship_occurrences:
         rec_orig_pid = occ.get("recorded_origin_place_id")
         if rec_orig_pid and rec_orig_pid in place_to_facets:
-            place_to_facets[rec_orig_pid].update(occ_to_facets.get(occ["id"], set()))
+            occ_facets = occ_to_facets.get(occ["id"], set())
+            place_to_facets[rec_orig_pid].update(occ_facets)
+            occ_yr = occ.get("recorded_year")
+            if occ_yr is not None:
+                for fct in occ_facets:
+                    place_to_tokens[rec_orig_pid].add(f"{fct}:{occ_yr}")
 
     # Compile deterministic display edge features (one per directional pair)
     display_edge_features = []
@@ -164,6 +170,7 @@ def main():
         all_ast_ids = []
         all_src_ids = []
         edge_facets_set = set()
+        edge_tokens_set = set()
         commodity_vessel_ids = set()
         member_year_set = set()
         for r in group:
@@ -179,18 +186,26 @@ def main():
                 commodity_vessel_ids.add(r["vessel_id"])
             y_start = r.get("associated_record_year")
             y_end = r.get("associated_record_year_end")
+            r_years = []
             if y_start is not None:
                 if y_end is not None and y_end >= y_start:
-                    for yr in range(y_start, y_end + 1):
-                        member_year_set.add(yr)
+                    r_years = list(range(y_start, y_end + 1))
                 else:
-                    member_year_set.add(y_start)
+                    r_years = [y_start]
+                member_year_set.update(r_years)
+            if r_facets and r_years:
+                for fct in r_facets:
+                    for yr in r_years:
+                        edge_tokens_set.add(f"{fct}:{yr}")
 
         edge_facets = sorted(edge_facets_set)
+        edge_tokens = sorted(edge_tokens_set)
         if orig_id in place_to_facets:
             place_to_facets[orig_id].update(edge_facets_set)
+            place_to_tokens[orig_id].update(edge_tokens_set)
         if dest_id in place_to_facets:
             place_to_facets[dest_id].update(edge_facets_set)
+            place_to_tokens[dest_id].update(edge_tokens_set)
 
         start_years = sorted([r["associated_record_year"] for r in group if r.get("associated_record_year") is not None])
         years = sorted(member_year_set)
@@ -227,6 +242,7 @@ def main():
                 "constituent_assertion_ids": all_ast_ids,
                 "constituent_source_ids": all_src_ids,
                 "commodity_facets": edge_facets,
+                "commodity_year_tokens": edge_tokens,
                 "commodity_vessel_count": len(commodity_vessel_ids),
                 "record_count": rec_count,
                 "member_years": years,
@@ -265,6 +281,7 @@ def main():
                     "geographic_precision": p.get("geographic_precision", "populated_place"),
                     "geometry_provenance": p.get("geometry_provenance", "modern_navigation_reference_coordinate"),
                     "commodity_facets": sorted(place_to_facets.get(p["id"], set())),
+                    "commodity_year_tokens": sorted(place_to_tokens.get(p["id"], set())),
                     "source_assertion_ids": p.get("source_assertion_ids", []),
                     "notes": p.get("notes", "")
                 }

@@ -140,6 +140,7 @@ export interface PublishedPortFeature {
     geographic_precision: GeographicPrecision;
     geometry_provenance: string;
     commodity_facets?: CommodityFacet[];
+    commodity_year_tokens?: string[];
     source_assertion_ids?: string[];
     notes?: string;
   };
@@ -169,6 +170,7 @@ export interface PublishedDisplayEdgeFeature {
     constituent_assertion_ids: string[];
     constituent_source_ids?: string[];
     commodity_facets?: CommodityFacet[];
+    commodity_year_tokens?: string[];
     commodity_vessel_count?: number;
     record_count: number;
     member_years: number[];

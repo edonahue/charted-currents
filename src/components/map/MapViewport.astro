@@ -734,12 +734,13 @@ const hasMollLayer = Boolean(
       subscriptions.push(timeFilterStore.subscribe((filter) => {
         activeTimeFilter = filter;
         updateRouteVisualHierarchy(selectionStore.get(), activeTimeFilter, activeCommodityFilter);
+        updatePortVisualHierarchy(selectionStore.get(), activeTimeFilter, activeCommodityFilter);
       }));
 
       subscriptions.push(commodityFilterStore.subscribe((commodity) => {
         activeCommodityFilter = commodity;
         updateRouteVisualHierarchy(selectionStore.get(), activeTimeFilter, activeCommodityFilter);
-        updatePortVisualHierarchy(selectionStore.get(), activeCommodityFilter);
+        updatePortVisualHierarchy(selectionStore.get(), activeTimeFilter, activeCommodityFilter);
       }));
 
       syncMapToSelection(selectionStore.get());
@@ -753,7 +754,11 @@ const hasMollLayer = Boolean(
     return periodMapState === "ready" && Boolean(visibilityCheckbox?.checked);
   }
 
-  function updatePortVisualHierarchy(_selection: Selection, commodityFilter: CommodityFilterState): void {
+  function updatePortVisualHierarchy(
+    _selection: Selection,
+    timeFilter: TimeFilterState,
+    commodityFilter: CommodityFilterState,
+  ): void {
     if (!map || !map.getLayer("historical-ports-core")) return;
     const commodityActive = commodityFilter.id !== "all";
     if (!commodityActive) {
@@ -771,7 +776,17 @@ const hasMollLayer = Boolean(
       return;
     }
 
-    const hasCommodity: any = ["in", commodityFilter.id, ["get", "commodity_facets"]];
+    const filterActive = timeFilter.id !== "all";
+    const hasCommodity: any = filterActive
+      ? [
+          "any",
+          ...Array.from({ length: timeFilter.endYear - timeFilter.startYear + 1 }, (_, i) => [
+            "in",
+            `${commodityFilter.id}:${timeFilter.startYear + i}`,
+            ["get", "commodity_year_tokens"],
+          ]),
+        ]
+      : ["in", commodityFilter.id, ["get", "commodity_facets"]];
     const isSelectedOrMatching: any = ["any", ["boolean", ["feature-state", "selected"], false], hasCommodity];
     map.setPaintProperty("historical-ports-core", "circle-opacity", [
       "case",
@@ -836,9 +851,22 @@ const hasMollLayer = Boolean(
       ? ["in", commodityFilter.id, ["get", "commodity_facets"]]
       : true;
 
+    // Require a SINGLE constituent voyage to satisfy BOTH period and commodity when both filters are active.
+    const inCombinedConstituentCondition: any =
+      filterActive && commodityActive
+        ? [
+            "any",
+            ...Array.from({ length: endY - startY + 1 }, (_, i) => [
+              "in",
+              `${commodityFilter.id}:${startY + i}`,
+              ["get", "commodity_year_tokens"],
+            ]),
+          ]
+        : true;
+
     const inFocusCondition: any =
       filterActive && commodityActive
-        ? ["all", inTimeCondition, inCommodityCondition]
+        ? inCombinedConstituentCondition
         : filterActive
           ? inTimeCondition
           : commodityActive
@@ -872,7 +900,7 @@ const hasMollLayer = Boolean(
       ]);
       map.setPaintProperty("historical-routes-line", "line-color", commodityActive ? [
         "case",
-        inCommodityCondition,
+        inFocusCondition,
         "#9e472a",
         "#694d38",
       ] : "#694d38");
@@ -1005,7 +1033,7 @@ const hasMollLayer = Boolean(
     scheduleSelectionCamera();
 
     updateRouteVisualHierarchy(selection, activeTimeFilter, activeCommodityFilter);
-    updatePortVisualHierarchy(selection, activeCommodityFilter);
+    updatePortVisualHierarchy(selection, activeTimeFilter, activeCommodityFilter);
   }
 
   function applyDisplayMode(mode: "mercator" | "globe"): "mercator" | "globe" {
