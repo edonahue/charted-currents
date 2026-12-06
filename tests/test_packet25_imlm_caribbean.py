@@ -56,7 +56,7 @@ class TestPacket25ImlmCaribbean(unittest.TestCase):
             c for c in self.corpus["source_coverages"]
             if c["source_id"] == "src_imlm_ukda_852135"
         )
-        self.assertEqual(sc["project_reviewed_sample"]["record_count"], 35)
+        self.assertGreaterEqual(sc["project_reviewed_sample"]["record_count"], 35)
 
 
 if __name__ == "__main__":

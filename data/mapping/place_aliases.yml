@@ -231,6 +231,16 @@ places:
       - "Burdeos"
     explicit_exclusions: []
 
+  - canonical_place_id: "place_le_havre"
+    canonical_name: "Le Havre"
+    geographic_precision: "port_city"
+    crespo_lugar_id: null
+    aliases:
+      - "Le Havre"
+      - "Havre de Grace"
+      - "Havre de Gras"
+    explicit_exclusions: []
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     geographic_precision: "port_city"
