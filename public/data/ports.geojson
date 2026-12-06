@@ -1124,6 +1124,75 @@
         ],
         "notes": "West Frisian island of Ameland, recorded as arrival location for San Pedro (1664–1665, Maracaibo → Ameland) in CrespoDynCoopNet TODOSNAVIOS ID 7862 (Klooster, Illicit Riches p. 220)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_st_malo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0257,
+          48.6493
+        ]
+      },
+      "properties": {
+        "id": "place_st_malo",
+        "canonical_name": "Saint-Malo",
+        "raw_source_name": "St Malo",
+        "endonym": "Saint-Malo",
+        "attestations": [
+          {
+            "raw_name": "St Malo",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_2210",
+            "normalized_search_key": "st malo"
+          }
+        ],
+        "region": "Atlantic France / Brittany",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_2210_voyage"
+        ],
+        "notes": "Breton Atlantic port of Saint-Malo, recorded as destination and owner residence for Victory of St Malo (1709, Havanna → St Malo) in UKDA 852135 (IdShip 2210, TNA HCA 32/85)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_bordeaux",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5792,
+          44.8378
+        ]
+      },
+      "properties": {
+        "id": "place_bordeaux",
+        "canonical_name": "Bordeaux",
+        "raw_source_name": "Bordeaux",
+        "endonym": "Bordeaux",
+        "attestations": [
+          {
+            "raw_name": "Bordeaux",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_2145",
+            "normalized_search_key": "bordeaux"
+          }
+        ],
+        "region": "Atlantic France / Aquitaine",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "source_assertion_ids": [
+          "ast_2145_voyage",
+          "ast_1997_voyage"
+        ],
+        "notes": "French Atlantic port of Bordeaux, recorded in UKDA 852135 for Two Brothers of Bordeaux (1702, IdShip 2145) and Providence de Bordeuax (1711, IdShip 1997)."
+      }
     }
   ]
 }

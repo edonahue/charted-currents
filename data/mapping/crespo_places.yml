@@ -140,6 +140,24 @@ mappings:
     rationale: "Direct reviewed toponym resolution: canonical 'Ameland' ↔ Crespo 'Ameland' LUGARES 37 (West Frisian island anchorage)."
     editorial_review: "pending_external_review"
 
+  - canonical_place_id: "place_st_malo"
+    canonical_name: "Saint-Malo"
+    status: "unmapped"
+    crespo_lugar_id: null
+    crespo_source_label: null
+    geographic_precision: "port_city"
+    rationale: "No reviewed Crespo place mapping is currently established for this place; entered via UKDA 852135 (IMLM) Prize Papers."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_bordeaux"
+    canonical_name: "Bordeaux"
+    status: "unmapped"
+    crespo_lugar_id: null
+    crespo_source_label: null
+    geographic_precision: "port_city"
+    rationale: "No reviewed Crespo place mapping is currently established for this place (Crespo LUGARES contains two unmerged entries: 156 'Bordeaux' and 186 'Burdeos'); entered via UKDA 852135 (IMLM) Prize Papers."
+    editorial_review: "pending_external_review"
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     status: "mapped"

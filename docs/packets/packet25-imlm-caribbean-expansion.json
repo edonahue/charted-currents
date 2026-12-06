@@ -1,0 +1,44 @@
+{
+  "packet_id": "packet25-imlm-caribbean-expansion",
+  "title": "Packet 25 — Phase 3: French & English Caribbean Prize Papers Expansion (Saint-Malo, Bordeaux, Montserrat, Martinique, Havana; 6 Vessels, 20 Crew, 6 Masters)",
+  "status": "REVIEW_PENDING",
+  "branch": "packet25-imlm-caribbean-expansion",
+  "corpus_version": "1.7.0",
+  "depends_on": [
+    "packet24-early-dutch-caribbean"
+  ],
+  "scope": [
+    "Add 2 Atlantic French canonical ports (places 38 -> 40, 28 mapped / 12 unmapped in Crespo): place_st_malo (Saint-Malo) and place_bordeaux (Bordeaux).",
+    "Promote 6 UKDA 852135 (IMLM / TNA HCA 32) Greater Caribbean Prize Papers vessels deterministically from pinned Ship.csv and Crew.csv: Victory of St Malo (2210, 1709, Havanna -> St Malo, 5 crew), Two Brothers of Bordeaux (2145, 1702, Martinicoe -> Bordeaux, 3 crew), St Mary of London (1670, 1703, Montserrat -> London, 3 crew), Welcome (2215, 1702, Martinicoe -> Nantes, 3 crew), Union de Nantes (2211, 1710, Nantes River -> Martinicoe, 3 crew), and Providence de Bordeuax (1997, 1711, Bordeaux -> Martinicoe, 3 crew).",
+    "Ingest all 20 linked Crew.csv depositions (crew_occurrences 63 -> 83) with exact raw spellings, ages, birthplaces, residences, subjects, and signatures, automatically verified 100% by tests/test_imlm_crew_fidelity.py.",
+    "Promote all 6 documented masters/captains (Jean Esnoul, Jean Gerans, Nicohlas French, Pierre Pere, Pierre Andre, Jean Planeau; persons 33 -> 39, person_occurrences 39 -> 45, entity_resolution_edges 105 -> 117).",
+    "Add 6 schematic routes (routes 57 -> 63, display_edges 36 -> 39, adding Havana -> Saint-Malo, Martinique -> Bordeaux, and Bordeaux -> Martinique).",
+    "Update IMLM source_coverages to 35 reviewed vessels, sync docs/ROADMAP.md, and add tests/test_packet25_imlm_caribbean.py."
+  ],
+  "acceptance_evidence": {
+    "structural": [
+      "npm run data:audit-places",
+      "npm run data:build",
+      "npm run data:validate",
+      "npm run data:test",
+      "npm run data:test-negative",
+      "npm run test:interaction",
+      "npm run test:cartographic",
+      "npm run verify",
+      "npm run preflight",
+      "npm run packet:report"
+    ],
+    "source": [
+      "All 6 Ship.csv rows and 20 Crew.csv rows verified 100% against pinned data/raw/imlm_ukda_852135/ (83/83 crew fidelity)",
+      "Independent read-only historical integrity audit confirms raw orthography preservation (Bordeuax, Nicohlas, Martinicoe, Havanna) and zero provenance inflation"
+    ],
+    "behavioral": [
+      "npm run review:behavioral",
+      "npm run review:spatial",
+      "npm run review:navigation"
+    ],
+    "hosted": [
+      "Post-merge main CI verify + Cloudflare Pages production deployment serving corpus 1.7.0"
+    ]
+  }
+}

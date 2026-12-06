@@ -4011,6 +4011,260 @@
       "native_identifier": "5117",
       "parent_ship_record_id": "sr_crespo_navio_7782",
       "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_imlm_ship_2210",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 2210",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_crew_5443",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5443",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2210",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_crew_5444",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5444",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2210",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_crew_5445",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5445",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2210",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_crew_5446",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5446",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2210",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_crew_5447",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5447",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2210",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_ship_2145",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 2145",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/83"
+    },
+    {
+      "id": "sr_imlm_crew_5274",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5274",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2145",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/83"
+    },
+    {
+      "id": "sr_imlm_crew_5275",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5275",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2145",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/83"
+    },
+    {
+      "id": "sr_imlm_crew_5276",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5276",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2145",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/83"
+    },
+    {
+      "id": "sr_imlm_ship_1670",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1670",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/70"
+    },
+    {
+      "id": "sr_imlm_crew_4209",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4209",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1670",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/70"
+    },
+    {
+      "id": "sr_imlm_crew_4210",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4210",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1670",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/70"
+    },
+    {
+      "id": "sr_imlm_crew_4211",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4211",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1670",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/70"
+    },
+    {
+      "id": "sr_imlm_ship_2215",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 2215",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/86"
+    },
+    {
+      "id": "sr_imlm_crew_5460",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5460",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2215",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/86"
+    },
+    {
+      "id": "sr_imlm_crew_5461",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5461",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2215",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/86"
+    },
+    {
+      "id": "sr_imlm_crew_5462",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5462",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2215",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/86"
+    },
+    {
+      "id": "sr_imlm_ship_2211",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 2211",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_crew_5448",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5448",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2211",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_crew_5449",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5449",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2211",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_crew_5450",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 5450",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2211",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_imlm_ship_1997",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1997",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/79"
+    },
+    {
+      "id": "sr_imlm_crew_4911",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4911",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1997",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/79"
+    },
+    {
+      "id": "sr_imlm_crew_4912",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4912",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1997",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/79"
+    },
+    {
+      "id": "sr_imlm_crew_4913",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4913",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1997",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/79"
     }
   ],
   "assertions": [
@@ -20172,6 +20426,470 @@
       "derivation_method": "deterministic_facet_mapping",
       "source_assertion_id": "ast_crespo_merc_5117_commodity",
       "risk_class": "B"
+    },
+    {
+      "id": "ast_2210_name",
+      "source_record_id": "sr_imlm_ship_2210",
+      "field": "ship_name",
+      "raw_value": "Victory of St Malo",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2210_voyage",
+      "source_record_id": "sr_imlm_ship_2210",
+      "field": "voyage",
+      "origin_raw": "Havanna",
+      "destination_raw": "St Malo",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2210_capture",
+      "source_record_id": "sr_imlm_ship_2210",
+      "field": "capture",
+      "location_raw": "Guernsey",
+      "year_as_recorded": 1709,
+      "month_as_recorded": 6,
+      "precision": "month",
+      "display": "June 1709",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2210_upstream_hca",
+      "source_record_id": "sr_imlm_ship_2210",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/85",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2210_tonnage",
+      "source_record_id": "sr_imlm_ship_2210",
+      "field": "tonnage",
+      "raw_value": "160",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2210_construction",
+      "source_record_id": "sr_imlm_ship_2210",
+      "field": "construction_place",
+      "raw_value": "french built",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2210_owner",
+      "source_record_id": "sr_imlm_ship_2210",
+      "field": "owner_residence",
+      "raw_value": "St Malo",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5443",
+      "source_record_id": "sr_imlm_crew_5443",
+      "field": "crew_deposition_row",
+      "raw_value": "Jean Esnoul (captain & Commander)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5444",
+      "source_record_id": "sr_imlm_crew_5444",
+      "field": "crew_deposition_row",
+      "raw_value": "Nicholas Basselin (lieftenant)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5445",
+      "source_record_id": "sr_imlm_crew_5445",
+      "field": "crew_deposition_row",
+      "raw_value": "Feral de Bellecombe (Serineur)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5446",
+      "source_record_id": "sr_imlm_crew_5446",
+      "field": "crew_deposition_row",
+      "raw_value": "Jean Noblet (second master)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5447",
+      "source_record_id": "sr_imlm_crew_5447",
+      "field": "crew_deposition_row",
+      "raw_value": "Yvon Morice (pillot)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2145_name",
+      "source_record_id": "sr_imlm_ship_2145",
+      "field": "ship_name",
+      "raw_value": "Two Brothers of Bordeaux",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2145_voyage",
+      "source_record_id": "sr_imlm_ship_2145",
+      "field": "voyage",
+      "origin_raw": "Martinicoe in the West Indies",
+      "destination_raw": "Bordeaux",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2145_capture",
+      "source_record_id": "sr_imlm_ship_2145",
+      "field": "capture",
+      "location_raw": "Plymouth, Devon",
+      "year_as_recorded": 1702,
+      "month_as_recorded": 6,
+      "precision": "month",
+      "display": "June 1702",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2145_upstream_hca",
+      "source_record_id": "sr_imlm_ship_2145",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/83",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2145_tonnage",
+      "source_record_id": "sr_imlm_ship_2145",
+      "field": "tonnage",
+      "raw_value": "80",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2145_construction",
+      "source_record_id": "sr_imlm_ship_2145",
+      "field": "construction_place",
+      "raw_value": "Bordeaux",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2145_owner",
+      "source_record_id": "sr_imlm_ship_2145",
+      "field": "owner_residence",
+      "raw_value": "Bordeaux",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5274",
+      "source_record_id": "sr_imlm_crew_5274",
+      "field": "crew_deposition_row",
+      "raw_value": "Jean Gerans (master)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5275",
+      "source_record_id": "sr_imlm_crew_5275",
+      "field": "crew_deposition_row",
+      "raw_value": "Jacob Guittou (naut)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5276",
+      "source_record_id": "sr_imlm_crew_5276",
+      "field": "crew_deposition_row",
+      "raw_value": "Charles Gaboriau (naut)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1670_name",
+      "source_record_id": "sr_imlm_ship_1670",
+      "field": "ship_name",
+      "raw_value": "St Mary of London",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1670_voyage",
+      "source_record_id": "sr_imlm_ship_1670",
+      "field": "voyage",
+      "origin_raw": "Montserrat",
+      "destination_raw": "London",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1670_capture",
+      "source_record_id": "sr_imlm_ship_1670",
+      "field": "capture",
+      "location_raw": "",
+      "year_as_recorded": 1703,
+      "month_as_recorded": 12,
+      "precision": "month",
+      "display": "December 1703",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1670_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1670",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/70",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1670_tonnage",
+      "source_record_id": "sr_imlm_ship_1670",
+      "field": "tonnage",
+      "raw_value": "130",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1670_construction",
+      "source_record_id": "sr_imlm_ship_1670",
+      "field": "construction_place",
+      "raw_value": "English built",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1670_owner",
+      "source_record_id": "sr_imlm_ship_1670",
+      "field": "owner_residence",
+      "raw_value": "London",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4209",
+      "source_record_id": "sr_imlm_crew_4209",
+      "field": "crew_deposition_row",
+      "raw_value": "Nicohlas French (master)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4210",
+      "source_record_id": "sr_imlm_crew_4210",
+      "field": "crew_deposition_row",
+      "raw_value": "Richard Manke (marriner)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4211",
+      "source_record_id": "sr_imlm_crew_4211",
+      "field": "crew_deposition_row",
+      "raw_value": "James Murphey (marriner)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2215_name",
+      "source_record_id": "sr_imlm_ship_2215",
+      "field": "ship_name",
+      "raw_value": "Welcome",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2215_voyage",
+      "source_record_id": "sr_imlm_ship_2215",
+      "field": "voyage",
+      "origin_raw": "Martinicoe a french island in the west indies",
+      "destination_raw": "Nantes",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2215_capture",
+      "source_record_id": "sr_imlm_ship_2215",
+      "field": "capture",
+      "location_raw": "Plymouth, Devon",
+      "year_as_recorded": 1702,
+      "month_as_recorded": 6,
+      "precision": "month",
+      "display": "June 1702",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2215_upstream_hca",
+      "source_record_id": "sr_imlm_ship_2215",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/86",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2215_tonnage",
+      "source_record_id": "sr_imlm_ship_2215",
+      "field": "tonnage",
+      "raw_value": "120",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2215_construction",
+      "source_record_id": "sr_imlm_ship_2215",
+      "field": "construction_place",
+      "raw_value": "English built",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2215_owner",
+      "source_record_id": "sr_imlm_ship_2215",
+      "field": "owner_residence",
+      "raw_value": "Nantes",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5460",
+      "source_record_id": "sr_imlm_crew_5460",
+      "field": "crew_deposition_row",
+      "raw_value": "Pierre Pere (master)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5461",
+      "source_record_id": "sr_imlm_crew_5461",
+      "field": "crew_deposition_row",
+      "raw_value": "Ludovic Saiget (mate & pilot)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5462",
+      "source_record_id": "sr_imlm_crew_5462",
+      "field": "crew_deposition_row",
+      "raw_value": "Jacob Le Doux (passenger)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2211_name",
+      "source_record_id": "sr_imlm_ship_2211",
+      "field": "ship_name",
+      "raw_value": "Union de Nantes",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2211_voyage",
+      "source_record_id": "sr_imlm_ship_2211",
+      "field": "voyage",
+      "origin_raw": "Nantes River",
+      "destination_raw": "Martinicoe",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2211_capture",
+      "source_record_id": "sr_imlm_ship_2211",
+      "field": "capture",
+      "location_raw": "Guernsey",
+      "year_as_recorded": 1710,
+      "month_as_recorded": 11,
+      "precision": "month",
+      "display": "November 1710",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2211_upstream_hca",
+      "source_record_id": "sr_imlm_ship_2211",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/85",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2211_tonnage",
+      "source_record_id": "sr_imlm_ship_2211",
+      "field": "tonnage",
+      "raw_value": "100",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2211_construction",
+      "source_record_id": "sr_imlm_ship_2211",
+      "field": "construction_place",
+      "raw_value": "Portugaize built",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_2211_owner",
+      "source_record_id": "sr_imlm_ship_2211",
+      "field": "owner_residence",
+      "raw_value": "Nantes",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5448",
+      "source_record_id": "sr_imlm_crew_5448",
+      "field": "crew_deposition_row",
+      "raw_value": "Pierre Andre (master)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5449",
+      "source_record_id": "sr_imlm_crew_5449",
+      "field": "crew_deposition_row",
+      "raw_value": "Jean Naud (mate)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_5450",
+      "source_record_id": "sr_imlm_crew_5450",
+      "field": "crew_deposition_row",
+      "raw_value": "Michel Boutet (mate)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1997_name",
+      "source_record_id": "sr_imlm_ship_1997",
+      "field": "ship_name",
+      "raw_value": "Providence de Bordeuax",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1997_voyage",
+      "source_record_id": "sr_imlm_ship_1997",
+      "field": "voyage",
+      "origin_raw": "Bordeaux",
+      "destination_raw": "Martinicoe",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1997_capture",
+      "source_record_id": "sr_imlm_ship_1997",
+      "field": "capture",
+      "location_raw": "Guernsey",
+      "year_as_recorded": 1711,
+      "month_as_recorded": 5,
+      "precision": "month",
+      "display": "May 1711",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1997_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1997",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/79",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1997_tonnage",
+      "source_record_id": "sr_imlm_ship_1997",
+      "field": "tonnage",
+      "raw_value": "130",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1997_construction",
+      "source_record_id": "sr_imlm_ship_1997",
+      "field": "construction_place",
+      "raw_value": "french built",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1997_owner",
+      "source_record_id": "sr_imlm_ship_1997",
+      "field": "owner_residence",
+      "raw_value": "Bordeaux",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4911",
+      "source_record_id": "sr_imlm_crew_4911",
+      "field": "crew_deposition_row",
+      "raw_value": "Jean Planeau (captain)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4912",
+      "source_record_id": "sr_imlm_crew_4912",
+      "field": "crew_deposition_row",
+      "raw_value": "Andres Jendran (leftenant)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4913",
+      "source_record_id": "sr_imlm_crew_4913",
+      "field": "crew_deposition_row",
+      "raw_value": "Jean Rimiere (sailler)",
+      "risk_class": "A"
     }
   ]
 }
