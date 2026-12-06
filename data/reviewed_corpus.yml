@@ -1,8 +1,8 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 1.5.0
-  reviewed_at: '2026-12-04'
+  version: 1.6.0
+  reviewed_at: '2026-12-05'
   review_status: reviewed_for_publication
 sources:
 - id: src_imlm_ukda_852135
@@ -3046,6 +3046,135 @@ source_records:
   source_table: MERCANCIAS
   native_identifier: '1229'
   parent_ship_record_id: sr_crespo_navio_4579
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_3302
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '3302'
+  inspection_state: dataset_record_inspected
+  source_citation: 'A.G.S.: Estado 8386, f. 272 (Klooster, W.W.)'
+- id: sr_crespo_merc_278
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '278'
+  parent_ship_record_id: sr_crespo_navio_3302
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_279
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '279'
+  parent_ship_record_id: sr_crespo_navio_3302
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_280
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '280'
+  parent_ship_record_id: sr_crespo_navio_3302
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_7566
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '7566'
+  inspection_state: dataset_record_inspected
+  source_citation: 'A.G.S.: Estado 8386, f. 295 (Klooster, W.W.)'
+- id: sr_crespo_merc_5107
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5107'
+  parent_ship_record_id: sr_crespo_navio_7566
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5108
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5108'
+  parent_ship_record_id: sr_crespo_navio_7566
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5109
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5109'
+  parent_ship_record_id: sr_crespo_navio_7566
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_7862
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '7862'
+  inspection_state: dataset_record_inspected
+  source_citation: Illicit Riches…/Klooster, W.W. p. 220 [T.D.]
+- id: sr_crespo_merc_5120
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5120'
+  parent_ship_record_id: sr_crespo_navio_7862
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5121
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5121'
+  parent_ship_record_id: sr_crespo_navio_7862
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5122
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5122'
+  parent_ship_record_id: sr_crespo_navio_7862
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5123
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5123'
+  parent_ship_record_id: sr_crespo_navio_7862
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5124
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5124'
+  parent_ship_record_id: sr_crespo_navio_7862
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_7782
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '7782'
+  inspection_state: dataset_record_inspected
+  source_citation: 'A.G.S.: Estado 8395, fol. 327 (Klooster,W.W.)'
+- id: sr_crespo_merc_5114
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5114'
+  parent_ship_record_id: sr_crespo_navio_7782
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5115
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5115'
+  parent_ship_record_id: sr_crespo_navio_7782
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5116
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5116'
+  parent_ship_record_id: sr_crespo_navio_7782
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_5117
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '5117'
+  parent_ship_record_id: sr_crespo_navio_7782
   inspection_state: dataset_record_inspected
 assertions:
 - id: ast_2052_name
@@ -14451,6 +14580,558 @@ assertions:
   derivation_method: relational_join_via_TIPOMEDIDA
   source_assertion_id: ast_crespo_merc_1229_meas
   risk_class: C
+- id: ast_crespo_3302_name
+  source_record_id: sr_crespo_navio_3302
+  field: ESPECTRO DEL NAVIO
+  raw_value: La Paloma
+  risk_class: A
+- id: ast_crespo_3302_year
+  source_record_id: sr_crespo_navio_3302
+  field: AÑO
+  raw_value: 1660 (Noviembre)
+  risk_class: A
+- id: ast_crespo_3302_dep
+  source_record_id: sr_crespo_navio_3302
+  field: PUERTO DE SALIDA
+  raw_value: Campeche
+  risk_class: A
+- id: ast_crespo_3302_arr
+  source_record_id: sr_crespo_navio_3302
+  field: PUERTO DE LLEGADA
+  raw_value: Amsterdam
+  risk_class: A
+- id: ast_crespo_3302_fuente
+  source_record_id: sr_crespo_navio_3302
+  field: FUENTE
+  raw_value: 'A.G.S.: Estado 8386, f. 272 (Klooster, W.W.)'
+  risk_class: A
+- id: ast_crespo_3302_goods_summary
+  source_record_id: sr_crespo_navio_3302
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: Palo de Campeche ; Plata ; Pieles
+  risk_class: A
+- id: ast_crespo_3302_incidencias
+  source_record_id: sr_crespo_navio_3302
+  field: INCIDENCIAS
+  raw_value: La fecha indicada es la de llegada a Amsterdam
+  risk_class: A
+- id: ast_crespo_merc_278_fk
+  source_record_id: sr_crespo_merc_278
+  field: MERCANCIA
+  raw_value: '279'
+  risk_class: A
+- id: ast_crespo_merc_278_qty
+  source_record_id: sr_crespo_merc_278
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_278_meas
+  source_record_id: sr_crespo_merc_278
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_278_commodity
+  source_record_id: sr_crespo_merc_278
+  field: recorded_commodity_label
+  derived_value: Palo de Campeche
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_278_fk
+  risk_class: C
+- id: ast_crespo_merc_279_fk
+  source_record_id: sr_crespo_merc_279
+  field: MERCANCIA
+  raw_value: '328'
+  risk_class: A
+- id: ast_crespo_merc_279_qty
+  source_record_id: sr_crespo_merc_279
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_279_meas
+  source_record_id: sr_crespo_merc_279
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_279_commodity
+  source_record_id: sr_crespo_merc_279
+  field: recorded_commodity_label
+  derived_value: Plata
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_279_fk
+  risk_class: C
+- id: ast_crespo_merc_279_facet
+  source_record_id: sr_crespo_merc_279
+  field: commodity_facet
+  derived_value: specie
+  derivation_method: deterministic_facet_mapping
+  source_assertion_id: ast_crespo_merc_279_commodity
+  risk_class: B
+- id: ast_crespo_merc_280_fk
+  source_record_id: sr_crespo_merc_280
+  field: MERCANCIA
+  raw_value: '312'
+  risk_class: A
+- id: ast_crespo_merc_280_qty
+  source_record_id: sr_crespo_merc_280
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_280_meas
+  source_record_id: sr_crespo_merc_280
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_280_commodity
+  source_record_id: sr_crespo_merc_280
+  field: recorded_commodity_label
+  derived_value: Pieles
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_280_fk
+  risk_class: C
+- id: ast_crespo_7566_name
+  source_record_id: sr_crespo_navio_7566
+  field: ESPECTRO DEL NAVIO
+  raw_value: La Caridad
+  risk_class: A
+- id: ast_crespo_7566_year
+  source_record_id: sr_crespo_navio_7566
+  field: AÑO
+  raw_value: 1660 (Diciembre)
+  risk_class: A
+- id: ast_crespo_7566_dep
+  source_record_id: sr_crespo_navio_7566
+  field: PUERTO DE SALIDA
+  raw_value: Caracas
+  risk_class: A
+- id: ast_crespo_7566_arr
+  source_record_id: sr_crespo_navio_7566
+  field: PUERTO DE LLEGADA
+  raw_value: Texel
+  risk_class: A
+- id: ast_crespo_7566_fuente
+  source_record_id: sr_crespo_navio_7566
+  field: FUENTE
+  raw_value: 'A.G.S.: Estado 8386, f. 295 (Klooster, W.W.)'
+  risk_class: A
+- id: ast_crespo_7566_goods_summary
+  source_record_id: sr_crespo_navio_7566
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: Tabaco ; Pieles ; Palo de Campeche (Carga en el viaje de vuelta)
+  risk_class: A
+- id: ast_crespo_7566_incidencias
+  source_record_id: sr_crespo_navio_7566
+  field: INCIDENCIAS
+  raw_value: La fecha indicada es la de llegada a Texel
+  risk_class: A
+- id: ast_crespo_merc_5107_fk
+  source_record_id: sr_crespo_merc_5107
+  field: MERCANCIA
+  raw_value: '371'
+  risk_class: A
+- id: ast_crespo_merc_5107_qty
+  source_record_id: sr_crespo_merc_5107
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5107_meas
+  source_record_id: sr_crespo_merc_5107
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5107_commodity
+  source_record_id: sr_crespo_merc_5107
+  field: recorded_commodity_label
+  derived_value: Tabaco
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5107_fk
+  risk_class: C
+- id: ast_crespo_merc_5107_facet
+  source_record_id: sr_crespo_merc_5107
+  field: commodity_facet
+  derived_value: tobacco
+  derivation_method: deterministic_facet_mapping
+  source_assertion_id: ast_crespo_merc_5107_commodity
+  risk_class: B
+- id: ast_crespo_merc_5108_fk
+  source_record_id: sr_crespo_merc_5108
+  field: MERCANCIA
+  raw_value: '312'
+  risk_class: A
+- id: ast_crespo_merc_5108_qty
+  source_record_id: sr_crespo_merc_5108
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5108_meas
+  source_record_id: sr_crespo_merc_5108
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5108_commodity
+  source_record_id: sr_crespo_merc_5108
+  field: recorded_commodity_label
+  derived_value: Pieles
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5108_fk
+  risk_class: C
+- id: ast_crespo_merc_5109_fk
+  source_record_id: sr_crespo_merc_5109
+  field: MERCANCIA
+  raw_value: '279'
+  risk_class: A
+- id: ast_crespo_merc_5109_qty
+  source_record_id: sr_crespo_merc_5109
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5109_meas
+  source_record_id: sr_crespo_merc_5109
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5109_commodity
+  source_record_id: sr_crespo_merc_5109
+  field: recorded_commodity_label
+  derived_value: Palo de Campeche
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5109_fk
+  risk_class: C
+- id: ast_crespo_7862_name
+  source_record_id: sr_crespo_navio_7862
+  field: ESPECTRO DEL NAVIO
+  raw_value: San Pedro
+  risk_class: A
+- id: ast_crespo_7862_year
+  source_record_id: sr_crespo_navio_7862
+  field: AÑO
+  raw_value: 1664-1665 (14 de septiembre)
+  risk_class: A
+- id: ast_crespo_7862_dep
+  source_record_id: sr_crespo_navio_7862
+  field: PUERTO DE SALIDA
+  raw_value: Maracaibo
+  risk_class: A
+- id: ast_crespo_7862_arr
+  source_record_id: sr_crespo_navio_7862
+  field: PUERTO DE LLEGADA
+  raw_value: Ameland
+  risk_class: A
+- id: ast_crespo_7862_fuente
+  source_record_id: sr_crespo_navio_7862
+  field: FUENTE
+  raw_value: Illicit Riches…/Klooster, W.W. p. 220 [T.D.]
+  risk_class: A
+- id: ast_crespo_7862_goods_summary
+  source_record_id: sr_crespo_navio_7862
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: 30000 pesos ; 200 cajones de tabaco ; 2500 quintales de Palo de Campeche
+    ; 4000 pieles ; Añil (Carga legal en el viaje de vuelta)
+  risk_class: A
+- id: ast_crespo_merc_5120_fk
+  source_record_id: sr_crespo_merc_5120
+  field: MERCANCIA
+  raw_value: '302'
+  risk_class: A
+- id: ast_crespo_merc_5120_qty
+  source_record_id: sr_crespo_merc_5120
+  field: CANTIDAD
+  raw_value: '30000'
+  risk_class: A
+- id: ast_crespo_merc_5120_meas
+  source_record_id: sr_crespo_merc_5120
+  field: MEDIDAS
+  raw_value: '96'
+  risk_class: A
+- id: ast_crespo_merc_5120_commodity
+  source_record_id: sr_crespo_merc_5120
+  field: recorded_commodity_label
+  derived_value: Pesos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5120_fk
+  risk_class: C
+- id: ast_crespo_merc_5120_measure
+  source_record_id: sr_crespo_merc_5120
+  field: recorded_measure_label
+  derived_value: Unidades
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_5120_meas
+  risk_class: C
+- id: ast_crespo_merc_5120_facet
+  source_record_id: sr_crespo_merc_5120
+  field: commodity_facet
+  derived_value: specie
+  derivation_method: deterministic_facet_mapping
+  source_assertion_id: ast_crespo_merc_5120_commodity
+  risk_class: B
+- id: ast_crespo_merc_5121_fk
+  source_record_id: sr_crespo_merc_5121
+  field: MERCANCIA
+  raw_value: '371'
+  risk_class: A
+- id: ast_crespo_merc_5121_qty
+  source_record_id: sr_crespo_merc_5121
+  field: CANTIDAD
+  raw_value: '200'
+  risk_class: A
+- id: ast_crespo_merc_5121_meas
+  source_record_id: sr_crespo_merc_5121
+  field: MEDIDAS
+  raw_value: '17'
+  risk_class: A
+- id: ast_crespo_merc_5121_commodity
+  source_record_id: sr_crespo_merc_5121
+  field: recorded_commodity_label
+  derived_value: Tabaco
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5121_fk
+  risk_class: C
+- id: ast_crespo_merc_5121_measure
+  source_record_id: sr_crespo_merc_5121
+  field: recorded_measure_label
+  derived_value: Cajón
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_5121_meas
+  risk_class: C
+- id: ast_crespo_merc_5121_facet
+  source_record_id: sr_crespo_merc_5121
+  field: commodity_facet
+  derived_value: tobacco
+  derivation_method: deterministic_facet_mapping
+  source_assertion_id: ast_crespo_merc_5121_commodity
+  risk_class: B
+- id: ast_crespo_merc_5122_fk
+  source_record_id: sr_crespo_merc_5122
+  field: MERCANCIA
+  raw_value: '279'
+  risk_class: A
+- id: ast_crespo_merc_5122_qty
+  source_record_id: sr_crespo_merc_5122
+  field: CANTIDAD
+  raw_value: '2500'
+  risk_class: A
+- id: ast_crespo_merc_5122_meas
+  source_record_id: sr_crespo_merc_5122
+  field: MEDIDAS
+  raw_value: '59'
+  risk_class: A
+- id: ast_crespo_merc_5122_commodity
+  source_record_id: sr_crespo_merc_5122
+  field: recorded_commodity_label
+  derived_value: Palo de Campeche
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5122_fk
+  risk_class: C
+- id: ast_crespo_merc_5122_measure
+  source_record_id: sr_crespo_merc_5122
+  field: recorded_measure_label
+  derived_value: Quintal
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_5122_meas
+  risk_class: C
+- id: ast_crespo_merc_5123_fk
+  source_record_id: sr_crespo_merc_5123
+  field: MERCANCIA
+  raw_value: '312'
+  risk_class: A
+- id: ast_crespo_merc_5123_qty
+  source_record_id: sr_crespo_merc_5123
+  field: CANTIDAD
+  raw_value: '4000'
+  risk_class: A
+- id: ast_crespo_merc_5123_meas
+  source_record_id: sr_crespo_merc_5123
+  field: MEDIDAS
+  raw_value: '96'
+  risk_class: A
+- id: ast_crespo_merc_5123_commodity
+  source_record_id: sr_crespo_merc_5123
+  field: recorded_commodity_label
+  derived_value: Pieles
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5123_fk
+  risk_class: C
+- id: ast_crespo_merc_5123_measure
+  source_record_id: sr_crespo_merc_5123
+  field: recorded_measure_label
+  derived_value: Unidades
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_5123_meas
+  risk_class: C
+- id: ast_crespo_merc_5124_fk
+  source_record_id: sr_crespo_merc_5124
+  field: MERCANCIA
+  raw_value: '29'
+  risk_class: A
+- id: ast_crespo_merc_5124_qty
+  source_record_id: sr_crespo_merc_5124
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5124_meas
+  source_record_id: sr_crespo_merc_5124
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5124_commodity
+  source_record_id: sr_crespo_merc_5124
+  field: recorded_commodity_label
+  derived_value: Añil
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5124_fk
+  risk_class: C
+- id: ast_crespo_merc_5124_facet
+  source_record_id: sr_crespo_merc_5124
+  field: commodity_facet
+  derived_value: indigo
+  derivation_method: deterministic_facet_mapping
+  source_assertion_id: ast_crespo_merc_5124_commodity
+  risk_class: B
+- id: ast_crespo_7782_name
+  source_record_id: sr_crespo_navio_7782
+  field: ESPECTRO DEL NAVIO
+  raw_value: La Paz
+  risk_class: A
+- id: ast_crespo_7782_year
+  source_record_id: sr_crespo_navio_7782
+  field: AÑO
+  raw_value: 1665 (Febrero)-1665 (1 de diciembre)
+  risk_class: A
+- id: ast_crespo_7782_dep
+  source_record_id: sr_crespo_navio_7782
+  field: PUERTO DE SALIDA
+  raw_value: Curaçao
+  risk_class: A
+- id: ast_crespo_7782_arr
+  source_record_id: sr_crespo_navio_7782
+  field: PUERTO DE LLEGADA
+  raw_value: Amsterdam
+  risk_class: A
+- id: ast_crespo_7782_fuente
+  source_record_id: sr_crespo_navio_7782
+  field: FUENTE
+  raw_value: 'A.G.S.: Estado 8395, fol. 327 (Klooster,W.W.)'
+  risk_class: A
+- id: ast_crespo_7782_goods_summary
+  source_record_id: sr_crespo_navio_7782
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: 45000 pesos ; 1500 quintales de Palo de Campeche ; Pieles ; Tabaco
+  risk_class: A
+- id: ast_crespo_merc_5114_fk
+  source_record_id: sr_crespo_merc_5114
+  field: MERCANCIA
+  raw_value: '302'
+  risk_class: A
+- id: ast_crespo_merc_5114_qty
+  source_record_id: sr_crespo_merc_5114
+  field: CANTIDAD
+  raw_value: '45000'
+  risk_class: A
+- id: ast_crespo_merc_5114_meas
+  source_record_id: sr_crespo_merc_5114
+  field: MEDIDAS
+  raw_value: '96'
+  risk_class: A
+- id: ast_crespo_merc_5114_commodity
+  source_record_id: sr_crespo_merc_5114
+  field: recorded_commodity_label
+  derived_value: Pesos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5114_fk
+  risk_class: C
+- id: ast_crespo_merc_5114_measure
+  source_record_id: sr_crespo_merc_5114
+  field: recorded_measure_label
+  derived_value: Unidades
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_5114_meas
+  risk_class: C
+- id: ast_crespo_merc_5114_facet
+  source_record_id: sr_crespo_merc_5114
+  field: commodity_facet
+  derived_value: specie
+  derivation_method: deterministic_facet_mapping
+  source_assertion_id: ast_crespo_merc_5114_commodity
+  risk_class: B
+- id: ast_crespo_merc_5115_fk
+  source_record_id: sr_crespo_merc_5115
+  field: MERCANCIA
+  raw_value: '279'
+  risk_class: A
+- id: ast_crespo_merc_5115_qty
+  source_record_id: sr_crespo_merc_5115
+  field: CANTIDAD
+  raw_value: '1500'
+  risk_class: A
+- id: ast_crespo_merc_5115_meas
+  source_record_id: sr_crespo_merc_5115
+  field: MEDIDAS
+  raw_value: '59'
+  risk_class: A
+- id: ast_crespo_merc_5115_commodity
+  source_record_id: sr_crespo_merc_5115
+  field: recorded_commodity_label
+  derived_value: Palo de Campeche
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5115_fk
+  risk_class: C
+- id: ast_crespo_merc_5115_measure
+  source_record_id: sr_crespo_merc_5115
+  field: recorded_measure_label
+  derived_value: Quintal
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_5115_meas
+  risk_class: C
+- id: ast_crespo_merc_5116_fk
+  source_record_id: sr_crespo_merc_5116
+  field: MERCANCIA
+  raw_value: '312'
+  risk_class: A
+- id: ast_crespo_merc_5116_qty
+  source_record_id: sr_crespo_merc_5116
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5116_meas
+  source_record_id: sr_crespo_merc_5116
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5116_commodity
+  source_record_id: sr_crespo_merc_5116
+  field: recorded_commodity_label
+  derived_value: Pieles
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5116_fk
+  risk_class: C
+- id: ast_crespo_merc_5117_fk
+  source_record_id: sr_crespo_merc_5117
+  field: MERCANCIA
+  raw_value: '371'
+  risk_class: A
+- id: ast_crespo_merc_5117_qty
+  source_record_id: sr_crespo_merc_5117
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5117_meas
+  source_record_id: sr_crespo_merc_5117
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_5117_commodity
+  source_record_id: sr_crespo_merc_5117
+  field: recorded_commodity_label
+  derived_value: Tabaco
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_5117_fk
+  risk_class: C
+- id: ast_crespo_merc_5117_facet
+  source_record_id: sr_crespo_merc_5117
+  field: commodity_facet
+  derived_value: tobacco
+  derivation_method: deterministic_facet_mapping
+  source_assertion_id: ast_crespo_merc_5117_commodity
+  risk_class: B
 places:
 - id: place_jamaica
   canonical_name: Jamaica
@@ -15009,6 +15690,94 @@ places:
     attestation_relationship: source_transcription
     source_record_id: sr_crespo_navio_4570
     normalized_search_key: la guaira
+- id: place_campeche
+  canonical_name: Campeche
+  raw_source_name: Campeche
+  endonym: Campeche
+  region: Gulf of Mexico / Yucatán
+  geographic_precision: port_city
+  coordinates:
+  - -90.5349
+  - 19.8301
+  geometry_provenance: modern_generalized_navigation_reference
+  notes: 'Port of Campeche on the Yucatán peninsula, recorded as departure port for
+    La Paloma (1660, Campeche → Amsterdam) in CrespoDynCoopNet TODOSNAVIOS ID 3302
+    (A.G.S.: Estado 8386, f. 272 via Klooster).'
+  source_assertion_ids:
+  - ast_crespo_3302_dep
+  attestations:
+  - raw_name: Campeche
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_3302
+    normalized_search_key: campeche
+- id: place_maracaibo
+  canonical_name: Maracaibo
+  raw_source_name: Maracaibo
+  endonym: Maracaibo
+  region: Tierra Firme / Western Venezuela
+  geographic_precision: port_city
+  coordinates:
+  - -71.6125
+  - 10.6427
+  geometry_provenance: modern_generalized_navigation_reference
+  notes: Port of Maracaibo, recorded as departure port for San Pedro (1664–1665, Maracaibo
+    → Ameland) in CrespoDynCoopNet TODOSNAVIOS ID 7862 (Klooster, Illicit Riches p.
+    220).
+  source_assertion_ids:
+  - ast_crespo_7862_dep
+  attestations:
+  - raw_name: Maracaibo
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_7862
+    normalized_search_key: maracaibo
+- id: place_texel
+  canonical_name: Texel
+  raw_source_name: Texel
+  endonym: Texel
+  region: Dutch Republic / North Sea
+  geographic_precision: port_city
+  coordinates:
+  - 4.7977
+  - 53.0544
+  geometry_provenance: modern_generalized_navigation_reference
+  notes: 'Dutch North Sea roadstead of Texel, recorded as arrival port for La Caridad
+    (1660, Caracas → Texel) in CrespoDynCoopNet TODOSNAVIOS ID 7566 (A.G.S.: Estado
+    8386, f. 295 via Klooster).'
+  source_assertion_ids:
+  - ast_crespo_7566_arr
+  attestations:
+  - raw_name: Texel
+    evidence_layer: scholarly_dataset_value
+    language: nl
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_7566
+    normalized_search_key: texel
+- id: place_ameland
+  canonical_name: Ameland
+  raw_source_name: Ameland
+  endonym: Ameland
+  region: Dutch Republic / North Sea
+  geographic_precision: colony_or_island
+  coordinates:
+  - 5.7586
+  - 53.45
+  geometry_provenance: modern_generalized_navigation_reference
+  notes: West Frisian island of Ameland, recorded as arrival location for San Pedro
+    (1664–1665, Maracaibo → Ameland) in CrespoDynCoopNet TODOSNAVIOS ID 7862 (Klooster,
+    Illicit Riches p. 220).
+  source_assertion_ids:
+  - ast_crespo_7862_arr
+  attestations:
+  - raw_name: Ameland
+    evidence_layer: scholarly_dataset_value
+    language: nl
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_7862
+    normalized_search_key: ameland
 ship_occurrences:
 - id: occ_ship_imlm_2052
   source_record_id: sr_imlm_ship_2052
@@ -16721,6 +17490,98 @@ ship_occurrences:
   - ast_crespo_4579_fuente
   - ast_crespo_4579_goods_summary
   - ast_crespo_4579_incidencias
+- id: occ_ship_crespo_3302
+  source_record_id: sr_crespo_navio_3302
+  raw_name: La Paloma
+  raw_tonnage: null
+  recorded_voyage_origin: Campeche
+  recorded_voyage_destination: Amsterdam
+  recorded_year: 1660
+  recorded_master: null
+  recorded_goods_summary: Palo de Campeche ; Plata ; Pieles
+  recorded_goods_value_text: null
+  goods_occurrence_ids:
+  - occ_goods_crespo_278
+  - occ_goods_crespo_279
+  - occ_goods_crespo_280
+  assertion_ids:
+  - ast_crespo_3302_name
+  - ast_crespo_3302_year
+  - ast_crespo_3302_dep
+  - ast_crespo_3302_arr
+  - ast_crespo_3302_fuente
+  - ast_crespo_3302_goods_summary
+  - ast_crespo_3302_incidencias
+- id: occ_ship_crespo_7566
+  source_record_id: sr_crespo_navio_7566
+  raw_name: La Caridad
+  raw_tonnage: null
+  recorded_voyage_origin: Caracas
+  recorded_voyage_destination: Texel
+  recorded_year: 1660
+  recorded_master: null
+  recorded_goods_summary: Tabaco ; Pieles ; Palo de Campeche (Carga en el viaje de
+    vuelta)
+  recorded_goods_value_text: null
+  goods_occurrence_ids:
+  - occ_goods_crespo_5107
+  - occ_goods_crespo_5108
+  - occ_goods_crespo_5109
+  assertion_ids:
+  - ast_crespo_7566_name
+  - ast_crespo_7566_year
+  - ast_crespo_7566_dep
+  - ast_crespo_7566_arr
+  - ast_crespo_7566_fuente
+  - ast_crespo_7566_goods_summary
+  - ast_crespo_7566_incidencias
+- id: occ_ship_crespo_7862
+  source_record_id: sr_crespo_navio_7862
+  raw_name: San Pedro
+  raw_tonnage: null
+  recorded_voyage_origin: Maracaibo
+  recorded_voyage_destination: Ameland
+  recorded_year: 1664
+  recorded_master: null
+  recorded_goods_summary: 30000 pesos ; 200 cajones de tabaco ; 2500 quintales de
+    Palo de Campeche ; 4000 pieles ; Añil (Carga legal en el viaje de vuelta)
+  recorded_goods_value_text: null
+  goods_occurrence_ids:
+  - occ_goods_crespo_5120
+  - occ_goods_crespo_5121
+  - occ_goods_crespo_5122
+  - occ_goods_crespo_5123
+  - occ_goods_crespo_5124
+  assertion_ids:
+  - ast_crespo_7862_name
+  - ast_crespo_7862_year
+  - ast_crespo_7862_dep
+  - ast_crespo_7862_arr
+  - ast_crespo_7862_fuente
+  - ast_crespo_7862_goods_summary
+- id: occ_ship_crespo_7782
+  source_record_id: sr_crespo_navio_7782
+  raw_name: La Paz
+  raw_tonnage: null
+  recorded_voyage_origin: Curaçao
+  recorded_voyage_destination: Amsterdam
+  recorded_year: 1665
+  recorded_master: null
+  recorded_goods_summary: 45000 pesos ; 1500 quintales de Palo de Campeche ; Pieles
+    ; Tabaco
+  recorded_goods_value_text: null
+  goods_occurrence_ids:
+  - occ_goods_crespo_5114
+  - occ_goods_crespo_5115
+  - occ_goods_crespo_5116
+  - occ_goods_crespo_5117
+  assertion_ids:
+  - ast_crespo_7782_name
+  - ast_crespo_7782_year
+  - ast_crespo_7782_dep
+  - ast_crespo_7782_arr
+  - ast_crespo_7782_fuente
+  - ast_crespo_7782_goods_summary
 person_occurrences:
 - id: occ_person_crespo_6627_master
   source_record_id: sr_crespo_navio_6627
@@ -18614,6 +19475,57 @@ ships:
   goods_summary_display: 8 pipotes de bacalao ; 1 pipa de aguardiente romo ; 1 tonel
     con 2 mesitas ; 4 escritorios ; 2 sillas de montas
   goods_value_display: null
+- id: ship_crespo_3302
+  canonical_name: La Paloma (1660)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_crespo_3302
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Campeche → Amsterdam (1660)
+  master_display: null
+  fleet_display: null
+  capture_display: null
+  goods_summary_display: Palo de Campeche ; Plata ; Pieles
+  goods_value_display: null
+- id: ship_crespo_7566
+  canonical_name: La Caridad (1660)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_crespo_7566
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Caracas → Texel (1660)
+  master_display: null
+  fleet_display: null
+  capture_display: null
+  goods_summary_display: Tabaco ; Pieles ; Palo de Campeche (Carga en el viaje de
+    vuelta)
+  goods_value_display: null
+- id: ship_crespo_7862
+  canonical_name: San Pedro (1664–1665)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_crespo_7862
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Maracaibo → Ameland (1664–1665)
+  master_display: null
+  fleet_display: null
+  capture_display: null
+  goods_summary_display: 30000 pesos ; 200 cajones de tabaco ; 2500 quintales de Palo
+    de Campeche ; 4000 pieles ; Añil (Carga legal en el viaje de vuelta)
+  goods_value_display: null
+- id: ship_crespo_7782
+  canonical_name: La Paz (1665)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_crespo_7782
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Curaçao → Amsterdam (1665)
+  master_display: null
+  fleet_display: null
+  capture_display: null
+  goods_summary_display: 45000 pesos ; 1500 quintales de Palo de Campeche ; Pieles
+    ; Tabaco
+  goods_value_display: null
 persons:
 - id: person_bartolome_antonio_garrote
   canonical_name: Bartolomé Antonio Garrote
@@ -20310,6 +21222,34 @@ entity_resolution_edges:
   resolution_state: probable_match
   resolver: project_phase3_la_guaira_trade_promotion
   evidence_assertions: *id018
+- occurrence_id: occ_ship_crespo_3302
+  target_entity_id: ship_crespo_3302
+  resolution_state: documented_identity
+  resolver: project_phase3_early_dutch_caribbean_promotion
+  evidence_assertions:
+  - ast_crespo_3302_name
+  - ast_crespo_3302_year
+- occurrence_id: occ_ship_crespo_7566
+  target_entity_id: ship_crespo_7566
+  resolution_state: documented_identity
+  resolver: project_phase3_early_dutch_caribbean_promotion
+  evidence_assertions:
+  - ast_crespo_7566_name
+  - ast_crespo_7566_year
+- occurrence_id: occ_ship_crespo_7862
+  target_entity_id: ship_crespo_7862
+  resolution_state: documented_identity
+  resolver: project_phase3_early_dutch_caribbean_promotion
+  evidence_assertions:
+  - ast_crespo_7862_name
+  - ast_crespo_7862_year
+- occurrence_id: occ_ship_crespo_7782
+  target_entity_id: ship_crespo_7782
+  resolution_state: documented_identity
+  resolver: project_phase3_early_dutch_caribbean_promotion
+  evidence_assertions:
+  - ast_crespo_7782_name
+  - ast_crespo_7782_year
 routes:
 - id: route_richard_and_sarah_1705
   vessel_id: ship_richard_and_sarah_1705
@@ -21008,6 +21948,47 @@ routes:
   source_assertion_ids:
   - ast_crespo_4579_dep
   - ast_crespo_4579_arr
+- id: route_crespo_3302
+  origin_place_id: place_campeche
+  destination_place_id: place_amsterdam
+  vessel_id: ship_crespo_3302
+  year: 1660
+  source_ids:
+  - src_crespo_dyncoopnet
+  source_assertion_ids:
+  - ast_crespo_3302_dep
+  - ast_crespo_3302_arr
+- id: route_crespo_7566
+  origin_place_id: place_caracas
+  destination_place_id: place_texel
+  vessel_id: ship_crespo_7566
+  year: 1660
+  source_ids:
+  - src_crespo_dyncoopnet
+  source_assertion_ids:
+  - ast_crespo_7566_dep
+  - ast_crespo_7566_arr
+- id: route_crespo_7862
+  origin_place_id: place_maracaibo
+  destination_place_id: place_ameland
+  vessel_id: ship_crespo_7862
+  year: 1664
+  source_ids:
+  - src_crespo_dyncoopnet
+  source_assertion_ids:
+  - ast_crespo_7862_dep
+  - ast_crespo_7862_arr
+  year_end: 1665
+- id: route_crespo_7782
+  origin_place_id: place_curacao
+  destination_place_id: place_amsterdam
+  vessel_id: ship_crespo_7782
+  year: 1665
+  source_ids:
+  - src_crespo_dyncoopnet
+  source_assertion_ids:
+  - ast_crespo_7782_dep
+  - ast_crespo_7782_arr
 events:
 - id: event_port_royal_earthquake_1692
   title: The Port Royal Earthquake of 1692
@@ -21387,7 +22368,10 @@ source_coverages:
     sample_type: discrete_carrera_records
     discrete_years:
     - 1650
+    - 1660
     - 1661
+    - 1664
+    - 1665
     - 1673
     - 1674
     - 1675
@@ -21405,9 +22389,9 @@ source_coverages:
     - 1725
     - 1727
     - 1729
-    record_count: 24
+    record_count: 28
     caveat: Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic
-      and Caribbean ports (1650–1729, 24 records); non-continuous sample.
+      and Caribbean ports (1650–1729, 28 records); non-continuous sample.
 - source_id: src_na_2_22_24_sailing_letters
   short_label: NA Sailing Letters (HCA 32)
   sample_type: discrete_archival_metadata_sample
@@ -25934,3 +26918,271 @@ goods_occurrences:
   - ast_crespo_merc_1229_meas
   - ast_crespo_merc_1229_commodity
   - ast_crespo_merc_1229_measure
+- id: occ_goods_crespo_278
+  source_record_id: sr_crespo_merc_278
+  ship_occurrence_id: occ_ship_crespo_3302
+  commodity_ref_key: 279
+  recorded_commodity_label: Palo de Campeche
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_278_fk
+  - ast_crespo_merc_278_qty
+  - ast_crespo_merc_278_meas
+  - ast_crespo_merc_278_commodity
+- id: occ_goods_crespo_279
+  source_record_id: sr_crespo_merc_279
+  ship_occurrence_id: occ_ship_crespo_3302
+  commodity_ref_key: 328
+  recorded_commodity_label: Plata
+  commodity_facet: specie
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_279_fk
+  - ast_crespo_merc_279_qty
+  - ast_crespo_merc_279_meas
+  - ast_crespo_merc_279_commodity
+  - ast_crespo_merc_279_facet
+- id: occ_goods_crespo_280
+  source_record_id: sr_crespo_merc_280
+  ship_occurrence_id: occ_ship_crespo_3302
+  commodity_ref_key: 312
+  recorded_commodity_label: Pieles
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_280_fk
+  - ast_crespo_merc_280_qty
+  - ast_crespo_merc_280_meas
+  - ast_crespo_merc_280_commodity
+- id: occ_goods_crespo_5107
+  source_record_id: sr_crespo_merc_5107
+  ship_occurrence_id: occ_ship_crespo_7566
+  commodity_ref_key: 371
+  recorded_commodity_label: Tabaco
+  commodity_facet: tobacco
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: (Viaje de Vuelta)
+  assertion_ids:
+  - ast_crespo_merc_5107_fk
+  - ast_crespo_merc_5107_qty
+  - ast_crespo_merc_5107_meas
+  - ast_crespo_merc_5107_commodity
+  - ast_crespo_merc_5107_facet
+- id: occ_goods_crespo_5108
+  source_record_id: sr_crespo_merc_5108
+  ship_occurrence_id: occ_ship_crespo_7566
+  commodity_ref_key: 312
+  recorded_commodity_label: Pieles
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: (Viaje de Vuelta)
+  assertion_ids:
+  - ast_crespo_merc_5108_fk
+  - ast_crespo_merc_5108_qty
+  - ast_crespo_merc_5108_meas
+  - ast_crespo_merc_5108_commodity
+- id: occ_goods_crespo_5109
+  source_record_id: sr_crespo_merc_5109
+  ship_occurrence_id: occ_ship_crespo_7566
+  commodity_ref_key: 279
+  recorded_commodity_label: Palo de Campeche
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: (Viaje de Vuelta)
+  assertion_ids:
+  - ast_crespo_merc_5109_fk
+  - ast_crespo_merc_5109_qty
+  - ast_crespo_merc_5109_meas
+  - ast_crespo_merc_5109_commodity
+- id: occ_goods_crespo_5120
+  source_record_id: sr_crespo_merc_5120
+  ship_occurrence_id: occ_ship_crespo_7862
+  commodity_ref_key: 302
+  recorded_commodity_label: Pesos
+  commodity_facet: specie
+  raw_quantity: 30000
+  parsed_quantity: 30000
+  measure_ref_key: 96
+  recorded_measure_label: Unidades
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5120_fk
+  - ast_crespo_merc_5120_qty
+  - ast_crespo_merc_5120_meas
+  - ast_crespo_merc_5120_commodity
+  - ast_crespo_merc_5120_measure
+  - ast_crespo_merc_5120_facet
+- id: occ_goods_crespo_5121
+  source_record_id: sr_crespo_merc_5121
+  ship_occurrence_id: occ_ship_crespo_7862
+  commodity_ref_key: 371
+  recorded_commodity_label: Tabaco
+  commodity_facet: tobacco
+  raw_quantity: 200
+  parsed_quantity: 200
+  measure_ref_key: 17
+  recorded_measure_label: Cajón
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5121_fk
+  - ast_crespo_merc_5121_qty
+  - ast_crespo_merc_5121_meas
+  - ast_crespo_merc_5121_commodity
+  - ast_crespo_merc_5121_measure
+  - ast_crespo_merc_5121_facet
+- id: occ_goods_crespo_5122
+  source_record_id: sr_crespo_merc_5122
+  ship_occurrence_id: occ_ship_crespo_7862
+  commodity_ref_key: 279
+  recorded_commodity_label: Palo de Campeche
+  commodity_facet: null
+  raw_quantity: 2500
+  parsed_quantity: 2500
+  measure_ref_key: 59
+  recorded_measure_label: Quintal
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5122_fk
+  - ast_crespo_merc_5122_qty
+  - ast_crespo_merc_5122_meas
+  - ast_crespo_merc_5122_commodity
+  - ast_crespo_merc_5122_measure
+- id: occ_goods_crespo_5123
+  source_record_id: sr_crespo_merc_5123
+  ship_occurrence_id: occ_ship_crespo_7862
+  commodity_ref_key: 312
+  recorded_commodity_label: Pieles
+  commodity_facet: null
+  raw_quantity: 4000
+  parsed_quantity: 4000
+  measure_ref_key: 96
+  recorded_measure_label: Unidades
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5123_fk
+  - ast_crespo_merc_5123_qty
+  - ast_crespo_merc_5123_meas
+  - ast_crespo_merc_5123_commodity
+  - ast_crespo_merc_5123_measure
+- id: occ_goods_crespo_5124
+  source_record_id: sr_crespo_merc_5124
+  ship_occurrence_id: occ_ship_crespo_7862
+  commodity_ref_key: 29
+  recorded_commodity_label: Añil
+  commodity_facet: indigo
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5124_fk
+  - ast_crespo_merc_5124_qty
+  - ast_crespo_merc_5124_meas
+  - ast_crespo_merc_5124_commodity
+  - ast_crespo_merc_5124_facet
+- id: occ_goods_crespo_5114
+  source_record_id: sr_crespo_merc_5114
+  ship_occurrence_id: occ_ship_crespo_7782
+  commodity_ref_key: 302
+  recorded_commodity_label: Pesos
+  commodity_facet: specie
+  raw_quantity: 45000
+  parsed_quantity: 45000
+  measure_ref_key: 96
+  recorded_measure_label: Unidades
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5114_fk
+  - ast_crespo_merc_5114_qty
+  - ast_crespo_merc_5114_meas
+  - ast_crespo_merc_5114_commodity
+  - ast_crespo_merc_5114_measure
+  - ast_crespo_merc_5114_facet
+- id: occ_goods_crespo_5115
+  source_record_id: sr_crespo_merc_5115
+  ship_occurrence_id: occ_ship_crespo_7782
+  commodity_ref_key: 279
+  recorded_commodity_label: Palo de Campeche
+  commodity_facet: null
+  raw_quantity: 1500
+  parsed_quantity: 1500
+  measure_ref_key: 59
+  recorded_measure_label: Quintal
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5115_fk
+  - ast_crespo_merc_5115_qty
+  - ast_crespo_merc_5115_meas
+  - ast_crespo_merc_5115_commodity
+  - ast_crespo_merc_5115_measure
+- id: occ_goods_crespo_5116
+  source_record_id: sr_crespo_merc_5116
+  ship_occurrence_id: occ_ship_crespo_7782
+  commodity_ref_key: 312
+  recorded_commodity_label: Pieles
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5116_fk
+  - ast_crespo_merc_5116_qty
+  - ast_crespo_merc_5116_meas
+  - ast_crespo_merc_5116_commodity
+- id: occ_goods_crespo_5117
+  source_record_id: sr_crespo_merc_5117
+  ship_occurrence_id: occ_ship_crespo_7782
+  commodity_ref_key: 371
+  recorded_commodity_label: Tabaco
+  commodity_facet: tobacco
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_5117_fk
+  - ast_crespo_merc_5117_qty
+  - ast_crespo_merc_5117_meas
+  - ast_crespo_merc_5117_commodity
+  - ast_crespo_merc_5117_facet

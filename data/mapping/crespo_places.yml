@@ -104,6 +104,42 @@ mappings:
     rationale: "Direct reviewed toponym resolution: canonical 'La Guaira' ↔ Crespo 'La Guaira' LUGARES 497; primary Caribbean seaport of Caracas kept distinct from inland Caracas (210) and regional Venezuela (985)."
     editorial_review: "pending_external_review"
 
+  - canonical_place_id: "place_campeche"
+    canonical_name: "Campeche"
+    status: "mapped"
+    crespo_lugar_id: 202
+    crespo_source_label: "Campeche"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Campeche' ↔ Crespo 'Campeche' LUGARES 202."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_maracaibo"
+    canonical_name: "Maracaibo"
+    status: "mapped"
+    crespo_lugar_id: 589
+    crespo_source_label: "Maracaibo"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Maracaibo' ↔ Crespo 'Maracaibo' LUGARES 589."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_texel"
+    canonical_name: "Texel"
+    status: "mapped"
+    crespo_lugar_id: 924
+    crespo_source_label: "Texel"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Texel' ↔ Crespo 'Texel' LUGARES 924 (Dutch North Sea roadstead)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_ameland"
+    canonical_name: "Ameland"
+    status: "mapped"
+    crespo_lugar_id: 37
+    crespo_source_label: "Ameland"
+    geographic_precision: "colony_or_island"
+    rationale: "Direct reviewed toponym resolution: canonical 'Ameland' ↔ Crespo 'Ameland' LUGARES 37 (West Frisian island anchorage)."
+    editorial_review: "pending_external_review"
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     status: "mapped"
