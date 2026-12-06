@@ -1,7 +1,7 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 1.6.0
+  version: 1.7.0
   reviewed_at: '2026-12-05'
   review_status: reviewed_for_publication
 sources:
@@ -3176,6 +3176,208 @@ source_records:
   native_identifier: '5117'
   parent_ship_record_id: sr_crespo_navio_7782
   inspection_state: dataset_record_inspected
+- id: sr_imlm_ship_2210
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 2210
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5443
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5443
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2210
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5444
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5444
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2210
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5445
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5445
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2210
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5446
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5446
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2210
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5447
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5447
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2210
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_ship_2145
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 2145
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/83
+- id: sr_imlm_crew_5274
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5274
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2145
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/83
+- id: sr_imlm_crew_5275
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5275
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2145
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/83
+- id: sr_imlm_crew_5276
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5276
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2145
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/83
+- id: sr_imlm_ship_1670
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 1670
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/70
+- id: sr_imlm_crew_4209
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4209
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1670
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/70
+- id: sr_imlm_crew_4210
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4210
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1670
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/70
+- id: sr_imlm_crew_4211
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4211
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1670
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/70
+- id: sr_imlm_ship_2215
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 2215
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/86
+- id: sr_imlm_crew_5460
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5460
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2215
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/86
+- id: sr_imlm_crew_5461
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5461
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2215
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/86
+- id: sr_imlm_crew_5462
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5462
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2215
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/86
+- id: sr_imlm_ship_2211
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 2211
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5448
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5448
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2211
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5449
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5449
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2211
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5450
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5450
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2211
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_ship_1997
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 1997
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/79
+- id: sr_imlm_crew_4911
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4911
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1997
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/79
+- id: sr_imlm_crew_4912
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4912
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1997
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/79
+- id: sr_imlm_crew_4913
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4913
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1997
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/79
 assertions:
 - id: ast_2052_name
   source_record_id: sr_imlm_ship_2052
@@ -15132,6 +15334,346 @@ assertions:
   derivation_method: deterministic_facet_mapping
   source_assertion_id: ast_crespo_merc_5117_commodity
   risk_class: B
+- id: ast_2210_name
+  source_record_id: sr_imlm_ship_2210
+  field: ship_name
+  raw_value: Victory of St Malo
+  risk_class: A
+- id: ast_2210_voyage
+  source_record_id: sr_imlm_ship_2210
+  field: voyage
+  origin_raw: Havanna
+  destination_raw: St Malo
+  risk_class: A
+- id: ast_2210_capture
+  source_record_id: sr_imlm_ship_2210
+  field: capture
+  location_raw: Guernsey
+  year_as_recorded: 1709
+  month_as_recorded: 6
+  precision: month
+  display: June 1709
+  risk_class: A
+- id: ast_2210_upstream_hca
+  source_record_id: sr_imlm_ship_2210
+  field: upstream_archive_reference
+  raw_value: HCA 32/85
+  risk_class: A
+- id: ast_2210_tonnage
+  source_record_id: sr_imlm_ship_2210
+  field: tonnage
+  raw_value: '160'
+  risk_class: A
+- id: ast_2210_construction
+  source_record_id: sr_imlm_ship_2210
+  field: construction_place
+  raw_value: french built
+  risk_class: A
+- id: ast_2210_owner
+  source_record_id: sr_imlm_ship_2210
+  field: owner_residence
+  raw_value: St Malo
+  risk_class: A
+- id: ast_crew_5443
+  source_record_id: sr_imlm_crew_5443
+  field: crew_deposition_row
+  raw_value: Jean Esnoul (captain & Commander)
+  risk_class: A
+- id: ast_crew_5444
+  source_record_id: sr_imlm_crew_5444
+  field: crew_deposition_row
+  raw_value: Nicholas Basselin (lieftenant)
+  risk_class: A
+- id: ast_crew_5445
+  source_record_id: sr_imlm_crew_5445
+  field: crew_deposition_row
+  raw_value: Feral de Bellecombe (Serineur)
+  risk_class: A
+- id: ast_crew_5446
+  source_record_id: sr_imlm_crew_5446
+  field: crew_deposition_row
+  raw_value: Jean Noblet (second master)
+  risk_class: A
+- id: ast_crew_5447
+  source_record_id: sr_imlm_crew_5447
+  field: crew_deposition_row
+  raw_value: Yvon Morice (pillot)
+  risk_class: A
+- id: ast_2145_name
+  source_record_id: sr_imlm_ship_2145
+  field: ship_name
+  raw_value: Two Brothers of Bordeaux
+  risk_class: A
+- id: ast_2145_voyage
+  source_record_id: sr_imlm_ship_2145
+  field: voyage
+  origin_raw: Martinicoe in the West Indies
+  destination_raw: Bordeaux
+  risk_class: A
+- id: ast_2145_capture
+  source_record_id: sr_imlm_ship_2145
+  field: capture
+  location_raw: Plymouth, Devon
+  year_as_recorded: 1702
+  month_as_recorded: 6
+  precision: month
+  display: June 1702
+  risk_class: A
+- id: ast_2145_upstream_hca
+  source_record_id: sr_imlm_ship_2145
+  field: upstream_archive_reference
+  raw_value: HCA 32/83
+  risk_class: A
+- id: ast_2145_tonnage
+  source_record_id: sr_imlm_ship_2145
+  field: tonnage
+  raw_value: '80'
+  risk_class: A
+- id: ast_2145_construction
+  source_record_id: sr_imlm_ship_2145
+  field: construction_place
+  raw_value: Bordeaux
+  risk_class: A
+- id: ast_2145_owner
+  source_record_id: sr_imlm_ship_2145
+  field: owner_residence
+  raw_value: Bordeaux
+  risk_class: A
+- id: ast_crew_5274
+  source_record_id: sr_imlm_crew_5274
+  field: crew_deposition_row
+  raw_value: Jean Gerans (master)
+  risk_class: A
+- id: ast_crew_5275
+  source_record_id: sr_imlm_crew_5275
+  field: crew_deposition_row
+  raw_value: Jacob Guittou (naut)
+  risk_class: A
+- id: ast_crew_5276
+  source_record_id: sr_imlm_crew_5276
+  field: crew_deposition_row
+  raw_value: Charles Gaboriau (naut)
+  risk_class: A
+- id: ast_1670_name
+  source_record_id: sr_imlm_ship_1670
+  field: ship_name
+  raw_value: St Mary of London
+  risk_class: A
+- id: ast_1670_voyage
+  source_record_id: sr_imlm_ship_1670
+  field: voyage
+  origin_raw: Montserrat
+  destination_raw: London
+  risk_class: A
+- id: ast_1670_capture
+  source_record_id: sr_imlm_ship_1670
+  field: capture
+  location_raw: ''
+  year_as_recorded: 1703
+  month_as_recorded: 12
+  precision: month
+  display: December 1703
+  risk_class: A
+- id: ast_1670_upstream_hca
+  source_record_id: sr_imlm_ship_1670
+  field: upstream_archive_reference
+  raw_value: HCA 32/70
+  risk_class: A
+- id: ast_1670_tonnage
+  source_record_id: sr_imlm_ship_1670
+  field: tonnage
+  raw_value: '130'
+  risk_class: A
+- id: ast_1670_construction
+  source_record_id: sr_imlm_ship_1670
+  field: construction_place
+  raw_value: English built
+  risk_class: A
+- id: ast_1670_owner
+  source_record_id: sr_imlm_ship_1670
+  field: owner_residence
+  raw_value: London
+  risk_class: A
+- id: ast_crew_4209
+  source_record_id: sr_imlm_crew_4209
+  field: crew_deposition_row
+  raw_value: Nicohlas French (master)
+  risk_class: A
+- id: ast_crew_4210
+  source_record_id: sr_imlm_crew_4210
+  field: crew_deposition_row
+  raw_value: Richard Manke (marriner)
+  risk_class: A
+- id: ast_crew_4211
+  source_record_id: sr_imlm_crew_4211
+  field: crew_deposition_row
+  raw_value: James Murphey (marriner)
+  risk_class: A
+- id: ast_2215_name
+  source_record_id: sr_imlm_ship_2215
+  field: ship_name
+  raw_value: Welcome
+  risk_class: A
+- id: ast_2215_voyage
+  source_record_id: sr_imlm_ship_2215
+  field: voyage
+  origin_raw: Martinicoe a french island in the west indies
+  destination_raw: Nantes
+  risk_class: A
+- id: ast_2215_capture
+  source_record_id: sr_imlm_ship_2215
+  field: capture
+  location_raw: Plymouth, Devon
+  year_as_recorded: 1702
+  month_as_recorded: 6
+  precision: month
+  display: June 1702
+  risk_class: A
+- id: ast_2215_upstream_hca
+  source_record_id: sr_imlm_ship_2215
+  field: upstream_archive_reference
+  raw_value: HCA 32/86
+  risk_class: A
+- id: ast_2215_tonnage
+  source_record_id: sr_imlm_ship_2215
+  field: tonnage
+  raw_value: '120'
+  risk_class: A
+- id: ast_2215_construction
+  source_record_id: sr_imlm_ship_2215
+  field: construction_place
+  raw_value: English built
+  risk_class: A
+- id: ast_2215_owner
+  source_record_id: sr_imlm_ship_2215
+  field: owner_residence
+  raw_value: Nantes
+  risk_class: A
+- id: ast_crew_5460
+  source_record_id: sr_imlm_crew_5460
+  field: crew_deposition_row
+  raw_value: Pierre Pere (master)
+  risk_class: A
+- id: ast_crew_5461
+  source_record_id: sr_imlm_crew_5461
+  field: crew_deposition_row
+  raw_value: Ludovic Saiget (mate & pilot)
+  risk_class: A
+- id: ast_crew_5462
+  source_record_id: sr_imlm_crew_5462
+  field: crew_deposition_row
+  raw_value: Jacob Le Doux (passenger)
+  risk_class: A
+- id: ast_2211_name
+  source_record_id: sr_imlm_ship_2211
+  field: ship_name
+  raw_value: Union de Nantes
+  risk_class: A
+- id: ast_2211_voyage
+  source_record_id: sr_imlm_ship_2211
+  field: voyage
+  origin_raw: Nantes River
+  destination_raw: Martinicoe
+  risk_class: A
+- id: ast_2211_capture
+  source_record_id: sr_imlm_ship_2211
+  field: capture
+  location_raw: Guernsey
+  year_as_recorded: 1710
+  month_as_recorded: 11
+  precision: month
+  display: November 1710
+  risk_class: A
+- id: ast_2211_upstream_hca
+  source_record_id: sr_imlm_ship_2211
+  field: upstream_archive_reference
+  raw_value: HCA 32/85
+  risk_class: A
+- id: ast_2211_tonnage
+  source_record_id: sr_imlm_ship_2211
+  field: tonnage
+  raw_value: '100'
+  risk_class: A
+- id: ast_2211_construction
+  source_record_id: sr_imlm_ship_2211
+  field: construction_place
+  raw_value: Portugaize built
+  risk_class: A
+- id: ast_2211_owner
+  source_record_id: sr_imlm_ship_2211
+  field: owner_residence
+  raw_value: Nantes
+  risk_class: A
+- id: ast_crew_5448
+  source_record_id: sr_imlm_crew_5448
+  field: crew_deposition_row
+  raw_value: Pierre Andre (master)
+  risk_class: A
+- id: ast_crew_5449
+  source_record_id: sr_imlm_crew_5449
+  field: crew_deposition_row
+  raw_value: Jean Naud (mate)
+  risk_class: A
+- id: ast_crew_5450
+  source_record_id: sr_imlm_crew_5450
+  field: crew_deposition_row
+  raw_value: Michel Boutet (mate)
+  risk_class: A
+- id: ast_1997_name
+  source_record_id: sr_imlm_ship_1997
+  field: ship_name
+  raw_value: Providence de Bordeuax
+  risk_class: A
+- id: ast_1997_voyage
+  source_record_id: sr_imlm_ship_1997
+  field: voyage
+  origin_raw: Bordeaux
+  destination_raw: Martinicoe
+  risk_class: A
+- id: ast_1997_capture
+  source_record_id: sr_imlm_ship_1997
+  field: capture
+  location_raw: Guernsey
+  year_as_recorded: 1711
+  month_as_recorded: 5
+  precision: month
+  display: May 1711
+  risk_class: A
+- id: ast_1997_upstream_hca
+  source_record_id: sr_imlm_ship_1997
+  field: upstream_archive_reference
+  raw_value: HCA 32/79
+  risk_class: A
+- id: ast_1997_tonnage
+  source_record_id: sr_imlm_ship_1997
+  field: tonnage
+  raw_value: '130'
+  risk_class: A
+- id: ast_1997_construction
+  source_record_id: sr_imlm_ship_1997
+  field: construction_place
+  raw_value: french built
+  risk_class: A
+- id: ast_1997_owner
+  source_record_id: sr_imlm_ship_1997
+  field: owner_residence
+  raw_value: Bordeaux
+  risk_class: A
+- id: ast_crew_4911
+  source_record_id: sr_imlm_crew_4911
+  field: crew_deposition_row
+  raw_value: Jean Planeau (captain)
+  risk_class: A
+- id: ast_crew_4912
+  source_record_id: sr_imlm_crew_4912
+  field: crew_deposition_row
+  raw_value: Andres Jendran (leftenant)
+  risk_class: A
+- id: ast_crew_4913
+  source_record_id: sr_imlm_crew_4913
+  field: crew_deposition_row
+  raw_value: Jean Rimiere (sailler)
+  risk_class: A
 places:
 - id: place_jamaica
   canonical_name: Jamaica
@@ -15778,6 +16320,50 @@ places:
     attestation_relationship: source_transcription
     source_record_id: sr_crespo_navio_7862
     normalized_search_key: ameland
+- id: place_st_malo
+  canonical_name: Saint-Malo
+  raw_source_name: St Malo
+  endonym: Saint-Malo
+  region: Atlantic France / Brittany
+  geographic_precision: port_city
+  coordinates:
+  - -2.0257
+  - 48.6493
+  geometry_provenance: modern_generalized_navigation_reference
+  notes: Breton Atlantic port of Saint-Malo, recorded as destination and owner residence
+    for Victory of St Malo (1709, Havanna → St Malo) in UKDA 852135 (IdShip 2210,
+    TNA HCA 32/85).
+  source_assertion_ids:
+  - ast_2210_voyage
+  attestations:
+  - raw_name: St Malo
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_2210
+    normalized_search_key: st malo
+- id: place_bordeaux
+  canonical_name: Bordeaux
+  raw_source_name: Bordeaux
+  endonym: Bordeaux
+  region: Atlantic France / Aquitaine
+  geographic_precision: port_city
+  coordinates:
+  - -0.5792
+  - 44.8378
+  geometry_provenance: modern_generalized_navigation_reference
+  notes: French Atlantic port of Bordeaux, recorded in UKDA 852135 for Two Brothers
+    of Bordeaux (1702, IdShip 2145) and Providence de Bordeuax (1711, IdShip 1997).
+  source_assertion_ids:
+  - ast_2145_voyage
+  - ast_1997_voyage
+  attestations:
+  - raw_name: Bordeaux
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_2145
+    normalized_search_key: bordeaux
 ship_occurrences:
 - id: occ_ship_imlm_2052
   source_record_id: sr_imlm_ship_2052
@@ -17582,6 +18168,155 @@ ship_occurrences:
   - ast_crespo_7782_arr
   - ast_crespo_7782_fuente
   - ast_crespo_7782_goods_summary
+- id: occ_ship_imlm_2210
+  source_record_id: sr_imlm_ship_2210
+  raw_name: Victory of St Malo
+  attestations:
+  - raw_name: Victory of St Malo
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_2210
+    normalized_search_key: victory of st malo
+  raw_tonnage: '160'
+  recorded_voyage_origin: Havanna
+  recorded_voyage_destination: St Malo
+  recorded_capture_date: 1709-06
+  assertion_ids:
+  - ast_2210_name
+  - ast_2210_voyage
+  - ast_2210_capture
+  - ast_2210_upstream_hca
+  - ast_2210_tonnage
+  - ast_2210_construction
+  - ast_2210_owner
+  raw_construction_place: french built
+  reported_owner_residence: St Malo
+  recorded_capture_location: Guernsey
+- id: occ_ship_imlm_2145
+  source_record_id: sr_imlm_ship_2145
+  raw_name: Two Brothers of Bordeaux
+  attestations:
+  - raw_name: Two Brothers of Bordeaux
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_2145
+    normalized_search_key: two brothers of bordeaux
+  raw_tonnage: '80'
+  recorded_voyage_origin: Martinicoe in the West Indies
+  recorded_voyage_destination: Bordeaux
+  recorded_capture_date: 1702-06
+  assertion_ids:
+  - ast_2145_name
+  - ast_2145_voyage
+  - ast_2145_capture
+  - ast_2145_upstream_hca
+  - ast_2145_tonnage
+  - ast_2145_construction
+  - ast_2145_owner
+  raw_construction_place: Bordeaux
+  reported_owner_residence: Bordeaux
+  recorded_capture_location: Plymouth, Devon
+- id: occ_ship_imlm_1670
+  source_record_id: sr_imlm_ship_1670
+  raw_name: St Mary of London
+  attestations:
+  - raw_name: St Mary of London
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1670
+    normalized_search_key: st mary of london
+  raw_tonnage: '130'
+  recorded_voyage_origin: Montserrat
+  recorded_voyage_destination: London
+  recorded_capture_date: 1703-12
+  assertion_ids:
+  - ast_1670_name
+  - ast_1670_voyage
+  - ast_1670_capture
+  - ast_1670_upstream_hca
+  - ast_1670_tonnage
+  - ast_1670_construction
+  - ast_1670_owner
+  raw_construction_place: English built
+  reported_owner_residence: London
+- id: occ_ship_imlm_2215
+  source_record_id: sr_imlm_ship_2215
+  raw_name: Welcome
+  attestations:
+  - raw_name: Welcome
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_2215
+    normalized_search_key: welcome
+  raw_tonnage: '120'
+  recorded_voyage_origin: Martinicoe a french island in the west indies
+  recorded_voyage_destination: Nantes
+  recorded_capture_date: 1702-06
+  assertion_ids:
+  - ast_2215_name
+  - ast_2215_voyage
+  - ast_2215_capture
+  - ast_2215_upstream_hca
+  - ast_2215_tonnage
+  - ast_2215_construction
+  - ast_2215_owner
+  raw_construction_place: English built
+  reported_owner_residence: Nantes
+  recorded_capture_location: Plymouth, Devon
+- id: occ_ship_imlm_2211
+  source_record_id: sr_imlm_ship_2211
+  raw_name: Union de Nantes
+  attestations:
+  - raw_name: Union de Nantes
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_2211
+    normalized_search_key: union de nantes
+  raw_tonnage: '100'
+  recorded_voyage_origin: Nantes River
+  recorded_voyage_destination: Martinicoe
+  recorded_capture_date: 1710-11
+  assertion_ids:
+  - ast_2211_name
+  - ast_2211_voyage
+  - ast_2211_capture
+  - ast_2211_upstream_hca
+  - ast_2211_tonnage
+  - ast_2211_construction
+  - ast_2211_owner
+  raw_construction_place: Portugaize built
+  reported_owner_residence: Nantes
+  recorded_capture_location: Guernsey
+- id: occ_ship_imlm_1997
+  source_record_id: sr_imlm_ship_1997
+  raw_name: Providence de Bordeuax
+  attestations:
+  - raw_name: Providence de Bordeuax
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1997
+    normalized_search_key: providence de bordeuax
+  raw_tonnage: '130'
+  recorded_voyage_origin: Bordeaux
+  recorded_voyage_destination: Martinicoe
+  recorded_capture_date: 1711-05
+  assertion_ids:
+  - ast_1997_name
+  - ast_1997_voyage
+  - ast_1997_capture
+  - ast_1997_upstream_hca
+  - ast_1997_tonnage
+  - ast_1997_construction
+  - ast_1997_owner
+  raw_construction_place: french built
+  reported_owner_residence: Bordeaux
+  recorded_capture_location: Guernsey
 person_occurrences:
 - id: occ_person_crespo_6627_master
   source_record_id: sr_crespo_navio_6627
@@ -18083,6 +18818,72 @@ person_occurrences:
   - ast_crespo_4579_master
   - ast_crespo_4579_dep
   - ast_crespo_4579_arr
+- id: occ_person_occ_crew_5443
+  source_record_id: sr_imlm_crew_5443
+  raw_name: Jean Esnoul
+  role: commander
+  ship_occurrence_id: occ_ship_imlm_2210
+  vessel_name_raw: Victory of St Malo
+  year_as_recorded: 1709
+  departure_place_raw: Havanna
+  arrival_place_raw: St Malo
+  assertion_ids:
+  - ast_crew_5443
+- id: occ_person_occ_crew_5274
+  source_record_id: sr_imlm_crew_5274
+  raw_name: Jean Gerans
+  role: master
+  ship_occurrence_id: occ_ship_imlm_2145
+  vessel_name_raw: Two Brothers of Bordeaux
+  year_as_recorded: 1702
+  departure_place_raw: Martinicoe in the West Indies
+  arrival_place_raw: Bordeaux
+  assertion_ids:
+  - ast_crew_5274
+- id: occ_person_occ_crew_4209
+  source_record_id: sr_imlm_crew_4209
+  raw_name: Nicohlas French
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1670
+  vessel_name_raw: St Mary of London
+  year_as_recorded: 1703
+  departure_place_raw: Montserrat
+  arrival_place_raw: London
+  assertion_ids:
+  - ast_crew_4209
+- id: occ_person_occ_crew_5460
+  source_record_id: sr_imlm_crew_5460
+  raw_name: Pierre Pere
+  role: master
+  ship_occurrence_id: occ_ship_imlm_2215
+  vessel_name_raw: Welcome
+  year_as_recorded: 1702
+  departure_place_raw: Martinicoe a french island in the west indies
+  arrival_place_raw: Nantes
+  assertion_ids:
+  - ast_crew_5460
+- id: occ_person_occ_crew_5448
+  source_record_id: sr_imlm_crew_5448
+  raw_name: Pierre Andre
+  role: master
+  ship_occurrence_id: occ_ship_imlm_2211
+  vessel_name_raw: Union de Nantes
+  year_as_recorded: 1710
+  departure_place_raw: Nantes River
+  arrival_place_raw: Martinicoe
+  assertion_ids:
+  - ast_crew_5448
+- id: occ_person_occ_crew_4911
+  source_record_id: sr_imlm_crew_4911
+  raw_name: Jean Planeau
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1997
+  vessel_name_raw: Providence de Bordeuax
+  year_as_recorded: 1711
+  departure_place_raw: Bordeaux
+  arrival_place_raw: Martinicoe
+  assertion_ids:
+  - ast_crew_4911
 crew_occurrences:
 - id: occ_crew_5035
   source_record_id: sr_imlm_crew_5035
@@ -18763,6 +19564,257 @@ crew_occurrences:
   rank_as_recorded: pillot
   birthplace_as_recorded: Rochell
   residence_as_recorded: Rochell
+- id: occ_crew_5443
+  source_record_id: sr_imlm_crew_5443
+  ship_occurrence_id: occ_ship_imlm_2210
+  first_name: Jean
+  last_name: Esnoul
+  age_as_recorded: 35
+  rank_as_recorded: captain & Commander
+  birthplace_as_recorded: St Malo
+  residence_as_recorded: St Malo
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_5443
+- id: occ_crew_5444
+  source_record_id: sr_imlm_crew_5444
+  ship_occurrence_id: occ_ship_imlm_2210
+  first_name: Nicholas
+  last_name: Basselin
+  age_as_recorded: 42
+  rank_as_recorded: lieftenant
+  birthplace_as_recorded: St Malo
+  residence_as_recorded: St Malo
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_5444
+- id: occ_crew_5445
+  source_record_id: sr_imlm_crew_5445
+  ship_occurrence_id: occ_ship_imlm_2210
+  first_name: Feral
+  last_name: de Bellecombe
+  age_as_recorded: 22
+  rank_as_recorded: Serineur
+  birthplace_as_recorded: Montanban
+  residence_as_recorded: St Malo
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_5445
+- id: occ_crew_5446
+  source_record_id: sr_imlm_crew_5446
+  ship_occurrence_id: occ_ship_imlm_2210
+  first_name: Jean
+  last_name: Noblet
+  age_as_recorded: 36
+  rank_as_recorded: second master
+  birthplace_as_recorded: Noirmoitte
+  residence_as_recorded: St Malo
+  subject_of_as_recorded: french king
+  signature_recorded: Cross
+  assertion_ids:
+  - ast_crew_5446
+- id: occ_crew_5447
+  source_record_id: sr_imlm_crew_5447
+  ship_occurrence_id: occ_ship_imlm_2210
+  first_name: Yvon
+  last_name: Morice
+  age_as_recorded: 62
+  rank_as_recorded: pillot
+  birthplace_as_recorded: Brehac
+  residence_as_recorded: Brehac
+  subject_of_as_recorded: french king
+  signature_recorded: Cross
+  assertion_ids:
+  - ast_crew_5447
+- id: occ_crew_5274
+  source_record_id: sr_imlm_crew_5274
+  ship_occurrence_id: occ_ship_imlm_2145
+  first_name: Jean
+  last_name: Gerans
+  rank_as_recorded: master
+  birthplace_as_recorded: Alevert in France
+  residence_as_recorded: Alevert in France
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_5274
+- id: occ_crew_5275
+  source_record_id: sr_imlm_crew_5275
+  ship_occurrence_id: occ_ship_imlm_2145
+  first_name: Jacob
+  last_name: Guittou
+  rank_as_recorded: naut
+  birthplace_as_recorded: Royan
+  residence_as_recorded: Royan
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_5275
+- id: occ_crew_5276
+  source_record_id: sr_imlm_crew_5276
+  ship_occurrence_id: occ_ship_imlm_2145
+  first_name: Charles
+  last_name: Gaboriau
+  rank_as_recorded: naut
+  birthplace_as_recorded: Royan
+  residence_as_recorded: Royan
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_5276
+- id: occ_crew_4209
+  source_record_id: sr_imlm_crew_4209
+  ship_occurrence_id: occ_ship_imlm_1670
+  first_name: Nicohlas
+  last_name: French
+  age_as_recorded: 40
+  rank_as_recorded: master
+  birthplace_as_recorded: near Galway
+  residence_as_recorded: Galway
+  subject_of_as_recorded: Queen of England
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_4209
+- id: occ_crew_4210
+  source_record_id: sr_imlm_crew_4210
+  ship_occurrence_id: occ_ship_imlm_1670
+  first_name: Richard
+  last_name: Manke
+  age_as_recorded: 21
+  rank_as_recorded: marriner
+  birthplace_as_recorded: Waterford
+  residence_as_recorded: London
+  subject_of_as_recorded: Queen of England
+  signature_recorded: Mark
+  assertion_ids:
+  - ast_crew_4210
+- id: occ_crew_4211
+  source_record_id: sr_imlm_crew_4211
+  ship_occurrence_id: occ_ship_imlm_1670
+  first_name: James
+  last_name: Murphey
+  age_as_recorded: 22
+  rank_as_recorded: marriner
+  birthplace_as_recorded: Corke
+  residence_as_recorded: Corke
+  assertion_ids:
+  - ast_crew_4211
+- id: occ_crew_5460
+  source_record_id: sr_imlm_crew_5460
+  ship_occurrence_id: occ_ship_imlm_2215
+  first_name: Pierre
+  last_name: Pere
+  rank_as_recorded: master
+  birthplace_as_recorded: France
+  residence_as_recorded: Nantes
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_5460
+- id: occ_crew_5461
+  source_record_id: sr_imlm_crew_5461
+  ship_occurrence_id: occ_ship_imlm_2215
+  first_name: Ludovic
+  last_name: Saiget
+  rank_as_recorded: mate & pilot
+  birthplace_as_recorded: Nantes
+  residence_as_recorded: Nantes
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_5461
+- id: occ_crew_5462
+  source_record_id: sr_imlm_crew_5462
+  ship_occurrence_id: occ_ship_imlm_2215
+  first_name: Jacob
+  last_name: Le Doux
+  rank_as_recorded: passenger
+  birthplace_as_recorded: Lespiny in France
+  residence_as_recorded: Paris
+  subject_of_as_recorded: french king
+  signature_recorded: Signed
+  assertion_ids:
+  - ast_crew_5462
+- id: occ_crew_5448
+  source_record_id: sr_imlm_crew_5448
+  ship_occurrence_id: occ_ship_imlm_2211
+  first_name: Pierre
+  last_name: Andre
+  age_as_recorded: 38
+  rank_as_recorded: master
+  birthplace_as_recorded: Pornicq
+  residence_as_recorded: Pornciq
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_5448
+- id: occ_crew_5449
+  source_record_id: sr_imlm_crew_5449
+  ship_occurrence_id: occ_ship_imlm_2211
+  first_name: Jean
+  last_name: Naud
+  age_as_recorded: 36
+  rank_as_recorded: mate
+  birthplace_as_recorded: Bonneuf
+  residence_as_recorded: Bonneuf
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_5449
+- id: occ_crew_5450
+  source_record_id: sr_imlm_crew_5450
+  ship_occurrence_id: occ_ship_imlm_2211
+  first_name: Michel
+  last_name: Boutet
+  age_as_recorded: 34
+  rank_as_recorded: mate
+  birthplace_as_recorded: Bonneuf
+  residence_as_recorded: Bonneuf
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_5450
+- id: occ_crew_4911
+  source_record_id: sr_imlm_crew_4911
+  ship_occurrence_id: occ_ship_imlm_1997
+  first_name: Jean
+  last_name: Planeau
+  age_as_recorded: 31
+  rank_as_recorded: captain
+  birthplace_as_recorded: Bordeaux
+  residence_as_recorded: Bordeaux
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_4911
+- id: occ_crew_4912
+  source_record_id: sr_imlm_crew_4912
+  ship_occurrence_id: occ_ship_imlm_1997
+  first_name: Andres
+  last_name: Jendran
+  age_as_recorded: 35
+  rank_as_recorded: leftenant
+  birthplace_as_recorded: Rochell
+  residence_as_recorded: Rochell
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_4912
+- id: occ_crew_4913
+  source_record_id: sr_imlm_crew_4913
+  ship_occurrence_id: occ_ship_imlm_1997
+  first_name: Jean
+  last_name: Rimiere
+  age_as_recorded: 22
+  rank_as_recorded: sailler
+  birthplace_as_recorded: Catiallat five leagues from Bordeaux
+  residence_as_recorded: Catiallat five leagues from Bordeaux
+  subject_of_as_recorded: french king
+  signature_recorded: Signed by clerk
+  assertion_ids:
+  - ast_crew_4913
 ships:
 - id: ship_richard_and_sarah_1705
   canonical_name: Richard & Sarah of London
@@ -19526,6 +20578,66 @@ ships:
   goods_summary_display: 45000 pesos ; 1500 quintales de Palo de Campeche ; Pieles
     ; Tabaco
   goods_value_display: null
+- id: ship_victory_of_st_malo_1709
+  canonical_name: Victory of St Malo
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_2210
+  reported_burden_display: 160 tons reported burden
+  voyage_display: Havana → Saint-Malo
+  capture_display: Guernsey (June 1709)
+  construction_display: french built
+  owner_display: St Malo
+- id: ship_two_brothers_of_bordeaux_1702
+  canonical_name: Two Brothers of Bordeaux
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_2145
+  reported_burden_display: 80 tons reported burden
+  voyage_display: Martinique → Bordeaux
+  capture_display: Plymouth, Devon (June 1702)
+  construction_display: Bordeaux
+  owner_display: Bordeaux
+- id: ship_st_mary_of_london_1703
+  canonical_name: St Mary of London
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_1670
+  reported_burden_display: 130 tons reported burden
+  voyage_display: Montserrat → London
+  capture_display: December 1703
+  construction_display: English built
+  owner_display: London
+- id: ship_welcome_1702
+  canonical_name: Welcome
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_2215
+  reported_burden_display: 120 tons reported burden
+  voyage_display: Martinique → Nantes
+  capture_display: Plymouth, Devon (June 1702)
+  construction_display: English built
+  owner_display: Nantes
+- id: ship_union_de_nantes_1710
+  canonical_name: Union de Nantes
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_2211
+  reported_burden_display: 100 tons reported burden
+  voyage_display: Nantes → Martinique
+  capture_display: Guernsey (November 1710)
+  construction_display: Portugaize built
+  owner_display: Nantes
+- id: ship_providence_de_bordeuax_1711
+  canonical_name: Providence de Bordeuax
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_1997
+  reported_burden_display: 130 tons reported burden
+  voyage_display: Bordeaux → Martinique
+  capture_display: Guernsey (May 1711)
+  construction_display: french built
+  owner_display: Bordeaux
 persons:
 - id: person_bartolome_antonio_garrote
   canonical_name: Bartolomé Antonio Garrote
@@ -20456,6 +21568,168 @@ persons:
     Monfante, C.A. vol.I, p. 231; El contrabando holandés en el Caribe…/Aruz Monfante,
     C.A. vol.I, p. 232). Identity across separate voyage rows is rated probable_match
     pending independent biographical corroboration.'
+- id: person_jean_esnoul_1709
+  canonical_name: Jean Esnoul
+  raw_source_name: Jean Esnoul
+  roles:
+  - commander
+  evidence_state: documented
+  recorded_year_range:
+  - 1709
+  - 1709
+  member_occurrence_years:
+  - 1709
+  active_year_range:
+  - 1709
+  - 1709
+  occurrence_ids:
+  - occ_person_occ_crew_5443
+  source_record_ids:
+  - sr_imlm_crew_5443
+  attestations:
+  - raw_name: Jean Esnoul
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_5443
+    normalized_search_key: jean esnoul
+  notes: 'Recorded as captain & Commander of Victory of St Malo (1709, Havanna ->
+    St Malo) in UKDA 852135 (IdCrew 5443; cited archive: TNA HCA 32/85).'
+- id: person_jean_gerans_1702
+  canonical_name: Jean Gerans
+  raw_source_name: Jean Gerans
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1702
+  - 1702
+  member_occurrence_years:
+  - 1702
+  active_year_range:
+  - 1702
+  - 1702
+  occurrence_ids:
+  - occ_person_occ_crew_5274
+  source_record_ids:
+  - sr_imlm_crew_5274
+  attestations:
+  - raw_name: Jean Gerans
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_5274
+    normalized_search_key: jean gerans
+  notes: 'Recorded as master of Two Brothers of Bordeaux (1702, Martinicoe in the
+    West Indies -> Bordeaux) in UKDA 852135 (IdCrew 5274; cited archive: TNA HCA 32/83).'
+- id: person_nicohlas_french_1703
+  canonical_name: Nicohlas French
+  raw_source_name: Nicohlas French
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1703
+  - 1703
+  member_occurrence_years:
+  - 1703
+  active_year_range:
+  - 1703
+  - 1703
+  occurrence_ids:
+  - occ_person_occ_crew_4209
+  source_record_ids:
+  - sr_imlm_crew_4209
+  attestations:
+  - raw_name: Nicohlas French
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4209
+    normalized_search_key: nicohlas french
+  notes: 'Recorded as master of St Mary of London (1703, Montserrat -> London) in
+    UKDA 852135 (IdCrew 4209; cited archive: TNA HCA 32/70).'
+- id: person_pierre_pere_1702
+  canonical_name: Pierre Pere
+  raw_source_name: Pierre Pere
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1702
+  - 1702
+  member_occurrence_years:
+  - 1702
+  active_year_range:
+  - 1702
+  - 1702
+  occurrence_ids:
+  - occ_person_occ_crew_5460
+  source_record_ids:
+  - sr_imlm_crew_5460
+  attestations:
+  - raw_name: Pierre Pere
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_5460
+    normalized_search_key: pierre pere
+  notes: 'Recorded as master of Welcome (1702, Martinicoe a french island in the west
+    indies -> Nantes) in UKDA 852135 (IdCrew 5460; cited archive: TNA HCA 32/86).'
+- id: person_pierre_andre_1710
+  canonical_name: Pierre Andre
+  raw_source_name: Pierre Andre
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1710
+  - 1710
+  member_occurrence_years:
+  - 1710
+  active_year_range:
+  - 1710
+  - 1710
+  occurrence_ids:
+  - occ_person_occ_crew_5448
+  source_record_ids:
+  - sr_imlm_crew_5448
+  attestations:
+  - raw_name: Pierre Andre
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_5448
+    normalized_search_key: pierre andre
+  notes: 'Recorded as master of Union de Nantes (1710, Nantes River -> Martinicoe)
+    in UKDA 852135 (IdCrew 5448; cited archive: TNA HCA 32/85).'
+- id: person_jean_planeau_1711
+  canonical_name: Jean Planeau
+  raw_source_name: Jean Planeau
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1711
+  - 1711
+  member_occurrence_years:
+  - 1711
+  active_year_range:
+  - 1711
+  - 1711
+  occurrence_ids:
+  - occ_person_occ_crew_4911
+  source_record_ids:
+  - sr_imlm_crew_4911
+  attestations:
+  - raw_name: Jean Planeau
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4911
+    normalized_search_key: jean planeau
+  notes: 'Recorded as captain of Providence de Bordeuax (1711, Bordeaux -> Martinicoe)
+    in UKDA 852135 (IdCrew 4911; cited archive: TNA HCA 32/79).'
 entity_resolution_edges:
 - occurrence_id: occ_ship_imlm_2052
   target_entity_id: ship_richard_and_sarah_1705
@@ -21250,6 +22524,84 @@ entity_resolution_edges:
   evidence_assertions:
   - ast_crespo_7782_name
   - ast_crespo_7782_year
+- occurrence_id: occ_ship_imlm_2210
+  target_entity_id: ship_victory_of_st_malo_1709
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_2210_name
+  - ast_2210_capture
+- occurrence_id: occ_person_occ_crew_5443
+  target_entity_id: person_jean_esnoul_1709
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_crew_5443
+- occurrence_id: occ_ship_imlm_2145
+  target_entity_id: ship_two_brothers_of_bordeaux_1702
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_2145_name
+  - ast_2145_capture
+- occurrence_id: occ_person_occ_crew_5274
+  target_entity_id: person_jean_gerans_1702
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_crew_5274
+- occurrence_id: occ_ship_imlm_1670
+  target_entity_id: ship_st_mary_of_london_1703
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_1670_name
+  - ast_1670_capture
+- occurrence_id: occ_person_occ_crew_4209
+  target_entity_id: person_nicohlas_french_1703
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_crew_4209
+- occurrence_id: occ_ship_imlm_2215
+  target_entity_id: ship_welcome_1702
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_2215_name
+  - ast_2215_capture
+- occurrence_id: occ_person_occ_crew_5460
+  target_entity_id: person_pierre_pere_1702
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_crew_5460
+- occurrence_id: occ_ship_imlm_2211
+  target_entity_id: ship_union_de_nantes_1710
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_2211_name
+  - ast_2211_capture
+- occurrence_id: occ_person_occ_crew_5448
+  target_entity_id: person_pierre_andre_1710
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_crew_5448
+- occurrence_id: occ_ship_imlm_1997
+  target_entity_id: ship_providence_de_bordeuax_1711
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_1997_name
+  - ast_1997_capture
+- occurrence_id: occ_person_occ_crew_4911
+  target_entity_id: person_jean_planeau_1711
+  resolution_state: documented_identity
+  resolver: project_phase3_imlm_caribbean_expansion
+  evidence_assertions:
+  - ast_crew_4911
 routes:
 - id: route_richard_and_sarah_1705
   vessel_id: ship_richard_and_sarah_1705
@@ -21989,6 +23341,96 @@ routes:
   source_assertion_ids:
   - ast_crespo_7782_dep
   - ast_crespo_7782_arr
+- id: route_victory_of_st_malo_1709
+  vessel_id: ship_victory_of_st_malo_1709
+  origin_place_id: place_havana
+  destination_place_id: place_st_malo
+  year: 1709
+  date_display: Associated with June 1709 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Havana → Saint-Malo voyage relationship from IMLM 2210; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_2210_voyage
+  month: 6
+- id: route_two_brothers_of_bordeaux_1702
+  vessel_id: ship_two_brothers_of_bordeaux_1702
+  origin_place_id: place_martinique
+  destination_place_id: place_bordeaux
+  year: 1702
+  date_display: Associated with June 1702 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Martinique → Bordeaux voyage relationship from IMLM 2145; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_2145_voyage
+  month: 6
+- id: route_st_mary_of_london_1703
+  vessel_id: ship_st_mary_of_london_1703
+  origin_place_id: place_montserrat
+  destination_place_id: place_london
+  year: 1703
+  date_display: Associated with December 1703 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Montserrat → London voyage relationship from IMLM 1670; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_1670_voyage
+  month: 12
+- id: route_welcome_1702
+  vessel_id: ship_welcome_1702
+  origin_place_id: place_martinique
+  destination_place_id: place_nantes
+  year: 1702
+  date_display: Associated with June 1702 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Martinique → Nantes voyage relationship from IMLM 2215; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_2215_voyage
+  month: 6
+- id: route_union_de_nantes_1710
+  vessel_id: ship_union_de_nantes_1710
+  origin_place_id: place_nantes
+  destination_place_id: place_martinique
+  year: 1710
+  date_display: Associated with November 1710 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Nantes → Martinique voyage relationship from IMLM 2211; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_2211_voyage
+  month: 11
+- id: route_providence_de_bordeuax_1711
+  vessel_id: ship_providence_de_bordeuax_1711
+  origin_place_id: place_bordeaux
+  destination_place_id: place_martinique
+  year: 1711
+  date_display: Associated with May 1711 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Bordeaux → Martinique voyage relationship from IMLM 1997; rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_1997_voyage
+  month: 5
 events:
 - id: event_port_royal_earthquake_1692
   title: The Port Royal Earthquake of 1692
@@ -22345,8 +23787,8 @@ source_coverages:
     start_year: 1702
     end_year: 1712
     sample_type: continuous_chronological_sample
-    record_count: 29
-    caveat: Reviewed Queen Anne’s War prize sample (29 vessels across 1702–1705, 1707,
+    record_count: 35
+    caveat: Reviewed Queen Anne’s War prize sample (35 vessels across 1702–1705, 1707,
       and 1709–1712; 0 reviewed vessels in 1706 and 1708) from English High Court
       of Admiralty examinations (TNA HCA 32).
 - source_id: src_crespo_dyncoopnet

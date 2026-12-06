@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "4a5270bd7359386b7bb6b431dd8056b76f75cd3bc5b2e6c92a1862e12b064d6a",
+    "mapping_file_sha256": "df97634830ea5ede8ab8d440778e7c06bf37d7c6351d331185427f33ff691f48",
     "generator_version": "1.1.0",
     "generator_sha256": "2af5f3cd1cc2a4921dc7d3fa60392646556e9aa2fa1ca13cc03046f686123dec",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -1502,6 +1502,26 @@
           "top_counterparts": []
         }
       }
+    },
+    "place_st_malo": {
+      "canonical_place_id": "place_st_malo",
+      "canonical_name": "Saint-Malo",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "source_native_label": null,
+      "geographic_precision": "port_city",
+      "coverage_caveat": "No reviewed Crespo place mapping is currently established for this place. Dataset context is unavailable.",
+      "periods": null
+    },
+    "place_bordeaux": {
+      "canonical_place_id": "place_bordeaux",
+      "canonical_name": "Bordeaux",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "source_native_label": null,
+      "geographic_precision": "port_city",
+      "coverage_caveat": "No reviewed Crespo place mapping is currently established for this place. Dataset context is unavailable.",
+      "periods": null
     },
     "place_bristol": {
       "canonical_place_id": "place_bristol",

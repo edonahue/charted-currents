@@ -5,10 +5,10 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "4a5270bd7359386b7bb6b431dd8056b76f75cd3bc5b2e6c92a1862e12b064d6a",
-  "total_places_audited": 38,
+  "mapping_file_sha256": "df97634830ea5ede8ab8d440778e7c06bf37d7c6351d331185427f33ff691f48",
+  "total_places_audited": 40,
   "mapped_places_count": 28,
-  "unmapped_places_count": 10,
+  "unmapped_places_count": 12,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
   "source_qa_scope": "SOURCE QA verifies native Crespo LUGARES ID existence and raw table label match against declared source label. Does not independently establish canonical entity resolution.",
@@ -166,6 +166,28 @@
       "raw_table_label": "Ameland",
       "geographic_precision": "colony_or_island",
       "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_st_malo",
+      "canonical_name": "Saint-Malo",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "declared_source_label": null,
+      "raw_table_label": null,
+      "geographic_precision": "port_city",
+      "source_qa_status": "EXPLICIT_UNMAPPED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_bordeaux",
+      "canonical_name": "Bordeaux",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "declared_source_label": null,
+      "raw_table_label": null,
+      "geographic_precision": "port_city",
+      "source_qa_status": "EXPLICIT_UNMAPPED",
       "editorial_resolution_status": "pending_external_review"
     },
     {

@@ -211,6 +211,26 @@ places:
       - "Ameland"
     explicit_exclusions: []
 
+  - canonical_place_id: "place_st_malo"
+    canonical_name: "Saint-Malo"
+    geographic_precision: "port_city"
+    crespo_lugar_id: null
+    aliases:
+      - "Saint-Malo"
+      - "St Malo"
+      - "St. Malo"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_bordeaux"
+    canonical_name: "Bordeaux"
+    geographic_precision: "port_city"
+    crespo_lugar_id: null
+    aliases:
+      - "Bordeaux"
+      - "Bordeuax"
+      - "Burdeos"
+    explicit_exclusions: []
+
   - canonical_place_id: "place_bristol"
     canonical_name: "Bristol"
     geographic_precision: "port_city"
