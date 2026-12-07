@@ -8,12 +8,17 @@
 import "maplibre-gl/dist/maplibre-gl.css";
 import entitiesData from "../../../public/data/entities.json";
 
-const PLACES = (entitiesData.places || []).map((p) => ({
-  id: p.id,
-  label: p.canonical_name,
-  region: p.region,
-  precision: p.geographic_precision.replace(/_/g, " "),
-}));
+const fold = (value: string) => value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
+
+const PLACES = [...(entitiesData.places || [])]
+  .sort((a, b) => a.canonical_name.localeCompare(b.canonical_name, "en"))
+  .map((p) => ({
+    id: p.id,
+    label: p.canonical_name,
+    region: p.region,
+    foldedSearch: fold([p.canonical_name, p.raw_source_name, (p as any).endonym, p.region].filter(Boolean).join(" ")),
+    precision: p.geographic_precision.replace(/_/g, " "),
+  }));
 
 const MOLL_VISUAL = (entitiesData.visuals || []).find((v) => v.id === "visual_moll_west_indies_1715");
 const hasMollLayer = Boolean(
@@ -93,7 +98,7 @@ const hasMollLayer = Boolean(
       </div>
       <ul class="map-locator-browser__list">
         {PLACES.map((place) => (
-          <li data-place-item-wrap data-place-name={place.label.toLowerCase()} data-place-region={place.region.toLowerCase()}>
+          <li data-place-item-wrap data-place-search={place.foldedSearch} data-place-name={place.label.toLowerCase()} data-place-region={place.region.toLowerCase()}>
             <button
               type="button"
               class="map-locator-browser__item"
@@ -232,6 +237,7 @@ const hasMollLayer = Boolean(
   import { readGeographicView, startViewNavigation } from "../../lib/map/viewNavigation";
   import { recordSelectionTrigger } from "../../lib/map/interactionState";
   import { BASEMAP_WATER_LABEL_LAYER_ID, PROJECT_MARKER_VISUAL_POLICY } from "../../lib/map/visualPolicy";
+  import { commodityFilterStore, type CommodityFilterState } from "../../lib/state/commodityFilter";
   import { selectionStore } from "../../lib/state/selection";
   import { timeFilterStore, type TimeFilterState } from "../../lib/state/timeFilter";
 
@@ -351,6 +357,7 @@ const hasMollLayer = Boolean(
   let portsData: PublishedPortFeatureCollection | null = null;
   let routesData: PublishedRouteFeatureCollection | null = null;
   let activeTimeFilter: TimeFilterState = timeFilterStore.get();
+  let activeCommodityFilter: CommodityFilterState = commodityFilterStore.get();
 
   async function initMap() {
     if (!container) return;
@@ -726,7 +733,14 @@ const hasMollLayer = Boolean(
 
       subscriptions.push(timeFilterStore.subscribe((filter) => {
         activeTimeFilter = filter;
-        updateRouteVisualHierarchy(selectionStore.get(), activeTimeFilter);
+        updateRouteVisualHierarchy(selectionStore.get(), activeTimeFilter, activeCommodityFilter);
+        updatePortVisualHierarchy(selectionStore.get(), activeTimeFilter, activeCommodityFilter);
+      }));
+
+      subscriptions.push(commodityFilterStore.subscribe((commodity) => {
+        activeCommodityFilter = commodity;
+        updateRouteVisualHierarchy(selectionStore.get(), activeTimeFilter, activeCommodityFilter);
+        updatePortVisualHierarchy(selectionStore.get(), activeTimeFilter, activeCommodityFilter);
       }));
 
       syncMapToSelection(selectionStore.get());
@@ -740,10 +754,79 @@ const hasMollLayer = Boolean(
     return periodMapState === "ready" && Boolean(visibilityCheckbox?.checked);
   }
 
-  function updateRouteVisualHierarchy(selection: Selection, timeFilter: TimeFilterState): void {
+  function updatePortVisualHierarchy(
+    _selection: Selection,
+    timeFilter: TimeFilterState,
+    commodityFilter: CommodityFilterState,
+  ): void {
+    if (!map || !map.getLayer("historical-ports-core")) return;
+    const commodityActive = commodityFilter.id !== "all";
+    if (!commodityActive) {
+      map.setPaintProperty("historical-ports-core", "circle-opacity", 1);
+      map.setPaintProperty("historical-ports-core", "circle-stroke-opacity", 1);
+      map.setPaintProperty("historical-ports-outer-ring", "circle-stroke-opacity", [
+        "case",
+        ["boolean", ["feature-state", "selected"], false],
+        1,
+        ["boolean", ["feature-state", "hover"], false],
+        0.95,
+        0.75,
+      ]);
+      map.setPaintProperty("historical-ports-label", "text-opacity", 0.92);
+      return;
+    }
+
+    const filterActive = timeFilter.id !== "all";
+    const hasCommodity: any = filterActive
+      ? [
+          "any",
+          ...Array.from({ length: timeFilter.endYear - timeFilter.startYear + 1 }, (_, i) => [
+            "in",
+            `${commodityFilter.id}:${timeFilter.startYear + i}`,
+            ["get", "commodity_year_tokens"],
+          ]),
+        ]
+      : ["in", commodityFilter.id, ["get", "commodity_facets"]];
+    const isSelectedOrMatching: any = ["any", ["boolean", ["feature-state", "selected"], false], hasCommodity];
+    map.setPaintProperty("historical-ports-core", "circle-opacity", [
+      "case",
+      isSelectedOrMatching,
+      1,
+      0.28,
+    ]);
+    map.setPaintProperty("historical-ports-core", "circle-stroke-opacity", [
+      "case",
+      isSelectedOrMatching,
+      1,
+      0.28,
+    ]);
+    map.setPaintProperty("historical-ports-outer-ring", "circle-stroke-opacity", [
+      "case",
+      ["boolean", ["feature-state", "selected"], false],
+      1,
+      ["all", ["boolean", ["feature-state", "hover"], false], hasCommodity],
+      0.95,
+      hasCommodity,
+      0.82,
+      0.22,
+    ]);
+    map.setPaintProperty("historical-ports-label", "text-opacity", [
+      "case",
+      isSelectedOrMatching,
+      0.94,
+      0.36,
+    ]);
+  }
+
+  function updateRouteVisualHierarchy(
+    selection: Selection,
+    timeFilter: TimeFilterState,
+    commodityFilter: CommodityFilterState = activeCommodityFilter,
+  ): void {
     if (!map || !map.getLayer("historical-routes-line")) return;
 
     const filterActive = timeFilter.id !== "all";
+    const commodityActive = commodityFilter.id !== "all";
     const startY = timeFilter.startYear;
     const endY = timeFilter.endYear;
 
@@ -764,6 +847,32 @@ const hasMollLayer = Boolean(
         ]
       : true;
 
+    const inCommodityCondition: any = commodityActive
+      ? ["in", commodityFilter.id, ["get", "commodity_facets"]]
+      : true;
+
+    // Require a SINGLE constituent voyage to satisfy BOTH period and commodity when both filters are active.
+    const inCombinedConstituentCondition: any =
+      filterActive && commodityActive
+        ? [
+            "any",
+            ...Array.from({ length: endY - startY + 1 }, (_, i) => [
+              "in",
+              `${commodityFilter.id}:${startY + i}`,
+              ["get", "commodity_year_tokens"],
+            ]),
+          ]
+        : true;
+
+    const inFocusCondition: any =
+      filterActive && commodityActive
+        ? inCombinedConstituentCondition
+        : filterActive
+          ? inTimeCondition
+          : commodityActive
+            ? inCommodityCondition
+            : true;
+
     if (selection && selection.kind === "port") {
       const isConnectedToPort: any = [
         "any",
@@ -773,23 +882,28 @@ const hasMollLayer = Boolean(
 
       map.setPaintProperty("historical-routes-line", "line-opacity", [
         "case",
-        ["all", isConnectedToPort, inTimeCondition],
+        ["all", isConnectedToPort, inFocusCondition],
         0.95,
         isConnectedToPort,
-        0.16, // Connected but out-of-period remains visibly dimmed
-        inTimeCondition,
-        0.12,
+        0.16,
+        inFocusCondition,
+        commodityActive ? 0.32 : 0.12,
         0.02,
       ]);
       map.setPaintProperty("historical-routes-line", "line-width", [
         "case",
-        ["all", isConnectedToPort, inTimeCondition],
+        ["all", isConnectedToPort, inFocusCondition],
         2.4,
         isConnectedToPort,
         1.6,
         1.4,
       ]);
-      map.setPaintProperty("historical-routes-line", "line-color", "#694d38");
+      map.setPaintProperty("historical-routes-line", "line-color", commodityActive ? [
+        "case",
+        inFocusCondition,
+        "#9e472a",
+        "#694d38",
+      ] : "#694d38");
     } else if (selection && selection.kind === "ship") {
       const isSelectedShip: any = [
         "in",
@@ -799,12 +913,12 @@ const hasMollLayer = Boolean(
 
       map.setPaintProperty("historical-routes-line", "line-opacity", [
         "case",
-        ["all", isSelectedShip, inTimeCondition],
+        ["all", isSelectedShip, inFocusCondition],
         1.0,
         isSelectedShip,
-        0.25, // Selected ship but out-of-period
-        inTimeCondition,
-        0.12,
+        0.25,
+        inFocusCondition,
+        commodityActive ? 0.28 : 0.12,
         0.02,
       ]);
       map.setPaintProperty("historical-routes-line", "line-width", [
@@ -828,12 +942,12 @@ const hasMollLayer = Boolean(
 
       map.setPaintProperty("historical-routes-line", "line-opacity", [
         "case",
-        ["all", isSelectedGroup, inTimeCondition],
+        ["all", isSelectedGroup, inFocusCondition],
         1.0,
         isSelectedGroup,
         0.25,
-        inTimeCondition,
-        0.12,
+        inFocusCondition,
+        commodityActive ? 0.28 : 0.12,
         0.02,
       ]);
       map.setPaintProperty("historical-routes-line", "line-width", [
@@ -850,23 +964,55 @@ const hasMollLayer = Boolean(
       ]);
     } else {
       // Default: no selection
-      map.setPaintProperty("historical-routes-line", "line-opacity", [
-        "case",
-        inTimeCondition,
-        0.34,
-        0.04,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-width", [
-        "case",
-        inTimeCondition,
-        1.3,
-        1.2,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-color", "#694d38");
+      if (commodityActive) {
+        map.setPaintProperty("historical-routes-line", "line-opacity", [
+          "case",
+          inFocusCondition,
+          0.82,
+          0.04,
+        ]);
+        map.setPaintProperty("historical-routes-line", "line-width", [
+          "case",
+          inFocusCondition,
+          2.0,
+          1.2,
+        ]);
+        map.setPaintProperty("historical-routes-line", "line-color", [
+          "case",
+          inFocusCondition,
+          "#9e472a",
+          "#694d38",
+        ]);
+      } else {
+        map.setPaintProperty("historical-routes-line", "line-opacity", [
+          "case",
+          inFocusCondition,
+          0.34,
+          0.04,
+        ]);
+        map.setPaintProperty("historical-routes-line", "line-width", [
+          "case",
+          inFocusCondition,
+          1.3,
+          1.2,
+        ]);
+        map.setPaintProperty("historical-routes-line", "line-color", "#694d38");
+      }
+    }
+  }
+
+  function syncLocatorActiveState(selection: Selection): void {
+    for (const btn of locatorItems) {
+      if (selection?.kind === "port" && btn.dataset.placeId === selection.id) {
+        btn.setAttribute("aria-current", "true");
+      } else {
+        btn.removeAttribute("aria-current");
+      }
     }
   }
 
   function syncMapToSelection(selection: Selection): void {
+    syncLocatorActiveState(selection);
     if (!map || !map.getSource("historical-ports")) return;
 
     if (previousSelectedFeatureId) {
@@ -886,7 +1032,8 @@ const hasMollLayer = Boolean(
     }
     scheduleSelectionCamera();
 
-    updateRouteVisualHierarchy(selection, activeTimeFilter);
+    updateRouteVisualHierarchy(selection, activeTimeFilter, activeCommodityFilter);
+    updatePortVisualHierarchy(selection, activeTimeFilter, activeCommodityFilter);
   }
 
   function applyDisplayMode(mode: "mercator" | "globe"): "mercator" | "globe" {
@@ -959,13 +1106,14 @@ const hasMollLayer = Boolean(
       .filter((btn): btn is HTMLButtonElement => btn !== null);
   }
 
+  const foldSearch = (value: string) => value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
+
   function applyPlaceFilter(rawQuery: string): void {
-    const q = rawQuery.trim().toLowerCase();
+    const q = foldSearch(rawQuery.trim());
     let visibleCount = 0;
     for (const wrap of locatorItemWraps) {
-      const name = wrap.dataset.placeName || "";
-      const region = wrap.dataset.placeRegion || "";
-      const matches = !q || name.includes(q) || region.includes(q);
+      const hay = wrap.dataset.placeSearch || `${wrap.dataset.placeName || ""} ${wrap.dataset.placeRegion || ""}`;
+      const matches = !q || hay.includes(q);
       wrap.hidden = !matches;
       if (matches) visibleCount++;
     }
@@ -1641,7 +1789,11 @@ const hasMollLayer = Boolean(
   .map-locator-browser__item:hover,
   .map-locator-browser__item:focus-visible {
     background: color-mix(in srgb, var(--cc-paper) 70%, transparent);
-    outline: none;
+  }
+
+  .map-locator-browser__item:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: -2px;
   }
 
   .map-locator-browser__item-label {
@@ -1897,7 +2049,11 @@ const hasMollLayer = Boolean(
   .map-layer-control__inspect-btn:focus-visible {
     background: var(--cc-paper);
     border-color: var(--cc-sand);
-    outline: none;
+  }
+
+  .map-layer-control__inspect-btn:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
   }
 
   @media (max-width: 767px) {

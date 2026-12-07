@@ -400,6 +400,27 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     }
   }
 
+  // Build ship_id -> expected commodity_facets lookup for cross-artifact validation
+  const shipOccToFacets = new Map();
+  for (const g of entities.goods_occurrences || []) {
+    if (g.commodity_facet && g.ship_occurrence_id) {
+      if (!shipOccToFacets.has(g.ship_occurrence_id)) {
+        shipOccToFacets.set(g.ship_occurrence_id, new Set());
+      }
+      shipOccToFacets.get(g.ship_occurrence_id).add(g.commodity_facet);
+    }
+  }
+  const expectedShipFacets = new Map();
+  for (const s of entities.ships || []) {
+    const set = new Set();
+    for (const occId of s.occurrence_ids || []) {
+      for (const facet of shipOccToFacets.get(occId) || []) {
+        set.add(facet);
+      }
+    }
+    expectedShipFacets.set(s.id, [...set].sort());
+  }
+
   // 3. Ports GeoJSON
   const ports = JSON.parse(fs.readFileSync(path.join(dataDir, "ports.geojson"), "utf8"));
   assert(ports.type === "FeatureCollection", "ports.geojson must be a FeatureCollection");
@@ -412,12 +433,20 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     assert(placeIds.has(f.id), `Port feature ${f.id} does not match any place ID`);
     assert(typeof f.properties.canonical_name === "string", `Port ${f.id} missing canonical_name`);
     assert(typeof f.properties.geographic_precision === "string", `Port ${f.id} missing geographic_precision`);
+    if (f.properties.commodity_facets !== undefined) {
+      assert(Array.isArray(f.properties.commodity_facets), `Port ${f.id} commodity_facets must be an array`);
+      for (const cf of f.properties.commodity_facets || []) {
+        assert(VALID_COMMODITY_FACETS.has(cf), `Port ${f.id} has invalid commodity_facet: ${cf}`);
+      }
+    }
   }
 
   // 4. Routes GeoJSON
   const routes = JSON.parse(fs.readFileSync(path.join(dataDir, "routes.geojson"), "utf8"));
   assert(routes.type === "FeatureCollection", "routes.geojson must be a FeatureCollection");
   assert(Array.isArray(routes.features) && routes.features.length > 0, "routes.geojson has no features");
+
+  const archivalRoutesById = new Map((entities.routes || routes.archival_routes || []).map((ar) => [ar.id, ar]));
 
   for (const f of routes.features || []) {
     assert(f.type === "Feature", `Display edge ${f.id} is not a Feature`);
@@ -429,8 +458,49 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     assert(placeIds.has(f.properties.origin_place_id), `Display edge ${f.id} references nonexistent origin_place_id ${f.properties.origin_place_id}`);
     assert(placeIds.has(f.properties.destination_place_id), `Display edge ${f.id} references nonexistent destination_place_id ${f.properties.destination_place_id}`);
     assert(Array.isArray(f.properties.constituent_vessel_ids) && f.properties.constituent_vessel_ids.length > 0, `Display edge ${f.id} missing constituent_vessel_ids`);
+    const expectedEdgeFacets = new Set();
     for (const vid of f.properties.constituent_vessel_ids || []) {
       assert(shipIds.has(vid), `Display edge ${f.id} references nonexistent vessel_id ${vid}`);
+      for (const facet of expectedShipFacets.get(vid) || []) {
+        expectedEdgeFacets.add(facet);
+      }
+    }
+    if (f.properties.commodity_facets !== undefined) {
+      assert(Array.isArray(f.properties.commodity_facets), `Display edge ${f.id} commodity_facets must be an array`);
+      for (const cf of f.properties.commodity_facets || []) {
+        assert(VALID_COMMODITY_FACETS.has(cf), `Display edge ${f.id} has invalid commodity_facet: ${cf}`);
+      }
+      const actualSorted = [...(f.properties.commodity_facets || [])].sort().join(",");
+      const expectedSorted = [...expectedEdgeFacets].sort().join(",");
+      assert(
+        actualSorted === expectedSorted,
+        `Display edge ${f.id} commodity_facets mismatch: expected [${expectedSorted}], got [${actualSorted}]`
+      );
+    }
+    if (f.properties.commodity_year_tokens !== undefined) {
+      assert(Array.isArray(f.properties.commodity_year_tokens), `Display edge ${f.id} commodity_year_tokens must be an array`);
+      const expectedEdgeTokens = new Set();
+      for (const rid of f.properties.constituent_route_ids || []) {
+        const ar = archivalRoutesById.get(rid);
+        if (!ar) continue;
+        const rFacets = expectedShipFacets.get(ar.vessel_id) || [];
+        const yStart = ar.associated_record_year;
+        const yEnd = ar.associated_record_year_end;
+        if (typeof yStart === "number" && rFacets.length > 0) {
+          const rMax = typeof yEnd === "number" && yEnd >= yStart ? yEnd : yStart;
+          for (const fct of rFacets) {
+            for (let yr = yStart; yr <= rMax; yr++) {
+              expectedEdgeTokens.add(`${fct}:${yr}`);
+            }
+          }
+        }
+      }
+      const actualTokens = [...(f.properties.commodity_year_tokens || [])].sort().join(",");
+      const expectedTokens = [...expectedEdgeTokens].sort().join(",");
+      assert(
+        actualTokens === expectedTokens,
+        `Display edge ${f.id} commodity_year_tokens cross-voyage mismatch: expected [${expectedTokens}], got [${actualTokens}]`
+      );
     }
     assert(Array.isArray(f.properties.constituent_assertion_ids) && f.properties.constituent_assertion_ids.length > 0, `Display edge ${f.id} missing constituent_assertion_ids`);
     for (const astId of f.properties.constituent_assertion_ids || []) {

@@ -26,6 +26,18 @@ export const GEOGRAPHIC_PRECISIONS = [
 ] as const;
 export type GeographicPrecision = (typeof GEOGRAPHIC_PRECISIONS)[number];
 
+export const COMMODITY_FACETS = [
+  "cacao",
+  "tobacco",
+  "specie",
+  "indigo",
+  "cotton",
+  "sugar",
+  "tortoiseshell",
+  "copper",
+] as const;
+export type CommodityFacet = (typeof COMMODITY_FACETS)[number];
+
 export const INSPECTION_STATES = [
   "dataset_record_inspected",
   "digital_content_inspected",
@@ -127,6 +139,8 @@ export interface PublishedPortFeature {
     region: string;
     geographic_precision: GeographicPrecision;
     geometry_provenance: string;
+    commodity_facets?: CommodityFacet[];
+    commodity_year_tokens?: string[];
     source_assertion_ids?: string[];
     notes?: string;
   };
@@ -155,6 +169,9 @@ export interface PublishedDisplayEdgeFeature {
     constituent_route_ids: string[];
     constituent_assertion_ids: string[];
     constituent_source_ids?: string[];
+    commodity_facets?: CommodityFacet[];
+    commodity_year_tokens?: string[];
+    commodity_vessel_count?: number;
     record_count: number;
     member_years: number[];
     associated_record_year: number;
@@ -182,6 +199,7 @@ export interface PublishedArchivalRoute {
   associated_record_month?: number | null;
   temporal_basis?: string;
   date_precision?: string;
+  commodity_facets?: CommodityFacet[];
   geometry_kind: GeometryKind;
   evidence_state: EvidenceState;
   is_track_observed: boolean;

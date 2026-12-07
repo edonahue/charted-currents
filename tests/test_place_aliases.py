@@ -55,6 +55,20 @@ class TestPlaceAliasAuthority(unittest.TestCase):
         self.assertEqual(santo_dom, "place_santo_domingo")
         self.assertNotEqual(st_dom, santo_dom)
 
+    def test_bare_st_domingo_requires_french_context(self):
+        # Bare 'St Domingo' without French voyage context must not silently merge into French Saint-Domingue
+        self.assertEqual(self.resolver.resolve("St Domingo"), (None, "ambiguous_requires_context"))
+        self.assertEqual(self.resolver.resolve("St Domingo", context="english_colonial"), (None, "ambiguous_requires_context"))
+        # Explicit French Atlantic / IMLM French voyage context resolves deterministically to place_st_domingo
+        self.assertEqual(
+            self.resolver.resolve("St Domingo", context="imlm_french_voyage"),
+            ("place_st_domingo", "mapped_by_context_alias"),
+        )
+        self.assertEqual(
+            self.resolver.resolve("St Domingo", context="french_atlantic"),
+            ("place_st_domingo", "mapped_by_context_alias"),
+        )
+
     def test_unmapped_place_returns_none_not_fabricated_id(self):
         place_id, status = self.resolver.resolve("Tolú", 930)
         self.assertIsNone(place_id)

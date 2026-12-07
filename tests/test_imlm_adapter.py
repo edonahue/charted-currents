@@ -69,6 +69,24 @@ class TestIMLMAdapter(unittest.TestCase):
         self.assertEqual(cand["raw_record"]["ShipConstrPlace"], "No data on form")
         self.assertIsNone(cand["normalized_fields"]["construction_origin"])
 
+    def test_non_french_bare_st_domingo_remains_ambiguous(self):
+        cand = IMLMAdapter.transform_source_row({
+            "IdShip": "999999",
+            "ShipSource": "1",
+            "ShipName": "Test Vessel of London",
+            "ShipDateYear": "1705",
+            "ShipDateMonth": "6",
+            "ShipTonnage": "100",
+            "ShipOwnRes": "London",
+            "ShipJournBegin": "London",
+            "ShipJournEnd": "St Domingo",
+            "ShipConstrPlace": "London",
+            "crew_rows": [],
+        })
+        self.assertEqual(cand["normalized_fields"]["origin_place_id"], "place_london")
+        self.assertIsNone(cand["normalized_fields"]["destination_place_id"])
+        self.assertEqual(cand["normalized_fields"]["destination_resolution_status"], "ambiguous_requires_context")
+
 
 if __name__ == "__main__":
     unittest.main()

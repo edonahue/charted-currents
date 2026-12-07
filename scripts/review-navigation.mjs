@@ -260,6 +260,8 @@ try {
   assert.ok(markers.some(({ disabled }) => disabled), "outside-period events are natively disabled");
   const firstEnabled = markers.find(({ disabled }) => !disabled);
   await key("Tab", "Tab", 9);
+  assert.equal(await evaluate("document.activeElement?.hasAttribute('data-commodity-filter')"), true, "native Tab reaches Cargo Focus select");
+  await key("Tab", "Tab", 9);
   assert.equal(await evaluate("document.activeElement?.dataset.selectionId"), firstEnabled.id, "native Tab skips disabled outside-period events");
   const beforeEnter = await evaluate("history.length");
   await key("Enter", "Enter", 13);

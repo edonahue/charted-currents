@@ -450,5 +450,40 @@ function createTempDataCopy() {
   fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
+// Test 34: Invalid commodity_facet on routes.geojson display edge fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const routes = JSON.parse(fs.readFileSync(path.join(tmpDir, "routes.geojson"), "utf8"));
+  routes.features[0].properties.commodity_facets = ["fictitious_spice"];
+  fs.writeFileSync(path.join(tmpDir, "routes.geojson"), JSON.stringify(routes));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when route display edge has invalid commodity_facet enum");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 35: Route commodity_facets out of sync with constituent vessel goods_occurrences fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const routes = JSON.parse(fs.readFileSync(path.join(tmpDir, "routes.geojson"), "utf8"));
+  const target = routes.features.find((f) => Array.isArray(f.properties.commodity_facets) && f.properties.commodity_facets.length === 0);
+  target.properties.commodity_facets = ["cacao"];
+  fs.writeFileSync(path.join(tmpDir, "routes.geojson"), JSON.stringify(routes));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when route commodity_facets claim cargo not in constituent vessels");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 36: Cross-voyage fabricated commodity_year_tokens (e.g. indigo:1706 on Curaçao -> Amsterdam) fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const routes = JSON.parse(fs.readFileSync(path.join(tmpDir, "routes.geojson"), "utf8"));
+  const curAms = routes.features.find((f) => f.id === "display_edge_place_curacao_place_amsterdam");
+  curAms.properties.commodity_year_tokens = [...(curAms.properties.commodity_year_tokens || []), "indigo:1706"];
+  fs.writeFileSync(path.join(tmpDir, "routes.geojson"), JSON.stringify(routes));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when commodity_year_tokens conflate period and cargo from different constituent voyages");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
 console.log(`\nNegative Test Summary: ${passedTests} passed, ${failedTests} failed.`);
 process.exit(failedTests > 0 ? 1 : 0);

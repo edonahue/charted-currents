@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
+import { CommodityFilterStore } from "../src/lib/state/commodityFilter.ts";
 import { createSelectionStore } from "../src/lib/state/selection.ts";
 import { TimeFilterStore } from "../src/lib/state/timeFilter.ts";
 import { publishedSelectionIds, publishedSelectionValidator, readNavigationState, selectionValidatorFromIds, startNavigationState, writeNavigationState } from "../src/lib/state/navigation.ts";
@@ -69,25 +70,27 @@ test("malformed, ambiguous, unknown and prototype-like URL values are safe defau
     "select=ship", "select=unknown:any", "select=port:", "select=ship:__missing__",
     "select=__proto__:anything", "select=port:%3Cscript%3E", "select=a&select=b",
     "period=toString", "period=__proto__", "period=1684-1695&period=1702-1712",
+    "commodity=toString", "commodity=__proto__", "commodity=unknown_cargo", "commodity=cacao&commodity=indigo",
   ]) {
     assert.deepEqual(readNavigationState(new URL(`https://atlas.example/?${query}`), isSupported), {
-      selection: null, period: "all",
+      selection: null, period: "all", commodity: "all",
     });
   }
 });
 
 test("serialization preserves base path, repeated foreign parameters, camera state, and fragment", () => {
   const url = new URL("https://atlas.example/labs/atlas/?tag=a&tag=b&center=-78,20&mode=globe#chart");
-  const next = writeNavigationState(url, { selection: port, period: "1684-1695" });
+  const next = writeNavigationState(url, { selection: port, period: "1684-1695", commodity: "cacao" });
   assert.equal(next.pathname, "/labs/atlas/");
   assert.deepEqual(next.searchParams.getAll("tag"), ["a", "b"]);
   assert.equal(next.searchParams.get("center"), "-78,20");
   assert.equal(next.searchParams.get("mode"), "globe");
   assert.equal(next.hash, "#chart");
-  assert.deepEqual(readNavigationState(next, isSupported), { selection: port, period: "1684-1695" });
-  const cleared = writeNavigationState(next, { selection: null, period: "all" });
+  assert.deepEqual(readNavigationState(next, isSupported), { selection: port, period: "1684-1695", commodity: "cacao" });
+  const cleared = writeNavigationState(next, { selection: null, period: "all", commodity: "all" });
   assert.equal(cleared.searchParams.has("select"), false);
   assert.equal(cleared.searchParams.has("period"), false);
+  assert.equal(cleared.searchParams.has("commodity"), false);
   assert.equal(url.searchParams.has("select"), false, "source URL stays unchanged");
 });
 
@@ -161,7 +164,7 @@ test("real input during published-data loading wins over initial URL hydration o
   assert.deepEqual(selection.get(), ship);
   assert.equal(timeFilter.get().id, "1702-1712");
   assert.equal(browser.entries.length, 2, "pending actions form one meaningful entry");
-  assert.deepEqual(readNavigationState(new URL(browser.location.href), isSupported), { selection: ship, period: "1702-1712" });
+  assert.deepEqual(readNavigationState(new URL(browser.location.href), isSupported), { selection: ship, period: "1702-1712", commodity: "all" });
   browser.go(-1);
   assert.deepEqual(selection.get(), port);
   assert.equal(timeFilter.get().id, "1684-1695");
@@ -169,5 +172,35 @@ test("real input during published-data loading wins over initial URL hydration o
     { selection: ship, period: "1702-1712" },
     { selection: port, period: "1684-1695" },
   ], "restore callback observes complete state for initial and history restores");
+  stop();
+});
+
+test("commodity focus hydrates from URL and round-trips through browser history with selection and period", () => {
+  const initial = writeNavigationState(new URL("https://atlas.example/?foreign=yes"), {
+    selection: port,
+    period: "all",
+    commodity: "indigo",
+  });
+  const browser = browserAt(initial.href);
+  const selection = createSelectionStore();
+  const timeFilter = new TimeFilterStore();
+  const commodityFilter = new CommodityFilterStore();
+  const stop = startNavigationState({ browser, selection, timeFilter, commodityFilter, isSupported });
+  assert.equal(commodityFilter.get().id, "indigo");
+  assert.equal(browser.entries.length, 1);
+
+  commodityFilter.set("cacao");
+  commodityFilter.set("cacao");
+  assert.equal(browser.entries.length, 2, "changing commodity pushes once; duplicate is ignored");
+  assert.equal(new URL(browser.location.href).searchParams.get("commodity"), "cacao");
+
+  commodityFilter.set("all");
+  assert.equal(browser.entries.length, 3);
+  assert.equal(new URL(browser.location.href).searchParams.has("commodity"), false);
+
+  browser.go(-1);
+  assert.equal(commodityFilter.get().id, "cacao");
+  browser.go(-1);
+  assert.equal(commodityFilter.get().id, "indigo");
   stop();
 });

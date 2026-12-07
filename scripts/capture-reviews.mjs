@@ -2664,9 +2664,207 @@ async function runReviewSuite() {
     assert(p14Val?.hasUpstreamTna, "Packet 14 Endeavour document card displays upstream TNA HCA 32/8B/58 reference");
     assert(p14Val?.hasHandle, "Packet 14 Endeavour document card links persistent hdl.handle.net viewer");
 
+    const naProvTitleCheck = await send("Runtime.evaluate", {
+      expression: `document.querySelector('[data-ship-provenance-title]')?.textContent?.trim() || ""`,
+      returnByValue: true,
+    });
+    assert(
+      naProvTitleCheck?.result?.value === "Nationaal Archief · Archive 2.22.24 (Sailing Letters)",
+      `NA ship provenance heading dynamically reflects Nationaal Archief rather than IMLM (got "${naProvTitleCheck?.result?.value}")`
+    );
+
     await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
     await send("Input.dispatchKeyEvent", { type: "keyUp", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
     await new Promise((r) => setTimeout(r, 250));
+
+    // D. Packet 28: Commodity-Facet Discovery, Generalized Goods Cards, Dynamic Provenance & Browse Places Polish
+    const p28ShellCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const kickerText = Array.from(document.querySelectorAll(".app-utility .app-kicker")).map((el) => el.textContent?.trim() || "").join(" | ");
+        const placeLabels = Array.from(document.querySelectorAll(".map-locator-browser__item-label")).map((el) => el.textContent?.trim() || "");
+        const sortedCopy = [...placeLabels].sort((a, b) => a.localeCompare(b, "en"));
+        const isAlphabetical = placeLabels.length >= 41 && placeLabels.every((v, idx) => v === sortedCopy[idx]);
+        const filterInput = document.querySelector("[data-locator-filter-input]");
+        if (filterInput) {
+          filterInput.value = "curacao";
+          filterInput.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+        const visibleAfterFold = Array.from(document.querySelectorAll("[data-place-item-wrap]:not([hidden]) .map-locator-browser__item-label")).map((el) => el.textContent?.trim() || "");
+        if (filterInput) {
+          filterInput.value = "";
+          filterInput.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+        return { kickerText, isAlphabetical, visibleAfterFold };
+      })()`,
+      returnByValue: true,
+    });
+    const p28Shell = p28ShellCheck?.result?.value;
+    assert(p28Shell?.kickerText?.includes("1650–1729"), `Masthead dynamically reflects 1650–1729 corpus span (got "${p28Shell?.kickerText}")`);
+    assert(p28Shell?.isAlphabetical, "Browse places list is sorted alphabetically across all 41 places");
+    assert(p28Shell?.visibleAfterFold?.includes("Curaçao"), `Browse places diacritic folding matches 'curacao' -> 'Curaçao' (got ${JSON.stringify(p28Shell?.visibleAfterFold)})`);
+
+    // Activate Cargo Focus = indigo via native select change
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        const sel = document.querySelector("[data-commodity-filter]");
+        if (sel) {
+          sel.value = "indigo";
+          sel.dispatchEvent(new Event("change", { bubbles: true }));
+        }
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 350));
+
+    const p28CommodityFilterCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const u = new URL(location.href);
+        const statusText = document.querySelector("[data-timeline-record-count]")?.textContent?.trim() || "";
+        const resetHidden = document.querySelector("[data-commodity-reset]")?.hidden ?? true;
+        return {
+          urlCommodity: u.searchParams.get("commodity"),
+          statusText,
+          resetHidden,
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p28Cf = p28CommodityFilterCheck?.result?.value;
+    assert(p28Cf?.urlCommodity === "indigo", `Cargo Focus synchronizes ?commodity=indigo to URL (got "${p28Cf?.urlCommodity}")`);
+    assert(
+      p28Cf?.statusText?.includes("Indigo manifests") && p28Cf?.statusText?.includes("not cargo"),
+      `Cargo Focus status preserves epistemic absence-of-manifest caveat (got "${p28Cf?.statusText}")`
+    );
+    assert(p28Cf?.resetHidden === false, "Cargo Focus reveals Reset control when commodity filter active");
+
+    // Inspect Packet 21 multi-commodity Crespo vessel (ship_crespo_4494, Eyland Curaçao)
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_crespo_4494" } }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+
+    const p28CrespoShipCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const provTitle = document.querySelector("[data-ship-provenance-title]")?.textContent?.trim() || "";
+        const goodsCards = Array.from(document.querySelectorAll("[data-ship-goods-badges] .inspector-goods-card"));
+        const matchedCards = Array.from(document.querySelectorAll("[data-ship-goods-badges] .inspector-goods-card.is-commodity-match"));
+        return {
+          provTitle,
+          goodsCardCount: goodsCards.length,
+          matchedCardCount: matchedCards.length,
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p28Ship = p28CrespoShipCheck?.result?.value;
+    assert(
+      p28Ship?.provTitle?.includes("CrespoDynCoopNet") && !p28Ship?.provTitle?.includes("IMLM"),
+      `Crespo ship displays CrespoDynCoopNet provenance heading (got "${p28Ship?.provTitle}")`
+    );
+    assert(
+      (p28Ship?.goodsCardCount || 0) >= 3,
+      `Generalized goods renderer displays itemized cards on non-Packet-6 Crespo vessel 4494 (count: ${p28Ship?.goodsCardCount})`
+    );
+    assert(
+      (p28Ship?.matchedCardCount || 0) >= 1,
+      `Active indigo filter highlights matching indigo goods card in EntityInspector (matched: ${p28Ship?.matchedCardCount})`
+    );
+
+    // Open Recorded Goods SourceDrawer on 4494 to verify humanized Phase 2 assertions & ODC-DbCL rights label
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        document.querySelector("[data-ship-goods-evidence-btn]")?.click();
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+
+    const p28GoodsDrawerCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const text = document.querySelector("[data-source-cards-container]")?.textContent || "";
+        return {
+          hasOdcRights: text.includes("Open Data Commons Database Contents License (ODC-DbCL 1.0)"),
+          hasHumanizedCommodityField: text.includes("Recorded commodity (MERCANCIA)"),
+          hasRawKvLeak: text.includes("raw_value:"),
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p28Gd = p28GoodsDrawerCheck?.result?.value;
+    assert(p28Gd?.hasOdcRights, "SourceDrawer renders humanized ODC-DbCL 1.0 rights posture for Crespo");
+    assert(p28Gd?.hasHumanizedCommodityField, "SourceDrawer renders humanized Phase 2 MERCANCIA field label");
+    assert(p28Gd?.hasRawKvLeak === false, "SourceDrawer does not leak raw 'raw_value:' developer fallback strings");
+
+    // Close drawer, reset commodity filter, and verify Voyage View clickable endpoints + provenance button
+    await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+    await send("Input.dispatchKeyEvent", { type: "keyUp", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
+    await new Promise((r) => setTimeout(r, 250));
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        document.querySelector("[data-commodity-reset]")?.click();
+        window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "voyage", id: "route_group_place_cadiz_place_havana" } }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+
+    const p28VoyageCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const u = new URL(location.href);
+        const origBtn = document.querySelector("[data-voyage-origin] button.inspector-link-btn");
+        const destBtn = document.querySelector("[data-voyage-destination] button.inspector-link-btn");
+        const provBtn = document.querySelector("[data-voyage-evidence-btn]");
+        return {
+          hasCommodityParam: u.searchParams.has("commodity"),
+          hasOrigBtn: Boolean(origBtn),
+          hasDestBtn: Boolean(destBtn),
+          hasProvBtn: Boolean(provBtn && !provBtn.hidden),
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p28Voy = p28VoyageCheck?.result?.value;
+    assert(p28Voy?.hasCommodityParam === false, "Resetting Cargo Focus removes ?commodity parameter cleanly");
+    assert(p28Voy?.hasOrigBtn && p28Voy?.hasDestBtn, "Voyage View renders interactive clickable endpoint buttons");
+    assert(p28Voy?.hasProvBtn, "Voyage View exposes Archival Provenance button");
+
+    // Regression proof (Codex PR #30 P2): Period + Commodity filter must match on the SAME constituent voyage
+    // (Curaçao -> Amsterdam has 1706 voyage + 1700/1716/1727 indigo voyages, so 1702-1712 + indigo = 0 matching routes/voyages)
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-filter-time", { detail: "1702-1712" }));
+        window.dispatchEvent(new CustomEvent("cc:test-filter-commodity", { detail: "indigo" }));
+        window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "voyage", id: "route_group_place_curacao_place_amsterdam" } }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+
+    const p28CrossVoyageCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const railStatus = document.querySelector("[data-timeline-record-count]")?.textContent?.trim() || "";
+        const subText = document.querySelector("[data-inspector-subtitle]")?.textContent?.trim() || "";
+        const noticeHidden = document.querySelector("[data-period-notice]")?.hidden ?? true;
+        const noticeText = document.querySelector("[data-period-notice-text]")?.textContent?.trim() || "";
+        return { railStatus, subText, noticeHidden, noticeText };
+      })()`,
+      returnByValue: true,
+    });
+    const p28Cv = p28CrossVoyageCheck?.result?.value;
+    assert(
+      p28Cv?.railStatus?.startsWith("0 of 44 route edges carry reviewed Indigo manifests in 1702–1712"),
+      `Combined period+commodity filter avoids cross-voyage false match in TimelineRail (got "${p28Cv?.railStatus}")`
+    );
+    assert(
+      p28Cv?.subText?.startsWith("0 of ") && p28Cv?.noticeHidden === false && p28Cv?.noticeText?.includes("No single voyage"),
+      `Inspector explains disjoint constituent period/cargo on Curaçao -> Amsterdam (subtitle="${p28Cv?.subText}", notice="${p28Cv?.noticeText}")`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-filter-time", { detail: "all" }));
+        window.dispatchEvent(new CustomEvent("cc:test-filter-commodity", { detail: "all" }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 200));
 
     // 29. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);

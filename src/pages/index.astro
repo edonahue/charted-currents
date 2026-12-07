@@ -6,12 +6,31 @@ import TimelineRail from "../components/timeline/TimelineRail.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AtlasSearch from "../components/exploration/AtlasSearch.astro";
 import entitiesJson from "../../public/data/entities.json";
+import eventsJson from "../../public/data/events.json";
 
 const featuredRecords = [
   { kind: "port", record: entitiesJson.places.find((place) => place.id === "place_port_royal") },
   { kind: "ship", record: entitiesJson.ships.find((ship) => ship.id === "ship_richard_and_sarah_1705") },
   { kind: "port", record: entitiesJson.places.find((place) => place.id === "place_cadiz") },
 ].filter((entry) => entry.record);
+
+const rawEvents = Array.isArray(eventsJson) ? eventsJson : eventsJson.events || [];
+const corpusYears: number[] = [];
+for (const r of entitiesJson.routes || []) {
+  if (typeof r.associated_record_year === "number") corpusYears.push(r.associated_record_year);
+  if (typeof (r as any).associated_record_year_end === "number") corpusYears.push((r as any).associated_record_year_end);
+}
+for (const occ of entitiesJson.ship_occurrences || []) {
+  if (typeof (occ as any).recorded_year === "number") corpusYears.push((occ as any).recorded_year);
+  const capMatch = String((occ as any).recorded_capture_date || "").match(/^(\d{4})/);
+  if (capMatch) corpusYears.push(Number(capMatch[1]));
+}
+for (const ev of rawEvents) {
+  const evMatch = String(ev.date || "").match(/^(\d{4})/);
+  if (evMatch) corpusYears.push(Number(evMatch[1]));
+}
+const corpusMinYear = corpusYears.length ? Math.min(...corpusYears) : 1650;
+const corpusMaxYear = corpusYears.length ? Math.max(...corpusYears) : 1729;
 ---
 
 <BaseLayout
@@ -36,7 +55,7 @@ const featuredRecords = [
         </details>
       </div>
       <div class="app-utility">
-        <p class="app-kicker">Reviewed Corpus · Records Span 1666–1712</p>
+        <p class="app-kicker">Reviewed Corpus · Records Span {corpusMinYear}–{corpusMaxYear}</p>
         <nav aria-label="Project links">
           <a href="https://erichdonahue.com/" target="_blank" rel="noopener noreferrer">Erich Donahue</a>
           <a href="https://github.com/edonahue/charted-currents" target="_blank" rel="noopener noreferrer">GitHub</a>

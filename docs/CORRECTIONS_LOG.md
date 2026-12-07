@@ -126,7 +126,7 @@ This log records substantive historical, provenance, and cartographic correction
 ## Correction Entry: `CORR-20261204-01`
 
 * **Date**: 2026-12-04
-* **Status**: `implemented — review_pending` (Packet 20 feature branch `packet20-imlm-crew-corrections`; external review and acceptance required before merge/publication)
+* **Status**: `accepted — merged — hosted_verified` (external review accepted; [PR #22](https://github.com/edonahue/charted-currents/pull/22) merged via commit `ae3ce9c`; hosted production verified 2026-12-04)
 * **First Corrected Corpus Version**: `1.2.1` (supersedes `0.1.0`–`1.2.0` for affected legacy IMLM crew entries and `1.2.0` for `occ_person_crespo_6087_master`)
 * **Category**: Source transcription / dataset-row fidelity (Class A) and recorded date-range preservation
 * **Supporting Source & Manifest**:
@@ -174,3 +174,40 @@ This log records substantive historical, provenance, and cartographic correction
   * When pinned `data/raw/imlm_ukda_852135/Crew.csv` is present locally, verifies 100% row-for-row fidelity across all 63 `crew_occurrences` against `Crew.csv` (`IdCrew`, `IdSchipVerwijzing`, `CrewFirstName`, `CrewLastName`, `CrewRank`).
 * `scripts/validate-published-data.mjs` + `tests/test_validator_negative.mjs`:
   * Rejects any published `person_occurrence` whose linked `year` assertion carries a `YYYY-YYYY` range without matching `year_as_recorded` and `year_end_as_recorded`.
+
+---
+
+## Correction Entry: `CORR-20261206-01`
+
+* **Date**: 2026-12-06
+* **Status**: `implemented — review_pending` (Packet 28 feature branch `packet28-commodity-discovery-and-hispaniola`; external review and acceptance required before merge/publication)
+* **First Corrected Corpus Version**: `2.0.0` (supersedes `0.1.0`–`1.9.0` for `place_st_domingo` navigation reference coordinate and `1.0.0` of `data/mapping/place_aliases.yml` for bare `"St Domingo"` alias scoping)
+* **Category**: Cartographic / geographic reference disambiguation (`colony_or_island` navigation coordinate) and cross-imperial toponym resolution guard
+* **Impacted Objects**:
+  * Place entity: `place_st_domingo` in `data/reviewed_corpus.yml`, `public/data/entities.json`, `public/data/ports.geojson`
+  * Display edges in `public/data/routes.geojson`:
+    * `display_edge_place_rochelle_place_st_domingo`
+    * `display_edge_place_st_domingo_place_nantes`
+    * `display_edge_place_st_domingo_place_rochelle`
+  * Place-alias authority & adapters: `data/mapping/place_aliases.yml` (`version: "1.1.0"`), `data/pipeline/adapters/crespo_adapter.py`, `data/pipeline/adapters/imlm_adapter.py`
+  * Regression tests: `tests/test_place_aliases.py`, `tests/test_imlm_adapter.py`, `tests/test_packet28_commodity_and_hispaniola.py`
+
+### 1. Previous Claimed State (`0.1.0`–`1.9.0`)
+1. **Reference Coordinate Placement:** `place_st_domingo` (`Saint-Domingue (Hispaniola)`, `geographic_precision: "colony_or_island"`, `geometry_provenance: "modern_generalized_navigation_reference"`) was assigned `[-69.9312, 18.4861]` — a modern point in western Santo Domingo city on **southeastern Hispaniola**, only ~5.1 km west of Spanish colonial `place_santo_domingo` (`[-69.8833, 18.4764]`).
+2. **Unconditional Bare Alias:** `data/mapping/place_aliases.yml` listed bare `"St Domingo"` unconditionally under `place_st_domingo.aliases`, meaning a non-French HCA 32 or English colonial record without a Crespo `LUGARES` ID could have silently resolved Spanish Santo Domingo to French `place_st_domingo`.
+
+### 2. Nature of Challenge & Empirical Audit Findings
+*Tracked in `docs/FOLLOWUPS.md` (Data §5) and evaluated in Packet 28:*
+* All 6 published vessels connected to `place_st_domingo` (`IMLM 1245` *St Francis de Rochelle*, `1394` *Hardie La Rochelle*, `1407` *Hope of Peace de Nantes*, `1678` *Le Michael Galere de Rochelle*, `1993` *St Peter Galley*, and `2073` *Royal of Nantes*; `1704–1711`) are French Atlantic merchant voyages sailing between **La Rochelle** or **Nantes** and **French western Hispaniola (Saint-Domingue)**.
+* Plotting `place_st_domingo` at `-69.9312°` visually stacked French Saint-Domingue endpoints directly on top of Spanish Santo Domingo harbor on southeastern Hispaniola, obscuring the imperial and geographic division of Hispaniola following the Treaty of Ryswick (1697).
+
+### 3. Corrected State & Rationale
+1. **Western Hispaniola Generalized Reference Coordinate:** Updated `place_st_domingo.coordinates` to `[-72.5333, 18.5108]` (Léogâne / Cul-de-Sac coast on the Gulf of Gonâve — the administrative seat of the French colony of Saint-Domingue during `1694–1711`), preserving `geographic_precision: "colony_or_island"` and `geometry_provenance: "modern_generalized_navigation_reference"` and linking all 6 French Saint-Domingue voyage assertions (`ast_1245_voyage`, `ast_1394_voyage`, `ast_1407_voyage`, `ast_1678_voyage`, `ast_1993_voyage`, `ast_2073_voyage`). This establishes ~279 km of honest west–east separation from Spanish `place_santo_domingo` (`[-69.8833, 18.4764]`).
+2. **Context-Scoped `"St Domingo"` Resolution:** Moved bare `"St Domingo"` from unconditional `aliases` into `context_scoped_aliases` (`allowed_contexts: ["imlm_french_voyage", "french_atlantic"]`, `fallback_status: "ambiguous_requires_context"`). `IMLMAdapter` derives `"imlm_french_voyage"` strictly when a counterpart voyage endpoint or owner residence resolves in `place_aliases.yml` to a `polity_context: "french_atlantic"` place; bare `"St Domingo"` without French context now returns `(None, "ambiguous_requires_context")` instead of silently resolving.
+
+### 4. Machine-Checkable Regression Invariants
+* `tests/test_place_aliases.py` & `tests/test_imlm_adapter.py`:
+  * Verifies `PlaceAliasResolver.resolve("St Domingo")` returns `(None, "ambiguous_requires_context")` when `context=None`, and `("place_st_domingo", "mapped_by_context_alias")` when `context="imlm_french_voyage"`.
+  * Verifies non-French IMLM rows with bare `"St Domingo"` (e.g. `London → St Domingo`) remain unresolved (`ambiguous_requires_context`).
+* `tests/test_packet28_commodity_and_hispaniola.py`:
+  * Enforces `place_st_domingo` longitude `< -71.5` on western Hispaniola and great-circle separation `> 200 km` from `place_santo_domingo`.

@@ -253,9 +253,9 @@ const selectionIds = publishedSelectionIds(
           </button>
         </section>
 
-        <!-- Recorded Goods (Packet 6) -->
-        <section class="inspector-section" data-ship-goods-section hidden aria-label="Recorded goods">
-          <p class="panel-kicker">Recorded Goods (Crespo CSIC)</p>
+        <!-- Recorded Goods (Packet 6 / Packet 28) -->
+        <section class="inspector-section" data-ship-goods-section hidden aria-label="Recorded cargo and goods">
+          <p class="panel-kicker">Recorded Cargo &amp; Goods</p>
           <div data-ship-goods-value-banner hidden class="inspector-goods-value-banner">
             <span class="inspector-goods-value-label">Recorded Total Goods Value:</span>
             <span class="inspector-goods-value-amount" data-ship-goods-total-value></span>
@@ -323,7 +323,7 @@ const selectionIds = publishedSelectionIds(
         <section class="inspector-section" aria-label="Ship provenance">
           <p class="panel-kicker">Archival Provenance</p>
           <div class="inspector-provenance-box">
-            <p class="inspector-provenance-title">UK Data Service SN 852135 (IMLM)</p>
+            <p class="inspector-provenance-title" data-ship-provenance-title></p>
             <p class="inspector-provenance-subtitle" data-ship-upstream-ref></p>
             <button type="button" class="inspector-evidence-btn" data-ship-evidence-btn data-open-ship-source>
               Inspect Supporting Sourced Evidence ↗
@@ -393,6 +393,13 @@ const selectionIds = publishedSelectionIds(
         <section class="inspector-section" aria-label="Constituent vessel records">
           <p class="panel-kicker">Documented Vessel Voyages</p>
           <div class="inspector-connections-list" data-voyage-vessels-list></div>
+        </section>
+
+        <section class="inspector-section" aria-label="Route provenance">
+          <p class="panel-kicker">Archival Provenance</p>
+          <button type="button" class="inspector-evidence-btn" data-voyage-evidence-btn data-open-voyage-source>
+            Inspect Supporting Sourced Evidence ↗
+          </button>
         </section>
       </div>
 
@@ -509,7 +516,11 @@ const selectionIds = publishedSelectionIds(
   .inspector-close:focus-visible {
     color: var(--cc-ink);
     background: color-mix(in srgb, var(--cc-line) 50%, transparent);
-    outline: none;
+  }
+
+  .inspector-close:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
   }
 
   .inspector-content {
@@ -562,6 +573,11 @@ const selectionIds = publishedSelectionIds(
     gap: 0.5rem;
   }
 
+  .inspector-section:not([hidden]) ~ .inspector-section:not([hidden]) {
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--cc-line);
+  }
+
   .inspector-section[hidden] {
     display: none !important;
   }
@@ -601,7 +617,12 @@ const selectionIds = publishedSelectionIds(
   .inspector-rel-row:focus-visible {
     background: color-mix(in srgb, var(--cc-paper-raised) 80%, transparent);
     border-color: var(--cc-sand);
-    outline: none;
+  }
+
+  .inspector-shell :global(.inspector-rel-row:focus-visible),
+  .inspector-rel-row:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
   }
 
   .inspector-shell :global(.inspector-rel-type),
@@ -649,7 +670,7 @@ const selectionIds = publishedSelectionIds(
     padding: 0;
     font-family: inherit;
     font-size: inherit;
-    color: var(--cc-sand);
+    color: var(--cc-atlantic);
     cursor: pointer;
     text-decoration: underline;
     text-underline-offset: 3px;
@@ -662,7 +683,12 @@ const selectionIds = publishedSelectionIds(
   .inspector-link-btn:hover,
   .inspector-link-btn:focus-visible {
     color: var(--cc-ink);
-    outline: none;
+  }
+
+  .inspector-shell :global(.inspector-link-btn:focus-visible),
+  .inspector-link-btn:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
   }
 
   .inspector-evidence-btn {
@@ -687,7 +713,11 @@ const selectionIds = publishedSelectionIds(
   .inspector-evidence-btn:focus-visible {
     background: var(--cc-paper-raised);
     border-color: var(--cc-sand);
-    outline: none;
+  }
+
+  .inspector-evidence-btn:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
   }
 
   .inspector-visual-card {
@@ -820,6 +850,18 @@ const selectionIds = publishedSelectionIds(
     display: flex;
     flex-direction: column;
     gap: 0.25rem;
+  }
+
+  .inspector-shell :global(.inspector-goods-card.is-commodity-match),
+  .inspector-goods-card.is-commodity-match {
+    border-color: var(--cc-atlantic);
+    background: color-mix(in srgb, var(--cc-atlantic) 6%, var(--cc-paper-raised));
+  }
+
+  .inspector-shell :global(.inspector-goods-card.is-commodity-match .inspector-goods-facet-tag),
+  .inspector-goods-card.is-commodity-match .inspector-goods-facet-tag {
+    background: var(--cc-atlantic);
+    color: var(--cc-paper-raised);
   }
 
   .inspector-goods-card__header {

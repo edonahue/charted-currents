@@ -56,33 +56,21 @@ def main():
     place_coords = {p["id"]: p["coordinates"] for p in places}
     place_names = {p["id"]: p.get("canonical_name", p["id"]) for p in places}
 
-    # 1. ports.geojson
-    ports_geojson = {
-        "type": "FeatureCollection",
-        "features": [
-            {
-                "type": "Feature",
-                "id": p["id"],
-                "geometry": {
-                    "type": "Point",
-                    "coordinates": p["coordinates"]
-                },
-                "properties": {
-                    "id": p["id"],
-                    "canonical_name": p["canonical_name"],
-                    "raw_source_name": p.get("raw_source_name", p["canonical_name"]),
-                    "endonym": p.get("endonym"),
-                    "attestations": p.get("attestations", []),
-                    "region": p.get("region", ""),
-                    "geographic_precision": p.get("geographic_precision", "populated_place"),
-                    "geometry_provenance": p.get("geometry_provenance", "modern_navigation_reference_coordinate"),
-                    "source_assertion_ids": p.get("source_assertion_ids", []),
-                    "notes": p.get("notes", "")
-                }
-            }
-            for p in places
-        ]
-    }
+    # Map ship_occurrence_id -> sorted unique commodity_facets
+    occ_to_facets = {}
+    for g in goods_occurrences:
+        facet = g.get("commodity_facet")
+        s_occ_id = g.get("ship_occurrence_id")
+        if facet and s_occ_id:
+            occ_to_facets.setdefault(s_occ_id, set()).add(facet)
+
+    # Map ship_id -> sorted unique commodity_facets
+    ship_to_facets = {}
+    for ship in ships:
+        facets = set()
+        for occ_id in ship.get("occurrence_ids", []):
+            facets.update(occ_to_facets.get(occ_id, set()))
+        ship_to_facets[ship["id"]] = sorted(facets)
 
     # Source record to source ID mapping
     sr_to_source = {sr["id"]: sr["source_id"] for sr in source_records}
@@ -131,6 +119,7 @@ def main():
 
         year_end = r.get("year_end")
         date_precision = "year_range" if year_end else ("year_month" if month else "year")
+        route_facets = ship_to_facets.get(r["vessel_id"], [])
         archival_routes.append({
             "id": r["id"],
             "vessel_id": r["vessel_id"],
@@ -142,6 +131,7 @@ def main():
             "associated_record_month": month,
             "temporal_basis": r.get("temporal_basis", "capture_record" if cap_date else "register_record"),
             "date_precision": date_precision,
+            "commodity_facets": route_facets,
             "geometry_kind": r.get("geometry_kind", "endpoints_only"),
             "evidence_state": r.get("evidence_state", "documented"),
             "is_track_observed": False,
@@ -159,6 +149,19 @@ def main():
             pair_groups[pair_key] = []
         pair_groups[pair_key].append(r)
 
+    # Track place -> commodity_facets and commodity_year_tokens across connected routes and direct origin occurrences
+    place_to_facets = {p["id"]: set() for p in places}
+    place_to_tokens = {p["id"]: set() for p in places}
+    for occ in ship_occurrences:
+        rec_orig_pid = occ.get("recorded_origin_place_id")
+        if rec_orig_pid and rec_orig_pid in place_to_facets:
+            occ_facets = occ_to_facets.get(occ["id"], set())
+            place_to_facets[rec_orig_pid].update(occ_facets)
+            occ_yr = occ.get("recorded_year")
+            if occ_yr is not None:
+                for fct in occ_facets:
+                    place_to_tokens[rec_orig_pid].add(f"{fct}:{occ_yr}")
+
     # Compile deterministic display edge features (one per directional pair)
     display_edge_features = []
     for (orig_id, dest_id), group in sorted(pair_groups.items(), key=lambda x: (x[0][0], x[0][1])):
@@ -166,6 +169,10 @@ def main():
         constituent_routes = [r["id"] for r in group]
         all_ast_ids = []
         all_src_ids = []
+        edge_facets_set = set()
+        edge_tokens_set = set()
+        commodity_vessel_ids = set()
+        member_year_set = set()
         for r in group:
             for aid in r.get("source_assertion_ids", []):
                 if aid not in all_ast_ids:
@@ -173,12 +180,39 @@ def main():
             for sid in r.get("source_ids", []):
                 if sid not in all_src_ids:
                     all_src_ids.append(sid)
+            r_facets = r.get("commodity_facets", [])
+            if r_facets:
+                edge_facets_set.update(r_facets)
+                commodity_vessel_ids.add(r["vessel_id"])
+            y_start = r.get("associated_record_year")
+            y_end = r.get("associated_record_year_end")
+            r_years = []
+            if y_start is not None:
+                if y_end is not None and y_end >= y_start:
+                    r_years = list(range(y_start, y_end + 1))
+                else:
+                    r_years = [y_start]
+                member_year_set.update(r_years)
+            if r_facets and r_years:
+                for fct in r_facets:
+                    for yr in r_years:
+                        edge_tokens_set.add(f"{fct}:{yr}")
 
-        years = sorted([r["associated_record_year"] for r in group if r.get("associated_record_year") is not None])
+        edge_facets = sorted(edge_facets_set)
+        edge_tokens = sorted(edge_tokens_set)
+        if orig_id in place_to_facets:
+            place_to_facets[orig_id].update(edge_facets_set)
+            place_to_tokens[orig_id].update(edge_tokens_set)
+        if dest_id in place_to_facets:
+            place_to_facets[dest_id].update(edge_facets_set)
+            place_to_tokens[dest_id].update(edge_tokens_set)
+
+        start_years = sorted([r["associated_record_year"] for r in group if r.get("associated_record_year") is not None])
+        years = sorted(member_year_set)
         end_years = [r["associated_record_year_end"] for r in group if r.get("associated_record_year_end") is not None]
-        primary_year = years[0] if years else 1700
-        min_year = min(years) if years else None
-        max_year = max(years + end_years) if (years or end_years) else None
+        primary_year = start_years[0] if start_years else 1700
+        min_year = min(start_years) if start_years else None
+        max_year = max(start_years + end_years) if (start_years or end_years) else None
 
         orig_name = place_names.get(orig_id, orig_id)
         dest_name = place_names.get(dest_id, dest_id)
@@ -207,6 +241,9 @@ def main():
                 "constituent_route_ids": constituent_routes,
                 "constituent_assertion_ids": all_ast_ids,
                 "constituent_source_ids": all_src_ids,
+                "commodity_facets": edge_facets,
+                "commodity_year_tokens": edge_tokens,
+                "commodity_vessel_count": len(commodity_vessel_ids),
                 "record_count": rec_count,
                 "member_years": years,
                 "associated_record_year": primary_year,
@@ -222,6 +259,36 @@ def main():
                 "notes": f"Aggregated display edge for {rec_count} documented maritime vessel voyage{'s' if rec_count > 1 else ''} between {orig_name} and {dest_name}."
             }
         })
+
+    # 1. ports.geojson (compiled after routes so place_to_facets reflects connected cargo manifests)
+    ports_geojson = {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "id": p["id"],
+                "geometry": {
+                    "type": "Point",
+                    "coordinates": p["coordinates"]
+                },
+                "properties": {
+                    "id": p["id"],
+                    "canonical_name": p["canonical_name"],
+                    "raw_source_name": p.get("raw_source_name", p["canonical_name"]),
+                    "endonym": p.get("endonym"),
+                    "attestations": p.get("attestations", []),
+                    "region": p.get("region", ""),
+                    "geographic_precision": p.get("geographic_precision", "populated_place"),
+                    "geometry_provenance": p.get("geometry_provenance", "modern_navigation_reference_coordinate"),
+                    "commodity_facets": sorted(place_to_facets.get(p["id"], set())),
+                    "commodity_year_tokens": sorted(place_to_tokens.get(p["id"], set())),
+                    "source_assertion_ids": p.get("source_assertion_ids", []),
+                    "notes": p.get("notes", "")
+                }
+            }
+            for p in places
+        ]
+    }
 
     routes_geojson = {
         "type": "FeatureCollection",

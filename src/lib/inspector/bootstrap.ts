@@ -1,5 +1,6 @@
 import type { Selection } from "../domain/types";
 import { CURRENT_SELECTION_FOCUS_EVENT, getSelectionTrigger } from "../map/interactionState";
+import { commodityFilterStore } from "../state/commodityFilter";
 import { selectionStore } from "../state/selection";
 import { timeFilterStore } from "../state/timeFilter";
 import { selectionValidatorFromIds, startNavigationState } from "../state/navigation";
@@ -78,25 +79,32 @@ window.addEventListener("keydown", (event) => {
 // Existing review hooks share the exact same stores as native interactions.
 (window as any).__CC_SELECTION_STORE__ = selectionStore;
 (window as any).__CC_TIME_FILTER_STORE__ = timeFilterStore;
+(window as any).__CC_COMMODITY_FILTER_STORE__ = commodityFilterStore;
 window.addEventListener("cc:test-select", ((event: CustomEvent<Selection>) => {
   if (event.detail) selectionStore.set(event.detail);
 }) as EventListener, { signal });
 window.addEventListener("cc:test-filter-time", ((event: CustomEvent<Parameters<typeof timeFilterStore.set>[0]>) => {
   if (event.detail) timeFilterStore.set(event.detail);
 }) as EventListener, { signal });
+window.addEventListener("cc:test-filter-commodity", ((event: CustomEvent<Parameters<typeof commodityFilterStore.set>[0]>) => {
+  if (event.detail) commodityFilterStore.set(event.detail);
+}) as EventListener, { signal });
 
 const index = JSON.parse(document.querySelector("[data-published-selection-ids]")?.textContent || "{}") as PublishedSelectionIds;
 const current = selectionStore.get();
 const currentPeriod = timeFilterStore.get().id;
+const currentCommodity = commodityFilterStore.get().id;
 const stopNavigation = startNavigationState({
   browser: window,
   selection: selectionStore,
   timeFilter: timeFilterStore,
+  commodityFilter: commodityFilterStore,
   isSupported: selectionValidatorFromIds(index),
   onRestore: () => window.dispatchEvent(new Event("cc:navigation-restored")),
-  pendingState: current || currentPeriod !== "all" ? {
+  pendingState: current || currentPeriod !== "all" || currentCommodity !== "all" ? {
     ...(current ? { selection: current } : {}),
     ...(currentPeriod !== "all" ? { period: currentPeriod } : {}),
+    ...(currentCommodity !== "all" ? { commodity: currentCommodity } : {}),
   } : undefined,
 });
 showPendingSelection(selectionStore.get());

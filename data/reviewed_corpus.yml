@@ -1,8 +1,8 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 1.9.0
-  reviewed_at: '2026-12-05'
+  version: 2.0.0
+  reviewed_at: '2026-12-06'
   review_status: reviewed_for_publication
 sources:
 - id: src_imlm_ukda_852135
@@ -16543,14 +16543,21 @@ places:
   region: Greater Antilles
   geographic_precision: colony_or_island
   coordinates:
-  - -69.9312
-  - 18.4861
+  - -72.5333
+  - 18.5108
   geometry_provenance: modern_generalized_navigation_reference
-  notes: Caribbean colonial reference recorded as voyage origin for IMLM Ship 1245
-    and 1993.
+  notes: French colonial reference on western Hispaniola (generalized navigation reference
+    at Léogâne / Gulf of Gonâve coast, early colonial seat of Saint-Domingue during
+    1694–1711), recorded across French La Rochelle and Nantes voyages in IMLM Ships
+    1245, 1394, 1407, 1678, 1993, and 2073; kept distinct from Spanish Santo Domingo
+    (place_santo_domingo) on southeastern Hispaniola.
   source_assertion_ids:
   - ast_1245_voyage
+  - ast_1394_voyage
+  - ast_1407_voyage
+  - ast_1678_voyage
   - ast_1993_voyage
+  - ast_2073_voyage
 - id: place_martinique
   canonical_name: Martinique
   raw_source_name: Martinicoe in the West Indies
