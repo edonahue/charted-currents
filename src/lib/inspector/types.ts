@@ -100,6 +100,11 @@ export interface InspectorDom {
     privateeringPetition: HTMLElement | null;
     privateeringUpstreamNote: HTMLElement | null;
     privateeringEvidenceBtn: HTMLButtonElement | null;
+    afterlifeSection: HTMLElement | null;
+    lossList: HTMLElement | null;
+    wreckList: HTMLElement | null;
+    objectsWrap: HTMLElement | null;
+    objectsList: HTMLElement | null;
   };
   event: {
     date: HTMLElement | null;
@@ -134,6 +139,8 @@ export interface InspectorDom {
     sampleCoverage: HTMLElement | null;
     notes: HTMLElement | null;
     vesselsList: HTMLElement | null;
+    lossesWrap: HTMLElement | null;
+    lossesList: HTMLElement | null;
     portsWrap: HTMLElement | null;
     portsList: HTMLElement | null;
     citation: HTMLElement | null;

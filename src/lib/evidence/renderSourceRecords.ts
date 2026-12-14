@@ -92,6 +92,10 @@ export function renderSourceRecords(
         return "Recorded merchant vessels (Nº DE MERCANTES)";
       case "INCIDENCIAS":
         return "Recorded voyage note (INCIDENCIAS)";
+      case "TIPO DE INCIDENCIA":
+        return "Incident type key (TIPO DE INCIDENCIA)";
+      case "recorded_incident_type_label":
+        return "Resolved incident classification (INCIDENCIA)";
       case "ShipName":
         return "Recorded vessel name (ShipName)";
       case "ShipJournBegin_End":
@@ -112,6 +116,14 @@ export function renderSourceRecords(
       case "archival_catalogue_title":
       case "archival_finding_aid_title":
         return "Archival finding-aid title";
+      case "loss_circumstances":
+        return "Recorded vessel loss & aftermath";
+      case "archaeological_site_account":
+        return "Archaeological preserve interpretation";
+      case "preserve_location_summary":
+        return "Published preserve location boundary";
+      case "location_policy":
+        return "Published coordinate policy";
       default:
         return field.replace(/_/g, " ");
     }
@@ -187,6 +199,7 @@ export function renderSourceRecords(
       field === "AÑO" ||
       field === "FLOTA" ||
       field === "INCIDENCIAS" ||
+      field === "TIPO DE INCIDENCIA" ||
       field === "tipoMercancia" ||
       field === "tipoMedida" ||
       field === "recorded_commodity_label" ||
@@ -209,7 +222,10 @@ export function renderSourceRecords(
       field === "place_mapping" ||
       field === "petition_date" ||
       field === "salvage_petition" ||
-      field === "vessel_recapture"
+      field === "vessel_recapture" ||
+      field === "loss_circumstances" ||
+      field === "archaeological_site_account" ||
+      field === "preserve_location_summary"
     ) {
       if (ast.raw_value !== undefined && ast.raw_value !== null && String(ast.raw_value).length > 0) {
         return String(ast.raw_value);

@@ -17,8 +17,8 @@
 - [x] define field/component-level rights storage (Completed in Packet 17: structured `component_rights` on all 12 sources + validator/negative-test enforcement);
 - [x] scope `"St Domingo"` alias disambiguation in `data/mapping/place_aliases.yml` by vessel/imperial context if future non-French HCA 32 records refer to Spanish Santo Domingo, and review moving `place_st_domingo`'s reference coordinate from eastern Hispaniola toward western Hispaniola (e.g., Léogâne / Petit-Goâve / Cap-Français) for cleaner spatial separation from `place_santo_domingo` (Completed in Packet 28 / `CORR-20261206-01`: `place_st_domingo` updated to Léogâne / western Hispaniola `[-72.5333, 18.5108]` and bare `"St Domingo"` moved to `context_scoped_aliases` requiring French Atlantic context);
 - [x] audit and issue formal `CORRECTIONS_POLICY.md` corrections for pre-Packet-16 Phase 1 legacy IMLM `crew_occurrences` (Completed in Packet 20 / `CORR-20261204-01`: full 63-row audit identified and replaced all 22 mismatched legacy Phase 1 `crew_occurrences` across 13 ships with exact pinned `Crew.csv` rows + `tests/test_imlm_crew_fidelity.py`);
-- when material-afterlife work begins, formalize `ship_loss_event`, `wreck_site`, `ship_wreck_resolution`, `archaeological_investigation`, `museum_object`, and custody/ownership distinctions;
-- ensure wreck geometry supports separate private/source precision and public/generalized/withheld precision.
+- [x] when material-afterlife work begins, formalize `ship_loss_event`, `wreck_site`, `ship_wreck_resolution`, `archaeological_investigation`, `museum_object`, and custody/ownership distinctions (Completed in Packet 35 via `docs/SHIP_LOSS_AND_MATERIAL_AFTERLIFE_MODEL.md` & `scripts/validate-published-data.mjs`);
+- [x] ensure wreck geometry supports separate private/source precision and public/generalized/withheld precision (Completed in Packet 35: `publication_precision` enum, mandatory `publication_geometry: null` on `named_area_only`/`withheld_sensitive`, and negative Tests 42–43);
 
 ## Design
 - [x] curate 10–20 period maps as visual reference board (Completed in Packet 8);
@@ -26,7 +26,7 @@
 - extend the chart comparison with reviewed cutlines, independently evaluated registration and scale-appropriate sheets as outlined in the [Living Atlas chart comparison study](LIVING_ATLAS_CHART_COMPARISON.md);
 - choose typography from actual screen comps;
 - create original Charted Currents design tokens;
-- later prototype a restrained `Fate & material evidence` inspector section rather than a global treasure-wreck layer;
+- [x] later prototype a restrained `Fate & material evidence` inspector section rather than a global treasure-wreck layer (Completed in Packet 35 via `src/lib/inspector/renderAfterlife.ts` & `EntityInspector.astro`);
 - [x] address `.inspector-dataset-context-badge` color contrast in future design pass to eliminate baseline ratchet exception (Completed in Product Polish Interstitial 1 with `--cc-ink-soft`, achieving 5.83:1 contrast and zero axe-core violations);
 - [x] research more compelling and historically accurate maritime sailing-line representations on the map (Completed Tier 1/Tier 2 in Packet 34 via `docs/SAILING_LINE_RESEARCH.md` and `src/lib/map/sailingLanes.ts`: schematic open-water sea-lane corridors using project-selected cartographic heuristics, centripetal Catmull-Rom smoothing with coastal-clearance guard, bidirectional/corridor dispersion, selection-only static midpoint chevrons, and `Sea lanes` / `Direct chords` toggle keeping `public/data/routes.geojson` at `endpoints_only` / `is_track_observed: false`; secondary historical sailing-practice synthesis and Phase 5 logbook-observed / Class F reconstructions remain deferred);
 
@@ -41,7 +41,7 @@
 - investigate Urca de Lima / 1715 fleet only as useful to actual corpus connections, not as a standalone treasure-fleet feature;
 - never publish sensitive archaeological coordinates merely because a research source exposes them;
 - evaluate sailing-line accuracy distinctions alongside secondary historical scholarship on trade-wind gyres, the Gulf Stream, and Spanish/English/Dutch/French convoy lanes before adopting any schematic curvature or directional styling;
-- consider how to record major shipwrecks and multi-vessel fleet losses — including Spanish treasure fleets wrecked off the Florida Keys and Florida Atlantic coast (e.g., 1622 *Tierra Firme* / *Atocha*–*Santa Margarita*, 1715 Plate Fleet / *Urca de Lima*, and 1733 New Spain *Flota*):
+- [x] consider how to record major shipwrecks and multi-vessel fleet losses — including Spanish treasure fleets wrecked off the Florida Keys and Florida Atlantic coast (e.g., 1622 *Tierra Firme* / *Atocha*–*Santa Margarita*, 1715 Plate Fleet / *Urca de Lima*, and 1733 New Spain *Flota*) — *(Architecture, dual-precision validator rules, 1622/1715/1733 staging discipline, and initial 1715 `Urca de Lima` + primary Crespo loss slice completed in Packet 35 via `docs/SHIP_LOSS_AND_MATERIAL_AFTERLIFE_MODEL.md`; future pre-1650/post-1730 chronological expansion & museum accession enrichment remain deferred)*:
   - link `ship_loss_event` to canonical `entities.convoys` and `ships` while keeping `wreck_site`, `ship_wreck_resolution`, `archaeological_investigation`, and `museum_object` entities strictly separate;
   - enforce dual spatial precision so sensitive archaeological wreck coordinates remain private/withheld (`docs/PUBLIC_PRIVATE_BOUNDARY.md` & `docs/CONTENT_AND_HISTORICAL_ETHICS.md`), surfacing only generalized regional/historical loss areas and archival/institutional references publicly;
   - preserve editorial tone (`Fate & material evidence` and convoy-loss provenance rather than treasure-hunting or gamified wreck layers).

@@ -542,5 +542,173 @@ function createTempDataCopy() {
   fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
+// Test 42: wreck_site with named_area_only or withheld_sensitive cannot publish non-null coordinates
+{
+  const tmpDir = createTempDataCopy();
+  const entities = JSON.parse(fs.readFileSync(path.join(tmpDir, "entities.json"), "utf8"));
+  const sources = JSON.parse(fs.readFileSync(path.join(tmpDir, "sources.json"), "utf8"));
+  const srId = sources.source_records[0].id;
+  const astId = sources.assertions[0].id;
+  entities.wreck_sites = [
+    {
+      id: "wreck_site_test_sensitive",
+      site_name: "Sensitive Site Test",
+      publication_precision: "named_area_only",
+      publication_geometry: [-80.3, 27.4],
+      public_location_summary: "Offshore Florida",
+      location_policy: "Area only",
+      managing_authority: "State of Florida",
+      source_record_id: srId,
+      assertion_ids: [astId],
+    },
+  ];
+  fs.writeFileSync(path.join(tmpDir, "entities.json"), JSON.stringify(entities));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when named_area_only wreck_site includes publication_geometry");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 43: wreck_site cannot contain forbidden private coordinate fields
+{
+  const tmpDir = createTempDataCopy();
+  const entities = JSON.parse(fs.readFileSync(path.join(tmpDir, "entities.json"), "utf8"));
+  const sources = JSON.parse(fs.readFileSync(path.join(tmpDir, "sources.json"), "utf8"));
+  entities.wreck_sites = [
+    {
+      id: "wreck_site_test_private",
+      site_name: "Private Coords Leak Test",
+      publication_precision: "withheld_sensitive",
+      publication_geometry: null,
+      observed_geometry_private_or_source: [-80.3, 27.4],
+      public_location_summary: "Withheld",
+      location_policy: "Withheld",
+      managing_authority: "State of Florida",
+      source_record_id: sources.source_records[0].id,
+      assertion_ids: [sources.assertions[0].id],
+    },
+  ];
+  fs.writeFileSync(path.join(tmpDir, "entities.json"), JSON.stringify(entities));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when wreck_site exposes observed_geometry_private_or_source");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 44: ship_loss_event referencing nonexistent ship_id fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const entities = JSON.parse(fs.readFileSync(path.join(tmpDir, "entities.json"), "utf8"));
+  const sources = JSON.parse(fs.readFileSync(path.join(tmpDir, "sources.json"), "utf8"));
+  entities.ship_loss_events = [
+    {
+      id: "loss_test_bad_ship",
+      ship_id: "ship_nonexistent_ghost",
+      loss_kind: "shipwreck",
+      evidence_state: "documented",
+      recorded_date_display: "1715",
+      reported_region_label: "Florida coast",
+      raw_incidence_text: "Wrecked",
+      source_record_id: sources.source_records[0].id,
+      assertion_ids: [sources.assertions[0].id],
+    },
+  ];
+  fs.writeFileSync(path.join(tmpDir, "entities.json"), JSON.stringify(entities));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when ship_loss_event references nonexistent ship_id");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 45: ship_wreck_resolution with invalid resolution_state fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const entities = JSON.parse(fs.readFileSync(path.join(tmpDir, "entities.json"), "utf8"));
+  const sources = JSON.parse(fs.readFileSync(path.join(tmpDir, "sources.json"), "utf8"));
+  entities.wreck_sites = [
+    {
+      id: "wreck_site_test_ok",
+      site_name: "Test Preserve",
+      publication_precision: "named_area_only",
+      publication_geometry: null,
+      public_location_summary: "Offshore Florida",
+      location_policy: "Area only",
+      managing_authority: "State of Florida",
+      source_record_id: sources.source_records[0].id,
+      assertion_ids: [sources.assertions[0].id],
+    },
+  ];
+  entities.ship_wreck_resolutions = [
+    {
+      id: "res_test_bad_state",
+      wreck_site_id: "wreck_site_test_ok",
+      ship_id: entities.ships[0].id,
+      resolution_state: "certain_guess",
+      evidence_basis: "Name match",
+      resolver: "test",
+      reviewed_at: "2026-12-14",
+      source_record_id: sources.source_records[0].id,
+      assertion_ids: [sources.assertions[0].id],
+    },
+  ];
+  fs.writeFileSync(path.join(tmpDir, "entities.json"), JSON.stringify(entities));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when ship_wreck_resolution has invalid resolution_state");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 46: museum_object with prohibited commercial valuation fields fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const entities = JSON.parse(fs.readFileSync(path.join(tmpDir, "entities.json"), "utf8"));
+  const sources = JSON.parse(fs.readFileSync(path.join(tmpDir, "sources.json"), "utf8"));
+  entities.museum_objects = [
+    {
+      id: "obj_test_treasure_price",
+      holding_institution: "Public Museum",
+      custody_note: "State repository loan",
+      accession_or_catalog_id: "ACC-1",
+      title: "Copper Kettle Fragment",
+      estimated_value: "$50,000",
+      source_record_id: sources.source_records[0].id,
+      assertion_ids: [sources.assertions[0].id],
+    },
+  ];
+  fs.writeFileSync(path.join(tmpDir, "entities.json"), JSON.stringify(entities));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when museum_object contains estimated_value");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 47: object_relation referencing nonexistent target_id fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const entities = JSON.parse(fs.readFileSync(path.join(tmpDir, "entities.json"), "utf8"));
+  const sources = JSON.parse(fs.readFileSync(path.join(tmpDir, "sources.json"), "utf8"));
+  entities.museum_objects = [
+    {
+      id: "obj_test_valid",
+      holding_institution: "Public Museum",
+      custody_note: "State repository loan",
+      accession_or_catalog_id: "ACC-2",
+      title: "Ship Bell Fragment",
+      source_record_id: sources.source_records[0].id,
+      assertion_ids: [sources.assertions[0].id],
+    },
+  ];
+  entities.object_relations = [
+    {
+      id: "rel_test_dangling_target",
+      object_id: "obj_test_valid",
+      relation_kind: "recovered_from_wreck_site",
+      target_id: "wreck_site_nonexistent",
+      evidence_state: "documented",
+      source_record_id: sources.source_records[0].id,
+      assertion_ids: [sources.assertions[0].id],
+    },
+  ];
+  fs.writeFileSync(path.join(tmpDir, "entities.json"), JSON.stringify(entities));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when object_relation references nonexistent target_id");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
 console.log(`\nNegative Test Summary: ${passedTests} passed, ${failedTests} failed.`);
 process.exit(failedTests > 0 ? 1 : 0);

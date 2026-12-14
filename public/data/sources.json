@@ -272,6 +272,27 @@
           "notes": "Digitized TNA HCA 32 scans carry an institutional non-commercial use restriction; linked via persistent hdl.handle.net handles and never hosted locally."
         }
       ]
+    },
+    {
+      "id": "src_nps_urca_de_lima",
+      "title": "Urca De Lima Shipwreck (U.S. National Park Service)",
+      "creator": "U.S. National Park Service (Department of the Interior)",
+      "holding_institution": "National Park Service, U.S. Department of the Interior",
+      "stable_identifier": "NPS /urcadelima.htm",
+      "item_url": "https://www.nps.gov/articles/urcadelima.htm",
+      "rights_posture": "public_domain",
+      "public_use_basis": "open_public_domain_us_federal",
+      "attribution_required": true,
+      "credit_line": "National Park Service, U.S. Department of the Interior, Urca De Lima Shipwreck (https://www.nps.gov/articles/urcadelima.htm).",
+      "notes": "Public-domain U.S. Federal Government heritage interpretation retrieved 2026-12-14 (SHA-256 3f4a45f781632c392d1d3a715ac2ea6d08acf78dc3ad950eb813e7ac84a646fc). Authority-published preserve area only (Offshore north of Pepper Beach Park near Fort Pierce, Florida); exact coordinates omitted from public dataset.",
+      "component_rights": [
+        {
+          "component": "institutional_heritage_record",
+          "rights_state": "public_domain",
+          "hosting_policy": "publish_derived",
+          "notes": "Public-domain U.S. National Park Service heritage text inspected directly; third-party photography excluded."
+        }
+      ]
     }
   ],
   "source_records": [
@@ -5884,6 +5905,73 @@
       "native_identifier": "4513",
       "parent_ship_record_id": "sr_crespo_navio_5888",
       "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_flota_10",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_fleet_record",
+      "native_identifier": "10",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Política Española y Comercio Colonial. / Walker, G. p. 281 ; A.G.I.: Contratación, 1274 ; 1275 ; Memorias históricas…/ Antúnez y Acevedo, R. Apendice VII"
+    },
+    {
+      "id": "sr_crespo_flota_18",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_fleet_record",
+      "native_identifier": "18",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Política Española y Comercio Colonial. / Walker, G. p. 282 ; Cádiz y El Atlántico…/García-Baquero G., A. Vol. 1, p. 278 ; Incroyables gazettes et fabuleux…/Morineau, M. p. 360"
+    },
+    {
+      "id": "sr_crespo_navio_1607",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "1607",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1300, N.1"
+    },
+    {
+      "id": "sr_crespo_navio_6664",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "6664",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1274, N.2"
+    },
+    {
+      "id": "sr_crespo_navio_6666",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "6666",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1275, N.1"
+    },
+    {
+      "id": "sr_crespo_navio_7791",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "7791",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "A.G.S.: Estado 8387, fol. 218 (Klooster, W.W.)"
+    },
+    {
+      "id": "sr_crespo_navio_7897",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "7897",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "G.A.A.: NA 2793/47V-50 ; NA 1135/398-399 (Klooster, W.W.)"
+    },
+    {
+      "id": "sr_nps_urca_de_lima_article",
+      "source_id": "src_nps_urca_de_lima",
+      "record_type": "institutional_heritage_article",
+      "native_identifier": "urcadelima.htm",
+      "inspection_state": "digital_content_inspected",
+      "record_url": "https://www.nps.gov/articles/urcadelima.htm"
     }
   ],
   "assertions": [
@@ -28880,6 +28968,372 @@
       "derivation_method": "relational_join_via_TIPOMEDIDA",
       "source_assertion_id": "ast_crespo_merc_4513_meas",
       "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_flota_10_compound",
+      "source_record_id": "sr_crespo_flota_10",
+      "field": "fleet_compound_description",
+      "raw_value": "Flota (Juan de Ubilla)"
+    },
+    {
+      "id": "ast_crespo_flota_10_commander",
+      "source_record_id": "sr_crespo_flota_10",
+      "field": "fleet_commander",
+      "derived_value": "Juan de Ubilla",
+      "derivation_method": "regex_parenthetical_extraction",
+      "source_assertion_id": "ast_crespo_flota_10_compound"
+    },
+    {
+      "id": "ast_crespo_flota_10_origin",
+      "source_record_id": "sr_crespo_flota_10",
+      "field": "fleet_origin",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_flota_10_destination",
+      "source_record_id": "sr_crespo_flota_10",
+      "field": "fleet_destination",
+      "raw_value": "Veracruz"
+    },
+    {
+      "id": "ast_crespo_flota_10_year",
+      "source_record_id": "sr_crespo_flota_10",
+      "field": "fleet_year",
+      "raw_value": "1713"
+    },
+    {
+      "id": "ast_crespo_flota_18_compound",
+      "source_record_id": "sr_crespo_flota_18",
+      "field": "fleet_compound_description",
+      "raw_value": "Flota (Antonio Serrano, 1723)"
+    },
+    {
+      "id": "ast_crespo_flota_18_commander",
+      "source_record_id": "sr_crespo_flota_18",
+      "field": "fleet_commander",
+      "derived_value": "Antonio Serrano",
+      "derivation_method": "regex_parenthetical_extraction",
+      "source_assertion_id": "ast_crespo_flota_18_compound"
+    },
+    {
+      "id": "ast_crespo_flota_18_origin",
+      "source_record_id": "sr_crespo_flota_18",
+      "field": "fleet_origin",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_flota_18_destination",
+      "source_record_id": "sr_crespo_flota_18",
+      "field": "fleet_destination",
+      "raw_value": "Veracruz"
+    },
+    {
+      "id": "ast_crespo_flota_18_year",
+      "source_record_id": "sr_crespo_flota_18",
+      "field": "fleet_year",
+      "raw_value": "Partió el 9 de julio de 1723"
+    },
+    {
+      "id": "ast_crespo_flota_18_title",
+      "source_record_id": "sr_crespo_flota_18",
+      "field": "fleet_title",
+      "raw_value": "Flota de 1723"
+    },
+    {
+      "id": "ast_crespo_1607_name",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "San Francisco Javier"
+    },
+    {
+      "id": "ast_crespo_1607_year",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "AÑO",
+      "raw_value": "1723"
+    },
+    {
+      "id": "ast_crespo_1607_dep",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_1607_arr",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Nueva España"
+    },
+    {
+      "id": "ast_crespo_1607_tonnage",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "TONELAJE",
+      "raw_value": "225, 3/4"
+    },
+    {
+      "id": "ast_crespo_1607_master",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Carlos Anglada"
+    },
+    {
+      "id": "ast_crespo_1607_goods_summary",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "260 quintales de acero"
+    },
+    {
+      "id": "ast_crespo_1607_fuente",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "FUENTE",
+      "raw_value": "La pugna entre el Consulado…/García-Mauriño Mundi, M. p. 150, 170 ; A.G.I.: CONTRATACION, 1300, N.1"
+    },
+    {
+      "id": "ast_crespo_1607_incidencias",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "INCIDENCIAS",
+      "raw_value": "Sus Restos se utilizaron para contruir un nuevo San Francisco Javier, [La Paloma Indiana]"
+    },
+    {
+      "id": "ast_crespo_1607_inc_fk",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "TIPO DE INCIDENCIA",
+      "raw_value": "26",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1607_inc_label",
+      "source_record_id": "sr_crespo_navio_1607",
+      "field": "recorded_incident_type_label",
+      "derived_value": "ENCALLADO",
+      "derivation_method": "relational_join_via_INCIDENCIA",
+      "source_assertion_id": "ast_crespo_1607_inc_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_6664_name",
+      "source_record_id": "sr_crespo_navio_6664",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Nuestra Señora de la Regla, San dimas y San Francisco Javier"
+    },
+    {
+      "id": "ast_crespo_6664_year",
+      "source_record_id": "sr_crespo_navio_6664",
+      "field": "AÑO",
+      "raw_value": "1712"
+    },
+    {
+      "id": "ast_crespo_6664_dep",
+      "source_record_id": "sr_crespo_navio_6664",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_6664_arr",
+      "source_record_id": "sr_crespo_navio_6664",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Nueva España"
+    },
+    {
+      "id": "ast_crespo_6664_master",
+      "source_record_id": "sr_crespo_navio_6664",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Antonio Potflis"
+    },
+    {
+      "id": "ast_crespo_6664_fuente",
+      "source_record_id": "sr_crespo_navio_6664",
+      "field": "FUENTE",
+      "raw_value": "A.G.I.: CONTRATACION, 1274, N.2"
+    },
+    {
+      "id": "ast_crespo_6664_incidencias",
+      "source_record_id": "sr_crespo_navio_6664",
+      "field": "INCIDENCIAS",
+      "raw_value": "Capitana de la Flota de Juan de Ubilla"
+    },
+    {
+      "id": "ast_crespo_6666_name",
+      "source_record_id": "sr_crespo_navio_6666",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Santísima Trinidad"
+    },
+    {
+      "id": "ast_crespo_6666_year",
+      "source_record_id": "sr_crespo_navio_6666",
+      "field": "AÑO",
+      "raw_value": "1712"
+    },
+    {
+      "id": "ast_crespo_6666_dep",
+      "source_record_id": "sr_crespo_navio_6666",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_6666_arr",
+      "source_record_id": "sr_crespo_navio_6666",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Nueva España"
+    },
+    {
+      "id": "ast_crespo_6666_tonnage",
+      "source_record_id": "sr_crespo_navio_6666",
+      "field": "TONELAJE",
+      "raw_value": "302"
+    },
+    {
+      "id": "ast_crespo_6666_master",
+      "source_record_id": "sr_crespo_navio_6666",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Juan Antonio Laviosa"
+    },
+    {
+      "id": "ast_crespo_6666_fuente",
+      "source_record_id": "sr_crespo_navio_6666",
+      "field": "FUENTE",
+      "raw_value": "A.G.I.: CONTRATACION, 1275, N.1"
+    },
+    {
+      "id": "ast_crespo_7791_name",
+      "source_record_id": "sr_crespo_navio_7791",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "El León Rojo"
+    },
+    {
+      "id": "ast_crespo_7791_year",
+      "source_record_id": "sr_crespo_navio_7791",
+      "field": "AÑO",
+      "raw_value": "1660/1661"
+    },
+    {
+      "id": "ast_crespo_7791_dep",
+      "source_record_id": "sr_crespo_navio_7791",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_7791_arr",
+      "source_record_id": "sr_crespo_navio_7791",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Campeche"
+    },
+    {
+      "id": "ast_crespo_7791_fuente",
+      "source_record_id": "sr_crespo_navio_7791",
+      "field": "FUENTE",
+      "raw_value": "A.G.S.: Estado 8387, fol. 218 (Klooster, W.W.)"
+    },
+    {
+      "id": "ast_crespo_7791_incidencias",
+      "source_record_id": "sr_crespo_navio_7791",
+      "field": "INCIDENCIAS",
+      "raw_value": "Se incendió totalmente en el puerto de Campeche. No pudo ser reparado."
+    },
+    {
+      "id": "ast_crespo_7791_inc_fk",
+      "source_record_id": "sr_crespo_navio_7791",
+      "field": "TIPO DE INCIDENCIA",
+      "raw_value": "12",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7791_inc_label",
+      "source_record_id": "sr_crespo_navio_7791",
+      "field": "recorded_incident_type_label",
+      "derived_value": "INCENDIO",
+      "derivation_method": "relational_join_via_INCIDENCIA",
+      "source_assertion_id": "ast_crespo_7791_inc_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_7897_name",
+      "source_record_id": "sr_crespo_navio_7897",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Charitas (De)"
+    },
+    {
+      "id": "ast_crespo_7897_year",
+      "source_record_id": "sr_crespo_navio_7897",
+      "field": "AÑO",
+      "raw_value": "1660"
+    },
+    {
+      "id": "ast_crespo_7897_dep",
+      "source_record_id": "sr_crespo_navio_7897",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "La Guaira"
+    },
+    {
+      "id": "ast_crespo_7897_arr",
+      "source_record_id": "sr_crespo_navio_7897",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Texel"
+    },
+    {
+      "id": "ast_crespo_7897_fuente",
+      "source_record_id": "sr_crespo_navio_7897",
+      "field": "FUENTE",
+      "raw_value": "G.A.A.: NA 2793/47V-50 ; NA 1135/398-399 (Klooster, W.W.)"
+    },
+    {
+      "id": "ast_crespo_7897_incidencias",
+      "source_record_id": "sr_crespo_navio_7897",
+      "field": "INCIDENCIAS",
+      "raw_value": "Perdido en las cercanías de Texel"
+    },
+    {
+      "id": "ast_crespo_7897_inc_fk",
+      "source_record_id": "sr_crespo_navio_7897",
+      "field": "TIPO DE INCIDENCIA",
+      "raw_value": "20",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_7897_inc_label",
+      "source_record_id": "sr_crespo_navio_7897",
+      "field": "recorded_incident_type_label",
+      "derived_value": "PERDIDO-EXTRAVIADO",
+      "derivation_method": "relational_join_via_INCIDENCIA",
+      "source_assertion_id": "ast_crespo_7897_inc_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_nps_urca_name",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "field": "ship_name",
+      "raw_value": "Urca de Lima"
+    },
+    {
+      "id": "ast_nps_urca_voyage",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "field": "published_account",
+      "raw_value": "The Urca de Lima is a wooden-hulled sailing ship that was part of a Spanish plate flota (feet). It sank off the east coast of Florida in 1715 during a hurricane. The vessel is flat-bottomed and round-bellied-- perfect for transporting goods across the Atlantic. The eleven vessels of the merchant convy were traveling from Havana, Cuba to Spain loaded with products from Mexico and Manilla. These products included vanilla, chocolate, and incense. While there was no royal treasure onboard, the Urca de Lima did contain private chests of silver. After it was grounded by the storm, the Urca de Lima was one of the first vessels to be salvaged by the Spanish. The Spanish then burned the hull to the waterline to hide its location from English freebooters."
+    },
+    {
+      "id": "ast_nps_urca_loss",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "field": "loss_circumstances",
+      "raw_value": "It sank off the east coast of Florida in 1715 during a hurricane. ... After it was grounded by the storm, the Urca de Lima was one of the first vessels to be salvaged by the Spanish. The Spanish then burned the hull to the waterline to hide its location from English freebooters."
+    },
+    {
+      "id": "ast_nps_urca_site",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "field": "archaeological_site_account",
+      "raw_value": "The Urca de Lima was rediscovered in 1928. For the next 50 years the wreck was heavily salvaged. In the 1980s, the state of Florida stopped issuing salvage permits on the Urca de Lima and opened the wreck to the public. It was the state's first Underwater Archaeological Preserve. To recreate a visual sense of the original wreck, five cement replicas of cannons and an anchor were positioned around the wreck. All that remains of the ship is the 100 foot by 50 foot ballast mound which covers the hull timbers. Bottom sediments constantly cover and uncovers the vessel as a result of wave action, storms, and currents. The remains of the Urca de Lima are significant because the ship is well-preserved and is the only surviving wreck from that 1715 flota. The Urca de Lima is in good condition and has stabilized, reaching a state of equilibrium with its environment."
+    },
+    {
+      "id": "ast_nps_urca_preserve",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "field": "preserve_location_summary",
+      "raw_value": "The Urca De Lima is located 200 yards offshore in 10-15 ft. of water about 1,000 yards north of Pepper Beach Park near Fort Pierce with its axis pointing from the northeast to the southwest. ... The shipwreck is located within a Florida Underwater Archaeological Preserve"
+    },
+    {
+      "id": "ast_nps_urca_preserve_policy",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "field": "location_policy",
+      "derived_value": "Named area only; exact coordinates omitted from public artifacts",
+      "derivation_method": "heritage_coordinate_withholding_policy",
+      "source_assertion_id": "ast_nps_urca_preserve"
     }
   ]
 }

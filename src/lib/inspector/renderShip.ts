@@ -1,4 +1,5 @@
 import { bindEvidenceButton, createRelationshipRow, pluralizeMeasure } from "./formatters";
+import { renderShipAfterlifeSection } from "./renderAfterlife";
 import type { InspectorContext } from "./types";
 
 /** Populate the documented vessel inspector view. */
@@ -418,6 +419,8 @@ export function renderShipView(shipId: string, ctx: InspectorContext): void {
     }
   }
 
+  renderShipAfterlifeSection(ship, dom.ship, entities, sources);
+
   if (dom.ship.provenanceTitle) {
     const primarySrc = sources?.sources.find((s) => s.id === primarySourceId);
     if (primarySourceId === "src_imlm_ukda_852135") {
@@ -450,6 +453,9 @@ export function renderShipView(shipId: string, ctx: InspectorContext): void {
       }
     } else if (sr?.source_id === "src_na_2_22_24_sailing_letters") {
       dom.ship.upstreamRef.textContent = "Upstream Archive: TNA High Court of Admiralty Prize Papers (via Nationaal Archief)";
+    } else if (sr?.source_id === "src_nps_urca_de_lima") {
+      dom.ship.upstreamRef.textContent =
+        "Public-Domain Heritage Interpretation: U.S. National Park Service / Florida Underwater Archaeological Preserve";
     } else {
       dom.ship.upstreamRef.textContent = "Upstream Archive: TNA High Court of Admiralty Prize Papers";
     }
@@ -518,8 +524,9 @@ export function renderShipView(shipId: string, ctx: InspectorContext): void {
       }
 
       if (unroutedOrigin) {
+        const originRole = shipOcc?.recorded_origin_place_id ? "Recorded Origin" : "Voyage Origin";
         dom.ship.connectionsList.appendChild(
-          createRelationshipRow("LOCATION", "Recorded Origin", unroutedOrigin.canonical_name, "port", unroutedOrigin.id, selectConnection),
+          createRelationshipRow("LOCATION", originRole, unroutedOrigin.canonical_name, "port", unroutedOrigin.id, selectConnection),
         );
       }
 

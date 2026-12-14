@@ -67,7 +67,55 @@ const VALID_RIGHTS_COMPONENTS = new Set([
   "cartographic_raster",
   "archival_manuscript",
   "published_transcription",
+  "institutional_heritage_record",
 ]);
+
+const VALID_LOSS_KINDS = new Set([
+  "shipwreck",
+  "grounding",
+  "hurricane_loss",
+  "fire",
+  "sunk",
+  "missing",
+  "abandoned",
+  "destroyed",
+]);
+
+const VALID_PUBLICATION_PRECISIONS = new Set([
+  "exact_public",
+  "generalized_public",
+  "named_area_only",
+  "withheld_sensitive",
+]);
+
+const VALID_WRECK_RESOLUTION_STATES = new Set([
+  "documented_identity",
+  "probable_match",
+  "unresolved",
+  "rejected_match",
+]);
+
+const VALID_OBJECT_RELATION_KINDS = new Set([
+  "recovered_from_wreck_site",
+  "associated_with_ship",
+  "depicts_ship",
+  "commemorates_ship",
+  "document_from_or_about_ship",
+]);
+
+const FORBIDDEN_WRECK_PRIVATE_KEYS = [
+  "observed_geometry_private_or_source",
+  "private_coordinates",
+  "master_site_file_coords",
+  "exact_coordinates",
+];
+
+const FORBIDDEN_VALUATION_KEYS = [
+  "estimated_value",
+  "treasure_value",
+  "auction_value",
+  "market_value",
+];
 
 const VALID_COMPONENT_RIGHTS_STATES = new Set([
   "cc0_public_domain",
@@ -423,6 +471,128 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     }
   }
 
+  // Ship-loss events, wreck sites, resolutions, investigations, museum objects & object relations
+  const lossEventIds = new Set();
+  for (const ev of entities.ship_loss_events || []) {
+    assert(typeof ev.id === "string" && ev.id.length > 0, "ship_loss_event missing id");
+    assert(!lossEventIds.has(ev.id), `Duplicate ship_loss_event ID: ${ev.id}`);
+    lossEventIds.add(ev.id);
+    assert(shipIds.has(ev.ship_id), `ship_loss_event ${ev.id} references nonexistent ship_id ${ev.ship_id}`);
+    if (ev.convoy_id != null) {
+      assert(convoyIds.has(ev.convoy_id), `ship_loss_event ${ev.id} references nonexistent convoy_id ${ev.convoy_id}`);
+    }
+    if (ev.reported_place_id != null) {
+      assert(placeIds.has(ev.reported_place_id), `ship_loss_event ${ev.id} references nonexistent reported_place_id ${ev.reported_place_id}`);
+    }
+    assert(VALID_LOSS_KINDS.has(ev.loss_kind), `ship_loss_event ${ev.id} has invalid loss_kind: ${ev.loss_kind}`);
+    assert(["documented", "probable_match", "reconstructed", "contextual"].includes(ev.evidence_state), `ship_loss_event ${ev.id} has invalid evidence_state: ${ev.evidence_state}`);
+    assert(typeof ev.recorded_date_display === "string" && ev.recorded_date_display.length > 0, `ship_loss_event ${ev.id} missing recorded_date_display`);
+    assert(typeof ev.reported_region_label === "string" && ev.reported_region_label.length > 0, `ship_loss_event ${ev.id} missing reported_region_label`);
+    assert(typeof ev.raw_incidence_text === "string" && ev.raw_incidence_text.length > 0, `ship_loss_event ${ev.id} missing raw_incidence_text`);
+    assert(sourceRecordIds.has(ev.source_record_id), `ship_loss_event ${ev.id} references nonexistent source_record_id ${ev.source_record_id}`);
+    assert(Array.isArray(ev.assertion_ids) && ev.assertion_ids.length > 0, `ship_loss_event ${ev.id} missing assertion_ids`);
+    for (const astId of ev.assertion_ids || []) {
+      assert(assertionIds.has(astId), `ship_loss_event ${ev.id} references nonexistent assertion ${astId}`);
+    }
+  }
+
+  const wreckSiteIds = new Set();
+  for (const ws of entities.wreck_sites || []) {
+    assert(typeof ws.id === "string" && ws.id.length > 0, "wreck_site missing id");
+    assert(!wreckSiteIds.has(ws.id), `Duplicate wreck_site ID: ${ws.id}`);
+    wreckSiteIds.add(ws.id);
+    assert(typeof ws.site_name === "string" && ws.site_name.length > 0, `wreck_site ${ws.id} missing site_name`);
+    assert(typeof ws.managing_authority === "string" && ws.managing_authority.length > 0, `wreck_site ${ws.id} missing managing_authority`);
+    assert(typeof ws.location_policy === "string" && ws.location_policy.length > 0, `wreck_site ${ws.id} missing location_policy`);
+    assert(typeof ws.public_location_summary === "string" && ws.public_location_summary.length > 0, `wreck_site ${ws.id} missing public_location_summary`);
+    assert(VALID_PUBLICATION_PRECISIONS.has(ws.publication_precision), `wreck_site ${ws.id} invalid publication_precision: ${ws.publication_precision}`);
+    if (ws.publication_precision === "named_area_only" || ws.publication_precision === "withheld_sensitive") {
+      assert(ws.publication_geometry === null, `wreck_site ${ws.id} with publication_precision '${ws.publication_precision}' must publish null publication_geometry`);
+    }
+    for (const fk of FORBIDDEN_WRECK_PRIVATE_KEYS) {
+      assert(!(fk in ws), `wreck_site ${ws.id} contains prohibited private geometry field '${fk}'`);
+    }
+    for (const vk of FORBIDDEN_VALUATION_KEYS) {
+      assert(!(vk in ws), `wreck_site ${ws.id} contains prohibited valuation field '${vk}'`);
+    }
+    assert(sourceRecordIds.has(ws.source_record_id), `wreck_site ${ws.id} references nonexistent source_record_id ${ws.source_record_id}`);
+    assert(Array.isArray(ws.assertion_ids) && ws.assertion_ids.length > 0, `wreck_site ${ws.id} missing assertion_ids`);
+    for (const astId of ws.assertion_ids || []) {
+      assert(assertionIds.has(astId), `wreck_site ${ws.id} references nonexistent assertion ${astId}`);
+    }
+  }
+
+  const wreckResIds = new Set();
+  for (const res of entities.ship_wreck_resolutions || []) {
+    assert(typeof res.id === "string" && res.id.length > 0, "ship_wreck_resolution missing id");
+    assert(!wreckResIds.has(res.id), `Duplicate ship_wreck_resolution ID: ${res.id}`);
+    wreckResIds.add(res.id);
+    assert(wreckSiteIds.has(res.wreck_site_id), `ship_wreck_resolution ${res.id} references nonexistent wreck_site_id ${res.wreck_site_id}`);
+    assert(shipIds.has(res.ship_id), `ship_wreck_resolution ${res.id} references nonexistent ship_id ${res.ship_id}`);
+    assert(VALID_WRECK_RESOLUTION_STATES.has(res.resolution_state), `ship_wreck_resolution ${res.id} invalid resolution_state: ${res.resolution_state}`);
+    assert(typeof res.evidence_basis === "string" && res.evidence_basis.length > 0, `ship_wreck_resolution ${res.id} missing evidence_basis`);
+    assert(typeof res.resolver === "string" && res.resolver.length > 0, `ship_wreck_resolution ${res.id} missing resolver`);
+    assert(typeof res.reviewed_at === "string" && res.reviewed_at.length > 0, `ship_wreck_resolution ${res.id} missing reviewed_at`);
+    assert(sourceRecordIds.has(res.source_record_id), `ship_wreck_resolution ${res.id} references nonexistent source_record_id ${res.source_record_id}`);
+    assert(Array.isArray(res.assertion_ids) && res.assertion_ids.length > 0, `ship_wreck_resolution ${res.id} missing assertion_ids`);
+    for (const astId of res.assertion_ids || []) {
+      assert(assertionIds.has(astId), `ship_wreck_resolution ${res.id} references nonexistent assertion ${astId}`);
+    }
+  }
+
+  const invIds = new Set();
+  for (const inv of entities.archaeological_investigations || []) {
+    assert(typeof inv.id === "string" && inv.id.length > 0, "archaeological_investigation missing id");
+    assert(!invIds.has(inv.id), `Duplicate archaeological_investigation ID: ${inv.id}`);
+    invIds.add(inv.id);
+    assert(wreckSiteIds.has(inv.wreck_site_id), `archaeological_investigation ${inv.id} references nonexistent wreck_site_id ${inv.wreck_site_id}`);
+    assert(typeof inv.investigation_kind === "string" && inv.investigation_kind.length > 0, `archaeological_investigation ${inv.id} missing investigation_kind`);
+    assert(typeof inv.date_range === "string" && inv.date_range.length > 0, `archaeological_investigation ${inv.id} missing date_range`);
+    assert(typeof inv.institution_or_team === "string" && inv.institution_or_team.length > 0, `archaeological_investigation ${inv.id} missing institution_or_team`);
+    assert(sourceRecordIds.has(inv.source_record_id), `archaeological_investigation ${inv.id} references nonexistent source_record_id ${inv.source_record_id}`);
+    assert(Array.isArray(inv.assertion_ids) && inv.assertion_ids.length > 0, `archaeological_investigation ${inv.id} missing assertion_ids`);
+    for (const astId of inv.assertion_ids || []) {
+      assert(assertionIds.has(astId), `archaeological_investigation ${inv.id} references nonexistent assertion ${astId}`);
+    }
+  }
+
+  const museumObjIds = new Set();
+  for (const obj of entities.museum_objects || []) {
+    assert(typeof obj.id === "string" && obj.id.length > 0, "museum_object missing id");
+    assert(!museumObjIds.has(obj.id), `Duplicate museum_object ID: ${obj.id}`);
+    museumObjIds.add(obj.id);
+    assert(typeof obj.holding_institution === "string" && obj.holding_institution.length > 0, `museum_object ${obj.id} missing holding_institution`);
+    assert(typeof obj.custody_note === "string" && obj.custody_note.length > 0, `museum_object ${obj.id} missing custody_note`);
+    assert(typeof obj.accession_or_catalog_id === "string" && obj.accession_or_catalog_id.length > 0, `museum_object ${obj.id} missing accession_or_catalog_id`);
+    assert(typeof obj.title === "string" && obj.title.length > 0, `museum_object ${obj.id} missing title`);
+    for (const vk of FORBIDDEN_VALUATION_KEYS) {
+      assert(!(vk in obj), `museum_object ${obj.id} contains prohibited valuation field '${vk}'`);
+    }
+    assert(sourceRecordIds.has(obj.source_record_id), `museum_object ${obj.id} references nonexistent source_record_id ${obj.source_record_id}`);
+    assert(Array.isArray(obj.assertion_ids) && obj.assertion_ids.length > 0, `museum_object ${obj.id} missing assertion_ids`);
+    for (const astId of obj.assertion_ids || []) {
+      assert(assertionIds.has(astId), `museum_object ${obj.id} references nonexistent assertion ${astId}`);
+    }
+  }
+
+  const objRelIds = new Set();
+  for (const rel of entities.object_relations || []) {
+    assert(typeof rel.id === "string" && rel.id.length > 0, "object_relation missing id");
+    assert(!objRelIds.has(rel.id), `Duplicate object_relation ID: ${rel.id}`);
+    objRelIds.add(rel.id);
+    assert(museumObjIds.has(rel.object_id), `object_relation ${rel.id} references nonexistent object_id ${rel.object_id}`);
+    assert(VALID_OBJECT_RELATION_KINDS.has(rel.relation_kind), `object_relation ${rel.id} invalid relation_kind: ${rel.relation_kind}`);
+    assert(
+      wreckSiteIds.has(rel.target_id) || shipIds.has(rel.target_id) || convoyIds.has(rel.target_id),
+      `object_relation ${rel.id} references nonexistent target_id ${rel.target_id}`
+    );
+    assert(sourceRecordIds.has(rel.source_record_id), `object_relation ${rel.id} references nonexistent source_record_id ${rel.source_record_id}`);
+    assert(Array.isArray(rel.assertion_ids) && rel.assertion_ids.length > 0, `object_relation ${rel.id} missing assertion_ids`);
+    for (const astId of rel.assertion_ids || []) {
+      assert(assertionIds.has(astId), `object_relation ${rel.id} references nonexistent assertion ${astId}`);
+    }
+  }
+
   for (const edge of entities.entity_resolution_edges || []) {
     const isShipEdge = shipOccIds.has(edge.occurrence_id);
     const isPersonEdge = personOccIds.has(edge.occurrence_id);
@@ -724,6 +894,24 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
   assert(manifest.counts.ships === entities.ships.length, "Manifest ships count mismatch");
   if (typeof manifest.counts.convoys === "number") {
     assert(manifest.counts.convoys === (entities.convoys || []).length, "Manifest convoys count mismatch");
+  }
+  if (typeof manifest.counts.ship_loss_events === "number") {
+    assert(manifest.counts.ship_loss_events === (entities.ship_loss_events || []).length, "Manifest ship_loss_events count mismatch");
+  }
+  if (typeof manifest.counts.wreck_sites === "number") {
+    assert(manifest.counts.wreck_sites === (entities.wreck_sites || []).length, "Manifest wreck_sites count mismatch");
+  }
+  if (typeof manifest.counts.ship_wreck_resolutions === "number") {
+    assert(manifest.counts.ship_wreck_resolutions === (entities.ship_wreck_resolutions || []).length, "Manifest ship_wreck_resolutions count mismatch");
+  }
+  if (typeof manifest.counts.archaeological_investigations === "number") {
+    assert(manifest.counts.archaeological_investigations === (entities.archaeological_investigations || []).length, "Manifest archaeological_investigations count mismatch");
+  }
+  if (typeof manifest.counts.museum_objects === "number") {
+    assert(manifest.counts.museum_objects === (entities.museum_objects || []).length, "Manifest museum_objects count mismatch");
+  }
+  if (typeof manifest.counts.object_relations === "number") {
+    assert(manifest.counts.object_relations === (entities.object_relations || []).length, "Manifest object_relations count mismatch");
   }
   assert(manifest.counts.routes === archivalRoutes.length, "Manifest routes count mismatch");
   assert(manifest.counts.display_edges === routes.features.length, "Manifest display_edges count mismatch");

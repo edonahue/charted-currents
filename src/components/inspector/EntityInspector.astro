@@ -317,6 +317,17 @@ const selectionIds = publishedSelectionIds(
           </button>
         </section>
 
+        <!-- Fate & Material Evidence (Packet 35) -->
+        <section class="inspector-section" data-ship-afterlife-section hidden aria-label="Fate and material evidence">
+          <p class="panel-kicker">Fate &amp; Material Evidence</p>
+          <div class="inspector-afterlife-stack" data-ship-loss-list></div>
+          <div class="inspector-afterlife-stack" data-ship-wreck-list></div>
+          <div data-ship-objects-wrap hidden>
+            <p class="panel-subkicker">Conserved Objects &amp; Repository Custody</p>
+            <div class="inspector-afterlife-stack" data-ship-objects-list></div>
+          </div>
+        </section>
+
         <!-- Ship Connections -->
         <section class="inspector-section" data-ship-connections-wrap hidden aria-label="Network connections">
           <p class="panel-kicker">Network Connections</p>
@@ -472,6 +483,11 @@ const selectionIds = publishedSelectionIds(
         <section class="inspector-section" aria-label="Constituent vessel records">
           <p class="panel-kicker">Reviewed Constituent Vessels</p>
           <div class="inspector-connections-list" data-convoy-vessels-list></div>
+        </section>
+
+        <section class="inspector-section" data-convoy-losses-wrap hidden aria-label="Documented convoy losses">
+          <p class="panel-kicker">Documented Convoy Losses</p>
+          <div class="inspector-connections-list" data-convoy-losses-list></div>
         </section>
 
         <section class="inspector-section" data-convoy-ports-wrap hidden aria-label="Connected endpoints">
@@ -1012,6 +1028,104 @@ const selectionIds = publishedSelectionIds(
     font-size: var(--cc-text-xs);
     font-weight: 400;
     letter-spacing: 0.025em;
+  }
+
+  .inspector-afterlife-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .inspector-shell :global(.inspector-afterlife-card) {
+    padding: 0.65rem 0.75rem;
+    background: var(--cc-paper);
+    border: 1px solid var(--cc-line);
+    border-radius: var(--cc-radius-xs);
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .inspector-shell :global(.inspector-afterlife-card__header) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+  }
+
+  .inspector-shell :global(.inspector-afterlife-badges) {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .inspector-shell :global(.evidence-badge[data-evidence-state="unresolved"]) {
+    border-style: dotted;
+    border-color: var(--cc-line-strong);
+    color: var(--cc-ink-soft);
+    background: color-mix(in srgb, var(--cc-line) 24%, transparent);
+  }
+
+  .inspector-shell :global(.evidence-badge[data-evidence-state="rejected_match"]) {
+    border-style: solid;
+    border-color: color-mix(in srgb, var(--cc-terracotta) 60%, transparent);
+    color: var(--cc-terracotta);
+    background: color-mix(in srgb, var(--cc-terracotta) 8%, transparent);
+  }
+
+  .inspector-shell :global(.inspector-afterlife-badge) {
+    font-family: var(--cc-font-mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.14rem 0.42rem;
+    border-radius: var(--cc-radius-xs);
+    background: color-mix(in srgb, var(--cc-line) 45%, transparent);
+    color: var(--cc-ink-soft);
+  }
+
+  .inspector-shell :global(.inspector-afterlife-date) {
+    font-family: var(--cc-font-mono);
+    font-size: 0.72rem;
+    color: var(--cc-ink-soft);
+  }
+
+  .inspector-shell :global(.inspector-afterlife-title) {
+    font-family: var(--cc-font-serif);
+    font-size: var(--cc-text-sm);
+    color: var(--cc-ink);
+  }
+
+  .inspector-shell :global(.inspector-afterlife-precision) {
+    margin: 0;
+    padding: 0.28rem 0.48rem;
+    border-left: 2px solid var(--cc-brass);
+    background: color-mix(in srgb, var(--cc-paper-raised) 80%, transparent);
+    font-family: var(--cc-font-mono);
+    font-size: 0.7rem;
+    color: var(--cc-ink-soft);
+  }
+
+  .inspector-shell :global(.inspector-afterlife-quote) {
+    margin: 0;
+    padding: 0.35rem 0.55rem;
+    border-left: 2px solid var(--cc-line-strong);
+    font-family: var(--cc-font-serif);
+    font-style: italic;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: var(--cc-ink-soft);
+  }
+
+  .inspector-shell :global(.inspector-afterlife-sublist) {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding-top: 0.2rem;
+    border-top: 1px dashed var(--cc-line);
   }
 
   .inspector-dataset-context-header {

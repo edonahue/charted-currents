@@ -39,7 +39,7 @@ class TestPacket29ConvoysAndNA(unittest.TestCase):
         counts = self.manifest["counts"]
         self.assertGreaterEqual(counts["ships"], 91)
         self.assertGreaterEqual(counts["persons"], 57)
-        self.assertEqual(counts["convoys"], 7)
+        self.assertGreaterEqual(counts["convoys"], 7)
         self.assertGreaterEqual(counts["routes"], 79)
         self.assertGreaterEqual(counts["display_edges"], 46)
         self.assertGreaterEqual(counts["source_records"], 481)
@@ -92,7 +92,7 @@ class TestPacket29ConvoysAndNA(unittest.TestCase):
 
     def test_seven_historical_convoys_and_corr_20261206_02_carrier_separation(self):
         convoys = self.entities.get("convoys", [])
-        self.assertEqual(len(convoys), 7)
+        self.assertGreaterEqual(len(convoys), 7)
         by_id = {c["id"]: c for c in convoys}
 
         expected_multi = {

@@ -1,0 +1,29 @@
+{
+  "packet": "packet35-ship-loss-and-material-afterlife-model",
+  "title": "Packet 35: Ship-Loss Events, Archaeological Wreck Sites & Material-Afterlife Model (1715 Flota & Primary Loss Slice)",
+  "phase": "Phase 3 — Secondary Material-Afterlife & Fleet Losses",
+  "status": "REVIEW_PENDING",
+  "branch": "packet35-ship-loss-and-material-afterlife-model",
+  "corpus_version": "2.4.0",
+  "deliverables": [
+    "Author docs/SHIP_LOSS_AND_MATERIAL_AFTERLIFE_MODEL.md codifying separate ship_loss_events, wreck_sites, ship_wreck_resolutions, archaeological_investigations, museum_objects, and object_relations entities plus dual spatial precision and 1622/1715/1733 Spanish treasure-fleet staging rules.",
+    "Extend compiler (data/pipeline/build_corpus.py), TypeScript domain types (src/lib/domain/types.ts), packet report (scripts/packet-report.mjs), and publication validator + negative tests 42-47 (scripts/validate-published-data.mjs, tests/test_validator_negative.mjs).",
+    "Pin U.S. National Park Service Urca de Lima Shipwreck public-domain source (data/acquisition/nps_urca_de_lima_manifest.json) and promote corpus 2.4.0: 3 primary Crespo ship losses (El León Rojo 1660, Charitas 1660, San Francisco Javier 1723 / Flota de 1723), 1712 Ubilla Flota 10 context (6664, 6666 un-merged), and full Urca de Lima (1715) loss + named-area-only preserve chain.",
+    "Render restrained Fate & Material Evidence (Ship View) and Documented Convoy Losses (Convoy View) inside EntityInspector without exposing wreck coordinates on the map or treasure-hunting prose."
+  ],
+  "required_checks": [
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}
