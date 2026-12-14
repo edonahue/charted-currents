@@ -638,7 +638,15 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     }
   }
 
-  // Build ship_id -> expected commodity_facets lookup for cross-artifact validation
+  // Build ship_occurrence -> expected commodity_facets and route -> occurrence -> expected commodity_facets lookups
+  const astToSr = new Map((sourcesData.assertions || []).map((a) => [a.id, a.source_record_id]));
+  const srToShipOccIds = new Map();
+  for (const occ of entities.ship_occurrences || []) {
+    if (occ.source_record_id) {
+      if (!srToShipOccIds.has(occ.source_record_id)) srToShipOccIds.set(occ.source_record_id, []);
+      srToShipOccIds.get(occ.source_record_id).push(occ.id);
+    }
+  }
   const shipOccToFacets = new Map();
   for (const g of entities.goods_occurrences || []) {
     if (g.commodity_facet && g.ship_occurrence_id) {
@@ -648,15 +656,18 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
       shipOccToFacets.get(g.ship_occurrence_id).add(g.commodity_facet);
     }
   }
-  const expectedShipFacets = new Map();
-  for (const s of entities.ships || []) {
+  const expectedRouteFacetsById = new Map();
+  for (const ar of entities.routes || []) {
     const set = new Set();
-    for (const occId of s.occurrence_ids || []) {
-      for (const facet of shipOccToFacets.get(occId) || []) {
-        set.add(facet);
+    for (const aid of ar.source_assertion_ids || []) {
+      const srId = astToSr.get(aid);
+      for (const occId of srToShipOccIds.get(srId) || []) {
+        for (const facet of shipOccToFacets.get(occId) || []) {
+          set.add(facet);
+        }
       }
     }
-    expectedShipFacets.set(s.id, [...set].sort());
+    expectedRouteFacetsById.set(ar.id, [...set].sort());
   }
 
   // 3. Ports GeoJSON
@@ -705,7 +716,9 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     const expectedEdgeFacets = new Set();
     for (const vid of f.properties.constituent_vessel_ids || []) {
       assert(shipIds.has(vid), `Display edge ${f.id} references nonexistent vessel_id ${vid}`);
-      for (const facet of expectedShipFacets.get(vid) || []) {
+    }
+    for (const rid of f.properties.constituent_route_ids || []) {
+      for (const facet of expectedRouteFacetsById.get(rid) || []) {
         expectedEdgeFacets.add(facet);
       }
     }
@@ -727,7 +740,7 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
       for (const rid of f.properties.constituent_route_ids || []) {
         const ar = archivalRoutesById.get(rid);
         if (!ar) continue;
-        const rFacets = expectedShipFacets.get(ar.vessel_id) || [];
+        const rFacets = expectedRouteFacetsById.get(rid) || [];
         const yStart = ar.associated_record_year;
         const yEnd = ar.associated_record_year_end;
         if (typeof yStart === "number" && rFacets.length > 0) {
@@ -764,6 +777,14 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     assert(Array.isArray(ar.source_assertion_ids) && ar.source_assertion_ids.length > 0, `Archival route ${ar.id} missing source_assertion_ids`);
     for (const astId of ar.source_assertion_ids || []) {
       assert(assertionIds.has(astId), `Archival route ${ar.id} references nonexistent assertion ${astId}`);
+    }
+    if (ar.commodity_facets !== undefined) {
+      const actualArSorted = [...(ar.commodity_facets || [])].sort().join(",");
+      const expectedArSorted = (expectedRouteFacetsById.get(ar.id) || []).join(",");
+      assert(
+        actualArSorted === expectedArSorted,
+        `Archival route ${ar.id} commodity_facets must match supporting occurrence (${expectedArSorted}), got (${actualArSorted})`
+      );
     }
   }
 

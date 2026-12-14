@@ -33,6 +33,8 @@ class TestPacket40Pre1650ChesapeakeCuracao(unittest.TestCase):
             cls.entities = json.load(f)
         with open(os.path.join(PUBLIC_DATA, "routes.geojson"), "r", encoding="utf-8") as f:
             cls.routes_geo = json.load(f)
+        with open(os.path.join(PUBLIC_DATA, "ports.geojson"), "r", encoding="utf-8") as f:
+            cls.ports_geo = json.load(f)
         with open(os.path.join(PUBLIC_DATA, "sources.json"), "r", encoding="utf-8") as f:
             cls.sources = json.load(f)
         with open(os.path.join(PUBLIC_DATA, "coverage.json"), "r", encoding="utf-8") as f:
@@ -85,6 +87,16 @@ class TestPacket40Pre1650ChesapeakeCuracao(unittest.TestCase):
         self.assertEqual(routes_by_vessel.get("ship_happy_return_1687", []), ["route_crespo_7597"])
         self.assertEqual(occ_by_id["occ_crespo_2522"]["recorded_origin_place_id"], "place_maryland")
         self.assertEqual(occ_by_id["occ_crespo_2522"]["recorded_voyage_destination"], "Penrys")
+
+        # Codex P1 regression guard: route_crespo_7597 (Falmouth -> New York) must NOT borrow tobacco from occ_crespo_2522
+        archival_by_id = {r["id"]: r for r in self.entities["routes"]}
+        self.assertEqual(archival_by_id["route_crespo_7597"].get("commodity_facets", []), [])
+        edges_by_id = {e["id"]: e["properties"] for e in self.routes_geo["features"]}
+        self.assertNotIn("tobacco", edges_by_id["display_edge_place_falmouth_place_new_york"].get("commodity_facets", []))
+        ports_by_id = {p["id"]: p["properties"] for p in self.ports_geo["features"]}
+        self.assertIn("tobacco", ports_by_id["place_maryland"].get("commodity_facets", []))
+        self.assertNotIn("tobacco", ports_by_id["place_falmouth"].get("commodity_facets", []))
+        self.assertNotIn("tobacco", ports_by_id["place_new_york"].get("commodity_facets", []))
 
         cat = ships_by_id["ship_crespo_4581"]
         self.assertEqual(cat["evidence_state"], "probable_match")
