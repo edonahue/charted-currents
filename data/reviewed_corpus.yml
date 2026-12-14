@@ -21759,6 +21759,18 @@ assertions:
   source_record_id: sr_crespo_navio_1607
   field: INCIDENCIAS
   raw_value: Sus Restos se utilizaron para contruir un nuevo San Francisco Javier, [La Paloma Indiana]
+- id: ast_crespo_1607_inc_fk
+  source_record_id: sr_crespo_navio_1607
+  field: TIPO DE INCIDENCIA
+  raw_value: '26'
+  risk_class: A
+- id: ast_crespo_1607_inc_label
+  source_record_id: sr_crespo_navio_1607
+  field: recorded_incident_type_label
+  derived_value: ENCALLADO
+  derivation_method: relational_join_via_INCIDENCIA
+  source_assertion_id: ast_crespo_1607_inc_fk
+  risk_class: C
 - id: ast_crespo_6664_name
   source_record_id: sr_crespo_navio_6664
   field: ESPECTRO DEL NAVIO
@@ -21839,6 +21851,18 @@ assertions:
   source_record_id: sr_crespo_navio_7791
   field: INCIDENCIAS
   raw_value: Se incendió totalmente en el puerto de Campeche. No pudo ser reparado.
+- id: ast_crespo_7791_inc_fk
+  source_record_id: sr_crespo_navio_7791
+  field: TIPO DE INCIDENCIA
+  raw_value: '12'
+  risk_class: A
+- id: ast_crespo_7791_inc_label
+  source_record_id: sr_crespo_navio_7791
+  field: recorded_incident_type_label
+  derived_value: INCENDIO
+  derivation_method: relational_join_via_INCIDENCIA
+  source_assertion_id: ast_crespo_7791_inc_fk
+  risk_class: C
 - id: ast_crespo_7897_name
   source_record_id: sr_crespo_navio_7897
   field: ESPECTRO DEL NAVIO
@@ -21863,6 +21887,18 @@ assertions:
   source_record_id: sr_crespo_navio_7897
   field: INCIDENCIAS
   raw_value: Perdido en las cercanías de Texel
+- id: ast_crespo_7897_inc_fk
+  source_record_id: sr_crespo_navio_7897
+  field: TIPO DE INCIDENCIA
+  raw_value: '20'
+  risk_class: A
+- id: ast_crespo_7897_inc_label
+  source_record_id: sr_crespo_navio_7897
+  field: recorded_incident_type_label
+  derived_value: PERDIDO-EXTRAVIADO
+  derivation_method: relational_join_via_INCIDENCIA
+  source_assertion_id: ast_crespo_7897_inc_fk
+  risk_class: C
 - id: ast_nps_urca_name
   source_record_id: sr_nps_urca_de_lima_article
   field: ship_name
@@ -25739,6 +25775,8 @@ ship_occurrences:
   - ast_crespo_1607_goods_summary
   - ast_crespo_1607_fuente
   - ast_crespo_1607_incidencias
+  - ast_crespo_1607_inc_fk
+  - ast_crespo_1607_inc_label
   fleet_convoy:
     convoy_kind: historical_convoy
     convoy_id: convoy_crespo_flota_18
@@ -25867,6 +25905,8 @@ ship_occurrences:
   - ast_crespo_7791_arr
   - ast_crespo_7791_fuente
   - ast_crespo_7791_incidencias
+  - ast_crespo_7791_inc_fk
+  - ast_crespo_7791_inc_label
 - id: occ_crespo_7897
   source_record_id: sr_crespo_navio_7897
   record_context: voyage_register
@@ -25890,6 +25930,8 @@ ship_occurrences:
   - ast_crespo_7897_arr
   - ast_crespo_7897_fuente
   - ast_crespo_7897_incidencias
+  - ast_crespo_7897_inc_fk
+  - ast_crespo_7897_inc_label
   fleet_convoy_display: Barco Holandés
   fleet_convoy:
     convoy_kind: carrier_classification
@@ -33936,7 +33978,7 @@ routes:
   - ast_crespo_7791_dep
   - ast_crespo_7791_arr
   - ast_crespo_7791_year
-  associated_record_year_end: 1661
+  year_end: 1661
 - id: route_crespo_7897
   vessel_id: ship_charitas_de_1660
   origin_place_id: place_la_guaira
@@ -41478,6 +41520,8 @@ ship_loss_events:
   source_record_id: sr_crespo_navio_1607
   assertion_ids:
   - ast_crespo_1607_incidencias
+  - ast_crespo_1607_inc_fk
+  - ast_crespo_1607_inc_label
   - ast_crespo_1607_year
 - id: loss_el_leon_rojo_1660
   ship_id: ship_el_leon_rojo_1660
@@ -41494,6 +41538,8 @@ ship_loss_events:
   source_record_id: sr_crespo_navio_7791
   assertion_ids:
   - ast_crespo_7791_incidencias
+  - ast_crespo_7791_inc_fk
+  - ast_crespo_7791_inc_label
   - ast_crespo_7791_year
 - id: loss_charitas_de_1660
   ship_id: ship_charitas_de_1660
@@ -41510,6 +41556,8 @@ ship_loss_events:
   source_record_id: sr_crespo_navio_7897
   assertion_ids:
   - ast_crespo_7897_incidencias
+  - ast_crespo_7897_inc_fk
+  - ast_crespo_7897_inc_label
   - ast_crespo_7897_year
 - id: loss_urca_de_lima_1715
   ship_id: ship_urca_de_lima_1715

@@ -92,6 +92,10 @@ export function renderSourceRecords(
         return "Recorded merchant vessels (Nº DE MERCANTES)";
       case "INCIDENCIAS":
         return "Recorded voyage note (INCIDENCIAS)";
+      case "TIPO DE INCIDENCIA":
+        return "Incident type key (TIPO DE INCIDENCIA)";
+      case "recorded_incident_type_label":
+        return "Resolved incident classification (INCIDENCIA)";
       case "ShipName":
         return "Recorded vessel name (ShipName)";
       case "ShipJournBegin_End":
@@ -195,6 +199,7 @@ export function renderSourceRecords(
       field === "AÑO" ||
       field === "FLOTA" ||
       field === "INCIDENCIAS" ||
+      field === "TIPO DE INCIDENCIA" ||
       field === "tipoMercancia" ||
       field === "tipoMedida" ||
       field === "recorded_commodity_label" ||

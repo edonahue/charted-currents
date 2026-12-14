@@ -3646,7 +3646,9 @@
         "ast_crespo_1607_master",
         "ast_crespo_1607_goods_summary",
         "ast_crespo_1607_fuente",
-        "ast_crespo_1607_incidencias"
+        "ast_crespo_1607_incidencias",
+        "ast_crespo_1607_inc_fk",
+        "ast_crespo_1607_inc_label"
       ],
       "fleet_convoy": {
         "convoy_kind": "historical_convoy",
@@ -3803,7 +3805,9 @@
         "ast_crespo_7791_dep",
         "ast_crespo_7791_arr",
         "ast_crespo_7791_fuente",
-        "ast_crespo_7791_incidencias"
+        "ast_crespo_7791_incidencias",
+        "ast_crespo_7791_inc_fk",
+        "ast_crespo_7791_inc_label"
       ]
     },
     {
@@ -3832,7 +3836,9 @@
         "ast_crespo_7897_dep",
         "ast_crespo_7897_arr",
         "ast_crespo_7897_fuente",
-        "ast_crespo_7897_incidencias"
+        "ast_crespo_7897_incidencias",
+        "ast_crespo_7897_inc_fk",
+        "ast_crespo_7897_inc_label"
       ],
       "fleet_convoy_display": "Barco Holandés",
       "fleet_convoy": {
@@ -19354,6 +19360,8 @@
       "source_record_id": "sr_crespo_navio_1607",
       "assertion_ids": [
         "ast_crespo_1607_incidencias",
+        "ast_crespo_1607_inc_fk",
+        "ast_crespo_1607_inc_label",
         "ast_crespo_1607_year"
       ]
     },
@@ -19373,6 +19381,8 @@
       "source_record_id": "sr_crespo_navio_7791",
       "assertion_ids": [
         "ast_crespo_7791_incidencias",
+        "ast_crespo_7791_inc_fk",
+        "ast_crespo_7791_inc_label",
         "ast_crespo_7791_year"
       ]
     },
@@ -19392,6 +19402,8 @@
       "source_record_id": "sr_crespo_navio_7897",
       "assertion_ids": [
         "ast_crespo_7897_incidencias",
+        "ast_crespo_7897_inc_fk",
+        "ast_crespo_7897_inc_label",
         "ast_crespo_7897_year"
       ]
     },
@@ -24791,10 +24803,10 @@
       "destination_place_id": "place_campeche",
       "date_display": "1660–1661",
       "associated_record_year": 1660,
-      "associated_record_year_end": null,
+      "associated_record_year_end": 1661,
       "associated_record_month": null,
       "temporal_basis": "archival_record_year",
-      "date_precision": "year",
+      "date_precision": "year_range",
       "commodity_facets": [],
       "geometry_kind": "endpoints_only",
       "evidence_state": "documented",

@@ -125,6 +125,33 @@ class TestPacket35ShipLossAndAfterlife(unittest.TestCase):
         self.assertIn("display_edge_place_la_guaira_place_texel", edges)
         self.assertEqual(edges["display_edge_place_la_guaira_place_texel"]["properties"]["is_track_observed"], False)
 
+        # Codex P2 regression proofs:
+        # 1) El León Rojo (route_crespo_7791) publishes year_end=1661 and propagates 1661 into Cádiz-Campeche member_years
+        archival_routes = {r["id"]: r for r in self.entities["routes"]}
+        route_7791 = archival_routes["route_crespo_7791"]
+        self.assertEqual(route_7791["associated_record_year"], 1660)
+        self.assertEqual(route_7791["associated_record_year_end"], 1661)
+        self.assertEqual(route_7791["date_precision"], "year_range")
+        cadiz_campeche = edges["display_edge_place_cadiz_place_campeche"]["properties"]
+        self.assertIn(1660, cadiz_campeche["member_years"])
+        self.assertIn(1661, cadiz_campeche["member_years"])
+        self.assertEqual(cadiz_campeche["temporal_extent"]["end_year"], 1706)
+
+        # 2) Crespo losses publish raw TIPO DE INCIDENCIA FK + INCIDENCIA lookup derivation and attach them to loss assertion_ids
+        losses = {l["id"]: l for l in self.entities["ship_loss_events"]}
+        asts = {a["id"]: a for a in self.sources["assertions"]}
+        for loss_id, fk_id, label_id, raw_code, label_text in (
+            ("loss_san_francisco_javier_1723", "ast_crespo_1607_inc_fk", "ast_crespo_1607_inc_label", "26", "ENCALLADO"),
+            ("loss_el_leon_rojo_1660", "ast_crespo_7791_inc_fk", "ast_crespo_7791_inc_label", "12", "INCENDIO"),
+            ("loss_charitas_de_1660", "ast_crespo_7897_inc_fk", "ast_crespo_7897_inc_label", "20", "PERDIDO-EXTRAVIADO"),
+        ):
+            self.assertIn(fk_id, losses[loss_id]["assertion_ids"])
+            self.assertIn(label_id, losses[loss_id]["assertion_ids"])
+            self.assertEqual(asts[fk_id]["raw_value"], raw_code)
+            self.assertEqual(asts[label_id]["derived_value"], label_text)
+            self.assertEqual(asts[label_id]["derivation_method"], "relational_join_via_INCIDENCIA")
+            self.assertEqual(asts[label_id]["source_assertion_id"], fk_id)
+
 
 if __name__ == "__main__":
     unittest.main()
