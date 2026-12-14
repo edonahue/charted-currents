@@ -250,6 +250,7 @@ export function renderShipView(shipId: string, ctx: InspectorContext): void {
           dom.ship.goodsTotalValue.textContent = shipOcc.recorded_goods_value_text;
         } else {
           dom.ship.goodsValueBanner.hidden = true;
+          dom.ship.goodsTotalValue.textContent = "";
         }
       }
 
@@ -262,6 +263,10 @@ export function renderShipView(shipId: string, ctx: InspectorContext): void {
           }
         } else {
           dom.ship.goodsSummaryBox.hidden = true;
+          dom.ship.goodsSummaryText.textContent = "";
+          if (dom.ship.goodsDiscrepancyNote) {
+            dom.ship.goodsDiscrepancyNote.hidden = true;
+          }
         }
       }
 
@@ -358,6 +363,7 @@ export function renderShipView(shipId: string, ctx: InspectorContext): void {
             dom.ship.goodsConsigneesText.textContent = `Recorded consignee${distinctConsignees.length === 1 ? "" : "s"}: ${preview}${extra}.`;
           } else {
             dom.ship.goodsConsigneesNote.hidden = true;
+            dom.ship.goodsConsigneesText.textContent = "";
           }
         }
 
@@ -372,6 +378,7 @@ export function renderShipView(shipId: string, ctx: InspectorContext): void {
               "Prize capture context: Goods seized off Puerto Rico by corsair Manuel Duarte. Valuation recorded as vessel lump sum.";
           } else {
             dom.ship.goodsMeasureNote.hidden = true;
+            dom.ship.goodsMeasureText.textContent = "";
           }
         }
       }
@@ -382,6 +389,16 @@ export function renderShipView(shipId: string, ctx: InspectorContext): void {
       }));
     } else {
       dom.ship.goodsSection.hidden = true;
+      if (dom.ship.goodsValueBanner) dom.ship.goodsValueBanner.hidden = true;
+      if (dom.ship.goodsTotalValue) dom.ship.goodsTotalValue.textContent = "";
+      if (dom.ship.goodsSummaryBox) dom.ship.goodsSummaryBox.hidden = true;
+      if (dom.ship.goodsSummaryText) dom.ship.goodsSummaryText.textContent = "";
+      if (dom.ship.goodsDiscrepancyNote) dom.ship.goodsDiscrepancyNote.hidden = true;
+      if (dom.ship.goodsBadges) dom.ship.goodsBadges.replaceChildren();
+      if (dom.ship.goodsConsigneesNote) dom.ship.goodsConsigneesNote.hidden = true;
+      if (dom.ship.goodsConsigneesText) dom.ship.goodsConsigneesText.textContent = "";
+      if (dom.ship.goodsMeasureNote) dom.ship.goodsMeasureNote.hidden = true;
+      if (dom.ship.goodsMeasureText) dom.ship.goodsMeasureText.textContent = "";
     }
   }
 

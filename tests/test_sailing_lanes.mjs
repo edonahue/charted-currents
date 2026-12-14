@@ -244,6 +244,41 @@ for (let i = 0; i < montLiv.length - 1; i++) {
   );
 }
 
+// 7i. Packet 39 Western Atlantic (Falmouth <-> New York -> Amsterdam) & French Caribbean clearances
+for (const edgeId of [
+  "display_edge_place_falmouth_place_new_york",
+  "display_edge_place_new_york_place_amsterdam",
+  "display_edge_place_st_domingo_place_le_havre",
+  "display_edge_place_bordeaux_place_st_domingo",
+  "display_edge_place_st_domingo_place_st_malo",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 39 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+const falNy = byId.get("display_edge_place_falmouth_place_new_york").geometry.coordinates;
+for (let i = 0; i < falNy.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(falNy[i], falNy[i + 1], [-70.65, 41.55, -69.98, 42.10]),
+    `display_edge_place_falmouth_place_new_york segment ${i} crosses Cape Cod interior`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(falNy[i], falNy[i + 1], [-5.68, 50.18, -4.90, 50.45]),
+    `display_edge_place_falmouth_place_new_york segment ${i} crosses Cornwall interior north of Falmouth`,
+  );
+}
+const nyAms = byId.get("display_edge_place_new_york_place_amsterdam").geometry.coordinates;
+for (let i = 0; i < nyAms.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(nyAms[i], nyAms[i + 1], [-70.65, 41.55, -69.98, 42.10]),
+    `display_edge_place_new_york_place_amsterdam segment ${i} crosses Cape Cod interior`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(nyAms[i], nyAms[i + 1], [-4.60, 47.65, -1.60, 48.65]),
+    `display_edge_place_new_york_place_amsterdam segment ${i} crosses Brittany interior`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

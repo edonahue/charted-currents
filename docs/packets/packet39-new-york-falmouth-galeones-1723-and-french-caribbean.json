@@ -1,0 +1,31 @@
+{
+  "packet": "packet39-new-york-falmouth-galeones-1723-and-french-caribbean",
+  "title": "Packet 39: Western Atlantic (New York, Falmouth), Galeones de 1723 Cargo Registers & French Caribbean UKDA 852135 Continuation",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent 2d8eb4f8-bc94-45b5-bc88-bbdf5182ebbb)",
+  "branch": "packet39-new-york-falmouth-galeones-1723-and-french-caribbean",
+  "corpus_version": "2.8.0",
+  "deliverables": [
+    "Map canonical place_new_york (LUGARES 667 'New York') and place_falmouth (LUGARES 1057 'Falmouth (Inglaterra)') with French Caribbean raw Ship.csv aliases in place_aliases.yml (v1.5.0).",
+    "Extend sailingLanes.ts with new_york_off and falmouth_s coastal gateways plus westbound/eastbound Atlantic connections and assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.8.0 (132 ships, 87 persons, 140 crew_occurrences, 391 goods_occurrences, 14 convoys, 50 places, 113 routes) with convoy_crespo_flota_19 (Galeones de 1723), Hopewell of New York (1683, probable_match 7631+2521), cargo registers on 2521/1610/1659 (zero enslaved-person keys, zero fabricated Nueva España / Tierra Firme ship routes), and 4 French Caribbean UKDA 852135 ships (1677, 2119, 1923, 2206).",
+    "Update source_coverages reviewed counts, add tests/test_packet39_new_york_falmouth_galeones_1723.py & capture-reviews.mjs verification, pass independent Historical Integrity Audit, and capture 4-viewport screenshots."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

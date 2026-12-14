@@ -21,6 +21,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "dover_strait", coord: [1.55, 51.05] },
   { id: "chan_east", coord: [-0.85, 50.32] },
   { id: "chan_mid", coord: [-3.25, 49.95] },
+  { id: "falmouth_s", coord: [-5.02, 49.85] },
   { id: "bristol_chan", coord: [-5.05, 51.25] },
   { id: "st_georges_chan", coord: [-5.55, 52.2] },
   { id: "anglesey_nw", coord: [-4.75, 53.55] },
@@ -58,6 +59,7 @@ const SEA_NODES: WaypointNode[] = [
   // Western Atlantic & Gulf of Mexico Sea Nodes
   { id: "boston_off", coord: [-70.45, 42.42] },
   { id: "cape_cod_off", coord: [-69.55, 42.05] },
+  { id: "new_york_off", coord: [-73.5, 40.3] },
   { id: "carolina_off", coord: [-77.1, 32.4] },
   { id: "st_aug_off", coord: [-80.10, 29.90] },
   { id: "florida_straits_n", coord: [-79.35, 27.6] },
@@ -99,7 +101,8 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_le_havre: ["chan_east", "dover_strait"],
   place_guernsey: ["chan_mid", "st_malo_off"],
   place_dartmouth: ["chan_mid", "chan_east"],
-  place_plymouth: ["chan_mid", "ushant_nw"],
+  place_plymouth: ["chan_mid", "falmouth_s"],
+  place_falmouth: ["falmouth_s"],
   place_biddeford: ["bristol_chan"],
   place_bristol: ["bristol_chan"],
   place_liverpool: ["liverpool_off"],
@@ -113,6 +116,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_port_mahon: ["menorca_e"],
   place_marseille: ["lion_gulf"],
   place_boston: ["boston_off"],
+  place_new_york: ["new_york_off"],
   place_south_carolina: ["carolina_off"],
   place_st_augustine: ["st_aug_off"],
   place_havana: ["havana_off", "florida_straits_w"],
@@ -159,6 +163,9 @@ linkBidirectional("north_sea_ne", "north_sea_dutch");
 linkBidirectional("north_sea_dutch", "dover_strait");
 linkBidirectional("dover_strait", "chan_east");
 linkBidirectional("chan_east", "chan_mid");
+linkBidirectional("chan_mid", "falmouth_s");
+linkBidirectional("falmouth_s", "lands_end_w");
+linkBidirectional("falmouth_s", "ushant_nw");
 linkBidirectional("chan_mid", "st_malo_off");
 linkBidirectional("chan_mid", "ushant_nw");
 linkBidirectional("st_malo_off", "ushant_nw");
@@ -193,6 +200,7 @@ linkDirected("lisbon_off", "madeira_w", 0.92);
 linkDirected("st_vincent_off", "madeira_w", 0.88);
 linkDirected("cadiz_off", "madeira_w", 0.88);
 linkDirected("azores_s", "madeira_w", 0.95);
+linkDirected("azores_s", "bermuda_nw", 1.05);
 linkDirected("azores_s", "trade_e", 0.92);
 linkDirected("madeira_w", "canary_w", 0.88);
 linkDirected("canary_w", "trade_e", 0.86);
@@ -207,8 +215,11 @@ linkDirected("florida_straits_n", "carolina_off", 0.84);
 linkDirected("carolina_off", "bermuda_nw", 0.84);
 linkDirected("bermuda_nw", "azores_w", 0.85);
 linkBidirectional("boston_off", "cape_cod_off", 0.9);
+linkBidirectional("cape_cod_off", "new_york_off", 0.9);
 linkBidirectional("bermuda_nw", "cape_cod_off", 0.92);
+linkBidirectional("bermuda_nw", "new_york_off", 0.9);
 linkDirected("cape_cod_off", "azores_w", 0.88);
+linkDirected("new_york_off", "azores_w", 0.88);
 linkDirected("anegada_pass", "bermuda_nw", 0.92);
 linkDirected("puerto_rico_n", "bermuda_nw", 0.92);
 linkDirected("caicos_pass", "bermuda_nw", 0.9);
