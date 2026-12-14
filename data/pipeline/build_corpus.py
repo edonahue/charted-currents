@@ -51,6 +51,27 @@ def main():
     events = data.get("events", [])
     visuals = data.get("visuals", [])
     corrections = data.get("corrections", [])
+    ship_loss_events = data.get("ship_loss_events", [])
+    wreck_sites = data.get("wreck_sites", [])
+    ship_wreck_resolutions = data.get("ship_wreck_resolutions", [])
+    archaeological_investigations = data.get("archaeological_investigations", [])
+    museum_objects = data.get("museum_objects", [])
+    object_relations = data.get("object_relations", [])
+
+    # Enforce privacy/heritage boundary: never emit private or source-only wreck coordinates into public data
+    forbidden_wreck_keys = {
+        "observed_geometry_private_or_source",
+        "private_coordinates",
+        "master_site_file_coords",
+        "exact_coordinates",
+    }
+    sanitized_wreck_sites = []
+    for ws in wreck_sites:
+        leaked = forbidden_wreck_keys.intersection(ws.keys())
+        if leaked:
+            print(f"Error: wreck_site {ws.get('id')} contains prohibited private geometry keys: {sorted(leaked)}", file=sys.stderr)
+            sys.exit(1)
+        sanitized_wreck_sites.append(ws)
 
     os.makedirs(public_data_dir, exist_ok=True)
 
@@ -399,6 +420,12 @@ def main():
         "ships": ships,
         "persons": persons,
         "convoys": compiled_convoys,
+        "ship_loss_events": ship_loss_events,
+        "wreck_sites": sanitized_wreck_sites,
+        "ship_wreck_resolutions": ship_wreck_resolutions,
+        "archaeological_investigations": archaeological_investigations,
+        "museum_objects": museum_objects,
+        "object_relations": object_relations,
         "entity_resolution_edges": entity_resolution_edges,
         "places": places,
         "routes": archival_routes,
@@ -445,6 +472,12 @@ def main():
             "ships": len(ships),
             "persons": len(persons),
             "convoys": len(compiled_convoys),
+            "ship_loss_events": len(ship_loss_events),
+            "wreck_sites": len(sanitized_wreck_sites),
+            "ship_wreck_resolutions": len(ship_wreck_resolutions),
+            "archaeological_investigations": len(archaeological_investigations),
+            "museum_objects": len(museum_objects),
+            "object_relations": len(object_relations),
             "entity_resolution_edges": len(entity_resolution_edges),
             "places": len(places),
             "routes": len(archival_routes),

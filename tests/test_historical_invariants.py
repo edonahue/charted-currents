@@ -190,13 +190,13 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 103 verified vessels (97 prior + 6 Packet 32 Crespo ships) and 91 archival routes across 54 display edges."""
+        """Corpus must contain 109 verified vessels (103 prior + 6 Packet 35 ships) and 93 archival routes across 55 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 103, f"Expected 103 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 109, f"Expected 109 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
-        self.assertEqual(len(archival_routes), 91, f"Expected 91 archival routes, found {len(archival_routes)}")
+        self.assertEqual(len(archival_routes), 93, f"Expected 93 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
-        self.assertEqual(len(display_edges), 54, f"Expected 54 display edges, found {len(display_edges)}")
+        self.assertEqual(len(display_edges), 55, f"Expected 55 display edges, found {len(display_edges)}")
 
     def test_packet16_imlm_expansion_invariants(self):
         """Packet 16 IMLM UKDA 852135 vessels must preserve raw spellings, TNA HCA 32 citations, and crew depositions."""
@@ -256,9 +256,9 @@ class TestHistoricalInvariants(unittest.TestCase):
         for sid in expected_ship_ids:
             self.assertNotIn(sid, route_vessel_ids, f"Packet 14 ship must not have fabricated route: {sid}")
 
-        # Verify 65 total persons (61 prior + 4 Packet 32 Crespo masters/captains)
+        # Verify 68 total persons (65 prior + 3 Packet 35 Crespo masters)
         persons = self.entities.get("persons", [])
-        self.assertEqual(len(persons), 65, f"Expected 65 persons, found {len(persons)}")
+        self.assertEqual(len(persons), 68, f"Expected 68 persons, found {len(persons)}")
         persons_by_id = {p["id"]: p for p in persons}
         for pid in (
             "person_marvin_chantreau_1705",

@@ -499,7 +499,8 @@
         "route_group_id": "route_group_place_cadiz_place_campeche",
         "constituent_vessel_ids": [
           "ship_crespo_3010",
-          "ship_crespo_6629"
+          "ship_crespo_6629",
+          "ship_el_leon_rojo_1660"
         ],
         "constituent_convoy_ids": [
           "convoy_crespo_flota_4"
@@ -510,14 +511,18 @@
         ],
         "constituent_route_ids": [
           "route_crespo_3010",
-          "route_crespo_6629_cadiz_campeche"
+          "route_crespo_6629_cadiz_campeche",
+          "route_crespo_7791"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_3010_dep",
           "ast_crespo_3010_arr",
           "ast_crespo_6629_dep",
           "ast_crespo_6629_arr",
-          "ast_crespo_6629_fuente"
+          "ast_crespo_6629_fuente",
+          "ast_crespo_7791_dep",
+          "ast_crespo_7791_arr",
+          "ast_crespo_7791_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -525,14 +530,15 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 2,
+        "record_count": 3,
         "member_years": [
+          1660,
           1701,
           1706
         ],
-        "associated_record_year": 1701,
+        "associated_record_year": 1660,
         "temporal_extent": {
-          "start_year": 1701,
+          "start_year": 1660,
           "end_year": 1706,
           "temporal_basis": "historical_record"
         },
@@ -540,7 +546,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Cádiz and Campeche."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Cádiz and Campeche."
       }
     },
     {
@@ -2090,6 +2096,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented maritime vessel voyage between La Guaira and Sevilla."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_la_guaira_place_texel",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -66.9331,
+            10.6
+          ],
+          [
+            4.7977,
+            53.0544
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_la_guaira_place_texel",
+        "origin_place_id": "place_la_guaira",
+        "destination_place_id": "place_texel",
+        "origin_name": "La Guaira",
+        "destination_name": "Texel",
+        "route_group_id": "route_group_place_la_guaira_place_texel",
+        "constituent_vessel_ids": [
+          "ship_charitas_de_1660"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_7897"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7897_dep",
+          "ast_crespo_7897_arr",
+          "ast_crespo_7897_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1660
+        ],
+        "associated_record_year": 1660,
+        "temporal_extent": {
+          "start_year": 1660,
+          "end_year": 1660,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between La Guaira and Texel."
       }
     },
     {
@@ -5780,6 +5845,58 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": "Documented La Guaira → Seville maritime relationship from Crespo TODOSNAVIOS 5888; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7791",
+      "vessel_id": "ship_el_leon_rojo_1660",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_campeche",
+      "date_display": "1660–1661",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "Endpoint places connected via straight line geometry (Packet 35); does not represent observed ship tracks.",
+      "source_assertion_ids": [
+        "ast_crespo_7791_dep",
+        "ast_crespo_7791_arr",
+        "ast_crespo_7791_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_7897",
+      "vessel_id": "ship_charitas_de_1660",
+      "origin_place_id": "place_la_guaira",
+      "destination_place_id": "place_texel",
+      "date_display": "1660",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "Endpoint places connected via straight line geometry (Packet 35); does not represent observed ship tracks.",
+      "source_assertion_ids": [
+        "ast_crespo_7897_dep",
+        "ast_crespo_7897_arr",
+        "ast_crespo_7897_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
     }
   ]
 }

@@ -1,4 +1,5 @@
 import { bindEvidenceButton, createRelationshipRow } from "./formatters";
+import { humanizeLossKind } from "./renderAfterlife";
 import type { InspectorContext } from "./types";
 
 /** Populate the fleet / convoy explorer inspector view. */
@@ -66,6 +67,26 @@ export function renderConvoyView(convoyId: string, ctx: InspectorContext): void 
         createRelationshipRow("VESSEL", routeDesc, `${ship.canonical_name}${masterSuffix}`, "ship", ship.id, selectConnection),
       );
     }
+  }
+
+  if (dom.convoy.lossesWrap && dom.convoy.lossesList) {
+    dom.convoy.lossesList.replaceChildren();
+    const convoyLosses = (entities.ship_loss_events || []).filter((e) => e.convoy_id === convoy.id);
+    for (const loss of convoyLosses) {
+      const ship = entities.ships.find((s) => s.id === loss.ship_id);
+      if (!ship) continue;
+      dom.convoy.lossesList.appendChild(
+        createRelationshipRow(
+          "EVENT",
+          `${humanizeLossKind(loss.loss_kind)} (${loss.recorded_date_display})`,
+          ship.canonical_name,
+          "ship",
+          ship.id,
+          selectConnection,
+        ),
+      );
+    }
+    dom.convoy.lossesWrap.hidden = convoyLosses.length === 0;
   }
 
   if (dom.convoy.portsWrap && dom.convoy.portsList) {

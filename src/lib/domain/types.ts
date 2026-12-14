@@ -225,7 +225,8 @@ export interface ComponentRightsEntry {
     | "digitized_scans"
     | "cartographic_raster"
     | "archival_manuscript"
-    | "published_transcription";
+    | "published_transcription"
+    | "institutional_heritage_record";
   rights_state:
     | "cc0_public_domain"
     | "public_domain"
@@ -283,7 +284,11 @@ export interface PublishedAssertion {
   [key: string]: unknown;
 }
 
-export type OccurrenceContextKind = "prize_capture" | "voyage_register" | "maritime_survey";
+export type OccurrenceContextKind =
+  | "prize_capture"
+  | "voyage_register"
+  | "maritime_survey"
+  | "institutional_heritage_interpretation";
 
 export interface PublishedShipOccurrence {
   id: string;
@@ -514,6 +519,123 @@ export interface PublishedVisual {
   notes?: string;
 }
 
+export const LOSS_KINDS = [
+  "shipwreck",
+  "grounding",
+  "hurricane_loss",
+  "fire",
+  "sunk",
+  "missing",
+  "abandoned",
+  "destroyed",
+] as const;
+export type LossKind = (typeof LOSS_KINDS)[number];
+
+export const PUBLICATION_PRECISIONS = [
+  "exact_public",
+  "generalized_public",
+  "named_area_only",
+  "withheld_sensitive",
+] as const;
+export type PublicationPrecision = (typeof PUBLICATION_PRECISIONS)[number];
+
+export const WRECK_RESOLUTION_STATES = [
+  "documented_identity",
+  "probable_match",
+  "unresolved",
+  "rejected_match",
+] as const;
+export type WreckResolutionState = (typeof WRECK_RESOLUTION_STATES)[number];
+
+export const OBJECT_RELATION_KINDS = [
+  "recovered_from_wreck_site",
+  "associated_with_ship",
+  "depicts_ship",
+  "commemorates_ship",
+  "document_from_or_about_ship",
+] as const;
+export type ObjectRelationKind = (typeof OBJECT_RELATION_KINDS)[number];
+
+export interface PublishedShipLossEvent {
+  id: string;
+  ship_id: string;
+  convoy_id?: string | null;
+  reported_place_id?: string | null;
+  loss_kind: LossKind;
+  evidence_state: EvidenceState;
+  recorded_date_display: string;
+  start_year?: number | null;
+  end_year?: number | null;
+  reported_region_label: string;
+  raw_incidence_text: string;
+  summary?: string;
+  source_record_id: string;
+  assertion_ids: string[];
+}
+
+export interface PublishedWreckSite {
+  id: string;
+  site_name: string;
+  site_authority_ids?: string[];
+  discovery_date_display?: string | null;
+  publication_precision: PublicationPrecision;
+  publication_geometry: [number, number] | null;
+  public_location_summary: string;
+  location_policy: string;
+  site_status?: string;
+  managing_authority: string;
+  source_record_id: string;
+  assertion_ids: string[];
+}
+
+export interface PublishedShipWreckResolution {
+  id: string;
+  wreck_site_id: string;
+  ship_id: string;
+  resolution_state: WreckResolutionState;
+  evidence_basis: string;
+  resolver: string;
+  reviewed_at: string;
+  source_record_id: string;
+  assertion_ids: string[];
+}
+
+export interface PublishedArchaeologicalInvestigation {
+  id: string;
+  wreck_site_id: string;
+  investigation_kind: string;
+  date_range: string;
+  institution_or_team: string;
+  summary?: string;
+  source_record_id: string;
+  assertion_ids: string[];
+}
+
+export interface PublishedMuseumObject {
+  id: string;
+  holding_institution: string;
+  custody_note: string;
+  accession_or_catalog_id: string;
+  title: string;
+  object_type?: string;
+  material?: string;
+  object_url?: string | null;
+  image_url?: string | null;
+  image_rights?: string | null;
+  source_record_id: string;
+  assertion_ids: string[];
+}
+
+export interface PublishedObjectRelation {
+  id: string;
+  object_id: string;
+  relation_kind: ObjectRelationKind;
+  target_id: string;
+  evidence_state: EvidenceState;
+  source_record_id: string;
+  assertion_ids: string[];
+}
+
 export interface PublishedEntities {
   ship_occurrences: PublishedShipOccurrence[];
   crew_occurrences: PublishedCrewOccurrence[];
@@ -522,6 +644,12 @@ export interface PublishedEntities {
   ships: PublishedShip[];
   persons?: PublishedPerson[];
   convoys?: PublishedConvoy[];
+  ship_loss_events?: PublishedShipLossEvent[];
+  wreck_sites?: PublishedWreckSite[];
+  ship_wreck_resolutions?: PublishedShipWreckResolution[];
+  archaeological_investigations?: PublishedArchaeologicalInvestigation[];
+  museum_objects?: PublishedMuseumObject[];
+  object_relations?: PublishedObjectRelation[];
   entity_resolution_edges: PublishedEntityResolutionEdge[];
   places: PublishedPlace[];
   routes?: PublishedArchivalRoute[];

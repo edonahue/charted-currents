@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 9, `Timeline renders 9 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 28, `Timeline renders 28 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 30, `Timeline renders 30 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape
@@ -3023,7 +3023,7 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 350));
     const ctVal = convoyTabCheck?.result?.value;
-    assert(ctVal?.countText === "7 convoys" && ctVal?.visibleConvoys === 7 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 7 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+    assert(ctVal?.countText === "9 convoys" && ctVal?.visibleConvoys === 9 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 9 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
 
     const convoySelectedFromLocator = await send("Runtime.evaluate", {
       expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
@@ -3183,7 +3183,80 @@ async function runReviewSuite() {
       `Packet 34 sea-lane toggle switches cleanly between multi-vertex sea lanes and 2-point chords (got ${JSON.stringify(p34Val)})`
     );
 
-    // 33. Runtime Exceptions check
+    // 33. Packet 35 Ship-Loss Events, Named-Area Wreck Preserve & Convoy Losses Inspector Flow
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_richard_and_sarah_1705" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 350));
+    const p35HiddenCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const sec = document.querySelector("[data-ship-afterlife-section]");
+        return Boolean(sec && sec.hidden);
+      })()`,
+      returnByValue: true,
+    });
+    assert(p35HiddenCheck?.result?.value === true, "Packet 35 keeps Fate & Material Evidence hidden on vessels without loss records");
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_urca_de_lima_1715" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p35UrcaCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const sec = document.querySelector("[data-ship-afterlife-section]");
+        const visible = Boolean(sec && !sec.hidden);
+        const text = sec?.textContent || "";
+        const prec = document.querySelector("[data-wreck-precision-badge]")?.getAttribute("data-wreck-precision-badge");
+        document.querySelector('[data-wreck-evidence-btn="wreck_site_urca_de_lima"]')?.click();
+        return {
+          visible,
+          hasHurricane: text.includes("Hurricane loss"),
+          hasSite: text.includes("Urca de Lima Underwater Archaeological Preserve"),
+          hasMatch: text.includes("Probable match"),
+          hasWithheld: text.includes("Named area only · coordinates withheld"),
+          prec,
+        };
+      })()`,
+      returnByValue: true,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+    const p35DrawerText = await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-cards-container]")?.textContent || ""`,
+      returnByValue: true,
+    });
+    const uv = p35UrcaCheck?.result?.value;
+    assert(
+      uv?.visible &&
+      uv?.hasHurricane &&
+      uv?.hasSite &&
+      uv?.hasMatch &&
+      uv?.hasWithheld &&
+      uv?.prec === "named_area_only" &&
+      String(p35DrawerText?.result?.value || "").includes("National Park Service"),
+      `Packet 35 Urca de Lima (1715) renders loss, named-area wreck preserve & opens NPS SourceDrawer (got ${JSON.stringify(uv)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-drawer-close]")?.click(); window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_18" } }));`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p35ConvoyLossCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const wrap = document.querySelector("[data-convoy-losses-wrap]");
+        return {
+          visible: Boolean(wrap && !wrap.hidden),
+          text: wrap?.textContent || "",
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const cvl = p35ConvoyLossCheck?.result?.value;
+    assert(
+      cvl?.visible && String(cvl?.text || "").includes("San Francisco Javier (1723)"),
+      `Packet 35 Flota de 1723 displays Documented Convoy Losses linking San Francisco Javier (got ${JSON.stringify(cvl)})`
+    );
+
+    // 34. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

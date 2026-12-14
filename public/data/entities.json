@@ -3614,6 +3614,263 @@
         "ast_crespo_5888_fuente",
         "ast_crespo_5888_goods_summary"
       ]
+    },
+    {
+      "id": "occ_crespo_1607",
+      "source_record_id": "sr_crespo_navio_1607",
+      "record_context": "voyage_register",
+      "raw_name": "San Francisco Javier",
+      "attestations": [
+        {
+          "raw_name": "San Francisco Javier",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1607",
+          "normalized_search_key": "san francisco javier"
+        }
+      ],
+      "raw_tonnage": "225, 3/4",
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Nueva España",
+      "recorded_year": 1723,
+      "recorded_master": "Carlos Anglada",
+      "recorded_goods_summary": "260 quintales de acero",
+      "archival_register_reference": "AGI CONTRATACION, 1300, N.1",
+      "assertion_ids": [
+        "ast_crespo_1607_name",
+        "ast_crespo_1607_year",
+        "ast_crespo_1607_dep",
+        "ast_crespo_1607_arr",
+        "ast_crespo_1607_tonnage",
+        "ast_crespo_1607_master",
+        "ast_crespo_1607_goods_summary",
+        "ast_crespo_1607_fuente",
+        "ast_crespo_1607_incidencias"
+      ],
+      "fleet_convoy": {
+        "convoy_kind": "historical_convoy",
+        "convoy_id": "convoy_crespo_flota_18",
+        "native_fleet_id": 18,
+        "source_record_id": "sr_crespo_flota_18",
+        "assertion_ids": [
+          "ast_crespo_flota_18_title",
+          "ast_crespo_flota_18_compound",
+          "ast_crespo_flota_18_commander",
+          "ast_crespo_flota_18_origin",
+          "ast_crespo_flota_18_destination",
+          "ast_crespo_flota_18_year"
+        ],
+        "fleet_title": "Flota de 1723",
+        "raw_compound_description": "Flota (Antonio Serrano, 1723)",
+        "commander_display": "Antonio Serrano",
+        "fleet_origin": "Cádiz",
+        "fleet_destination": "Veracruz",
+        "recorded_date_display": "Partió el 9 de julio de 1723",
+        "year": 1723,
+        "project_derived_linked_navio_row_count": 19
+      },
+      "fleet_convoy_display": "Flota de 1723"
+    },
+    {
+      "id": "occ_crespo_6664",
+      "source_record_id": "sr_crespo_navio_6664",
+      "record_context": "voyage_register",
+      "raw_name": "Nuestra Señora de la Regla, San dimas y San Francisco Javier",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora de la Regla, San dimas y San Francisco Javier",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6664",
+          "normalized_search_key": "nuestra senora de la regla san dimas y san francisco javier"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Nueva España",
+      "recorded_year": 1712,
+      "recorded_master": "Antonio Potflis",
+      "archival_register_reference": "AGI CONTRATACION, 1274, N.2",
+      "assertion_ids": [
+        "ast_crespo_6664_name",
+        "ast_crespo_6664_year",
+        "ast_crespo_6664_dep",
+        "ast_crespo_6664_arr",
+        "ast_crespo_6664_master",
+        "ast_crespo_6664_fuente",
+        "ast_crespo_6664_incidencias"
+      ],
+      "fleet_convoy": {
+        "convoy_kind": "historical_convoy",
+        "convoy_id": "convoy_crespo_flota_10",
+        "native_fleet_id": 10,
+        "source_record_id": "sr_crespo_flota_10",
+        "assertion_ids": [
+          "ast_crespo_flota_10_compound",
+          "ast_crespo_flota_10_commander",
+          "ast_crespo_flota_10_origin",
+          "ast_crespo_flota_10_destination",
+          "ast_crespo_flota_10_year"
+        ],
+        "fleet_title": "Flota de Juan de Ubilla (1712–1713)",
+        "raw_compound_description": "Flota (Juan de Ubilla)",
+        "commander_display": "Juan de Ubilla",
+        "fleet_origin": "Cádiz",
+        "fleet_destination": "Veracruz",
+        "recorded_date_display": "1713",
+        "year": 1713,
+        "project_derived_linked_navio_row_count": 8
+      },
+      "fleet_convoy_display": "Flota de Juan de Ubilla (1712–1713)"
+    },
+    {
+      "id": "occ_crespo_6666",
+      "source_record_id": "sr_crespo_navio_6666",
+      "record_context": "voyage_register",
+      "raw_name": "Santísima Trinidad",
+      "attestations": [
+        {
+          "raw_name": "Santísima Trinidad",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6666",
+          "normalized_search_key": "santisima trinidad"
+        }
+      ],
+      "raw_tonnage": "302",
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Nueva España",
+      "recorded_year": 1712,
+      "recorded_master": "Juan Antonio Laviosa",
+      "archival_register_reference": "AGI CONTRATACION, 1275, N.1",
+      "assertion_ids": [
+        "ast_crespo_6666_name",
+        "ast_crespo_6666_year",
+        "ast_crespo_6666_dep",
+        "ast_crespo_6666_arr",
+        "ast_crespo_6666_tonnage",
+        "ast_crespo_6666_master",
+        "ast_crespo_6666_fuente"
+      ],
+      "fleet_convoy": {
+        "convoy_kind": "historical_convoy",
+        "convoy_id": "convoy_crespo_flota_10",
+        "native_fleet_id": 10,
+        "source_record_id": "sr_crespo_flota_10",
+        "assertion_ids": [
+          "ast_crespo_flota_10_compound",
+          "ast_crespo_flota_10_commander",
+          "ast_crespo_flota_10_origin",
+          "ast_crespo_flota_10_destination",
+          "ast_crespo_flota_10_year"
+        ],
+        "fleet_title": "Flota de Juan de Ubilla (1712–1713)",
+        "raw_compound_description": "Flota (Juan de Ubilla)",
+        "commander_display": "Juan de Ubilla",
+        "fleet_origin": "Cádiz",
+        "fleet_destination": "Veracruz",
+        "recorded_date_display": "1713",
+        "year": 1713,
+        "project_derived_linked_navio_row_count": 8
+      },
+      "fleet_convoy_display": "Flota de Juan de Ubilla (1712–1713)"
+    },
+    {
+      "id": "occ_crespo_7791",
+      "source_record_id": "sr_crespo_navio_7791",
+      "record_context": "voyage_register",
+      "raw_name": "El León Rojo",
+      "attestations": [
+        {
+          "raw_name": "El León Rojo",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7791",
+          "normalized_search_key": "el leon rojo"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_voyage_origin": "Cádiz",
+      "recorded_voyage_destination": "Campeche",
+      "recorded_year": 1660,
+      "assertion_ids": [
+        "ast_crespo_7791_name",
+        "ast_crespo_7791_year",
+        "ast_crespo_7791_dep",
+        "ast_crespo_7791_arr",
+        "ast_crespo_7791_fuente",
+        "ast_crespo_7791_incidencias"
+      ]
+    },
+    {
+      "id": "occ_crespo_7897",
+      "source_record_id": "sr_crespo_navio_7897",
+      "record_context": "voyage_register",
+      "raw_name": "Charitas (De)",
+      "attestations": [
+        {
+          "raw_name": "Charitas (De)",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7897",
+          "normalized_search_key": "charitas de"
+        }
+      ],
+      "raw_tonnage": null,
+      "raw_construction_place": "Holanda",
+      "recorded_voyage_origin": "La Guaira",
+      "recorded_voyage_destination": "Texel",
+      "recorded_year": 1660,
+      "assertion_ids": [
+        "ast_crespo_7897_name",
+        "ast_crespo_7897_year",
+        "ast_crespo_7897_dep",
+        "ast_crespo_7897_arr",
+        "ast_crespo_7897_fuente",
+        "ast_crespo_7897_incidencias"
+      ],
+      "fleet_convoy_display": "Barco Holandés",
+      "fleet_convoy": {
+        "convoy_kind": "carrier_classification",
+        "native_fleet_id": 189,
+        "source_record_id": "sr_crespo_flota_189",
+        "assertion_ids": [
+          "ast_crespo_flota_189_title"
+        ],
+        "fleet_title": "Barco Holandés",
+        "project_derived_linked_navio_row_count": 2221
+      }
+    },
+    {
+      "id": "occ_nps_urca_de_lima_1715",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "record_context": "institutional_heritage_interpretation",
+      "raw_name": "Urca de Lima",
+      "attestations": [
+        {
+          "raw_name": "Urca de Lima",
+          "evidence_layer": "modern_authority_label",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_nps_urca_de_lima_article",
+          "normalized_search_key": "urca de lima"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_voyage_destination": "Spain",
+      "recorded_year": 1715,
+      "recorded_goods_summary": "vanilla, chocolate, and incense; private chests of silver (NPS interpretation)",
+      "assertion_ids": [
+        "ast_nps_urca_name",
+        "ast_nps_urca_voyage",
+        "ast_nps_urca_loss"
+      ],
+      "recorded_voyage_origin": "Havana"
     }
   ],
   "crew_occurrences": [
@@ -6383,6 +6640,48 @@
       "arrival_place_raw": "Sevilla",
       "assertion_ids": [
         "ast_crespo_5888_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_1607_master",
+      "source_record_id": "sr_crespo_navio_1607",
+      "raw_name": "Carlos Anglada",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_1607",
+      "vessel_name_raw": "San Francisco Javier",
+      "year_as_recorded": 1723,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Nueva España",
+      "assertion_ids": [
+        "ast_crespo_1607_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_6664_master",
+      "source_record_id": "sr_crespo_navio_6664",
+      "raw_name": "Antonio Potflis",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_6664",
+      "vessel_name_raw": "Nuestra Señora de la Regla, San dimas y San Francisco Javier",
+      "year_as_recorded": 1712,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Nueva España",
+      "assertion_ids": [
+        "ast_crespo_6664_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_6666_master",
+      "source_record_id": "sr_crespo_navio_6666",
+      "raw_name": "Juan Antonio Laviosa",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_6666",
+      "vessel_name_raw": "Santísima Trinidad",
+      "year_as_recorded": 1712,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Nueva España",
+      "assertion_ids": [
+        "ast_crespo_6666_master"
       ]
     }
   ],
@@ -15975,6 +16274,92 @@
       "register_display": "Registered in El comercio español con América…/García Fuentes, L. p. 553-555",
       "goods_summary_display": "Cacao",
       "goods_value_display": null
+    },
+    {
+      "id": "ship_san_francisco_javier_1723",
+      "canonical_name": "San Francisco Javier (1723)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_1607"
+      ],
+      "reported_burden_display": "225, 3/4 toneladas",
+      "voyage_display": "Cádiz → Nueva España (1723)",
+      "master_display": "Carlos Anglada",
+      "capture_display": null,
+      "register_display": "Registered in La pugna entre el Consulado…/García-Mauriño Mundi, M. p. 150, 170 ; A.G.I.: CONTRATACION, 1300, N.1",
+      "goods_summary_display": "260 quintales de acero",
+      "fleet_display": "Flota de 1723"
+    },
+    {
+      "id": "ship_regla_ubilla_1712",
+      "canonical_name": "Nuestra Señora de la Regla, San Dimas y San Francisco Javier (1712)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6664"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Cádiz → Nueva España (1712)",
+      "master_display": "Antonio Potflis",
+      "capture_display": null,
+      "register_display": "Registered in A.G.I.: CONTRATACION, 1274, N.2",
+      "fleet_display": "Flota de Juan de Ubilla (1712–1713)"
+    },
+    {
+      "id": "ship_santisima_trinidad_1712",
+      "canonical_name": "Santísima Trinidad (1712)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6666"
+      ],
+      "reported_burden_display": "302 toneladas",
+      "voyage_display": "Cádiz → Nueva España (1712)",
+      "master_display": "Juan Antonio Laviosa",
+      "capture_display": null,
+      "register_display": "Registered in A.G.I.: CONTRATACION, 1275, N.1",
+      "fleet_display": "Flota de Juan de Ubilla (1712–1713)"
+    },
+    {
+      "id": "ship_el_leon_rojo_1660",
+      "canonical_name": "El León Rojo (1660–1661)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_7791"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Cádiz → Campeche (1660–1661)",
+      "master_display": "Master unrecorded",
+      "capture_display": null,
+      "register_display": "Registered in A.G.S.: Estado 8387, fol. 218 (Klooster, W.W.)"
+    },
+    {
+      "id": "ship_charitas_de_1660",
+      "canonical_name": "Charitas (De) (1660)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_7897"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "construction_display": "Built in Holanda (reported)",
+      "voyage_display": "La Guaira → Texel (1660)",
+      "master_display": "Master unrecorded",
+      "capture_display": null,
+      "register_display": "Registered in G.A.A.: NA 2793/47V-50 ; NA 1135/398-399 (Klooster, W.W.)",
+      "fleet_display": "Barco Holandés"
+    },
+    {
+      "id": "ship_urca_de_lima_1715",
+      "canonical_name": "Urca de Lima (1715)",
+      "disambiguation_display": "1715 Plate Flota · Wrecked off East Coast of Florida",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_nps_urca_de_lima_1715"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Havana → Spain (1715)",
+      "master_display": "Master unrecorded",
+      "capture_display": null,
+      "register_display": "Documented via U.S. National Park Service / Florida Underwater Archaeological Preserve interpretation",
+      "goods_summary_display": "vanilla, chocolate, and incense; private chests of silver (NPS interpretation)"
     }
   ],
   "persons": [
@@ -18438,6 +18823,117 @@
         }
       ],
       "notes": "Recorded as master of Nuestra Señora de la Soledad y Santo Rey San Fernando (La Guaira -> Sevilla, 1676) in CrespoDynCoopNet TODOSNAVIOS ID 5888."
+    },
+    {
+      "id": "person_carlos_anglada_1723",
+      "canonical_name": "Carlos Anglada",
+      "raw_source_name": "Carlos Anglada",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1723,
+        1723
+      ],
+      "member_occurrence_years": [
+        1723
+      ],
+      "active_year_range": [
+        1723,
+        1723
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_1607_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_1607"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Carlos Anglada",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1607",
+          "normalized_search_key": "carlos anglada"
+        }
+      ],
+      "notes": "Recorded as master of San Francisco Javier (Cádiz -> Nueva España, 1723) in CrespoDynCoopNet TODOSNAVIOS ID 1607."
+    },
+    {
+      "id": "person_antonio_potflis_1712",
+      "canonical_name": "Antonio Potflis",
+      "raw_source_name": "Antonio Potflis",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1712,
+        1712
+      ],
+      "member_occurrence_years": [
+        1712
+      ],
+      "active_year_range": [
+        1712,
+        1712
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_6664_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_6664"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Antonio Potflis",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6664",
+          "normalized_search_key": "antonio potflis"
+        }
+      ],
+      "notes": "Recorded as master of Nuestra Señora de la Regla, San dimas y San Francisco Javier (Cádiz -> Nueva España, 1712) in CrespoDynCoopNet TODOSNAVIOS ID 6664."
+    },
+    {
+      "id": "person_juan_antonio_laviosa_1712",
+      "canonical_name": "Juan Antonio Laviosa",
+      "raw_source_name": "Juan Antonio Laviosa",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1712,
+        1712
+      ],
+      "member_occurrence_years": [
+        1712
+      ],
+      "active_year_range": [
+        1712,
+        1712
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_6666_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_6666"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Juan Antonio Laviosa",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6666",
+          "normalized_search_key": "juan antonio laviosa"
+        }
+      ],
+      "notes": "Recorded as master of Santísima Trinidad (Cádiz -> Nueva España, 1712) in CrespoDynCoopNet TODOSNAVIOS ID 6666."
     }
   ],
   "convoys": [
@@ -18760,8 +19256,220 @@
         "display_edge_place_cadiz_place_campeche"
       ],
       "commodity_facets": []
+    },
+    {
+      "id": "convoy_crespo_flota_10",
+      "native_fleet_id": 10,
+      "canonical_title": "Flota de Juan de Ubilla (1712–1713)",
+      "raw_fleet_title": null,
+      "raw_compound_description": "Flota (Juan de Ubilla)",
+      "commander_display": "Juan de Ubilla",
+      "fleet_origin": "Cádiz",
+      "fleet_destination": "Veracruz",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_veracruz",
+      "recorded_date_display": "1713",
+      "year": 1713,
+      "start_year": 1712,
+      "end_year": 1713,
+      "evidence_state": "documented",
+      "source_id": "src_crespo_dyncoopnet",
+      "source_record_id": "sr_crespo_flota_10",
+      "source_citation": "Política Española y Comercio Colonial. / Walker, G. p. 281 ; A.G.I.: Contratación, 1274 ; 1275 ; Memorias históricas…/ Antúnez y Acevedo, R. Apendice VII",
+      "notes_raw": "Dependiendo de la fuente varia la fecha en un año",
+      "dataset_linked_navio_row_count": 8,
+      "assertion_ids": [
+        "ast_crespo_flota_10_compound",
+        "ast_crespo_flota_10_commander",
+        "ast_crespo_flota_10_origin",
+        "ast_crespo_flota_10_destination",
+        "ast_crespo_flota_10_year"
+      ],
+      "ship_occurrence_ids": [
+        "occ_crespo_6664",
+        "occ_crespo_6666"
+      ],
+      "vessel_ids": [
+        "ship_regla_ubilla_1712",
+        "ship_santisima_trinidad_1712"
+      ],
+      "route_ids": [],
+      "display_edge_ids": [],
+      "commodity_facets": []
+    },
+    {
+      "id": "convoy_crespo_flota_18",
+      "native_fleet_id": 18,
+      "canonical_title": "Flota de 1723",
+      "raw_fleet_title": "Flota de 1723",
+      "raw_compound_description": "Flota (Antonio Serrano, 1723)",
+      "commander_display": "Antonio Serrano",
+      "fleet_origin": "Cádiz",
+      "fleet_destination": "Veracruz",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_veracruz",
+      "recorded_date_display": "Partió el 9 de julio de 1723",
+      "year": 1723,
+      "start_year": 1723,
+      "end_year": 1723,
+      "evidence_state": "documented",
+      "source_id": "src_crespo_dyncoopnet",
+      "source_record_id": "sr_crespo_flota_18",
+      "source_citation": "Política Española y Comercio Colonial. / Walker, G. p. 282 ; Cádiz y El Atlántico…/García-Baquero G., A. Vol. 1, p. 278 ; Incroyables gazettes et fabuleux…/Morineau, M. p. 360",
+      "notes_raw": null,
+      "dataset_linked_navio_row_count": 19,
+      "assertion_ids": [
+        "ast_crespo_flota_18_title",
+        "ast_crespo_flota_18_compound",
+        "ast_crespo_flota_18_commander",
+        "ast_crespo_flota_18_origin",
+        "ast_crespo_flota_18_destination",
+        "ast_crespo_flota_18_year"
+      ],
+      "ship_occurrence_ids": [
+        "occ_crespo_1607"
+      ],
+      "vessel_ids": [
+        "ship_san_francisco_javier_1723"
+      ],
+      "route_ids": [],
+      "display_edge_ids": [],
+      "commodity_facets": []
     }
   ],
+  "ship_loss_events": [
+    {
+      "id": "loss_san_francisco_javier_1723",
+      "ship_id": "ship_san_francisco_javier_1723",
+      "convoy_id": "convoy_crespo_flota_18",
+      "reported_place_id": null,
+      "loss_kind": "grounding",
+      "evidence_state": "documented",
+      "recorded_date_display": "1723",
+      "start_year": 1723,
+      "end_year": 1723,
+      "reported_region_label": "Nueva España",
+      "raw_incidence_text": "Sus Restos se utilizaron para contruir un nuevo San Francisco Javier, [La Paloma Indiana]",
+      "summary": "Grounded during the 1723 Flota a Nueva España voyage; recorded note states its remains were used to build a replacement vessel [La Paloma Indiana].",
+      "source_record_id": "sr_crespo_navio_1607",
+      "assertion_ids": [
+        "ast_crespo_1607_incidencias",
+        "ast_crespo_1607_year"
+      ]
+    },
+    {
+      "id": "loss_el_leon_rojo_1660",
+      "ship_id": "ship_el_leon_rojo_1660",
+      "convoy_id": null,
+      "reported_place_id": "place_campeche",
+      "loss_kind": "fire",
+      "evidence_state": "documented",
+      "recorded_date_display": "1660/1661",
+      "start_year": 1660,
+      "end_year": 1661,
+      "reported_region_label": "Campeche",
+      "raw_incidence_text": "Se incendió totalmente en el puerto de Campeche. No pudo ser reparado.",
+      "summary": "Burned completely in the port of Campeche and could not be repaired (Cádiz–Campeche register).",
+      "source_record_id": "sr_crespo_navio_7791",
+      "assertion_ids": [
+        "ast_crespo_7791_incidencias",
+        "ast_crespo_7791_year"
+      ]
+    },
+    {
+      "id": "loss_charitas_de_1660",
+      "ship_id": "ship_charitas_de_1660",
+      "convoy_id": null,
+      "reported_place_id": "place_texel",
+      "loss_kind": "missing",
+      "evidence_state": "documented",
+      "recorded_date_display": "1660",
+      "start_year": 1660,
+      "end_year": 1660,
+      "reported_region_label": "Texel",
+      "raw_incidence_text": "Perdido en las cercanías de Texel",
+      "summary": "Recorded as lost near Texel on a La Guaira–Texel Dutch voyage register.",
+      "source_record_id": "sr_crespo_navio_7897",
+      "assertion_ids": [
+        "ast_crespo_7897_incidencias",
+        "ast_crespo_7897_year"
+      ]
+    },
+    {
+      "id": "loss_urca_de_lima_1715",
+      "ship_id": "ship_urca_de_lima_1715",
+      "convoy_id": null,
+      "reported_place_id": null,
+      "loss_kind": "hurricane_loss",
+      "evidence_state": "documented",
+      "recorded_date_display": "1715",
+      "start_year": 1715,
+      "end_year": 1715,
+      "reported_region_label": "East coast of Florida",
+      "raw_incidence_text": "It sank off the east coast of Florida in 1715 during a hurricane. ... After it was grounded by the storm, the Urca de Lima was one of the first vessels to be salvaged by the Spanish. The Spanish then burned the hull to the waterline to hide its location from English freebooters.",
+      "summary": "Part of the 11-vessel merchant convoy traveling from Havana toward Spain; grounded off Florida's east coast during the 1715 hurricane, salvaged by Spanish crews, and burned to the waterline.",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "assertion_ids": [
+        "ast_nps_urca_loss",
+        "ast_nps_urca_voyage"
+      ]
+    }
+  ],
+  "wreck_sites": [
+    {
+      "id": "wreck_site_urca_de_lima",
+      "site_name": "Urca de Lima Underwater Archaeological Preserve",
+      "site_authority_ids": [
+        "Florida Underwater Archaeological Preserve (1st state preserve)",
+        "U.S. National Register of Historic Places (via NPS Teaching with Historic Places)"
+      ],
+      "discovery_date_display": "1928",
+      "publication_precision": "named_area_only",
+      "publication_geometry": null,
+      "public_location_summary": "Offshore north of Pepper Beach Park near Fort Pierce, Florida (Florida Underwater Archaeological Preserve)",
+      "location_policy": "Authority-published preserve area only; exact coordinates omitted from public dataset",
+      "site_status": "Stabilized 100 ft × 50 ft ballast mound covering hull timbers in equilibrium",
+      "managing_authority": "Florida Division of Historical Resources",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "assertion_ids": [
+        "ast_nps_urca_site",
+        "ast_nps_urca_preserve",
+        "ast_nps_urca_preserve_policy"
+      ]
+    }
+  ],
+  "ship_wreck_resolutions": [
+    {
+      "id": "res_wreck_urca_de_lima",
+      "wreck_site_id": "wreck_site_urca_de_lima",
+      "ship_id": "ship_urca_de_lima_1715",
+      "resolution_state": "probable_match",
+      "evidence_basis": "Identified in U.S. National Park Service and Florida Division of Historical Resources public preserve interpretation as the 1715 Spanish plate flota storeship Urca de Lima; primary archival/NRHP nomination linkage has not yet been independently inspected by Charted Currents, and Crespo FLOTAS #10 Santísima Trinidad (1712) remains separate.",
+      "resolver": "charted_currents_editorial_review",
+      "reviewed_at": "2026-12-14",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "assertion_ids": [
+        "ast_nps_urca_site",
+        "ast_nps_urca_loss"
+      ]
+    }
+  ],
+  "archaeological_investigations": [
+    {
+      "id": "inv_urca_de_lima_preserve_1980s",
+      "wreck_site_id": "wreck_site_urca_de_lima",
+      "investigation_kind": "preserve_designation_and_stabilization",
+      "date_range": "1980s–present",
+      "institution_or_team": "State of Florida / Florida Division of Historical Resources",
+      "summary": "Salvage permits were halted in the 1980s and the site opened as Florida's first Underwater Archaeological Preserve; NPS reports five cement cannon replicas and a stabilized 100 ft × 50 ft ballast mound over hull timbers.",
+      "source_record_id": "sr_nps_urca_de_lima_article",
+      "assertion_ids": [
+        "ast_nps_urca_site"
+      ]
+    }
+  ],
+  "museum_objects": [],
+  "object_relations": [],
   "entity_resolution_edges": [
     {
       "occurrence_id": "occ_ship_imlm_2052",
@@ -20701,6 +21409,93 @@
       "resolver": "project_phase3_packet32_la_guaira_cargo",
       "evidence_assertions": [
         "ast_crespo_5888_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_1607",
+      "target_entity_id": "ship_san_francisco_javier_1723",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_crespo_1607_name",
+        "ast_crespo_1607_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_1607_master",
+      "target_entity_id": "person_carlos_anglada_1723",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_crespo_1607_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6664",
+      "target_entity_id": "ship_regla_ubilla_1712",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_crespo_6664_name",
+        "ast_crespo_6664_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_6664_master",
+      "target_entity_id": "person_antonio_potflis_1712",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_crespo_6664_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6666",
+      "target_entity_id": "ship_santisima_trinidad_1712",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_crespo_6666_name",
+        "ast_crespo_6666_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_6666_master",
+      "target_entity_id": "person_juan_antonio_laviosa_1712",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_crespo_6666_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_7791",
+      "target_entity_id": "ship_el_leon_rojo_1660",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_crespo_7791_name",
+        "ast_crespo_7791_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_7897",
+      "target_entity_id": "ship_charitas_de_1660",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_crespo_7897_name",
+        "ast_crespo_7897_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_nps_urca_de_lima_1715",
+      "target_entity_id": "ship_urca_de_lima_1715",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet35_ship_losses",
+      "evidence_assertions": [
+        "ast_nps_urca_name",
+        "ast_nps_urca_voyage"
       ]
     }
   ],
@@ -23988,6 +24783,58 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": "Documented La Guaira → Seville maritime relationship from Crespo TODOSNAVIOS 5888; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7791",
+      "vessel_id": "ship_el_leon_rojo_1660",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_campeche",
+      "date_display": "1660–1661",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "Endpoint places connected via straight line geometry (Packet 35); does not represent observed ship tracks.",
+      "source_assertion_ids": [
+        "ast_crespo_7791_dep",
+        "ast_crespo_7791_arr",
+        "ast_crespo_7791_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "route_crespo_7897",
+      "vessel_id": "ship_charitas_de_1660",
+      "origin_place_id": "place_la_guaira",
+      "destination_place_id": "place_texel",
+      "date_display": "1660",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "Endpoint places connected via straight line geometry (Packet 35); does not represent observed ship tracks.",
+      "source_assertion_ids": [
+        "ast_crespo_7897_dep",
+        "ast_crespo_7897_arr",
+        "ast_crespo_7897_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": ""
     }
   ],
   "visuals": [
@@ -24134,18 +24981,20 @@
           1701,
           1706,
           1709,
+          1712,
           1714,
           1715,
           1716,
           1718,
           1721,
+          1723,
           1724,
           1725,
           1727,
           1729
         ],
-        "record_count": 45,
-        "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 45 records including 7 Carrera convoys); non-continuous sample."
+        "record_count": 50,
+        "caveat": "Discrete reviewed CrespoDynCoopNet vessel records across Spanish Atlantic and Caribbean ports (1650–1729, 50 records including 9 Carrera convoys); non-continuous sample."
       }
     },
     {
