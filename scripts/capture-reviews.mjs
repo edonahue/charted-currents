@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(52)"),
-      `Locator browser shows current published places count of 52 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(53)"),
+      `Locator browser shows current published places count of 53 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 9, `Timeline renders 9 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 35, `Timeline renders 35 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 36, `Timeline renders 36 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape
@@ -3023,7 +3023,7 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 350));
     const ctVal = convoyTabCheck?.result?.value;
-    assert(ctVal?.countText === "14 convoys" && ctVal?.visibleConvoys === 14 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 14 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+    assert(ctVal?.countText === "16 convoys" && ctVal?.visibleConvoys === 16 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 16 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
 
     const convoySelectedFromLocator = await send("Runtime.evaluate", {
       expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
@@ -3649,7 +3649,64 @@ async function runReviewSuite() {
       `Packet 40 Providence of Dartmouth renders Virginia -> Dartmouth & 2 Crew.csv rows (got ${JSON.stringify(p40p)})`
     );
 
-    // 39. Runtime Exceptions check
+    // 39. Packet 41 Dunkirk, Flota de 1720, Galeones de 1721 & San Francisco Javier (1721) Checks
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_15" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p41Fl15 = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", cmd: document.querySelector("[data-convoy-commander]")?.textContent?.trim() || "", vessels: document.querySelectorAll("[data-convoy-vessels-list] .inspector-rel-row").length })`,
+      returnByValue: true,
+    });
+    const fl15v = p41Fl15?.result?.value;
+    assert(
+      fl15v?.title === "Flota de 1720" && fl15v?.cmd?.includes("Fernando Chacón Medina y Salazar") && fl15v?.vessels === 2,
+      `Packet 41 Flota de 1720 renders Fernando Chacón Medina y Salazar & 2 vessels (got ${JSON.stringify(fl15v)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_87" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p41Gal87 = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", cmd: document.querySelector("[data-convoy-commander]")?.textContent?.trim() || "", vessels: document.querySelectorAll("[data-convoy-vessels-list] .inspector-rel-row").length, notes: document.querySelector("[data-convoy-notes]")?.textContent?.trim() || "" })`,
+      returnByValue: true,
+    });
+    const gal87v = p41Gal87?.result?.value;
+    assert(
+      gal87v?.title === "Galeones de 1721" && gal87v?.cmd?.includes("Baltasar de Guevara") && gal87v?.vessels === 2 && gal87v?.notes?.includes("DESTINO1") && gal87v?.notes?.includes("Alajar"),
+      `Packet 41 Galeones de 1721 renders Baltasar de Guevara, 2 vessels & DESTINO1 conflict editorial_note (got ${JSON.stringify(gal87v)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_san_francisco_javier_1721" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p41Sfj = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", fleet: document.querySelector("[data-fleet-title]")?.textContent?.trim() || "", goodsCards: document.querySelectorAll("[data-ship-goods-badges] .inspector-goods-card").length })`,
+      returnByValue: true,
+    });
+    const sfjv = p41Sfj?.result?.value;
+    assert(
+      sfjv?.title?.includes("San Francisco Javier (1721)") && sfjv?.fleet === "Galeones de 1721" && sfjv?.goodsCards >= 4,
+      `Packet 41 San Francisco Javier (1721) renders distinct in Galeones de 1721 with cargo cards (got ${JSON.stringify(sfjv)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_988" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p41Dunk = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length })`,
+      returnByValue: true,
+    });
+    const dkv = p41Dunk?.result?.value;
+    assert(
+      dkv?.title?.includes("St Anne di Dunkirke") && dkv?.voyage?.includes("Dunkirke") && dkv?.crewRows === 7,
+      `Packet 41 St Anne di Dunkirke renders Dunkirke -> Martinique & 7 Crew.csv rows (got ${JSON.stringify(dkv)})`
+    );
+
+    // 40. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

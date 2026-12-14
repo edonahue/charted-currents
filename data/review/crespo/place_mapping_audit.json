@@ -5,9 +5,9 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "1f49674419cf0d62eb6a279fab97962b6b077b55e90dcbc9b500cdec10ffffba",
-  "total_places_audited": 52,
-  "mapped_places_count": 35,
+  "mapping_file_sha256": "7ba67166a64e85a19402232d1fdca62cf69fc95dbc9628a4bd71c93099019fa7",
+  "total_places_audited": 53,
+  "mapped_places_count": 36,
   "unmapped_places_count": 17,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
@@ -583,6 +583,17 @@
       "declared_source_label": "Virginia",
       "raw_table_label": "Virginia",
       "geographic_precision": "colony_or_region",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_dunkirk",
+      "canonical_name": "Dunkirk",
+      "status": "mapped",
+      "crespo_lugar_id": 312,
+      "declared_source_label": "Dunkerque",
+      "raw_table_label": "Dunkerque",
+      "geographic_precision": "port_city",
       "source_qa_status": "SOURCE_LABEL_VERIFIED",
       "editorial_resolution_status": "pending_external_review"
     }

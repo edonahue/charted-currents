@@ -482,3 +482,12 @@ mappings:
     geographic_precision: "colony_or_region"
     rationale: "Direct reviewed toponym resolution: canonical 'Virginia' ↔ Crespo 'Virginia' LUGARES 1361 (0 direct 1650–1730 TODOSNAVIOS rows; mapped-zero baseline parity alongside London and Liverpool; Chesapeake anchor for TNA HCA 32 captures)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_dunkirk"
+    canonical_name: "Dunkirk"
+    status: "mapped"
+    crespo_lugar_id: 312
+    crespo_source_label: "Dunkerque"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Dunkirk' ↔ Crespo 'Dunkerque' LUGARES 312 (3 direct integer-year 1650–1730 TODOSNAVIOS rows) and Flemish Channel port of TNA HCA 32 prize vessels St Anne di Dunkirke (988) and Liberty of Dunkirke (1655)."
+    editorial_review: "pending_external_review"

@@ -327,20 +327,24 @@
         "route_group_id": "route_group_place_bordeaux_place_martinique",
         "constituent_vessel_ids": [
           "ship_providence_de_bordeuax_1711",
-          "ship_ameriquain_1706"
+          "ship_ameriquain_1706",
+          "ship_imlm_1319"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
+          "person_guillame_bertorcg_1712",
           "person_jean_planeau_1711",
           "person_symon_breton_1706"
         ],
         "constituent_route_ids": [
           "route_providence_de_bordeuax_1711",
-          "route_ameriquain_1706"
+          "route_ameriquain_1706",
+          "route_imlm_1319_1712"
         ],
         "constituent_assertion_ids": [
           "ast_1997_voyage",
-          "ast_929_voyage"
+          "ast_929_voyage",
+          "ast_1319_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -348,22 +352,23 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 2,
+        "record_count": 3,
         "member_years": [
           1706,
-          1711
+          1711,
+          1712
         ],
         "associated_record_year": 1706,
         "temporal_extent": {
           "start_year": 1706,
-          "end_year": 1711,
+          "end_year": 1712,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Bordeaux and Martinique."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Bordeaux and Martinique."
       }
     },
     {
@@ -390,17 +395,21 @@
         "destination_name": "Saint-Domingue (Hispaniola)",
         "route_group_id": "route_group_place_bordeaux_place_st_domingo",
         "constituent_vessel_ids": [
-          "ship_imlm_2119"
+          "ship_imlm_2119",
+          "ship_imlm_1163"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
+          "person_chevalier_marveuf_1709",
           "person_jean_bloinchard_1712"
         ],
         "constituent_route_ids": [
-          "route_imlm_2119_1712"
+          "route_imlm_2119_1712",
+          "route_imlm_1163_1709"
         ],
         "constituent_assertion_ids": [
-          "ast_2119_voyage"
+          "ast_2119_voyage",
+          "ast_1163_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -408,13 +417,14 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
+          1709,
           1712
         ],
-        "associated_record_year": 1712,
+        "associated_record_year": 1709,
         "temporal_extent": {
-          "start_year": 1712,
+          "start_year": 1709,
           "end_year": 1712,
           "temporal_basis": "historical_record"
         },
@@ -422,7 +432,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Bordeaux and Saint-Domingue (Hispaniola)."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Bordeaux and Saint-Domingue (Hispaniola)."
       }
     },
     {
@@ -1938,6 +1948,63 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Curaçao and La Guaira."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_dunkirk_place_martinique",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.3768,
+            51.0344
+          ],
+          [
+            -61.0242,
+            14.6415
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_dunkirk_place_martinique",
+        "origin_place_id": "place_dunkirk",
+        "destination_place_id": "place_martinique",
+        "origin_name": "Dunkirk",
+        "destination_name": "Martinique",
+        "route_group_id": "route_group_place_dunkirk_place_martinique",
+        "constituent_vessel_ids": [
+          "ship_imlm_988"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_988_1711"
+        ],
+        "constituent_assertion_ids": [
+          "ast_988_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1711
+        ],
+        "associated_record_year": 1711,
+        "temporal_extent": {
+          "start_year": 1711,
+          "end_year": 1711,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Dunkirk and Martinique."
       }
     },
     {
@@ -3883,6 +3950,63 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_st_domingo_place_dunkirk",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.5333,
+            18.5108
+          ],
+          [
+            2.3768,
+            51.0344
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_st_domingo_place_dunkirk",
+        "origin_place_id": "place_st_domingo",
+        "destination_place_id": "place_dunkirk",
+        "origin_name": "Saint-Domingue (Hispaniola)",
+        "destination_name": "Dunkirk",
+        "route_group_id": "route_group_place_st_domingo_place_dunkirk",
+        "constituent_vessel_ids": [
+          "ship_imlm_1655"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_1655_1708"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1655_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1708
+        ],
+        "associated_record_year": 1708,
+        "temporal_extent": {
+          "start_year": 1708,
+          "end_year": 1708,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Saint-Domingue (Hispaniola) and Dunkirk."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_st_domingo_place_le_havre",
       "geometry": {
         "type": "LineString",
@@ -3965,21 +4089,25 @@
         "route_group_id": "route_group_place_st_domingo_place_nantes",
         "constituent_vessel_ids": [
           "ship_hope_of_peace_de_nantes_1707",
-          "ship_royal_of_nantes_1709"
+          "ship_royal_of_nantes_1709",
+          "ship_imlm_1388"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
           "person_jean_bonamy_1709",
           "person_michel_richards_1707",
-          "person_oliver_foray_1707"
+          "person_oliver_foray_1707",
+          "person_robert_joubert_1711"
         ],
         "constituent_route_ids": [
           "route_hope_of_peace_de_nantes_1707",
-          "route_royal_of_nantes_1709"
+          "route_royal_of_nantes_1709",
+          "route_imlm_1388_1711"
         ],
         "constituent_assertion_ids": [
           "ast_1407_voyage",
-          "ast_2073_voyage"
+          "ast_2073_voyage",
+          "ast_1388_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -3987,22 +4115,23 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 2,
+        "record_count": 3,
         "member_years": [
           1707,
-          1709
+          1709,
+          1711
         ],
         "associated_record_year": 1707,
         "temporal_extent": {
           "start_year": 1707,
-          "end_year": 1709,
+          "end_year": 1711,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Saint-Domingue (Hispaniola) and Nantes."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Saint-Domingue (Hispaniola) and Nantes."
       }
     },
     {
@@ -7574,6 +7703,126 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Island of Martinique -> St Malo voyage relationship from IMLM 949 (HCA 32/50); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_988_1711",
+      "vessel_id": "ship_imlm_988",
+      "origin_place_id": "place_dunkirk",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with May 1711 examination record",
+      "associated_record_year": 1711,
+      "associated_record_year_end": null,
+      "associated_record_month": 5,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_988_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Dunkirke -> Martinique voyage relationship from IMLM 988 (HCA 32/50); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1655_1708",
+      "vessel_id": "ship_imlm_1655",
+      "origin_place_id": "place_st_domingo",
+      "destination_place_id": "place_dunkirk",
+      "date_display": "Associated with August 1708 examination record",
+      "associated_record_year": 1708,
+      "associated_record_year_end": null,
+      "associated_record_month": 8,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1655_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented St Domingo -> Dunkirk voyage relationship from IMLM 1655 (HCA 32/69); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1319_1712",
+      "vessel_id": "ship_imlm_1319",
+      "origin_place_id": "place_bordeaux",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with October 1712 examination record",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1319_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Bordeaux -> Martinique in the West indies voyage relationship from IMLM 1319 (HCA 32/61); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1163_1709",
+      "vessel_id": "ship_imlm_1163",
+      "origin_place_id": "place_bordeaux",
+      "destination_place_id": "place_st_domingo",
+      "date_display": "Associated with May 1709 examination record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 5,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1163_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Bordeuax -> St Domingo on the Island of Hispaniola voyage relationship from IMLM 1163 (HCA 32/56); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1388_1711",
+      "vessel_id": "ship_imlm_1388",
+      "origin_place_id": "place_st_domingo",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with March 1711 examination record",
+      "associated_record_year": 1711,
+      "associated_record_year_end": null,
+      "associated_record_month": 3,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1388_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented St Domingo on the Island Hispaniola -> Nantes voyage relationship from IMLM 1388 (HCA 32/63); rendered line is schematic."
     }
   ]
 }

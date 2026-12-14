@@ -310,6 +310,27 @@ for (let i = 0; i < mdPly.length - 1; i++) {
   );
 }
 
+// 7k. Packet 41 Dunkirk Flanders Corridor (Dunkirk <-> Martinique / Saint-Domingue) clearances
+for (const edgeId of [
+  "display_edge_place_dunkirk_place_martinique",
+  "display_edge_place_st_domingo_place_dunkirk",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 41 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+const dunkMart = byId.get("display_edge_place_dunkirk_place_martinique").geometry.coordinates;
+for (let i = 0; i < dunkMart.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(dunkMart[i], dunkMart[i + 1], [-1.80, 51.10, 0.90, 52.30]),
+    `display_edge_place_dunkirk_place_martinique segment ${i} crosses Kent/Southern England interior`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(dunkMart[i], dunkMart[i + 1], [-4.60, 47.65, -1.60, 48.65]),
+    `display_edge_place_dunkirk_place_martinique segment ${i} crosses Brittany interior`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],
