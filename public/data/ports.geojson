@@ -702,10 +702,13 @@
         "geometry_provenance": "modern_navigation_reference_coordinate",
         "commodity_facets": [
           "cacao",
+          "indigo",
           "specie"
         ],
         "commodity_year_tokens": [
           "cacao:1725",
+          "indigo:1659",
+          "specie:1659",
           "specie:1725"
         ],
         "source_assertion_ids": [
@@ -851,9 +854,11 @@
           "cotton:1706",
           "cotton:1716",
           "cotton:1727",
+          "indigo:1659",
           "indigo:1700",
           "indigo:1716",
           "indigo:1727",
+          "specie:1659",
           "specie:1660",
           "specie:1665",
           "specie:1700",
@@ -909,6 +914,7 @@
           "cacao"
         ],
         "commodity_year_tokens": [
+          "cacao:1676",
           "cacao:1694"
         ],
         "source_assertion_ids": [
@@ -1153,6 +1159,7 @@
           "cacao"
         ],
         "commodity_year_tokens": [
+          "cacao:1676",
           "cacao:1714",
           "cacao:1715"
         ],

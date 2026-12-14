@@ -945,91 +945,92 @@ export function initializeInspector(): void {
         if (shipGoodsBadges) {
           shipGoodsBadges.replaceChildren();
 
-          if (ship.id === "ship_crespo_5890") {
+          const grouped = new Map<string, { facet?: string; label: string; items: typeof linkedGoods }>();
+          for (const g of linkedGoods) {
+            const key = `${g.commodity_facet || ""}::${g.recorded_commodity_label}`;
+            const existing = grouped.get(key);
+            if (existing) existing.items.push(g);
+            else grouped.set(key, { facet: g.commodity_facet, label: g.recorded_commodity_label, items: [g] });
+          }
+
+          const pluralizeMeasure = (label: string, total: number): string => {
+            if (total === 1) return label;
+            if (label === "Fanega") return "Fanegas";
+            if (label === "Libra") return "Libras";
+            return label;
+          };
+
+          for (const group of grouped.values()) {
+            const itemized = group.items.filter(
+              (it) => (typeof it.raw_quantity === "number" && it.raw_quantity > 0) || Boolean(it.recorded_measure_label)
+            );
             const card = document.createElement("div");
-            card.className = "inspector-goods-card";
-            if (activeCommodityFilter.id === "cacao") card.classList.add("is-commodity-match");
+            card.className = itemized.length === 0
+              ? "inspector-goods-card inspector-goods-card--unitemized"
+              : "inspector-goods-card";
+            if (group.facet && group.facet === activeCommodityFilter.id) {
+              card.classList.add("is-commodity-match");
+            }
 
             const header = document.createElement("div");
             header.className = "inspector-goods-card__header";
-            const tag = document.createElement("span");
-            tag.className = "inspector-goods-facet-tag";
-            tag.textContent = "cacao";
+            if (group.facet) {
+              const tag = document.createElement("span");
+              tag.className = "inspector-goods-facet-tag";
+              tag.textContent = group.facet;
+              header.appendChild(tag);
+            }
             const strong = document.createElement("strong");
             strong.className = "inspector-goods-title";
-            strong.textContent = "Cacao";
-            header.append(tag, strong);
+            strong.textContent = group.label;
+            header.appendChild(strong);
 
             const stats = document.createElement("div");
             stats.className = "inspector-goods-card__stats";
-            const lineCount = document.createElement("span");
-            lineCount.className = "inspector-goods-line-count";
-            lineCount.textContent = "135 recorded goods lines";
-            const qty = document.createElement("span");
-            qty.className = "inspector-goods-quantities";
-            qty.textContent = "(3,930 Fanegas, 2,026 Libras itemized)";
-            stats.append(lineCount, qty);
+            if (group.items.length > 4 && itemized.length > 0) {
+              const lineCount = document.createElement("span");
+              lineCount.className = "inspector-goods-line-count";
+              lineCount.textContent = `${group.items.length} recorded goods lines`;
+              stats.appendChild(lineCount);
+
+              const measureTotals = new Map<string, number>();
+              for (const it of itemized) {
+                const measure = it.recorded_measure_label || "units";
+                const qty = typeof it.raw_quantity === "number" && it.raw_quantity > 0 ? it.raw_quantity : 0;
+                measureTotals.set(measure, (measureTotals.get(measure) || 0) + qty);
+              }
+              const totalsText = Array.from(measureTotals.entries())
+                .map(([measure, total]) =>
+                  total > 0
+                    ? `${total.toLocaleString()} ${pluralizeMeasure(measure, total)}`
+                    : measure
+                )
+                .join(", ");
+              const qtySpan = document.createElement("span");
+              qtySpan.className = "inspector-goods-quantities";
+              qtySpan.textContent = `(${totalsText} itemized)`;
+              stats.appendChild(qtySpan);
+            } else if (itemized.length > 0) {
+              const measuresText = itemized
+                .map((it) =>
+                  it.raw_quantity > 0
+                    ? `${it.raw_quantity.toLocaleString()} ${it.recorded_measure_label || "units"}`
+                    : `${it.recorded_measure_label}`
+                )
+                .join(", ");
+              const qtySpan = document.createElement("span");
+              qtySpan.className = "inspector-goods-quantities";
+              qtySpan.textContent = measuresText;
+              stats.appendChild(qtySpan);
+            } else {
+              const unitemizedSpan = document.createElement("span");
+              unitemizedSpan.className = "inspector-goods-unitemized-note";
+              unitemizedSpan.textContent = "Quantity unitemized";
+              stats.appendChild(unitemizedSpan);
+            }
 
             card.append(header, stats);
             shipGoodsBadges.appendChild(card);
-          } else {
-            const grouped = new Map<string, { facet?: string; label: string; items: typeof linkedGoods }>();
-            for (const g of linkedGoods) {
-              const key = `${g.commodity_facet || ""}::${g.recorded_commodity_label}`;
-              const existing = grouped.get(key);
-              if (existing) existing.items.push(g);
-              else grouped.set(key, { facet: g.commodity_facet, label: g.recorded_commodity_label, items: [g] });
-            }
-
-            for (const group of grouped.values()) {
-              const itemized = group.items.filter(
-                (it) => (typeof it.raw_quantity === "number" && it.raw_quantity > 0) || Boolean(it.recorded_measure_label)
-              );
-              const card = document.createElement("div");
-              card.className = itemized.length === 0
-                ? "inspector-goods-card inspector-goods-card--unitemized"
-                : "inspector-goods-card";
-              if (group.facet && group.facet === activeCommodityFilter.id) {
-                card.classList.add("is-commodity-match");
-              }
-
-              const header = document.createElement("div");
-              header.className = "inspector-goods-card__header";
-              if (group.facet) {
-                const tag = document.createElement("span");
-                tag.className = "inspector-goods-facet-tag";
-                tag.textContent = group.facet;
-                header.appendChild(tag);
-              }
-              const strong = document.createElement("strong");
-              strong.className = "inspector-goods-title";
-              strong.textContent = group.label;
-              header.appendChild(strong);
-
-              const stats = document.createElement("div");
-              stats.className = "inspector-goods-card__stats";
-              if (itemized.length > 0) {
-                const measuresText = itemized
-                  .map((it) =>
-                    it.raw_quantity > 0
-                      ? `${it.raw_quantity.toLocaleString()} ${it.recorded_measure_label || "units"}`
-                      : `${it.recorded_measure_label}`
-                  )
-                  .join(", ");
-                const qtySpan = document.createElement("span");
-                qtySpan.className = "inspector-goods-quantities";
-                qtySpan.textContent = measuresText;
-                stats.appendChild(qtySpan);
-              } else {
-                const unitemizedSpan = document.createElement("span");
-                unitemizedSpan.className = "inspector-goods-unitemized-note";
-                unitemizedSpan.textContent = "Quantity unitemized";
-                stats.appendChild(unitemizedSpan);
-              }
-
-              card.append(header, stats);
-              shipGoodsBadges.appendChild(card);
-            }
           }
 
           // Consignee summary note (when nonblank consignees are recorded)

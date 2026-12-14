@@ -1,0 +1,100 @@
+# Packet 32 — La Guaira → Seville, Dutch/English-Spanish Atlantic & Multi-Commodity Cargo (Corpus 2.3.0)
+# Evidence-backed Class C/D/F review against data/candidates/crespo/packet32_{source,mercancias,tipomercancia,tipomedida}_rows.json
+
+packet: packet32-la-guaira-seville-and-multi-voyage-cargo
+review_status: pending_external_review
+rubric: docs/SHIP_RESOLUTION_RUBRIC.md
+ethics_policy: docs/CONTENT_AND_HISTORICAL_ETHICS.md
+
+ethics_screening_audit:
+  finding: >-
+    Initial Packet 32 screening against South Sea Company La Guaira voyages (4560, 4564, 4568, 4574, 4582)
+    revealed linked MERCANCIAS rows with TIPOMERCANCIA key 146 ('Esclavo', MEDIDAS key 81 'Persona')
+    and explicit enslaved-person totals in TODOSNAVIOS.MERCANCIA (VER ANEXO EN TODOS).
+  action: >-
+    Excluded all 5 voyages in full under GEMINI.md Invariant #9 and docs/CONTENT_AND_HISTORICAL_ETHICS.md
+    (refusing partial cargo redaction). Replaced with 6 verified 1650–1730 Crespo TODOSNAVIOS + MERCANCIAS
+    voyages containing zero key-11, zero key-146, and zero human-trafficking terms across all 112 MERCANCIAS
+    rows and all TODOSNAVIOS cargo summaries. Tightened scripts/validate-published-data.mjs and Negative
+    Test 41 to reject commodity_ref_key 146 alongside key 11.
+
+ship_rubric_summary:
+  pairwise_matches_against_existing_100_occurrences: 0
+  resolution_policy: >-
+    All 6 promoted Crespo vessels represent distinct voyage registers with zero exact-name matches
+    against data/reviewed_corpus.yml.
+
+candidates:
+  - candidate_id: occ_crespo_5888
+    native_navio_id: 5888
+    raw_name: Nuestra Señora de la Soledad y Santo Rey San Fernando
+    recorded_year: 1676
+    voyage: La Guaira (497) -> Seville (873)
+    mercancias_count: 70
+    promoted_master: person_jose_castano_1676
+    notes: >-
+      Opens the first direct La Guaira -> Seville display edge (display_edge_place_la_guaira_place_seville)
+      grounded in 70 itemized A.G.I. / García Fuentes cacao consignments.
+
+  - candidate_id: occ_crespo_4581
+    native_navio_id: 4581
+    raw_name: La Catalina
+    recorded_year: 1725
+    recorded_year_raw: "1725 (20 de abril)"
+    voyage: Curaçao (282) -> La Guaira (497)
+    mercancias_count: 26
+    promoted_master: person_george_cunnighan_1725
+    notes: 26 itemized non-enslaved provision, textile, naval-stores, and hardware rows.
+
+  - candidate_id: occ_crespo_4567
+    native_navio_id: 4567
+    raw_name: "El Aguila (mismo)"
+    recorded_year: 1724
+    recorded_year_raw: "1724 (12 de noviembre)"
+    voyage: Curaçao (282) -> La Guaira (497)
+    mercancias_count: 7
+    promoted_master: person_diego_moriarti_1724
+    notes: Preserves raw descriptor 'El Aguila (mismo)' verbatim.
+
+  - candidate_id: occ_crespo_3287
+    native_navio_id: 3287
+    raw_name: San Francisco
+    recorded_year: 1659
+    voyage: Amsterdam (41) -> Cádiz (195)
+    mercancias_count: 4
+    promoted_master: null
+    source_discrepancies:
+      - >-
+        TODOSNAVIOS.MERCANCIA summary text records '1000 arcones de añil', whereas MERCANCIAS row 3745
+        records CANTIDAD = 100 (MEDIDAS 4 = 'Arcón'). Both raw values are preserved verbatim under their
+        respective assertions (ast_crespo_3287_goods_summary vs ast_crespo_merc_3745_qty).
+    notes: >-
+      Opens Amsterdam -> Cádiz display edge (display_edge_place_amsterdam_place_cadiz). No master
+      recorded in TODOSNAVIOS; zero master entity synthesized.
+
+  - candidate_id: occ_crespo_3301
+    native_navio_id: 3301
+    raw_name: El Halcón
+    recorded_year: 1660
+    recorded_year_raw: "1660 (Noviembre)"
+    voyage: "Campeche ? (202) -> Amsterdam (41)"
+    mercancias_count: 3
+    promoted_master: null
+    notes: >-
+      Preserves upstream origin uncertainty 'Campeche ?' verbatim in recorded_voyage_origin and
+      ast_crespo_3301_dep while resolving PUERTO DE PARTIDA 202 -> place_campeche.
+
+  - candidate_id: occ_crespo_4612
+    native_navio_id: 4612
+    raw_name: Bristol
+    recorded_year: 1709
+    voyage: Curaçao (282) -> Caracas (210)
+    mercancias_count: 2
+    promoted_master: person_felipe_enriquez_senor_1709
+    fleet_classification:
+      native_fleet_id: 189
+      convoy_kind: carrier_classification
+      fleet_title: Barco Holandés
+    notes: >-
+      Opens Curaçao -> Caracas display edge (display_edge_place_curacao_place_caracas). Reuses existing
+      CORR-20261206-02 carrier_classification framing for FLOTA 189 without coercing commander or fleet route.

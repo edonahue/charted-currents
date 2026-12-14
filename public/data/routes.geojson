@@ -3,6 +3,70 @@
   "features": [
     {
       "type": "Feature",
+      "id": "display_edge_place_amsterdam_place_cadiz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.9041,
+            52.3676
+          ],
+          [
+            -6.2886,
+            36.5298
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_amsterdam_place_cadiz",
+        "origin_place_id": "place_amsterdam",
+        "destination_place_id": "place_cadiz",
+        "origin_name": "Amsterdam",
+        "destination_name": "Cádiz",
+        "route_group_id": "route_group_place_amsterdam_place_cadiz",
+        "constituent_vessel_ids": [
+          "ship_crespo_3287"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_3287"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_3287_dep",
+          "ast_crespo_3287_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [
+          "indigo",
+          "specie"
+        ],
+        "commodity_year_tokens": [
+          "indigo:1659",
+          "specie:1659"
+        ],
+        "commodity_vessel_count": 1,
+        "record_count": 1,
+        "member_years": [
+          1659
+        ],
+        "associated_record_year": 1659,
+        "temporal_extent": {
+          "start_year": 1659,
+          "end_year": 1659,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Amsterdam and Cádiz."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_antigua_place_bristol",
       "geometry": {
         "type": "LineString",
@@ -1050,16 +1114,20 @@
         "destination_name": "Amsterdam",
         "route_group_id": "route_group_place_campeche_place_amsterdam",
         "constituent_vessel_ids": [
-          "ship_crespo_3302"
+          "ship_crespo_3302",
+          "ship_crespo_3301"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [],
         "constituent_route_ids": [
-          "route_crespo_3302"
+          "route_crespo_3302",
+          "route_crespo_3301"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_3302_dep",
-          "ast_crespo_3302_arr"
+          "ast_crespo_3302_arr",
+          "ast_crespo_3301_dep",
+          "ast_crespo_3301_arr"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -1070,8 +1138,8 @@
         "commodity_year_tokens": [
           "specie:1660"
         ],
-        "commodity_vessel_count": 1,
-        "record_count": 1,
+        "commodity_vessel_count": 2,
+        "record_count": 2,
         "member_years": [
           1660
         ],
@@ -1085,7 +1153,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Campeche and Amsterdam."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Campeche and Amsterdam."
       }
     },
     {
@@ -1458,6 +1526,66 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_curacao_place_caracas",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -68.9333,
+            12.1167
+          ],
+          [
+            -66.9036,
+            10.4806
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_curacao_place_caracas",
+        "origin_place_id": "place_curacao",
+        "destination_place_id": "place_caracas",
+        "origin_name": "Curaçao",
+        "destination_name": "Caracas",
+        "route_group_id": "route_group_place_curacao_place_caracas",
+        "constituent_vessel_ids": [
+          "ship_crespo_4612"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_felipe_enriquez_senor_1709"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_4612"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_4612_dep",
+          "ast_crespo_4612_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1709
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Curaçao and Caracas."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_curacao_place_la_guaira",
       "geometry": {
         "type": "LineString",
@@ -1482,17 +1610,23 @@
         "constituent_vessel_ids": [
           "ship_crespo_4570",
           "ship_crespo_4577",
-          "ship_crespo_4572"
+          "ship_crespo_4572",
+          "ship_crespo_4567",
+          "ship_crespo_4581"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
           "person_carlos_strahen_1724_1725",
+          "person_diego_moriarti_1724",
+          "person_george_cunnighan_1725",
           "person_joseph_weste_1724_1725"
         ],
         "constituent_route_ids": [
           "route_crespo_4570",
           "route_crespo_4577",
-          "route_crespo_4572"
+          "route_crespo_4572",
+          "route_crespo_4567",
+          "route_crespo_4581"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_4570_dep",
@@ -1500,7 +1634,11 @@
           "ast_crespo_4577_dep",
           "ast_crespo_4577_arr",
           "ast_crespo_4572_dep",
-          "ast_crespo_4572_arr"
+          "ast_crespo_4572_arr",
+          "ast_crespo_4567_dep",
+          "ast_crespo_4567_arr",
+          "ast_crespo_4581_dep",
+          "ast_crespo_4581_arr"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -1508,7 +1646,7 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 3,
+        "record_count": 5,
         "member_years": [
           1724,
           1725
@@ -1523,7 +1661,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Curaçao and La Guaira."
+        "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Curaçao and La Guaira."
       }
     },
     {
@@ -1888,6 +2026,70 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 2 documented maritime vessel voyages between La Guaira and Curaçao."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_la_guaira_place_seville",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -66.9331,
+            10.6
+          ],
+          [
+            -5.9845,
+            37.3891
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_la_guaira_place_seville",
+        "origin_place_id": "place_la_guaira",
+        "destination_place_id": "place_seville",
+        "origin_name": "La Guaira",
+        "destination_name": "Sevilla",
+        "route_group_id": "route_group_place_la_guaira_place_seville",
+        "constituent_vessel_ids": [
+          "ship_crespo_5888"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_jose_castano_1676"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_5888"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_5888_dep",
+          "ast_crespo_5888_arr"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [
+          "cacao"
+        ],
+        "commodity_year_tokens": [
+          "cacao:1676"
+        ],
+        "commodity_vessel_count": 1,
+        "record_count": 1,
+        "member_years": [
+          1676
+        ],
+        "associated_record_year": 1676,
+        "temporal_extent": {
+          "start_year": 1676,
+          "end_year": 1676,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between La Guaira and Sevilla."
       }
     },
     {
@@ -5421,6 +5623,163 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented St Thomas → Amsterdam voyage relationship from IMLM 1968; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_3287",
+      "vessel_id": "ship_crespo_3287",
+      "origin_place_id": "place_amsterdam",
+      "destination_place_id": "place_cadiz",
+      "date_display": "Recorded in 1659 maritime register",
+      "associated_record_year": 1659,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [
+        "indigo",
+        "specie"
+      ],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3287_dep",
+        "ast_crespo_3287_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Amsterdam → Cádiz maritime relationship from Crespo TODOSNAVIOS 3287; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_3301",
+      "vessel_id": "ship_crespo_3301",
+      "origin_place_id": "place_campeche",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "Recorded in 1660 maritime register",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [
+        "specie"
+      ],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3301_dep",
+        "ast_crespo_3301_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Campeche → Amsterdam maritime relationship from Crespo TODOSNAVIOS 3301; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_4567",
+      "vessel_id": "ship_crespo_4567",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_la_guaira",
+      "date_display": "Recorded in 1724 maritime register",
+      "associated_record_year": 1724,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4567_dep",
+        "ast_crespo_4567_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Curaçao → La Guaira maritime relationship from Crespo TODOSNAVIOS 4567; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_4581",
+      "vessel_id": "ship_crespo_4581",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_la_guaira",
+      "date_display": "Recorded in 1725 maritime register",
+      "associated_record_year": 1725,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4581_dep",
+        "ast_crespo_4581_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Curaçao → La Guaira maritime relationship from Crespo TODOSNAVIOS 4581; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_4612",
+      "vessel_id": "ship_crespo_4612",
+      "origin_place_id": "place_curacao",
+      "destination_place_id": "place_caracas",
+      "date_display": "Recorded in 1709 maritime register",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_4612_dep",
+        "ast_crespo_4612_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Curaçao → Caracas maritime relationship from Crespo TODOSNAVIOS 4612; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_5888",
+      "vessel_id": "ship_crespo_5888",
+      "origin_place_id": "place_la_guaira",
+      "destination_place_id": "place_seville",
+      "date_display": "Recorded in 1676 maritime register",
+      "associated_record_year": 1676,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [
+        "cacao"
+      ],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_5888_dep",
+        "ast_crespo_5888_arr"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented La Guaira → Seville maritime relationship from Crespo TODOSNAVIOS 5888; rendered line is schematic."
     }
   ]
 }

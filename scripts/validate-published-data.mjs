@@ -329,7 +329,12 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
       assert(VALID_COMMODITY_FACETS.has(occ.commodity_facet), `Goods occurrence ${occ.id} has invalid commodity_facet: ${occ.commodity_facet}`);
     }
     // Ethical boundary: no commercial commodity record may represent enslaved human beings
-    assert(occ.commodity_ref_key !== 11 && !occ.recorded_commodity_label.toLowerCase().includes("esclavo"), `Ethical violation: enslaved person represented as commercial goods occurrence in ${occ.id}`);
+    assert(
+      occ.commodity_ref_key !== 11 &&
+      occ.commodity_ref_key !== 146 &&
+      !occ.recorded_commodity_label.toLowerCase().includes("esclav"),
+      `Ethical violation: enslaved person represented as commercial goods occurrence in ${occ.id}`
+    );
     assert(Array.isArray(occ.assertion_ids) && occ.assertion_ids.length > 0, `Goods occurrence ${occ.id} missing assertion_ids`);
     for (const astId of occ.assertion_ids || []) {
       assert(assertionIds.has(astId), `Goods occurrence ${occ.id} references nonexistent assertion ${astId}`);
