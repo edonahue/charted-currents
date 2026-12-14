@@ -21,7 +21,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "dover_strait", coord: [1.55, 51.05] },
   { id: "chan_east", coord: [-0.85, 50.32] },
   { id: "chan_mid", coord: [-3.25, 49.95] },
-  { id: "bristol_chan", coord: [-4.9, 51.15] },
+  { id: "bristol_chan", coord: [-5.05, 51.25] },
+  { id: "lands_end_w", coord: [-6.05, 50.05] },
   { id: "ushant_nw", coord: [-5.65, 48.55] },
   { id: "st_malo_off", coord: [-2.65, 48.95] },
 
@@ -31,15 +32,15 @@ const SEA_NODES: WaypointNode[] = [
   { id: "bordeaux_off", coord: [-1.85, 45.2] },
   { id: "biscay_w", coord: [-5.85, 46.6] },
   { id: "finisterre_off", coord: [-9.95, 43.15] },
-  { id: "lisbon_off", coord: [-10.05, 38.65] },
-  { id: "st_vincent_off", coord: [-9.55, 36.65] },
+  { id: "lisbon_off", coord: [-10.25, 38.65] },
+  { id: "st_vincent_off", coord: [-9.75, 36.65] },
   { id: "cadiz_off", coord: [-6.85, 36.32] },
   { id: "gibraltar_strait", coord: [-5.55, 35.95] },
   { id: "alboran_sea", coord: [-2.1, 36.45] },
   { id: "west_med", coord: [2.2, 39.25] },
   { id: "lion_gulf", coord: [4.55, 42.35] },
 
-  // North Atlantic Subtropical Gyre (Asymmetric Westbound vs Eastbound Lanes)
+  // Project-Selected Trans-Atlantic Corridor Heuristics (Westbound vs Eastbound Visual Separation)
   { id: "azores_n", coord: [-28.5, 39.4] },
   { id: "azores_w", coord: [-46.5, 38.2] },
   { id: "bermuda_nw", coord: [-64.5, 34.8] },
@@ -50,7 +51,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "trade_w", coord: [-48.5, 18.4] },
   { id: "antilles_e", coord: [-58.2, 15.8] },
 
-  // Western Atlantic / Gulf Stream & Gulf of Mexico
+  // Western Atlantic & Gulf of Mexico Sea Nodes
   { id: "carolina_off", coord: [-77.1, 32.4] },
   { id: "florida_straits_n", coord: [-79.35, 27.6] },
   { id: "florida_straits_w", coord: [-80.4, 24.35] },
@@ -65,6 +66,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "puerto_rico_n", coord: [-66.15, 19.2] },
   { id: "anegada_pass", coord: [-63.75, 18.95] },
   { id: "mona_pass", coord: [-67.85, 18.35] },
+  { id: "saona_s", coord: [-68.45, 17.85] },
   { id: "jamaica_w", coord: [-78.8, 18.1] },
   { id: "jamaica_se", coord: [-76.25, 17.5] },
   { id: "carib_n_hisp", coord: [-70.2, 17.4] },
@@ -107,7 +109,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_jamaica: ["jamaica_w", "jamaica_se"],
   place_port_royal: ["jamaica_se"],
   place_st_domingo: ["windward_pass", "jamaica_se"],
-  place_santo_domingo: ["carib_n_hisp", "mona_pass"],
+  place_santo_domingo: ["carib_n_hisp"],
   place_puerto_rico: ["puerto_rico_n", "mona_pass"],
   place_st_thomas: ["anegada_pass", "puerto_rico_n"],
   place_st_christopher: ["anegada_pass", "carib_e"],
@@ -147,7 +149,8 @@ linkBidirectional("chan_east", "chan_mid");
 linkBidirectional("chan_mid", "st_malo_off");
 linkBidirectional("chan_mid", "ushant_nw");
 linkBidirectional("st_malo_off", "ushant_nw");
-linkBidirectional("bristol_chan", "ushant_nw");
+linkBidirectional("bristol_chan", "lands_end_w");
+linkBidirectional("lands_end_w", "ushant_nw");
 linkBidirectional("ushant_nw", "biscay_w");
 linkBidirectional("nantes_off", "biscay_w");
 linkBidirectional("rochelle_off", "biscay_w");
@@ -163,7 +166,7 @@ linkBidirectional("gibraltar_strait", "alboran_sea");
 linkBidirectional("alboran_sea", "west_med");
 linkBidirectional("west_med", "lion_gulf");
 
-// Westbound NE Trade-Wind Belt (preferred Europe -> Caribbean)
+// Westbound Corridor Heuristics (Europe -> Caribbean display paths)
 linkDirected("ushant_nw", "azores_s", 1.0);
 linkDirected("biscay_w", "azores_s", 1.0);
 linkDirected("finisterre_off", "madeira_w", 0.96);
@@ -179,7 +182,7 @@ linkDirected("trade_w", "antilles_e", 0.84);
 linkDirected("trade_w", "anegada_pass", 0.9);
 linkDirected("trade_w", "barbados_se", 0.9);
 
-// Eastbound Gulf Stream & Westerly Corridor (preferred Caribbean/Americas -> Europe)
+// Eastbound Return Corridor Heuristics (Caribbean/Americas -> Europe display paths)
 linkDirected("florida_straits_w", "florida_straits_n", 0.82);
 linkDirected("florida_straits_n", "carolina_off", 0.84);
 linkDirected("carolina_off", "bermuda_nw", 0.84);
@@ -223,7 +226,8 @@ linkBidirectional("puerto_rico_n", "anegada_pass", 0.95);
 linkBidirectional("anegada_pass", "antilles_e", 0.95);
 linkBidirectional("anegada_pass", "mona_pass", 0.96);
 linkBidirectional("mona_pass", "puerto_rico_n", 0.96);
-linkBidirectional("mona_pass", "carib_n_hisp", 0.95);
+linkBidirectional("mona_pass", "saona_s", 0.94);
+linkBidirectional("saona_s", "carib_n_hisp", 0.94);
 linkBidirectional("mona_pass", "carib_e", 0.96);
 linkBidirectional("carib_n_hisp", "jamaica_se", 0.95);
 linkBidirectional("carib_n_hisp", "carib_central", 0.95);
@@ -328,36 +332,124 @@ function findSeaPath(originId: string, originCoord: LonLat, destId: string, dest
   return [originCoord, ...chain, destCoord];
 }
 
+const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
+  [-4.65, 50.35, -2.90, 51.00], // Devon & East Cornwall inland (south of Bideford harbor)
+  [-5.68, 50.08, -4.65, 50.45], // West Cornwall peninsula interior
+  [-4.60, 47.65, -1.60, 48.65], // Brittany
+  [-9.25, 36.70, -5.55, 41.80], // SW Iberia / Portugal / Andalusia
+  [-6.25, 36.40, -5.30, 37.20], // Cádiz inland east
+  [-9.15, 41.80, -6.00, 43.55], // Galicia / NW Spain
+  [-81.70, 25.30, -80.15, 29.80], // South & East Florida peninsula
+  [-83.80, 20.45, -75.20, 22.35], // Cuba interior
+  [-76.80, 19.95, -74.25, 21.10], // Eastern Cuba (Oriente)
+  [-72.80, 18.25, -68.45, 19.75], // Hispaniola interior
+  [-78.15, 17.85, -76.35, 18.42], // Jamaica interior
+  [-67.15, 18.05, -65.65, 18.42], // Puerto Rico interior
+  [-90.20, 18.50, -87.10, 21.30], // Yucatán Peninsula
+];
+
+function isInCoastalExclusionZone([lon, lat]: LonLat): boolean {
+  for (let i = 0; i < COASTAL_EXCLUSION_ZONES.length; i++) {
+    const [minLon, minLat, maxLon, maxLat] = COASTAL_EXCLUSION_ZONES[i];
+    if (lon >= minLon && lon <= maxLon && lat >= minLat && lat <= maxLat) return true;
+  }
+  return false;
+}
+
+function segmentHitsCoastalExclusion(a: LonLat, b: LonLat): boolean {
+  for (let s = 0; s <= 4; s++) {
+    const u = s / 4;
+    if (isInCoastalExclusionZone([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u])) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function interpolateLinearSegment(p1: LonLat, p2: LonLat, subdivisions: number): LonLat[] {
+  const seg: LonLat[] = [];
+  for (let step = 1; step <= subdivisions; step++) {
+    if (step === subdivisions) {
+      seg.push(p2);
+    } else {
+      const u = step / subdivisions;
+      seg.push([
+        Number((p1[0] + (p2[0] - p1[0]) * u).toFixed(4)),
+        Number((p1[1] + (p2[1] - p1[1]) * u).toFixed(4)),
+      ]);
+    }
+  }
+  return seg;
+}
+
+function evaluateCentripetalCatmullRom(p0: LonLat, p1: LonLat, p2: LonLat, p3: LonLat, u: number): LonLat {
+  const d01 = Math.max(1e-4, Math.sqrt(Math.hypot(p1[0] - p0[0], p1[1] - p0[1])));
+  const d12 = Math.max(1e-4, Math.sqrt(Math.hypot(p2[0] - p1[0], p2[1] - p1[1])));
+  const d23 = Math.max(1e-4, Math.sqrt(Math.hypot(p3[0] - p2[0], p3[1] - p2[1])));
+
+  const t0 = 0;
+  const t1 = t0 + d01;
+  const t2 = t1 + d12;
+  const t3 = t2 + d23;
+  const t = t1 + (t2 - t1) * u;
+
+  const lerp = (a: LonLat, b: LonLat, ta: number, tb: number): LonLat => {
+    const w = (t - ta) / (tb - ta);
+    return [a[0] + (b[0] - a[0]) * w, a[1] + (b[1] - a[1]) * w];
+  };
+
+  const A1 = lerp(p0, p1, t0, t1);
+  const A2 = lerp(p1, p2, t1, t2);
+  const A3 = lerp(p2, p3, t2, t3);
+  const B1 = lerp(A1, A2, t0, t2);
+  const B2 = lerp(A2, A3, t1, t3);
+  const C = lerp(B1, B2, t1, t2);
+  return [Number(C[0].toFixed(4)), Number(C[1].toFixed(4))];
+}
+
 function smoothCatmullRom(points: LonLat[], subdivisions = 4): LonLat[] {
   if (points.length <= 2) return points;
   const out: LonLat[] = [points[0]];
   for (let i = 0; i < points.length - 1; i++) {
-    const p0 = points[Math.max(0, i - 1)];
     const p1 = points[i];
     const p2 = points[i + 1];
-    const p3 = points[Math.min(points.length - 1, i + 2)];
+
+    // Keep port-to-gateway harbor approach chords linear so ports never hook overland
+    if (i === 0 || i === points.length - 2) {
+      out.push(...interpolateLinearSegment(p1, p2, subdivisions));
+      continue;
+    }
+
+    const p0 = points[i - 1];
+    const p3 = points[i + 2];
+    const seg: LonLat[] = [];
     for (let step = 1; step <= subdivisions; step++) {
-      if (i === points.length - 2 && step === subdivisions) {
-        out.push(points[points.length - 1]);
+      if (step === subdivisions) {
+        seg.push(p2);
+      } else {
+        seg.push(evaluateCentripetalCatmullRom(p0, p1, p2, p3, step / subdivisions));
+      }
+    }
+
+    // Fall back to direct open-water chord if interior curve intrudes into a coastal exclusion zone
+    const rawHitsLand = segmentHitsCoastalExclusion(p1, p2);
+    if (!rawHitsLand) {
+      let splineHitsLand = false;
+      let prev = p1;
+      for (const next of seg) {
+        if (segmentHitsCoastalExclusion(prev, next)) {
+          splineHitsLand = true;
+          break;
+        }
+        prev = next;
+      }
+      if (splineHitsLand) {
+        out.push(...interpolateLinearSegment(p1, p2, subdivisions));
         continue;
       }
-      const t = step / subdivisions;
-      const t2 = t * t;
-      const t3 = t2 * t;
-      const lon =
-        0.5 *
-        (2 * p1[0] +
-          (-p0[0] + p2[0]) * t +
-          (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 +
-          (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3);
-      const lat =
-        0.5 *
-        (2 * p1[1] +
-          (-p0[1] + p2[1]) * t +
-          (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 +
-          (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3);
-      out.push([Number(lon.toFixed(4)), Number(lat.toFixed(4))]);
     }
+
+    out.push(...seg);
   }
   // Exact pinning guarantees endpoint coincidence with ports.geojson coordinates
   out[0] = points[0];
@@ -396,15 +488,24 @@ function applyLateralCorridorOffset(
   const nx = -dy / len;
   const ny = dx / len;
 
-  return coords.map((pt, idx) => {
-    if (idx === 0 || idx === coords.length - 1) return pt;
+  const result: LonLat[] = [coords[0]];
+  for (let idx = 1; idx < coords.length - 1; idx++) {
+    const pt = coords[idx];
     const t = idx / (coords.length - 1);
     const weight = Math.sin(Math.PI * t);
-    return [
+    const candidate: LonLat = [
       Number((pt[0] + nx * maxOffsetDeg * weight).toFixed(4)),
       Number((pt[1] + ny * maxOffsetDeg * weight).toFixed(4)),
     ];
-  });
+    // Preserve coastal clearance: if shifting an offshore point moves it into an exclusion zone, keep unshifted point
+    if (!isInCoastalExclusionZone(pt) && isInCoastalExclusionZone(candidate)) {
+      result.push(pt);
+    } else {
+      result.push(candidate);
+    }
+  }
+  result.push(coords[coords.length - 1]);
+  return result;
 }
 
 /**

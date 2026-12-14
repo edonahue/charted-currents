@@ -74,7 +74,70 @@ for (const edgeId of ["display_edge_place_curacao_place_amsterdam", "display_edg
   assert.ok(coords.every((p) => !pointInBox(p, [-72.0, 18.6, -69.0, 19.7])), `${edgeId} clears interior Hispaniola`);
 }
 
-// 7. Bidirectional separation across paired corridors
+// 7. Regression coverage for coastal overshoot prevention (Codex PR #36 P2)
+// 7a. Bristol / Bideford channels clear Devon & West Cornwall offshore via Land's End approach
+for (const edgeId of [
+  "display_edge_place_bristol_place_antigua",
+  "display_edge_place_antigua_place_bristol",
+  "display_edge_place_bristol_place_barbados",
+  "display_edge_place_nevis_place_bristol",
+  "display_edge_place_south_carolina_place_biddeford",
+]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  assert.ok(
+    coords.every((p) => !pointInBox(p, [-4.65, 50.35, -2.90, 51.00]) && !pointInBox(p, [-5.68, 50.08, -4.65, 50.45])),
+    `${edgeId} must clear interior Devon & West Cornwall`,
+  );
+  assert.ok(
+    coords.some((p) => p[0] <= -5.75 && p[1] >= 49.5 && p[1] <= 51.0),
+    `${edgeId} must round Lands End offshore`,
+  );
+}
+
+// 7b. Outbound Cádiz departures never hook east inland behind Cádiz
+for (const feat of lanes.features) {
+  if (feat.properties.origin_place_id !== "place_cadiz") continue;
+  const interior = feat.geometry.coordinates.slice(1, -1);
+  assert.ok(
+    interior.every((p) => !pointInBox(p, [-6.25, 36.40, -5.30, 37.20])),
+    `${feat.id} must depart Cádiz offshore SW rather than hooking east inland`,
+  );
+}
+
+// 7c. Iberian return arrivals clear Portugal & SW Andalusia coastlines offshore
+for (const edgeId of [
+  "display_edge_place_veracruz_place_cadiz",
+  "display_edge_place_caracas_place_cadiz",
+  "display_edge_place_portobelo_place_cadiz",
+  "display_edge_place_cartagena_place_marseille",
+]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  assert.ok(
+    coords.every((p) => !pointInBox(p, [-9.25, 36.70, -5.55, 41.80])),
+    `${edgeId} must clear interior SW Iberia / Portugal`,
+  );
+}
+
+// 7d. Eastern Cuba (Oriente) & Santo Domingo Caribbean clearance
+for (const edgeId of [
+  "display_edge_place_cartagena_place_marseille",
+  "display_edge_place_portobelo_place_cadiz",
+  "display_edge_place_st_domingo_place_nantes",
+  "display_edge_place_st_domingo_place_rochelle",
+]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  assert.ok(
+    coords.every((p) => !pointInBox(p, [-76.80, 19.95, -74.25, 21.10])),
+    `${edgeId} must clear Eastern Cuba (Oriente)`,
+  );
+}
+const cadizSantoDomingo = byId.get("display_edge_place_cadiz_place_santo_domingo").geometry.coordinates;
+assert.ok(
+  cadizSantoDomingo.slice(1, -1).every((p) => !pointInBox(p, [-72.80, 18.25, -68.45, 19.75])),
+  "display_edge_place_cadiz_place_santo_domingo must clear eastern Hispaniola offshore",
+);
+
+// 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],
   ["display_edge_place_la_guaira_place_curacao", "display_edge_place_curacao_place_la_guaira"],
