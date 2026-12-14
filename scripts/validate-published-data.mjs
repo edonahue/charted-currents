@@ -22,6 +22,7 @@ const REQUIRED_FILES = [
   "events.json",
   "sources.json",
   "coverage.json",
+  "corrections.json",
   "dataset_context.json",
 ];
 
@@ -520,6 +521,12 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     assert(placeIds.has(f.properties.origin_place_id), `Display edge ${f.id} references nonexistent origin_place_id ${f.properties.origin_place_id}`);
     assert(placeIds.has(f.properties.destination_place_id), `Display edge ${f.id} references nonexistent destination_place_id ${f.properties.destination_place_id}`);
     assert(Array.isArray(f.properties.constituent_vessel_ids) && f.properties.constituent_vessel_ids.length > 0, `Display edge ${f.id} missing constituent_vessel_ids`);
+    if (f.properties.constituent_person_ids !== undefined) {
+      assert(Array.isArray(f.properties.constituent_person_ids), `Display edge ${f.id} constituent_person_ids must be an array`);
+      for (const pid of f.properties.constituent_person_ids || []) {
+        assert(personIds.has(pid), `Display edge ${f.id} references nonexistent person_id ${pid}`);
+      }
+    }
     const expectedEdgeFacets = new Set();
     for (const vid of f.properties.constituent_vessel_ids || []) {
       assert(shipIds.has(vid), `Display edge ${f.id} references nonexistent vessel_id ${vid}`);
@@ -612,7 +619,26 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     assert(sourceIds.has(cov.source_id), `Coverage entry references nonexistent source_id ${cov.source_id}`);
     assert(typeof cov.short_label === "string", `Coverage ${cov.source_id} missing short_label`);
     assert(cov.source_declared_scope && typeof cov.source_declared_scope.start_year === "number", `Coverage ${cov.source_id} missing source_declared_scope`);
-    assert(cov.project_reviewed_sample && typeof cov.project_reviewed_sample.start_year === "number", `Coverage ${cov.source_id} missing project_reviewed_sample`);
+    assert(typeof cov.project_reviewed_sample.start_year === "number", `Coverage ${cov.source_id} missing project_reviewed_sample`);
+  }
+
+  // 6b. Corrections JSON
+  const correctionsData = JSON.parse(fs.readFileSync(path.join(dataDir, "corrections.json"), "utf8"));
+  assert(typeof correctionsData.log_doc === "string" && correctionsData.log_doc.length > 0, "corrections.json missing log_doc");
+  assert(typeof correctionsData.policy_doc === "string" && correctionsData.policy_doc.length > 0, "corrections.json missing policy_doc");
+  assert(typeof correctionsData.issue_report_url === "string" && correctionsData.issue_report_url.startsWith("https://"), "corrections.json missing valid issue_report_url");
+  assert(Array.isArray(correctionsData.corrections) && correctionsData.corrections.length > 0, "corrections.json missing non-empty corrections array");
+  const correctionIds = new Set();
+  for (const corr of correctionsData.corrections || []) {
+    assert(typeof corr.id === "string" && corr.id.length > 0, "Correction entry missing id");
+    assert(!correctionIds.has(corr.id), `Duplicate correction ID: ${corr.id}`);
+    correctionIds.add(corr.id);
+    assert(typeof corr.date === "string" && corr.date.length > 0, `Correction ${corr.id} missing date`);
+    assert(typeof corr.status === "string" && corr.status.length > 0, `Correction ${corr.id} missing status`);
+    assert(typeof corr.first_corrected_version === "string" && corr.first_corrected_version.length > 0, `Correction ${corr.id} missing first_corrected_version`);
+    assert(typeof corr.category === "string" && corr.category.length > 0, `Correction ${corr.id} missing category`);
+    assert(typeof corr.summary === "string" && corr.summary.length > 0, `Correction ${corr.id} missing summary`);
+    assert(Array.isArray(corr.impacted_objects) && corr.impacted_objects.length > 0, `Correction ${corr.id} missing impacted_objects`);
   }
 
   // 7. Dataset Context JSON
@@ -697,6 +723,9 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
   assert(manifest.counts.routes === archivalRoutes.length, "Manifest routes count mismatch");
   assert(manifest.counts.display_edges === routes.features.length, "Manifest display_edges count mismatch");
   assert(manifest.counts.events === events.events.length, "Manifest events count mismatch");
+  if (typeof manifest.counts.corrections === "number") {
+    assert(manifest.counts.corrections === correctionsData.corrections.length, "Manifest corrections count mismatch");
+  }
   assert(manifest.counts.dataset_context_places === Object.keys(datasetContext.places).length, "Manifest dataset_context_places count mismatch");
 
   if (errorCount > 0) {

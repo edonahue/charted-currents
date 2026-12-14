@@ -508,5 +508,27 @@ function createTempDataCopy() {
   fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
+// Test 39: Display edge referencing nonexistent person_id in constituent_person_ids fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const routes = JSON.parse(fs.readFileSync(path.join(tmpDir, "routes.geojson"), "utf8"));
+  routes.features[0].properties.constituent_person_ids = ["person_nonexistent_ghost"];
+  fs.writeFileSync(path.join(tmpDir, "routes.geojson"), JSON.stringify(routes));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when route display edge references nonexistent person_id");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 40: Missing or malformed corrections.json entry fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const corr = JSON.parse(fs.readFileSync(path.join(tmpDir, "corrections.json"), "utf8"));
+  corr.corrections[0].summary = "";
+  fs.writeFileSync(path.join(tmpDir, "corrections.json"), JSON.stringify(corr));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when corrections.json entry has empty summary");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
 console.log(`\nNegative Test Summary: ${passedTests} passed, ${failedTests} failed.`);
 process.exit(failedTests > 0 ? 1 : 0);

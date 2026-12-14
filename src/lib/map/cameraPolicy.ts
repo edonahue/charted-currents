@@ -1,5 +1,5 @@
 import { LngLatBounds, type Map, type PaddingOptions } from "maplibre-gl";
-import type { PublishedPortFeatureCollection, PublishedRouteFeatureCollection, Selection } from "../domain/types";
+import type { PublishedEvents, PublishedPortFeatureCollection, PublishedRouteFeatureCollection, Selection } from "../domain/types";
 import { SELECTION_CAMERA } from "./config";
 
 type Coordinate = [number, number];
@@ -28,17 +28,25 @@ export function visibleMapPadding(canvas: ScreenRect, inspector?: ScreenRect | n
 
 /** Use every selected route group, including a vessel represented in several. */
 export function selectionCoordinates(selection: Selection, ports: PublishedPortFeatureCollection | null,
-  routes: PublishedRouteFeatureCollection | null): Coordinate[] {
+  routes: PublishedRouteFeatureCollection | null, events: PublishedEvents | null = null): Coordinate[] {
   if (!selection) return [];
   if (selection.kind === "port") {
     const feature = ports?.features.find((port) => port.properties.id === selection.id);
+    return feature ? [feature.geometry.coordinates as Coordinate] : [];
+  }
+  if (selection.kind === "event") {
+    const ev = events?.events.find((entry) => entry.id === selection.id);
+    if (!ev?.place_id) return [];
+    const feature = ports?.features.find((port) => port.properties.id === ev.place_id);
     return feature ? [feature.geometry.coordinates as Coordinate] : [];
   }
   return (routes?.features ?? []).filter((route) => selection.kind === "ship"
     ? route.properties.constituent_vessel_ids.includes(selection.id)
     : selection.kind === "convoy"
       ? (route.properties.constituent_convoy_ids ?? []).includes(selection.id)
-      : selection.kind === "voyage" && (route.properties.route_group_id === selection.id || route.properties.id === selection.id))
+      : selection.kind === "person"
+        ? (route.properties.constituent_person_ids ?? []).includes(selection.id)
+        : selection.kind === "voyage" && (route.properties.route_group_id === selection.id || route.properties.id === selection.id))
     .flatMap((route) => route.geometry.coordinates as Coordinate[]);
 }
 

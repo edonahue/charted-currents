@@ -1,4 +1,5 @@
 import type {
+  PublishedCorrections,
   PublishedEntities,
   PublishedEvents,
   PublishedManifest,
@@ -17,6 +18,7 @@ export const PUBLISHED_ARTIFACTS = {
   events: "events.json",
   sources: "sources.json",
   coverage: "coverage.json",
+  corrections: "corrections.json",
   dataset_context: "dataset_context.json",
 } as const;
 
@@ -74,4 +76,8 @@ export function loadPublishedSources(): Promise<PublishedSources> {
 
 export function loadPublishedCoverage(): Promise<PublishedSourceCoverage[]> {
   return loadPublishedJson<PublishedSourceCoverage[]>("coverage");
+}
+
+export function loadPublishedCorrections(): Promise<PublishedCorrections> {
+  return loadPublishedJson<PublishedCorrections>("corrections");
 }

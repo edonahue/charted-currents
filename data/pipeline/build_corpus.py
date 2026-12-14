@@ -50,6 +50,7 @@ def main():
     routes = data.get("routes", [])
     events = data.get("events", [])
     visuals = data.get("visuals", [])
+    corrections = data.get("corrections", [])
 
     os.makedirs(public_data_dir, exist_ok=True)
 
@@ -94,6 +95,25 @@ def main():
                         cids.add(fc["convoy_id"])
                     break
         ship_to_convoy_ids[ship["id"]] = sorted(cids)
+
+    # Map ship_id -> sorted unique canonical person_ids via person_occurrences -> ship_occurrences
+    occ_to_ship_id_lookup = {
+        occ_id: ship["id"]
+        for ship in ships
+        for occ_id in ship.get("occurrence_ids", [])
+    }
+    po_by_id = {po["id"]: po for po in person_occurrences}
+    ship_to_person_ids = {ship["id"]: set() for ship in ships}
+    for person in persons:
+        pid = person["id"]
+        for po_id in person.get("occurrence_ids", []):
+            po = po_by_id.get(po_id)
+            if not po:
+                continue
+            sid = occ_to_ship_id_lookup.get(po.get("ship_occurrence_id"))
+            if sid and sid in ship_to_person_ids:
+                ship_to_person_ids[sid].add(pid)
+    ship_to_person_ids = {sid: sorted(pids) for sid, pids in ship_to_person_ids.items()}
 
     # Map ships to capture dates and primary source IDs
     ship_to_capture_date = {}
@@ -185,6 +205,11 @@ def main():
             for vid in constituent_vessels
             for cid in ship_to_convoy_ids.get(vid, [])
         })
+        constituent_persons = sorted({
+            pid
+            for vid in constituent_vessels
+            for pid in ship_to_person_ids.get(vid, [])
+        })
         constituent_routes = [r["id"] for r in group]
         all_ast_ids = []
         all_src_ids = []
@@ -258,6 +283,7 @@ def main():
                 "route_group_id": route_group_id,
                 "constituent_vessel_ids": constituent_vessels,
                 "constituent_convoy_ids": constituent_convoys,
+                "constituent_person_ids": constituent_persons,
                 "constituent_route_ids": constituent_routes,
                 "constituent_assertion_ids": all_ast_ids,
                 "constituent_source_ids": all_src_ids,
@@ -392,8 +418,14 @@ def main():
         "assertions": assertions
     }
 
-    # 6. coverage.json
+    # 6. coverage.json & 6b. corrections.json
     coverage_json = source_coverages
+    corrections_json = {
+        "log_doc": "docs/CORRECTIONS_LOG.md",
+        "policy_doc": "docs/CORRECTIONS_POLICY.md",
+        "issue_report_url": "https://github.com/edonahue/charted-currents/issues/new",
+        "corrections": corrections,
+    }
 
     # 7. manifest.json (Deterministic: uses reviewed_at as publishedAt)
     manifest_json = {
@@ -420,6 +452,7 @@ def main():
             "events": len(events),
             "visuals": len(visuals),
             "source_coverages": len(source_coverages),
+            "corrections": len(corrections),
             "dataset_context_places": len(places)
         }
     }
@@ -431,7 +464,8 @@ def main():
         "entities.json": entities_json,
         "events.json": events_json,
         "sources.json": sources_json,
-        "coverage.json": coverage_json
+        "coverage.json": coverage_json,
+        "corrections.json": corrections_json,
     }
 
     for filename, content in artifacts.items():
