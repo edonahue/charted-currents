@@ -55,8 +55,8 @@
   - connected western Atlantic coastal ports and coasters intersecting Greater Caribbean prize, trade, and convoy networks.
 
 ## Infrastructure
-- benchmark GeoJSON before PMTiles;
-- benchmark static JSON vs Parquet/DuckDB-Wasm only after corpus expansion;
+- [x] benchmark GeoJSON before PMTiles (Completed at `1×` and synthetic `10×` scale in Packet 33 via `docs/PERFORMANCE_BENCHMARK.md`: GeoJSON remains fast through `~440` places / `~540` edges, while `entities.json` / `sources.json` reach `~500–600 KB` gzip at `10×` scale);
+- benchmark static JSON sharding vs Parquet/DuckDB-Wasm once `entities.json` approaches `~500–600 KB` gzip (`~700–1,000+` vessels);
 - do not build a general wreck scraper; use targeted enrichment after canonical ship identity exists;
 - [x] implement automated quality, accessibility, viewport layout, and user-journey audit harness (Completed in Packet 11 and Interstitial 1 via native Chrome DevTools Protocol `scripts/quality-audit.mjs`);
 - expand quality audit coverage during upcoming Codex Astra UI/UX session.

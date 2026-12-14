@@ -5,4 +5,20 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   site: "https://charted-currents.com",
   output: "static",
+  vite: {
+    build: {
+      rolldownOptions: {
+        output: {
+          codeSplitting: {
+            groups: [
+              {
+                name: "maplibre-vendor",
+                test: /node_modules\/maplibre-gl/,
+              },
+            ],
+          },
+        },
+      },
+    },
+  },
 });
