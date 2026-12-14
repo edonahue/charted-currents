@@ -368,6 +368,65 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_bordeaux_place_st_domingo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5792,
+            44.8378
+          ],
+          [
+            -72.5333,
+            18.5108
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_bordeaux_place_st_domingo",
+        "origin_place_id": "place_bordeaux",
+        "destination_place_id": "place_st_domingo",
+        "origin_name": "Bordeaux",
+        "destination_name": "Saint-Domingue (Hispaniola)",
+        "route_group_id": "route_group_place_bordeaux_place_st_domingo",
+        "constituent_vessel_ids": [
+          "ship_imlm_2119"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_jean_bloinchard_1712"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_2119_1712"
+        ],
+        "constituent_assertion_ids": [
+          "ast_2119_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1712
+        ],
+        "associated_record_year": 1712,
+        "temporal_extent": {
+          "start_year": 1712,
+          "end_year": 1712,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Bordeaux and Saint-Domingue (Hispaniola)."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_boston_place_amsterdam",
       "geometry": {
         "type": "LineString",
@@ -1883,6 +1942,65 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_falmouth_place_new_york",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.0527,
+            50.1526
+          ],
+          [
+            -74.006,
+            40.7128
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_falmouth_place_new_york",
+        "origin_place_id": "place_falmouth",
+        "destination_place_id": "place_new_york",
+        "origin_name": "Falmouth, Cornwall",
+        "destination_name": "New York",
+        "route_group_id": "route_group_place_falmouth_place_new_york",
+        "constituent_vessel_ids": [
+          "ship_hopewell_of_new_york_1683"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_7631"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7631_dep",
+          "ast_crespo_7631_arr",
+          "ast_crespo_7631_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1683
+        ],
+        "associated_record_year": 1683,
+        "temporal_extent": {
+          "start_year": 1683,
+          "end_year": 1683,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Falmouth, Cornwall and New York."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_guadeloupe_place_nantes",
       "geometry": {
         "type": "LineString",
@@ -1906,19 +2024,23 @@
         "route_group_id": "route_group_place_guadeloupe_place_nantes",
         "constituent_vessel_ids": [
           "ship_imlm_2009",
-          "ship_imlm_1387"
+          "ship_imlm_1387",
+          "ship_imlm_2206"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
+          "person_pierre_bouxane_1711",
           "person_pierre_suatt_1712"
         ],
         "constituent_route_ids": [
           "route_imlm_2009_1712",
-          "route_imlm_1387_1711"
+          "route_imlm_1387_1711",
+          "route_imlm_2206_1711"
         ],
         "constituent_assertion_ids": [
           "ast_2009_voyage",
-          "ast_1387_voyage"
+          "ast_1387_voyage",
+          "ast_2206_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -1926,7 +2048,7 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 2,
+        "record_count": 3,
         "member_years": [
           1711,
           1712
@@ -1941,7 +2063,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Guadeloupe and Nantes."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Guadeloupe and Nantes."
       }
     },
     {
@@ -3156,6 +3278,65 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_new_york_place_amsterdam",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -74.006,
+            40.7128
+          ],
+          [
+            4.9041,
+            52.3676
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_new_york_place_amsterdam",
+        "origin_place_id": "place_new_york",
+        "destination_place_id": "place_amsterdam",
+        "origin_name": "New York",
+        "destination_name": "Amsterdam",
+        "route_group_id": "route_group_place_new_york_place_amsterdam",
+        "constituent_vessel_ids": [
+          "ship_hopewell_of_new_york_1683"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_2521"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_2521_dep",
+          "ast_crespo_2521_arr",
+          "ast_crespo_2521_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1683
+        ],
+        "associated_record_year": 1683,
+        "temporal_extent": {
+          "start_year": 1683,
+          "end_year": 1683,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between New York and Amsterdam."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_portobelo_place_cadiz",
       "geometry": {
         "type": "LineString",
@@ -3565,6 +3746,65 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_st_domingo_place_le_havre",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.5333,
+            18.5108
+          ],
+          [
+            0.1079,
+            49.4944
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_st_domingo_place_le_havre",
+        "origin_place_id": "place_st_domingo",
+        "destination_place_id": "place_le_havre",
+        "origin_name": "Saint-Domingue (Hispaniola)",
+        "destination_name": "Le Havre",
+        "route_group_id": "route_group_place_st_domingo_place_le_havre",
+        "constituent_vessel_ids": [
+          "ship_imlm_1677"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_jacques_malhe_1705"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1677_1705"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1677_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1705
+        ],
+        "associated_record_year": 1705,
+        "temporal_extent": {
+          "start_year": 1705,
+          "end_year": 1705,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Saint-Domingue (Hispaniola) and Le Havre."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_st_domingo_place_nantes",
       "geometry": {
         "type": "LineString",
@@ -3695,6 +3935,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Saint-Domingue (Hispaniola) and La Rochelle."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_st_domingo_place_st_malo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.5333,
+            18.5108
+          ],
+          [
+            -2.0257,
+            48.6493
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_st_domingo_place_st_malo",
+        "origin_place_id": "place_st_domingo",
+        "destination_place_id": "place_st_malo",
+        "origin_name": "Saint-Domingue (Hispaniola)",
+        "destination_name": "Saint-Malo",
+        "route_group_id": "route_group_place_st_domingo_place_st_malo",
+        "constituent_vessel_ids": [
+          "ship_imlm_1923"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_duchenes_battas_1703"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1923_1703"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1923_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1703
+        ],
+        "associated_record_year": 1703,
+        "temporal_extent": {
+          "start_year": 1703,
+          "end_year": 1703,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Saint-Domingue (Hispaniola) and Saint-Malo."
       }
     },
     {
@@ -6704,6 +7003,154 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Guadeloupes a french island in the west indies -> Nantes voyage relationship from IMLM 1387 (HCA 32/63); rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7631",
+      "vessel_id": "ship_hopewell_of_new_york_1683",
+      "origin_place_id": "place_falmouth",
+      "destination_place_id": "place_new_york",
+      "date_display": "1683 transatlantic voyage (Falmouth → New York)",
+      "associated_record_year": 1683,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7631_dep",
+        "ast_crespo_7631_arr",
+        "ast_crespo_7631_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Falmouth -> New York voyage from Postma & Enthoven p. 278 via Crespo 7631; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_2521",
+      "vessel_id": "ship_hopewell_of_new_york_1683",
+      "origin_place_id": "place_new_york",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "1683 transatlantic voyage (New York → Amsterdam)",
+      "associated_record_year": 1683,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_2521_dep",
+        "ast_crespo_2521_arr",
+        "ast_crespo_2521_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented New York -> Amsterdam voyage with 11 cargo lines from Postma & Enthoven p. 278 via Crespo 2521; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1677_1705",
+      "vessel_id": "ship_imlm_1677",
+      "origin_place_id": "place_st_domingo",
+      "destination_place_id": "place_le_havre",
+      "date_display": "Associated with June 1705 capture record",
+      "associated_record_year": 1705,
+      "associated_record_year_end": null,
+      "associated_record_month": 6,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1677_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented St Domingo in the West Indies -> Havre de Gras voyage relationship from IMLM 1677 (HCA 32/71); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_2119_1712",
+      "vessel_id": "ship_imlm_2119",
+      "origin_place_id": "place_bordeaux",
+      "destination_place_id": "place_st_domingo",
+      "date_display": "Associated with January 1712 capture record",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2119_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Bordeaux -> St Domingo voyage relationship from IMLM 2119 (HCA 32/82); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1923_1703",
+      "vessel_id": "ship_imlm_1923",
+      "origin_place_id": "place_st_domingo",
+      "destination_place_id": "place_st_malo",
+      "date_display": "Associated with July 1703 capture record",
+      "associated_record_year": 1703,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1923_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented St Domingo -> St Malo voyage relationship from IMLM 1923 (HCA 32/76); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_2206_1711",
+      "vessel_id": "ship_imlm_2206",
+      "origin_place_id": "place_guadeloupe",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with January 1711 capture record",
+      "associated_record_year": 1711,
+      "associated_record_year_end": null,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2206_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Guadeloupe in America -> Nants voyage relationship from IMLM 2206 (HCA 32/85); rendered line is schematic."
     }
   ]
 }

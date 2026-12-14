@@ -5,9 +5,9 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "e6befd323ad04d1e21aa036ad0661f8369d7812602ec1f72a64a0980f42c322a",
-  "total_places_audited": 48,
-  "mapped_places_count": 31,
+  "mapping_file_sha256": "5e91c38ffe17eae954d0c6cc8e2157901595c529aa0e481821fab5e91ed4572d",
+  "total_places_audited": 50,
+  "mapped_places_count": 33,
   "unmapped_places_count": 17,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
@@ -539,6 +539,28 @@
       "declared_source_label": "Liverpool",
       "raw_table_label": "Liverpool",
       "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_new_york",
+      "canonical_name": "New York",
+      "status": "mapped",
+      "crespo_lugar_id": 667,
+      "declared_source_label": "New York",
+      "raw_table_label": "New York",
+      "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_falmouth",
+      "canonical_name": "Falmouth, Cornwall",
+      "status": "mapped",
+      "crespo_lugar_id": 1057,
+      "declared_source_label": "Falmouth (Inglaterra)",
+      "raw_table_label": "Falmouth (Inglaterra)",
+      "geographic_precision": "port_town",
       "source_qa_status": "SOURCE_LABEL_VERIFIED",
       "editorial_resolution_status": "pending_external_review"
     }

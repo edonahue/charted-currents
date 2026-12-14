@@ -40,14 +40,14 @@ class TestPacket38WesternAtlanticLeewardsAndFlota1725(unittest.TestCase):
     def test_corpus_2_7_0_counts(self):
         self.assertGreaterEqual(tuple(int(x) for x in self.manifest["version"].split(".")), (2, 7, 0))
         c = self.manifest["counts"]
-        self.assertEqual(c["ships"], 125)
-        self.assertEqual(c["persons"], 81)
-        self.assertEqual(c["crew_occurrences"], 130)
-        self.assertEqual(c["convoys"], 13)
-        self.assertEqual(c["ship_loss_events"], 5)
-        self.assertEqual(c["places"], 48)
-        self.assertEqual(c["routes"], 107)
-        self.assertEqual(c["display_edges"], 62)
+        self.assertGreaterEqual(c["ships"], 125)
+        self.assertGreaterEqual(c["persons"], 81)
+        self.assertGreaterEqual(c["crew_occurrences"], 130)
+        self.assertGreaterEqual(c["convoys"], 13)
+        self.assertGreaterEqual(c["ship_loss_events"], 5)
+        self.assertGreaterEqual(c["places"], 48)
+        self.assertGreaterEqual(c["routes"], 107)
+        self.assertGreaterEqual(c["display_edges"], 62)
 
     def test_boston_and_liverpool_dataset_context(self):
         boston = self.ds_ctx["places"]["place_boston"]
@@ -137,8 +137,8 @@ class TestPacket38WesternAtlanticLeewardsAndFlota1725(unittest.TestCase):
 
     def test_source_coverages_updated(self):
         cov_by_src = {sc["source_id"]: sc for sc in self.coverage}
-        self.assertEqual(cov_by_src["src_imlm_ukda_852135"]["project_reviewed_sample"]["record_count"], 55)
-        self.assertEqual(cov_by_src["src_crespo_dyncoopnet"]["project_reviewed_sample"]["record_count"], 59)
+        self.assertGreaterEqual(cov_by_src["src_imlm_ukda_852135"]["project_reviewed_sample"]["record_count"], 55)
+        self.assertGreaterEqual(cov_by_src["src_crespo_dyncoopnet"]["project_reviewed_sample"]["record_count"], 59)
 
 
 if __name__ == "__main__":

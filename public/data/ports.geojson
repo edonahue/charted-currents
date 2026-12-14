@@ -1711,6 +1711,79 @@
         ],
         "notes": "English Irish Sea port mapped to Crespo LUGARES ID 551 ('Liverpool'; 0 direct 1650–1730 Crespo rows); destination ('Leverpool') of Fleece of Liverpool (1707, IMLM 1271, HCA 32/59)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_new_york",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.7128
+        ]
+      },
+      "properties": {
+        "id": "place_new_york",
+        "canonical_name": "New York",
+        "raw_source_name": "New York",
+        "endonym": "New York",
+        "attestations": [
+          {
+            "raw_name": "New York",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_2521",
+            "normalized_search_key": "new york"
+          }
+        ],
+        "region": "North America",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_7631_arr",
+          "ast_crespo_2521_dep"
+        ],
+        "notes": "Hudson estuary port mapped to Crespo LUGARES ID 667 ('New York'); endpoint of Hopewell of New York (1683, Crespo IDs 7631 & 2521)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_falmouth",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.0527,
+          50.1526
+        ]
+      },
+      "properties": {
+        "id": "place_falmouth",
+        "canonical_name": "Falmouth, Cornwall",
+        "raw_source_name": "Falmouth",
+        "endonym": "Falmouth",
+        "attestations": [
+          {
+            "raw_name": "Falmouth",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_7631",
+            "normalized_search_key": "falmouth"
+          }
+        ],
+        "region": "Europe",
+        "geographic_precision": "port_town",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_7631_dep"
+        ],
+        "notes": "Cornish Channel port mapped to Crespo LUGARES ID 1057 ('Falmouth (Inglaterra)'); departure port of Hopewell of New York (1683, Crespo 7631) and recurring TNA HCA 32 examination port."
+      }
     }
   ]
 }

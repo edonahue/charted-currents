@@ -446,3 +446,21 @@ mappings:
     geographic_precision: "port_city"
     rationale: "Direct reviewed toponym resolution: canonical 'Liverpool' ↔ Crespo 'Liverpool' LUGARES 551 (0 direct 1650–1730 TODOSNAVIOS rows; mapped-zero baseline parity alongside London)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_new_york"
+    canonical_name: "New York"
+    status: "mapped"
+    crespo_lugar_id: 667
+    crespo_source_label: "New York"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'New York' ↔ Crespo 'New York' LUGARES 667, verified in TODOSNAVIOS 7631 and 2521 (Hopewell of New York, 1683)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_falmouth"
+    canonical_name: "Falmouth, Cornwall"
+    status: "mapped"
+    crespo_lugar_id: 1057
+    crespo_source_label: "Falmouth (Inglaterra)"
+    geographic_precision: "port_town"
+    rationale: "Direct reviewed toponym resolution: canonical 'Falmouth, Cornwall' ↔ Crespo 'Falmouth (Inglaterra)' LUGARES 1057, verified in TODOSNAVIOS 7631 (Hopewell of New York, 1683) and TNA HCA 32 captures."
+    editorial_review: "pending_external_review"

@@ -1,7 +1,7 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 2.7.0
+  version: 2.8.0
   reviewed_at: '2026-12-14'
   review_status: reviewed_for_publication
 sources:
@@ -5018,6 +5018,483 @@ source_records:
   parent_ship_record_id: sr_imlm_ship_1387
   upstream_archive_source_id: src_tna_hca_32
   upstream_archive_reference: TNA HCA 32/63
+- id: sr_crespo_flota_19
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_fleet_record
+  native_identifier: '19'
+  inspection_state: dataset_record_inspected
+  source_citation: 'Política Española y Comercio Colonial. / Walker, G. p. 282 ; La pugna entre el Consulado…/García-Mauriño
+    Mundi, M. pp. 162-163 ; A.G.I.: CONTRATCION, 2902B, 321v-322r ; Memorias históricas…/Antúnez y Acevedo,
+    R. Apéndice VIII ; Cádiz y El Atlántico…/García-Baquero G., A. Vol. 1, p. 279'
+- id: sr_crespo_navio_7631
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '7631'
+  inspection_state: dataset_record_inspected
+  source_citation: Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 278
+- id: sr_crespo_navio_2521
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '2521'
+  inspection_state: dataset_record_inspected
+  source_citation: Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 278
+- id: sr_crespo_tipomercancia_415
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '415'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_102
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '102'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_416
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '416'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_103
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '103'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_417
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '417'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_104
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '104'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_267
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '267'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_105
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '105'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_351
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '351'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_106
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '106'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_299
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '299'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_107
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '107'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_296
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '296'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_108
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '108'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_202
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '202'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_109
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '109'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_254
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '254'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_110
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '110'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_177
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '177'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_111
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '111'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_409
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '409'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_112
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '112'
+  parent_ship_record_id: sr_crespo_navio_2521
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_1610
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '1610'
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_pares_agi
+  upstream_archive_reference: CONTRATACION, 1299, N.1
+- id: sr_crespo_tipomercancia_179
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '179'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomedida_59
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMEDIDA
+  native_identifier: '59'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_732
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '732'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_288
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '288'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomedida_60
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMEDIDA
+  native_identifier: '60'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_733
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '733'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_7
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '7'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_734
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '734'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_277
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '277'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_735
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '735'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_338
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '338'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_736
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '736'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_127
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '127'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_737
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '737'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_738
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '738'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomedida_44
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMEDIDA
+  native_identifier: '44'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_739
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '739'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_740
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '740'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_741
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '741'
+  parent_ship_record_id: sr_crespo_navio_1610
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_navio_1659
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_voyage_record
+  native_identifier: '1659'
+  inspection_state: dataset_record_inspected
+  source_citation: La pugna entre el Consulado…/García-Mauriño Mundi, M. p.163, 178, 179
+- id: sr_crespo_merc_1045
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1045'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1046
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1046'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1047
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1047'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1048
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1048'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1049
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1049'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1050
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1050'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_tipomercancia_84
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_reference_record
+  source_table: TIPOMERCANCIA
+  native_identifier: '84'
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1051
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1051'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1052
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1052'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_crespo_merc_1053
+  source_id: src_crespo_dyncoopnet
+  record_type: dataset_merchandise_record
+  source_table: MERCANCIAS
+  native_identifier: '1053'
+  parent_ship_record_id: sr_crespo_navio_1659
+  inspection_state: dataset_record_inspected
+- id: sr_imlm_ship_1677
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 1677
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/71
+- id: sr_imlm_crew_4228
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4228
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1677
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/71
+- id: sr_imlm_crew_4229
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4229
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1677
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/71
+- id: sr_imlm_crew_4230
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4230
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1677
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/71
+- id: sr_imlm_ship_2119
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 2119
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/82
+- id: sr_imlm_crew_5222
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5222
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2119
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/82
+- id: sr_imlm_crew_5223
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5223
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2119
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/82
+- id: sr_imlm_crew_5224
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5224
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2119
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/82
+- id: sr_imlm_ship_1923
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 1923
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/76
+- id: sr_imlm_crew_4732
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4732
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1923
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/76
+- id: sr_imlm_crew_4733
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 4733
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_1923
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/76
+- id: sr_imlm_ship_2206
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdShip 2206
+  inspection_state: dataset_record_inspected
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5435
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5435
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2206
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
+- id: sr_imlm_crew_5436
+  source_id: src_imlm_ukda_852135
+  record_type: dataset_row
+  native_identifier: IdCrew 5436
+  inspection_state: dataset_record_inspected
+  parent_ship_record_id: sr_imlm_ship_2206
+  upstream_archive_source_id: src_tna_hca_32
+  upstream_archive_reference: TNA HCA 32/85
 assertions:
 - id: ast_2052_name
   source_record_id: sr_imlm_ship_2052
@@ -23135,6 +23612,1072 @@ assertions:
   field: crew_member
   raw_value: Honere Journes (nauta, b. Nantes, res. Nantes)
   signature_recorded: Signed
+- id: ast_crespo_flota_19_title
+  source_record_id: sr_crespo_flota_19
+  field: fleet_title
+  raw_value: Galeones de 1723
+- id: ast_crespo_flota_19_compound
+  source_record_id: sr_crespo_flota_19
+  field: fleet_compound_description
+  raw_value: Galeones (Carlos Grillo = Marqués de Grillo)
+- id: ast_crespo_flota_19_commander
+  source_record_id: sr_crespo_flota_19
+  field: fleet_commander
+  derived_value: Carlos Grillo = Marqués de Grillo
+  derivation_method: regex_parenthetical_extraction
+  source_assertion_id: ast_crespo_flota_19_compound
+- id: ast_crespo_flota_19_origin
+  source_record_id: sr_crespo_flota_19
+  field: fleet_origin
+  raw_value: Cádiz
+- id: ast_crespo_flota_19_destination
+  source_record_id: sr_crespo_flota_19
+  field: fleet_destination
+  raw_value: Portobelo
+- id: ast_crespo_flota_19_year
+  source_record_id: sr_crespo_flota_19
+  field: fleet_year
+  raw_value: Partió el 31 de Diciembre de 1723
+- id: ast_crespo_flota_19_merchants
+  source_record_id: sr_crespo_flota_19
+  field: fleet_merchants_recorded
+  raw_value: 18 (cuatro Navíos de Guerra [Una almiranta, una capitana y dos pataches] y 15 navíos mercantes)
+- id: ast_crespo_7631_name
+  source_record_id: sr_crespo_navio_7631
+  field: ESPECTRO DEL NAVIO
+  raw_value: Hopewell of New York
+- id: ast_crespo_7631_year
+  source_record_id: sr_crespo_navio_7631
+  field: AÑO
+  raw_value: '1683'
+- id: ast_crespo_7631_dep
+  source_record_id: sr_crespo_navio_7631
+  field: PUERTO DE SALIDA
+  raw_value: Falmouth
+- id: ast_crespo_7631_arr
+  source_record_id: sr_crespo_navio_7631
+  field: PUERTO DE LLEGADA
+  raw_value: New York
+- id: ast_crespo_7631_charterer
+  source_record_id: sr_crespo_navio_7631
+  field: FLETADOR/PROPIETARIO DE MERCANCIA
+  raw_value: Jacob Leisler
+- id: ast_crespo_7631_ident1
+  source_record_id: sr_crespo_navio_7631
+  field: IDENTIFICADOR 1
+  raw_value: '468'
+- id: ast_crespo_7631_fuente
+  source_record_id: sr_crespo_navio_7631
+  field: FUENTE
+  raw_value: Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 278
+- id: ast_crespo_2521_name
+  source_record_id: sr_crespo_navio_2521
+  field: ESPECTRO DEL NAVIO
+  raw_value: Hopewell of New York
+- id: ast_crespo_2521_year
+  source_record_id: sr_crespo_navio_2521
+  field: AÑO
+  raw_value: '1683'
+- id: ast_crespo_2521_dep
+  source_record_id: sr_crespo_navio_2521
+  field: PUERTO DE SALIDA
+  raw_value: New York
+- id: ast_crespo_2521_arr
+  source_record_id: sr_crespo_navio_2521
+  field: PUERTO DE LLEGADA
+  raw_value: Amsterdam
+- id: ast_crespo_2521_charterer
+  source_record_id: sr_crespo_navio_2521
+  field: FLETADOR/PROPIETARIO DE MERCANCIA
+  raw_value: Jacob Leisler
+- id: ast_crespo_2521_goods_summary
+  source_record_id: sr_crespo_navio_2521
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: Textiles alemanes, holandeses y asiaticos. Muebles, Ropa, Pelucas, Peines, Juguetes, Medias,
+    Herramientas de Carpintero y Víveres.
+- id: ast_crespo_2521_ident1
+  source_record_id: sr_crespo_navio_2521
+  field: IDENTIFICADOR 1
+  raw_value: '468'
+- id: ast_crespo_2521_fuente
+  source_record_id: sr_crespo_navio_2521
+  field: FUENTE
+  raw_value: Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 278
+- id: ast_crespo_merc_102_fk
+  source_record_id: sr_crespo_merc_102
+  field: MERCANCIA
+  raw_value: '415'
+  risk_class: A
+- id: ast_crespo_merc_102_qty
+  source_record_id: sr_crespo_merc_102
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_102_meas
+  source_record_id: sr_crespo_merc_102
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_102_commodity
+  source_record_id: sr_crespo_merc_102
+  field: recorded_commodity_label
+  derived_value: Textiles alemanes
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_102_fk
+  risk_class: C
+- id: ast_crespo_merc_103_fk
+  source_record_id: sr_crespo_merc_103
+  field: MERCANCIA
+  raw_value: '416'
+  risk_class: A
+- id: ast_crespo_merc_103_qty
+  source_record_id: sr_crespo_merc_103
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_103_meas
+  source_record_id: sr_crespo_merc_103
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_103_commodity
+  source_record_id: sr_crespo_merc_103
+  field: recorded_commodity_label
+  derived_value: Textiles holandeses
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_103_fk
+  risk_class: C
+- id: ast_crespo_merc_104_fk
+  source_record_id: sr_crespo_merc_104
+  field: MERCANCIA
+  raw_value: '417'
+  risk_class: A
+- id: ast_crespo_merc_104_qty
+  source_record_id: sr_crespo_merc_104
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_104_meas
+  source_record_id: sr_crespo_merc_104
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_104_commodity
+  source_record_id: sr_crespo_merc_104
+  field: recorded_commodity_label
+  derived_value: Textiles asiaticos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_104_fk
+  risk_class: C
+- id: ast_crespo_merc_105_fk
+  source_record_id: sr_crespo_merc_105
+  field: MERCANCIA
+  raw_value: '267'
+  risk_class: A
+- id: ast_crespo_merc_105_qty
+  source_record_id: sr_crespo_merc_105
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_105_meas
+  source_record_id: sr_crespo_merc_105
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_105_commodity
+  source_record_id: sr_crespo_merc_105
+  field: recorded_commodity_label
+  derived_value: Muebles
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_105_fk
+  risk_class: C
+- id: ast_crespo_merc_106_fk
+  source_record_id: sr_crespo_merc_106
+  field: MERCANCIA
+  raw_value: '351'
+  risk_class: A
+- id: ast_crespo_merc_106_qty
+  source_record_id: sr_crespo_merc_106
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_106_meas
+  source_record_id: sr_crespo_merc_106
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_106_commodity
+  source_record_id: sr_crespo_merc_106
+  field: recorded_commodity_label
+  derived_value: Ropas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_106_fk
+  risk_class: C
+- id: ast_crespo_merc_107_fk
+  source_record_id: sr_crespo_merc_107
+  field: MERCANCIA
+  raw_value: '299'
+  risk_class: A
+- id: ast_crespo_merc_107_qty
+  source_record_id: sr_crespo_merc_107
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_107_meas
+  source_record_id: sr_crespo_merc_107
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_107_commodity
+  source_record_id: sr_crespo_merc_107
+  field: recorded_commodity_label
+  derived_value: Pelucas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_107_fk
+  risk_class: C
+- id: ast_crespo_merc_108_fk
+  source_record_id: sr_crespo_merc_108
+  field: MERCANCIA
+  raw_value: '296'
+  risk_class: A
+- id: ast_crespo_merc_108_qty
+  source_record_id: sr_crespo_merc_108
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_108_meas
+  source_record_id: sr_crespo_merc_108
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_108_commodity
+  source_record_id: sr_crespo_merc_108
+  field: recorded_commodity_label
+  derived_value: Peines
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_108_fk
+  risk_class: C
+- id: ast_crespo_merc_109_fk
+  source_record_id: sr_crespo_merc_109
+  field: MERCANCIA
+  raw_value: '202'
+  risk_class: A
+- id: ast_crespo_merc_109_qty
+  source_record_id: sr_crespo_merc_109
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_109_meas
+  source_record_id: sr_crespo_merc_109
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_109_commodity
+  source_record_id: sr_crespo_merc_109
+  field: recorded_commodity_label
+  derived_value: Juguetes
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_109_fk
+  risk_class: C
+- id: ast_crespo_merc_110_fk
+  source_record_id: sr_crespo_merc_110
+  field: MERCANCIA
+  raw_value: '254'
+  risk_class: A
+- id: ast_crespo_merc_110_qty
+  source_record_id: sr_crespo_merc_110
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_110_meas
+  source_record_id: sr_crespo_merc_110
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_110_commodity
+  source_record_id: sr_crespo_merc_110
+  field: recorded_commodity_label
+  derived_value: Medias
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_110_fk
+  risk_class: C
+- id: ast_crespo_merc_111_fk
+  source_record_id: sr_crespo_merc_111
+  field: MERCANCIA
+  raw_value: '177'
+  risk_class: A
+- id: ast_crespo_merc_111_qty
+  source_record_id: sr_crespo_merc_111
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_111_meas
+  source_record_id: sr_crespo_merc_111
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_111_commodity
+  source_record_id: sr_crespo_merc_111
+  field: recorded_commodity_label
+  derived_value: Herramientas de Carpintero
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_111_fk
+  risk_class: C
+- id: ast_crespo_merc_112_fk
+  source_record_id: sr_crespo_merc_112
+  field: MERCANCIA
+  raw_value: '409'
+  risk_class: A
+- id: ast_crespo_merc_112_qty
+  source_record_id: sr_crespo_merc_112
+  field: CANTIDAD
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_112_meas
+  source_record_id: sr_crespo_merc_112
+  field: MEDIDAS
+  raw_value: ''
+  risk_class: A
+- id: ast_crespo_merc_112_commodity
+  source_record_id: sr_crespo_merc_112
+  field: recorded_commodity_label
+  derived_value: Víveres
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_112_fk
+  risk_class: C
+- id: ast_crespo_1610_name
+  source_record_id: sr_crespo_navio_1610
+  field: ESPECTRO DEL NAVIO
+  raw_value: La Reina de los Angeles y San Carlos
+- id: ast_crespo_1610_year
+  source_record_id: sr_crespo_navio_1610
+  field: AÑO
+  raw_value: '1723'
+- id: ast_crespo_1610_dep
+  source_record_id: sr_crespo_navio_1610
+  field: PUERTO DE SALIDA
+  raw_value: Cádiz
+- id: ast_crespo_1610_arr
+  source_record_id: sr_crespo_navio_1610
+  field: PUERTO DE LLEGADA
+  raw_value: Nueva España
+- id: ast_crespo_1610_master
+  source_record_id: sr_crespo_navio_1610
+  field: CAPITAN / MAESTRE
+  raw_value: Luis Fco. De Utrera
+- id: ast_crespo_1610_goods_summary
+  source_record_id: sr_crespo_navio_1610
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: a)2178 quintales de hierro, 3090 resamas de papel y 4800 quintales de acero ; b) 1320 palmos,
+    1000 piezas de presilla, 28 piezas de crudo, 4832 resmas de papel y 67 medias piezas de crudo ; c)
+    196 palmos ; d) 240 palmos
+- id: ast_crespo_1610_fuente
+  source_record_id: sr_crespo_navio_1610
+  field: FUENTE
+  raw_value: 'La pugna entre el Consulado…/García-Mauriño Mundi, M. p. 150, 170 ;A.G.I.: CONTRATACION,
+    1299, N.1'
+- id: ast_crespo_merc_732_fk
+  source_record_id: sr_crespo_merc_732
+  field: MERCANCIA
+  raw_value: '179'
+  risk_class: A
+- id: ast_crespo_merc_732_qty
+  source_record_id: sr_crespo_merc_732
+  field: CANTIDAD
+  raw_value: '2178'
+  risk_class: A
+- id: ast_crespo_merc_732_meas
+  source_record_id: sr_crespo_merc_732
+  field: MEDIDAS
+  raw_value: '59'
+  risk_class: A
+- id: ast_crespo_merc_732_commodity
+  source_record_id: sr_crespo_merc_732
+  field: recorded_commodity_label
+  derived_value: Hierro
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_732_fk
+  risk_class: C
+- id: ast_crespo_merc_732_measure
+  source_record_id: sr_crespo_merc_732
+  field: recorded_measure_label
+  derived_value: Quintal
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_732_meas
+  risk_class: C
+- id: ast_crespo_merc_733_fk
+  source_record_id: sr_crespo_merc_733
+  field: MERCANCIA
+  raw_value: '288'
+  risk_class: A
+- id: ast_crespo_merc_733_qty
+  source_record_id: sr_crespo_merc_733
+  field: CANTIDAD
+  raw_value: '3090'
+  risk_class: A
+- id: ast_crespo_merc_733_meas
+  source_record_id: sr_crespo_merc_733
+  field: MEDIDAS
+  raw_value: '60'
+  risk_class: A
+- id: ast_crespo_merc_733_commodity
+  source_record_id: sr_crespo_merc_733
+  field: recorded_commodity_label
+  derived_value: Papel
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_733_fk
+  risk_class: C
+- id: ast_crespo_merc_733_measure
+  source_record_id: sr_crespo_merc_733
+  field: recorded_measure_label
+  derived_value: Resma
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_733_meas
+  risk_class: C
+- id: ast_crespo_merc_734_fk
+  source_record_id: sr_crespo_merc_734
+  field: MERCANCIA
+  raw_value: '7'
+  risk_class: A
+- id: ast_crespo_merc_734_qty
+  source_record_id: sr_crespo_merc_734
+  field: CANTIDAD
+  raw_value: '4800'
+  risk_class: A
+- id: ast_crespo_merc_734_meas
+  source_record_id: sr_crespo_merc_734
+  field: MEDIDAS
+  raw_value: '59'
+  risk_class: A
+- id: ast_crespo_merc_734_commodity
+  source_record_id: sr_crespo_merc_734
+  field: recorded_commodity_label
+  derived_value: Acero
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_734_fk
+  risk_class: C
+- id: ast_crespo_merc_734_measure
+  source_record_id: sr_crespo_merc_734
+  field: recorded_measure_label
+  derived_value: Quintal
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_734_meas
+  risk_class: C
+- id: ast_crespo_merc_735_fk
+  source_record_id: sr_crespo_merc_735
+  field: MERCANCIA
+  raw_value: '277'
+  risk_class: A
+- id: ast_crespo_merc_735_qty
+  source_record_id: sr_crespo_merc_735
+  field: CANTIDAD
+  raw_value: '1320'
+  risk_class: A
+- id: ast_crespo_merc_735_meas
+  source_record_id: sr_crespo_merc_735
+  field: MEDIDAS
+  raw_value: '54'
+  risk_class: A
+- id: ast_crespo_merc_735_commodity
+  source_record_id: sr_crespo_merc_735
+  field: recorded_commodity_label
+  derived_value: Palmos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_735_fk
+  risk_class: C
+- id: ast_crespo_merc_735_measure
+  source_record_id: sr_crespo_merc_735
+  field: recorded_measure_label
+  derived_value: Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_735_meas
+  risk_class: C
+- id: ast_crespo_merc_736_fk
+  source_record_id: sr_crespo_merc_736
+  field: MERCANCIA
+  raw_value: '338'
+  risk_class: A
+- id: ast_crespo_merc_736_qty
+  source_record_id: sr_crespo_merc_736
+  field: CANTIDAD
+  raw_value: '1000'
+  risk_class: A
+- id: ast_crespo_merc_736_meas
+  source_record_id: sr_crespo_merc_736
+  field: MEDIDAS
+  raw_value: '54'
+  risk_class: A
+- id: ast_crespo_merc_736_commodity
+  source_record_id: sr_crespo_merc_736
+  field: recorded_commodity_label
+  derived_value: Presillas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_736_fk
+  risk_class: C
+- id: ast_crespo_merc_736_measure
+  source_record_id: sr_crespo_merc_736
+  field: recorded_measure_label
+  derived_value: Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_736_meas
+  risk_class: C
+- id: ast_crespo_merc_737_fk
+  source_record_id: sr_crespo_merc_737
+  field: MERCANCIA
+  raw_value: '127'
+  risk_class: A
+- id: ast_crespo_merc_737_qty
+  source_record_id: sr_crespo_merc_737
+  field: CANTIDAD
+  raw_value: '28'
+  risk_class: A
+- id: ast_crespo_merc_737_meas
+  source_record_id: sr_crespo_merc_737
+  field: MEDIDAS
+  raw_value: '54'
+  risk_class: A
+- id: ast_crespo_merc_737_commodity
+  source_record_id: sr_crespo_merc_737
+  field: recorded_commodity_label
+  derived_value: Crudo
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_737_fk
+  risk_class: C
+- id: ast_crespo_merc_737_measure
+  source_record_id: sr_crespo_merc_737
+  field: recorded_measure_label
+  derived_value: Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_737_meas
+  risk_class: C
+- id: ast_crespo_merc_738_fk
+  source_record_id: sr_crespo_merc_738
+  field: MERCANCIA
+  raw_value: '288'
+  risk_class: A
+- id: ast_crespo_merc_738_qty
+  source_record_id: sr_crespo_merc_738
+  field: CANTIDAD
+  raw_value: '4832'
+  risk_class: A
+- id: ast_crespo_merc_738_meas
+  source_record_id: sr_crespo_merc_738
+  field: MEDIDAS
+  raw_value: '60'
+  risk_class: A
+- id: ast_crespo_merc_738_commodity
+  source_record_id: sr_crespo_merc_738
+  field: recorded_commodity_label
+  derived_value: Papel
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_738_fk
+  risk_class: C
+- id: ast_crespo_merc_738_measure
+  source_record_id: sr_crespo_merc_738
+  field: recorded_measure_label
+  derived_value: Resma
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_738_meas
+  risk_class: C
+- id: ast_crespo_merc_739_fk
+  source_record_id: sr_crespo_merc_739
+  field: MERCANCIA
+  raw_value: '127'
+  risk_class: A
+- id: ast_crespo_merc_739_qty
+  source_record_id: sr_crespo_merc_739
+  field: CANTIDAD
+  raw_value: '67'
+  risk_class: A
+- id: ast_crespo_merc_739_meas
+  source_record_id: sr_crespo_merc_739
+  field: MEDIDAS
+  raw_value: '44'
+  risk_class: A
+- id: ast_crespo_merc_739_commodity
+  source_record_id: sr_crespo_merc_739
+  field: recorded_commodity_label
+  derived_value: Crudo
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_739_fk
+  risk_class: C
+- id: ast_crespo_merc_739_measure
+  source_record_id: sr_crespo_merc_739
+  field: recorded_measure_label
+  derived_value: Media Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_739_meas
+  risk_class: C
+- id: ast_crespo_merc_740_fk
+  source_record_id: sr_crespo_merc_740
+  field: MERCANCIA
+  raw_value: '277'
+  risk_class: A
+- id: ast_crespo_merc_740_qty
+  source_record_id: sr_crespo_merc_740
+  field: CANTIDAD
+  raw_value: '196'
+  risk_class: A
+- id: ast_crespo_merc_740_meas
+  source_record_id: sr_crespo_merc_740
+  field: MEDIDAS
+  raw_value: '54'
+  risk_class: A
+- id: ast_crespo_merc_740_commodity
+  source_record_id: sr_crespo_merc_740
+  field: recorded_commodity_label
+  derived_value: Palmos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_740_fk
+  risk_class: C
+- id: ast_crespo_merc_740_measure
+  source_record_id: sr_crespo_merc_740
+  field: recorded_measure_label
+  derived_value: Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_740_meas
+  risk_class: C
+- id: ast_crespo_merc_741_fk
+  source_record_id: sr_crespo_merc_741
+  field: MERCANCIA
+  raw_value: '277'
+  risk_class: A
+- id: ast_crespo_merc_741_qty
+  source_record_id: sr_crespo_merc_741
+  field: CANTIDAD
+  raw_value: '240'
+  risk_class: A
+- id: ast_crespo_merc_741_meas
+  source_record_id: sr_crespo_merc_741
+  field: MEDIDAS
+  raw_value: '54'
+  risk_class: A
+- id: ast_crespo_merc_741_commodity
+  source_record_id: sr_crespo_merc_741
+  field: recorded_commodity_label
+  derived_value: Palmos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_741_fk
+  risk_class: C
+- id: ast_crespo_merc_741_measure
+  source_record_id: sr_crespo_merc_741
+  field: recorded_measure_label
+  derived_value: Pieza
+  derivation_method: relational_join_via_TIPOMEDIDA
+  source_assertion_id: ast_crespo_merc_741_meas
+  risk_class: C
+- id: ast_crespo_1659_name
+  source_record_id: sr_crespo_navio_1659
+  field: ESPECTRO DEL NAVIO
+  raw_value: Nuestra Señora de la Concepción y San Antonio Abad
+- id: ast_crespo_1659_year
+  source_record_id: sr_crespo_navio_1659
+  field: AÑO
+  raw_value: '1723'
+- id: ast_crespo_1659_dep
+  source_record_id: sr_crespo_navio_1659
+  field: PUERTO DE SALIDA
+  raw_value: Cádiz
+- id: ast_crespo_1659_arr
+  source_record_id: sr_crespo_navio_1659
+  field: PUERTO DE LLEGADA
+  raw_value: Tierra Firme
+- id: ast_crespo_1659_master
+  source_record_id: sr_crespo_navio_1659
+  field: CAPITAN / MAESTRE
+  raw_value: Pedro Ramos
+- id: ast_crespo_1659_goods_summary
+  source_record_id: sr_crespo_navio_1659
+  field: MERCANCIA (VER ANEXO EN TODOS)
+  raw_value: a) 100 palmos y 14 piezas de presillas ; b) 144 medias piezas de crudo y 160 presillas ;
+    c) 44 palmos ; d) 608 palmos y 400 libras de canela ; e) 21 palmos ; f) 60 palmos
+- id: ast_crespo_1659_fuente
+  source_record_id: sr_crespo_navio_1659
+  field: FUENTE
+  raw_value: La pugna entre el Consulado…/García-Mauriño Mundi, M. p.163, 178, 179
+- id: ast_crespo_merc_1045_fk
+  source_record_id: sr_crespo_merc_1045
+  field: MERCANCIA
+  raw_value: '277'
+  risk_class: A
+- id: ast_crespo_merc_1045_qty
+  source_record_id: sr_crespo_merc_1045
+  field: CANTIDAD
+  raw_value: '100'
+  risk_class: A
+- id: ast_crespo_merc_1045_meas
+  source_record_id: sr_crespo_merc_1045
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1045_commodity
+  source_record_id: sr_crespo_merc_1045
+  field: recorded_commodity_label
+  derived_value: Palmos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1045_fk
+  risk_class: C
+- id: ast_crespo_merc_1046_fk
+  source_record_id: sr_crespo_merc_1046
+  field: MERCANCIA
+  raw_value: '338'
+  risk_class: A
+- id: ast_crespo_merc_1046_qty
+  source_record_id: sr_crespo_merc_1046
+  field: CANTIDAD
+  raw_value: '14'
+  risk_class: A
+- id: ast_crespo_merc_1046_meas
+  source_record_id: sr_crespo_merc_1046
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1046_commodity
+  source_record_id: sr_crespo_merc_1046
+  field: recorded_commodity_label
+  derived_value: Presillas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1046_fk
+  risk_class: C
+- id: ast_crespo_merc_1047_fk
+  source_record_id: sr_crespo_merc_1047
+  field: MERCANCIA
+  raw_value: '127'
+  risk_class: A
+- id: ast_crespo_merc_1047_qty
+  source_record_id: sr_crespo_merc_1047
+  field: CANTIDAD
+  raw_value: '144'
+  risk_class: A
+- id: ast_crespo_merc_1047_meas
+  source_record_id: sr_crespo_merc_1047
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1047_commodity
+  source_record_id: sr_crespo_merc_1047
+  field: recorded_commodity_label
+  derived_value: Crudo
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1047_fk
+  risk_class: C
+- id: ast_crespo_merc_1048_fk
+  source_record_id: sr_crespo_merc_1048
+  field: MERCANCIA
+  raw_value: '338'
+  risk_class: A
+- id: ast_crespo_merc_1048_qty
+  source_record_id: sr_crespo_merc_1048
+  field: CANTIDAD
+  raw_value: '160'
+  risk_class: A
+- id: ast_crespo_merc_1048_meas
+  source_record_id: sr_crespo_merc_1048
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1048_commodity
+  source_record_id: sr_crespo_merc_1048
+  field: recorded_commodity_label
+  derived_value: Presillas
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1048_fk
+  risk_class: C
+- id: ast_crespo_merc_1049_fk
+  source_record_id: sr_crespo_merc_1049
+  field: MERCANCIA
+  raw_value: '277'
+  risk_class: A
+- id: ast_crespo_merc_1049_qty
+  source_record_id: sr_crespo_merc_1049
+  field: CANTIDAD
+  raw_value: '44'
+  risk_class: A
+- id: ast_crespo_merc_1049_meas
+  source_record_id: sr_crespo_merc_1049
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1049_commodity
+  source_record_id: sr_crespo_merc_1049
+  field: recorded_commodity_label
+  derived_value: Palmos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1049_fk
+  risk_class: C
+- id: ast_crespo_merc_1050_fk
+  source_record_id: sr_crespo_merc_1050
+  field: MERCANCIA
+  raw_value: '277'
+  risk_class: A
+- id: ast_crespo_merc_1050_qty
+  source_record_id: sr_crespo_merc_1050
+  field: CANTIDAD
+  raw_value: '608'
+  risk_class: A
+- id: ast_crespo_merc_1050_meas
+  source_record_id: sr_crespo_merc_1050
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1050_commodity
+  source_record_id: sr_crespo_merc_1050
+  field: recorded_commodity_label
+  derived_value: Palmos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1050_fk
+  risk_class: C
+- id: ast_crespo_merc_1051_fk
+  source_record_id: sr_crespo_merc_1051
+  field: MERCANCIA
+  raw_value: '84'
+  risk_class: A
+- id: ast_crespo_merc_1051_qty
+  source_record_id: sr_crespo_merc_1051
+  field: CANTIDAD
+  raw_value: '400'
+  risk_class: A
+- id: ast_crespo_merc_1051_meas
+  source_record_id: sr_crespo_merc_1051
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1051_commodity
+  source_record_id: sr_crespo_merc_1051
+  field: recorded_commodity_label
+  derived_value: Canela
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1051_fk
+  risk_class: C
+- id: ast_crespo_merc_1052_fk
+  source_record_id: sr_crespo_merc_1052
+  field: MERCANCIA
+  raw_value: '277'
+  risk_class: A
+- id: ast_crespo_merc_1052_qty
+  source_record_id: sr_crespo_merc_1052
+  field: CANTIDAD
+  raw_value: '21'
+  risk_class: A
+- id: ast_crespo_merc_1052_meas
+  source_record_id: sr_crespo_merc_1052
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1052_commodity
+  source_record_id: sr_crespo_merc_1052
+  field: recorded_commodity_label
+  derived_value: Palmos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1052_fk
+  risk_class: C
+- id: ast_crespo_merc_1053_fk
+  source_record_id: sr_crespo_merc_1053
+  field: MERCANCIA
+  raw_value: '277'
+  risk_class: A
+- id: ast_crespo_merc_1053_qty
+  source_record_id: sr_crespo_merc_1053
+  field: CANTIDAD
+  raw_value: '60'
+  risk_class: A
+- id: ast_crespo_merc_1053_meas
+  source_record_id: sr_crespo_merc_1053
+  field: MEDIDAS
+  raw_value: '0'
+  risk_class: A
+- id: ast_crespo_merc_1053_commodity
+  source_record_id: sr_crespo_merc_1053
+  field: recorded_commodity_label
+  derived_value: Palmos
+  derivation_method: relational_join_via_TIPOMERCANCIA
+  source_assertion_id: ast_crespo_merc_1053_fk
+  risk_class: C
+- id: ast_1677_name
+  source_record_id: sr_imlm_ship_1677
+  field: ship_name
+  raw_value: Mary Rose de St Malo
+- id: ast_1677_tonnage
+  source_record_id: sr_imlm_ship_1677
+  field: tonnage
+  raw_value: '90'
+- id: ast_1677_construction
+  source_record_id: sr_imlm_ship_1677
+  field: construction_place
+  raw_value: French built
+  reported_age_years: 9
+- id: ast_1677_owner
+  source_record_id: sr_imlm_ship_1677
+  field: owner_residence
+  raw_value: St Malo
+- id: ast_1677_voyage
+  source_record_id: sr_imlm_ship_1677
+  field: voyage
+  origin_raw: St Domingo in the West Indies
+  destination_raw: Havre de Gras
+- id: ast_1677_capture
+  source_record_id: sr_imlm_ship_1677
+  field: capture
+  location_raw: Plymouth, Devon
+  year_as_recorded: 1705
+  month_as_recorded: 6
+  precision: month
+  display: June 1705
+- id: ast_1677_upstream_hca
+  source_record_id: sr_imlm_ship_1677
+  field: upstream_archive_reference
+  raw_value: HCA 32/71
+- id: ast_crew_4228
+  source_record_id: sr_imlm_crew_4228
+  field: crew_member
+  raw_value: Jacques Malhe (Captainus navis, b. France, res. St Malo)
+  signature_recorded: Signed
+- id: ast_crew_4229
+  source_record_id: sr_imlm_crew_4229
+  field: crew_member
+  raw_value: Pierre Baumond (Secundus Captainus & magister navis, b. France, res. St Malo)
+  signature_recorded: Signed
+- id: ast_crew_4230
+  source_record_id: sr_imlm_crew_4230
+  field: crew_member
+  raw_value: Jean Guinmare (pilot navis, b. France, res. Rochelle)
+  signature_recorded: Signed
+- id: ast_2119_name
+  source_record_id: sr_imlm_ship_2119
+  field: ship_name
+  raw_value: St Sebastian de Bordeaux
+- id: ast_2119_tonnage
+  source_record_id: sr_imlm_ship_2119
+  field: tonnage
+  raw_value: '110'
+- id: ast_2119_construction
+  source_record_id: sr_imlm_ship_2119
+  field: construction_place
+  raw_value: English built
+- id: ast_2119_owner
+  source_record_id: sr_imlm_ship_2119
+  field: owner_residence
+  raw_value: Bordeaux
+- id: ast_2119_voyage
+  source_record_id: sr_imlm_ship_2119
+  field: voyage
+  origin_raw: Bordeaux
+  destination_raw: St Domingo
+- id: ast_2119_capture
+  source_record_id: sr_imlm_ship_2119
+  field: capture
+  location_raw: Guernsey
+  year_as_recorded: 1712
+  month_as_recorded: 1
+  precision: month
+  display: January 1712
+- id: ast_2119_upstream_hca
+  source_record_id: sr_imlm_ship_2119
+  field: upstream_archive_reference
+  raw_value: HCA 32/82
+- id: ast_crew_5222
+  source_record_id: sr_imlm_crew_5222
+  field: crew_member
+  raw_value: Jean Bloinchard (captain & Commander, b. Talmon, res. Talmon)
+  signature_recorded: Signed by clerk
+- id: ast_crew_5223
+  source_record_id: sr_imlm_crew_5223
+  field: crew_member
+  raw_value: Piere Sortan (Lieftenant, b. Martinique, res. Talmon)
+  signature_recorded: Signed by clerk
+- id: ast_crew_5224
+  source_record_id: sr_imlm_crew_5224
+  field: crew_member
+  raw_value: Victor Durand (chirgueon, b. Libourne, res. Portege near Bordeaux)
+  signature_recorded: Signed by clerk
+- id: ast_1923_name
+  source_record_id: sr_imlm_ship_1923
+  field: ship_name
+  raw_value: Providence of St Malo
+- id: ast_1923_tonnage
+  source_record_id: sr_imlm_ship_1923
+  field: tonnage
+  raw_value: '60'
+- id: ast_1923_construction
+  source_record_id: sr_imlm_ship_1923
+  field: construction_place
+  raw_value: English built
+  reported_age_years: 7
+- id: ast_1923_owner
+  source_record_id: sr_imlm_ship_1923
+  field: owner_residence
+  raw_value: St Malo
+- id: ast_1923_voyage
+  source_record_id: sr_imlm_ship_1923
+  field: voyage
+  origin_raw: St Domingo
+  destination_raw: St Malo
+- id: ast_1923_capture
+  source_record_id: sr_imlm_ship_1923
+  field: capture
+  location_raw: Portsmouth
+  year_as_recorded: 1703
+  month_as_recorded: 7
+  precision: month
+  display: July 1703
+- id: ast_1923_upstream_hca
+  source_record_id: sr_imlm_ship_1923
+  field: upstream_archive_reference
+  raw_value: HCA 32/76
+- id: ast_crew_4732
+  source_record_id: sr_imlm_crew_4732
+  field: crew_member
+  raw_value: Duchenes Battas (master, b. St Malo, res. St Malo)
+  signature_recorded: Signed
+- id: ast_crew_4733
+  source_record_id: sr_imlm_crew_4733
+  field: crew_member
+  raw_value: Julian Rennesse (boat, b. Pulrey, res. Nantes)
+  signature_recorded: Cross
+- id: ast_2206_name
+  source_record_id: sr_imlm_ship_2206
+  field: ship_name
+  raw_value: Vigilante of Nants
+- id: ast_2206_tonnage
+  source_record_id: sr_imlm_ship_2206
+  field: tonnage
+  raw_value: '100'
+- id: ast_2206_construction
+  source_record_id: sr_imlm_ship_2206
+  field: construction_place
+  raw_value: French built
+  reported_age_years: 4
+- id: ast_2206_owner
+  source_record_id: sr_imlm_ship_2206
+  field: owner_residence
+  raw_value: Nants
+- id: ast_2206_voyage
+  source_record_id: sr_imlm_ship_2206
+  field: voyage
+  origin_raw: Guadeloupe in America
+  destination_raw: Nants
+- id: ast_2206_capture
+  source_record_id: sr_imlm_ship_2206
+  field: capture
+  location_raw: Kinsale
+  year_as_recorded: 1711
+  month_as_recorded: 1
+  precision: month
+  display: January 1711
+- id: ast_2206_upstream_hca
+  source_record_id: sr_imlm_ship_2206
+  field: upstream_archive_reference
+  raw_value: HCA 32/85
+- id: ast_crew_5435
+  source_record_id: sr_imlm_crew_5435
+  field: crew_member
+  raw_value: Pierre Bouxane (captain, b. Nants, res. Nants)
+  signature_recorded: Signed
+- id: ast_crew_5436
+  source_record_id: sr_imlm_crew_5436
+  field: crew_member
+  raw_value: Peter Morin (second captain, b. Nants, res. Nants)
+  signature_recorded: Signed
 places:
 - id: place_jamaica
   canonical_name: Jamaica
@@ -23992,6 +25535,49 @@ places:
     attestation_relationship: source_transcription
     source_record_id: sr_imlm_ship_1271
     normalized_search_key: leverpool
+- id: place_new_york
+  canonical_name: New York
+  raw_source_name: New York
+  endonym: New York
+  region: North America
+  geographic_precision: port_city
+  coordinates:
+  - -74.006
+  - 40.7128
+  geometry_provenance: modern_navigation_reference_coordinate
+  notes: Hudson estuary port mapped to Crespo LUGARES ID 667 ('New York'); endpoint of Hopewell of New
+    York (1683, Crespo IDs 7631 & 2521).
+  source_assertion_ids:
+  - ast_crespo_7631_arr
+  - ast_crespo_2521_dep
+  attestations:
+  - raw_name: New York
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_2521
+    normalized_search_key: new york
+- id: place_falmouth
+  canonical_name: Falmouth, Cornwall
+  raw_source_name: Falmouth
+  endonym: Falmouth
+  region: Europe
+  geographic_precision: port_town
+  coordinates:
+  - -5.0527
+  - 50.1526
+  geometry_provenance: modern_navigation_reference_coordinate
+  notes: Cornish Channel port mapped to Crespo LUGARES ID 1057 ('Falmouth (Inglaterra)'); departure port
+    of Hopewell of New York (1683, Crespo 7631) and recurring TNA HCA 32 examination port.
+  source_assertion_ids:
+  - ast_crespo_7631_dep
+  attestations:
+  - raw_name: Falmouth
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_7631
+    normalized_search_key: falmouth
 ship_occurrences:
 - id: occ_ship_imlm_2052
   source_record_id: sr_imlm_ship_2052
@@ -24711,7 +26297,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_2841
   record_context: voyage_register
   raw_name: Nuestra Señora de la Buenadicha
-  attestations: &id007
+  attestations: &id008
   - raw_name: Nuestra Señora de la Buenadicha
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24742,7 +26328,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6951
   record_context: voyage_register
   raw_name: Santa Rosa María Americana
-  attestations: &id008
+  attestations: &id009
   - raw_name: Santa Rosa María Americana
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24765,7 +26351,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6100
   record_context: voyage_register
   raw_name: Nuestra Señora del rosario y San Miguel
-  attestations: &id009
+  attestations: &id010
   - raw_name: Nuestra Señora del rosario y San Miguel
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24811,7 +26397,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6949
   record_context: voyage_register
   raw_name: Señora Santa Ana y San Antón
-  attestations: &id010
+  attestations: &id011
   - raw_name: Señora Santa Ana y San Antón
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24834,7 +26420,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6931
   record_context: voyage_register
   raw_name: San Ignacio y San Francisco Javier
-  attestations: &id011
+  attestations: &id012
   - raw_name: San Ignacio y San Francisco Javier
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24857,7 +26443,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_7113
   record_context: slave_trade_voyage_record
   raw_name: San Juan Bautista
-  attestations: &id012
+  attestations: &id013
   - raw_name: San Juan Bautista
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24878,7 +26464,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6431
   record_context: voyage_register
   raw_name: Nuestra Señora del Rosario y San Antonio
-  attestations: &id013
+  attestations: &id014
   - raw_name: Nuestra Señora del Rosario y San Antonio
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24905,7 +26491,7 @@ ship_occurrences:
     convoy_id: convoy_crespo_flota_159
     native_fleet_id: 159
     source_record_id: sr_crespo_flota_159
-    assertion_ids: &id042
+    assertion_ids: &id043
     - ast_crespo_flota_159_title
     - ast_crespo_flota_159_compound
     - ast_crespo_flota_159_commander
@@ -24924,7 +26510,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_7488
   record_context: voyage_register
   raw_name: El Santo Cristo del Buen Viaje
-  attestations: &id014
+  attestations: &id015
   - raw_name: El Santo Cristo del Buen Viaje
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24949,7 +26535,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_5921
   record_context: voyage_register
   raw_name: San Juan Bautista
-  attestations: &id015
+  attestations: &id016
   - raw_name: San Juan Bautista
     evidence_layer: scholarly_dataset_value
     language: es
@@ -24994,7 +26580,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6087
   record_context: voyage_register
   raw_name: Santo Cristo de Zalamea y Nuestra Señora de Altagracia
-  attestations: &id016
+  attestations: &id017
   - raw_name: Santo Cristo de Zalamea y Nuestra Señora de Altagracia
     evidence_layer: scholarly_dataset_value
     language: es
@@ -25020,7 +26606,7 @@ ship_occurrences:
     convoy_id: convoy_crespo_flota_138
     native_fleet_id: 138
     source_record_id: sr_crespo_flota_138
-    assertion_ids: &id043
+    assertion_ids: &id044
     - ast_crespo_flota_138_compound
     - ast_crespo_flota_138_commander
     - ast_crespo_flota_138_origin
@@ -26252,7 +27838,7 @@ ship_occurrences:
   source_record_id: sr_na_hca32_10_192
   record_context: prize_capture
   raw_name: Inclination
-  attestations: &id017
+  attestations: &id018
   - raw_name: Inclination
     evidence_layer: archival_catalogue_metadata
     language: nl
@@ -26278,7 +27864,7 @@ ship_occurrences:
   source_record_id: sr_na_hca32_12_417
   record_context: prize_capture
   raw_name: St Peter
-  attestations: &id018
+  attestations: &id019
   - raw_name: St Peter
     evidence_layer: archival_catalogue_metadata
     language: nl
@@ -26304,7 +27890,7 @@ ship_occurrences:
   source_record_id: sr_na_hca32_9_74
   record_context: prize_capture
   raw_name: Mariana
-  attestations: &id019
+  attestations: &id020
   - raw_name: Mariana
     evidence_layer: archival_catalogue_metadata
     language: nl
@@ -26330,7 +27916,7 @@ ship_occurrences:
   source_record_id: sr_na_hca32_9_116
   record_context: prize_capture
   raw_name: St Michael
-  attestations: &id020
+  attestations: &id021
   - raw_name: St Michael
     evidence_layer: archival_catalogue_metadata
     language: nl
@@ -26356,7 +27942,7 @@ ship_occurrences:
   source_record_id: sr_na_hca32_1827_71
   record_context: prize_capture
   raw_name: Greyhound (Levrier)
-  attestations: &id021
+  attestations: &id022
   - raw_name: Greyhound (Levrier)
     evidence_layer: archival_catalogue_metadata
     language: nl
@@ -26382,7 +27968,7 @@ ship_occurrences:
   source_record_id: sr_na_hca32_1827_8
   record_context: prize_capture
   raw_name: Aimable
-  attestations: &id022
+  attestations: &id023
   - raw_name: Aimable
     evidence_layer: archival_catalogue_metadata
     language: nl
@@ -26408,7 +27994,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_5915
   record_context: voyage_register
   raw_name: Nuestra Señora de la O
-  attestations: &id023
+  attestations: &id024
   - raw_name: Nuestra Señora de la O
     evidence_layer: scholarly_dataset_value
     language: es
@@ -26448,7 +28034,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6098
   record_context: voyage_register
   raw_name: Nuestra Señora del Pópulo, San Antonio y el Espiritu Santo
-  attestations: &id024
+  attestations: &id025
   - raw_name: Nuestra Señora del Pópulo, San Antonio y el Espiritu Santo
     evidence_layer: scholarly_dataset_value
     language: es
@@ -26488,7 +28074,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6158
   record_context: voyage_register
   raw_name: Nuestra Señora del Carmen y las Animas
-  attestations: &id025
+  attestations: &id026
   - raw_name: Nuestra Señora del Carmen y las Animas
     evidence_layer: scholarly_dataset_value
     language: es
@@ -26528,7 +28114,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6583
   record_context: voyage_register
   raw_name: Nuestra Señora del Rosario, San Antonio y San Diego
-  attestations: &id026
+  attestations: &id027
   - raw_name: Nuestra Señora del Rosario, San Antonio y San Diego
     evidence_layer: scholarly_dataset_value
     language: es
@@ -26568,7 +28154,7 @@ ship_occurrences:
   source_record_id: sr_crespo_navio_6629
   record_context: voyage_register
   raw_name: Nuestra Señora de la Piedad y Señor Santiago
-  attestations: &id027
+  attestations: &id028
   - raw_name: Nuestra Señora de la Piedad y Señor Santiago
     evidence_layer: scholarly_dataset_value
     language: es
@@ -27059,7 +28645,7 @@ ship_occurrences:
     convoy_id: convoy_crespo_flota_18
     native_fleet_id: 18
     source_record_id: sr_crespo_flota_18
-    assertion_ids: &id044
+    assertion_ids: &id007
     - ast_crespo_flota_18_title
     - ast_crespo_flota_18_compound
     - ast_crespo_flota_18_commander
@@ -27758,6 +29344,246 @@ ship_occurrences:
   - ast_1387_upstream_hca
   raw_construction_place: New England built
   reported_owner_residence: Nantes
+- id: occ_crespo_7631
+  source_record_id: sr_crespo_navio_7631
+  record_context: voyage_register
+  raw_name: Hopewell of New York
+  attestations:
+  - raw_name: Hopewell of New York
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_7631
+    normalized_search_key: hopewell of new york
+  raw_tonnage: null
+  recorded_voyage_origin: Falmouth
+  recorded_voyage_destination: New York
+  recorded_year: 1683
+  assertion_ids:
+  - ast_crespo_7631_name
+  - ast_crespo_7631_year
+  - ast_crespo_7631_dep
+  - ast_crespo_7631_arr
+  - ast_crespo_7631_charterer
+  - ast_crespo_7631_ident1
+  - ast_crespo_7631_fuente
+- id: occ_crespo_2521
+  source_record_id: sr_crespo_navio_2521
+  record_context: voyage_register
+  raw_name: Hopewell of New York
+  attestations:
+  - raw_name: Hopewell of New York
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_2521
+    normalized_search_key: hopewell of new york
+  raw_tonnage: null
+  recorded_voyage_origin: New York
+  recorded_voyage_destination: Amsterdam
+  recorded_year: 1683
+  assertion_ids:
+  - ast_crespo_2521_name
+  - ast_crespo_2521_year
+  - ast_crespo_2521_dep
+  - ast_crespo_2521_arr
+  - ast_crespo_2521_charterer
+  - ast_crespo_2521_goods_summary
+  - ast_crespo_2521_ident1
+  - ast_crespo_2521_fuente
+- id: occ_crespo_1610
+  source_record_id: sr_crespo_navio_1610
+  record_context: voyage_register
+  raw_name: La Reina de los Angeles y San Carlos
+  attestations:
+  - raw_name: La Reina de los Angeles y San Carlos
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_1610
+    normalized_search_key: la reina de los angeles y san carlos
+  raw_tonnage: null
+  recorded_voyage_origin: Cádiz
+  recorded_voyage_destination: Nueva España
+  recorded_year: 1723
+  recorded_master: Luis Fco. De Utrera
+  archival_register_reference: AGI CONTRATACION, 1299, N.1
+  fleet_convoy:
+    convoy_kind: historical_convoy
+    convoy_id: convoy_crespo_flota_18
+    native_fleet_id: 18
+    source_record_id: sr_crespo_flota_18
+    assertion_ids: *id007
+    fleet_title: Flota de 1723
+    raw_compound_description: Flota (Antonio Serrano, 1723)
+    commander_display: Antonio Serrano
+    fleet_origin: Cádiz
+    fleet_destination: Veracruz
+    recorded_date_display: Partió el 9 de julio de 1723
+    year: 1723
+    project_derived_linked_navio_row_count: 19
+  fleet_convoy_display: Flota de 1723
+  assertion_ids:
+  - ast_crespo_1610_name
+  - ast_crespo_1610_year
+  - ast_crespo_1610_dep
+  - ast_crespo_1610_arr
+  - ast_crespo_1610_master
+  - ast_crespo_1610_goods_summary
+  - ast_crespo_1610_fuente
+- id: occ_crespo_1659
+  source_record_id: sr_crespo_navio_1659
+  record_context: voyage_register
+  raw_name: Nuestra Señora de la Concepción y San Antonio Abad
+  attestations:
+  - raw_name: Nuestra Señora de la Concepción y San Antonio Abad
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_1659
+    normalized_search_key: nuestra senora de la concepcion y san antonio abad
+  raw_tonnage: null
+  recorded_voyage_origin: Cádiz
+  recorded_voyage_destination: Tierra Firme
+  recorded_year: 1723
+  recorded_master: Pedro Ramos
+  fleet_convoy:
+    convoy_kind: historical_convoy
+    convoy_id: convoy_crespo_flota_19
+    native_fleet_id: 19
+    source_record_id: sr_crespo_flota_19
+    assertion_ids: &id049
+    - ast_crespo_flota_19_title
+    - ast_crespo_flota_19_compound
+    - ast_crespo_flota_19_commander
+    - ast_crespo_flota_19_origin
+    - ast_crespo_flota_19_destination
+    - ast_crespo_flota_19_year
+    - ast_crespo_flota_19_merchants
+    fleet_title: Galeones de 1723
+    raw_compound_description: Galeones (Carlos Grillo = Marqués de Grillo)
+    commander_display: Carlos Grillo = Marqués de Grillo
+    fleet_origin: Cádiz
+    fleet_destination: Portobelo
+    recorded_date_display: Partió el 31 de Diciembre de 1723
+    year: 1723
+    project_derived_linked_navio_row_count: 18
+  fleet_convoy_display: Galeones de 1723
+  assertion_ids:
+  - ast_crespo_1659_name
+  - ast_crespo_1659_year
+  - ast_crespo_1659_dep
+  - ast_crespo_1659_arr
+  - ast_crespo_1659_master
+  - ast_crespo_1659_goods_summary
+  - ast_crespo_1659_fuente
+- id: occ_ship_imlm_1677
+  source_record_id: sr_imlm_ship_1677
+  record_context: prize_examination
+  raw_name: Mary Rose de St Malo
+  attestations:
+  - raw_name: Mary Rose de St Malo
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1677
+    normalized_search_key: mary rose de st malo
+  raw_tonnage: '90'
+  recorded_voyage_origin: St Domingo in the West Indies
+  recorded_voyage_destination: Havre de Gras
+  recorded_capture_location: Plymouth, Devon
+  recorded_capture_date: 1705-06
+  assertion_ids:
+  - ast_1677_name
+  - ast_1677_tonnage
+  - ast_1677_construction
+  - ast_1677_owner
+  - ast_1677_voyage
+  - ast_1677_capture
+  - ast_1677_upstream_hca
+  raw_construction_place: French built
+  reported_owner_residence: St Malo
+  reported_age_years: 9
+- id: occ_ship_imlm_2119
+  source_record_id: sr_imlm_ship_2119
+  record_context: prize_examination
+  raw_name: St Sebastian de Bordeaux
+  attestations:
+  - raw_name: St Sebastian de Bordeaux
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_2119
+    normalized_search_key: st sebastian de bordeaux
+  raw_tonnage: '110'
+  recorded_voyage_origin: Bordeaux
+  recorded_voyage_destination: St Domingo
+  recorded_capture_location: Guernsey
+  recorded_capture_date: 1712-01
+  assertion_ids:
+  - ast_2119_name
+  - ast_2119_tonnage
+  - ast_2119_construction
+  - ast_2119_owner
+  - ast_2119_voyage
+  - ast_2119_capture
+  - ast_2119_upstream_hca
+  raw_construction_place: English built
+  reported_owner_residence: Bordeaux
+- id: occ_ship_imlm_1923
+  source_record_id: sr_imlm_ship_1923
+  record_context: prize_examination
+  raw_name: Providence of St Malo
+  attestations:
+  - raw_name: Providence of St Malo
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_1923
+    normalized_search_key: providence of st malo
+  raw_tonnage: '60'
+  recorded_voyage_origin: St Domingo
+  recorded_voyage_destination: St Malo
+  recorded_capture_location: Portsmouth
+  recorded_capture_date: 1703-07
+  assertion_ids:
+  - ast_1923_name
+  - ast_1923_tonnage
+  - ast_1923_construction
+  - ast_1923_owner
+  - ast_1923_voyage
+  - ast_1923_capture
+  - ast_1923_upstream_hca
+  raw_construction_place: English built
+  reported_owner_residence: St Malo
+  reported_age_years: 7
+- id: occ_ship_imlm_2206
+  source_record_id: sr_imlm_ship_2206
+  record_context: prize_examination
+  raw_name: Vigilante of Nants
+  attestations:
+  - raw_name: Vigilante of Nants
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_ship_2206
+    normalized_search_key: vigilante of nants
+  raw_tonnage: '100'
+  recorded_voyage_origin: Guadeloupe in America
+  recorded_voyage_destination: Nants
+  recorded_capture_location: Kinsale
+  recorded_capture_date: 1711-01
+  assertion_ids:
+  - ast_2206_name
+  - ast_2206_tonnage
+  - ast_2206_construction
+  - ast_2206_owner
+  - ast_2206_voyage
+  - ast_2206_capture
+  - ast_2206_upstream_hca
+  raw_construction_place: French built
+  reported_owner_residence: Nants
+  reported_age_years: 4
 person_occurrences:
 - id: occ_person_crespo_6627_master
   source_record_id: sr_crespo_navio_6627
@@ -27977,7 +29803,7 @@ person_occurrences:
   year_as_recorded: 1686
   departure_place_raw: Veracruz
   arrival_place_raw: Cádiz
-  assertion_ids: &id028
+  assertion_ids: &id029
   - ast_crespo_6951_name
   - ast_crespo_6951_year
   - ast_crespo_6951_master
@@ -27992,7 +29818,7 @@ person_occurrences:
   year_as_recorded: 1678
   departure_place_raw: Cádiz
   arrival_place_raw: Portobelo
-  assertion_ids: &id029
+  assertion_ids: &id030
   - ast_crespo_6100_name
   - ast_crespo_6100_year
   - ast_crespo_6100_master
@@ -28007,7 +29833,7 @@ person_occurrences:
   year_as_recorded: 1721
   departure_place_raw: Cádiz
   arrival_place_raw: Veracruz
-  assertion_ids: &id030
+  assertion_ids: &id031
   - ast_crespo_2841_name
   - ast_crespo_2841_year
   - ast_crespo_2841_master
@@ -28022,7 +29848,7 @@ person_occurrences:
   year_as_recorded: 1674
   departure_place_raw: Cádiz
   arrival_place_raw: Santo Domingo
-  assertion_ids: &id031
+  assertion_ids: &id032
   - ast_crespo_6087_name
   - ast_crespo_6087_year
   - ast_crespo_6087_master
@@ -28208,7 +30034,7 @@ person_occurrences:
   year_as_recorded: 1724
   departure_place_raw: Curaçao
   arrival_place_raw: La Guaira
-  assertion_ids: &id032
+  assertion_ids: &id033
   - ast_crespo_4570_name
   - ast_crespo_4570_year
   - ast_crespo_4570_master
@@ -28223,7 +30049,7 @@ person_occurrences:
   year_as_recorded: 1725
   departure_place_raw: Curaçao
   arrival_place_raw: La Guaira
-  assertion_ids: &id033
+  assertion_ids: &id034
   - ast_crespo_4577_name
   - ast_crespo_4577_year
   - ast_crespo_4577_master
@@ -28238,7 +30064,7 @@ person_occurrences:
   year_as_recorded: 1724
   departure_place_raw: Curaçao
   arrival_place_raw: La Guaira
-  assertion_ids: &id034
+  assertion_ids: &id035
   - ast_crespo_4572_name
   - ast_crespo_4572_year
   - ast_crespo_4572_master
@@ -28253,7 +30079,7 @@ person_occurrences:
   year_as_recorded: 1725
   departure_place_raw: Barbados
   arrival_place_raw: La Guaira
-  assertion_ids: &id035
+  assertion_ids: &id036
   - ast_crespo_4579_name
   - ast_crespo_4579_year
   - ast_crespo_4579_master
@@ -28378,7 +30204,7 @@ person_occurrences:
   year_as_recorded: 1678
   departure_place_raw: Cádiz
   arrival_place_raw: La Habana
-  assertion_ids: &id036
+  assertion_ids: &id037
   - ast_crespo_6108_name
   - ast_crespo_6108_year
   - ast_crespo_6108_master
@@ -28393,7 +30219,7 @@ person_occurrences:
   year_as_recorded: 1678
   departure_place_raw: La Habana
   arrival_place_raw: Puerto Rico
-  assertion_ids: &id037
+  assertion_ids: &id038
   - ast_crespo_7159_name
   - ast_crespo_7159_year
   - ast_crespo_7159_master
@@ -28408,7 +30234,7 @@ person_occurrences:
   year_as_recorded: 1714
   departure_place_raw: La Guaira
   arrival_place_raw: Curaçao
-  assertion_ids: &id038
+  assertion_ids: &id039
   - ast_crespo_4540_name
   - ast_crespo_4540_year
   - ast_crespo_4540_master
@@ -28423,7 +30249,7 @@ person_occurrences:
   year_as_recorded: 1715
   departure_place_raw: La Guaira
   arrival_place_raw: Curaçao
-  assertion_ids: &id039
+  assertion_ids: &id040
   - ast_crespo_4551_name
   - ast_crespo_4551_year
   - ast_crespo_4551_master
@@ -28438,7 +30264,7 @@ person_occurrences:
   year_as_recorded: 1701
   departure_place_raw: Cádiz
   arrival_place_raw: Puerto Rico
-  assertion_ids: &id040
+  assertion_ids: &id041
   - ast_crespo_2810_name
   - ast_crespo_2810_year
   - ast_crespo_2810_master
@@ -28453,7 +30279,7 @@ person_occurrences:
   year_as_recorded: 1701
   departure_place_raw: Cádiz
   arrival_place_raw: Campeche
-  assertion_ids: &id041
+  assertion_ids: &id042
   - ast_crespo_3010_name
   - ast_crespo_3010_year
   - ast_crespo_3010_master
@@ -28887,6 +30713,72 @@ person_occurrences:
   arrival_place_raw: Martinicoe in the West Indies
   assertion_ids:
   - ast_crew_4135
+- id: occ_person_crespo_1610_master
+  source_record_id: sr_crespo_navio_1610
+  raw_name: Luis Fco. De Utrera
+  role: master
+  ship_occurrence_id: occ_crespo_1610
+  vessel_name_raw: La Reina de los Angeles y San Carlos
+  year_as_recorded: 1723
+  departure_place_raw: Cádiz
+  arrival_place_raw: Nueva España
+  assertion_ids:
+  - ast_crespo_1610_master
+- id: occ_person_crespo_1659_master
+  source_record_id: sr_crespo_navio_1659
+  raw_name: Pedro Ramos
+  role: master
+  ship_occurrence_id: occ_crespo_1659
+  vessel_name_raw: Nuestra Señora de la Concepción y San Antonio Abad
+  year_as_recorded: 1723
+  departure_place_raw: Cádiz
+  arrival_place_raw: Tierra Firme
+  assertion_ids:
+  - ast_crespo_1659_master
+- id: occ_person_imlm_4228_master
+  source_record_id: sr_imlm_crew_4228
+  raw_name: Jacques Malhe
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1677
+  vessel_name_raw: Mary Rose de St Malo
+  year_as_recorded: 1705
+  departure_place_raw: St Domingo in the West Indies
+  arrival_place_raw: Havre de Gras
+  assertion_ids:
+  - ast_crew_4228
+- id: occ_person_imlm_5222_master
+  source_record_id: sr_imlm_crew_5222
+  raw_name: Jean Bloinchard
+  role: master
+  ship_occurrence_id: occ_ship_imlm_2119
+  vessel_name_raw: St Sebastian de Bordeaux
+  year_as_recorded: 1712
+  departure_place_raw: Bordeaux
+  arrival_place_raw: St Domingo
+  assertion_ids:
+  - ast_crew_5222
+- id: occ_person_imlm_4732_master
+  source_record_id: sr_imlm_crew_4732
+  raw_name: Duchenes Battas
+  role: master
+  ship_occurrence_id: occ_ship_imlm_1923
+  vessel_name_raw: Providence of St Malo
+  year_as_recorded: 1703
+  departure_place_raw: St Domingo
+  arrival_place_raw: St Malo
+  assertion_ids:
+  - ast_crew_4732
+- id: occ_person_imlm_5435_master
+  source_record_id: sr_imlm_crew_5435
+  raw_name: Pierre Bouxane
+  role: master
+  ship_occurrence_id: occ_ship_imlm_2206
+  vessel_name_raw: Vigilante of Nants
+  year_as_recorded: 1711
+  departure_place_raw: Guadeloupe in America
+  arrival_place_raw: Nants
+  assertion_ids:
+  - ast_crew_5435
 crew_occurrences:
 - id: occ_crew_5035
   source_record_id: sr_imlm_crew_5035
@@ -30386,6 +32278,126 @@ crew_occurrences:
   assertion_ids:
   - ast_crew_3501
   signature_recorded: Signed
+- id: occ_crew_4228
+  source_record_id: sr_imlm_crew_4228
+  ship_occurrence_id: occ_ship_imlm_1677
+  first_name: Jacques
+  last_name: Malhe
+  rank_as_recorded: Captainus navis
+  birthplace_as_recorded: France
+  residence_as_recorded: St Malo
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_4228
+  signature_recorded: Signed
+- id: occ_crew_4229
+  source_record_id: sr_imlm_crew_4229
+  ship_occurrence_id: occ_ship_imlm_1677
+  first_name: Pierre
+  last_name: Baumond
+  rank_as_recorded: Secundus Captainus & magister navis
+  birthplace_as_recorded: France
+  residence_as_recorded: St Malo
+  subject_of_as_recorded: French king
+  assertion_ids:
+  - ast_crew_4229
+  signature_recorded: Signed
+- id: occ_crew_4230
+  source_record_id: sr_imlm_crew_4230
+  ship_occurrence_id: occ_ship_imlm_1677
+  first_name: Jean
+  last_name: Guinmare
+  rank_as_recorded: pilot navis
+  birthplace_as_recorded: France
+  residence_as_recorded: Rochelle
+  subject_of_as_recorded: French king
+  assertion_ids:
+  - ast_crew_4230
+  signature_recorded: Signed
+- id: occ_crew_5222
+  source_record_id: sr_imlm_crew_5222
+  ship_occurrence_id: occ_ship_imlm_2119
+  first_name: Jean
+  last_name: Bloinchard
+  rank_as_recorded: captain & Commander
+  birthplace_as_recorded: Talmon
+  residence_as_recorded: Talmon
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_5222
+  signature_recorded: Signed by clerk
+- id: occ_crew_5223
+  source_record_id: sr_imlm_crew_5223
+  ship_occurrence_id: occ_ship_imlm_2119
+  first_name: Piere
+  last_name: Sortan
+  rank_as_recorded: Lieftenant
+  birthplace_as_recorded: Martinique
+  residence_as_recorded: Talmon
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_5223
+  signature_recorded: Signed by clerk
+- id: occ_crew_5224
+  source_record_id: sr_imlm_crew_5224
+  ship_occurrence_id: occ_ship_imlm_2119
+  first_name: Victor
+  last_name: Durand
+  rank_as_recorded: chirgueon
+  birthplace_as_recorded: Libourne
+  residence_as_recorded: Portege near Bordeaux
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_5224
+  signature_recorded: Signed by clerk
+- id: occ_crew_4732
+  source_record_id: sr_imlm_crew_4732
+  ship_occurrence_id: occ_ship_imlm_1923
+  first_name: Duchenes
+  last_name: Battas
+  rank_as_recorded: master
+  birthplace_as_recorded: St Malo
+  residence_as_recorded: St Malo
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_4732
+  signature_recorded: Signed
+- id: occ_crew_4733
+  source_record_id: sr_imlm_crew_4733
+  ship_occurrence_id: occ_ship_imlm_1923
+  first_name: Julian
+  last_name: Rennesse
+  rank_as_recorded: boat
+  birthplace_as_recorded: Pulrey
+  residence_as_recorded: Nantes
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_4733
+  signature_recorded: Cross
+- id: occ_crew_5435
+  source_record_id: sr_imlm_crew_5435
+  ship_occurrence_id: occ_ship_imlm_2206
+  first_name: Pierre
+  last_name: Bouxane
+  rank_as_recorded: captain
+  birthplace_as_recorded: Nants
+  residence_as_recorded: Nants
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_5435
+  signature_recorded: Signed
+- id: occ_crew_5436
+  source_record_id: sr_imlm_crew_5436
+  ship_occurrence_id: occ_ship_imlm_2206
+  first_name: Peter
+  last_name: Morin
+  rank_as_recorded: second captain
+  birthplace_as_recorded: Nants
+  residence_as_recorded: Nants
+  subject_of_as_recorded: french king
+  assertion_ids:
+  - ast_crew_5436
+  signature_recorded: Signed
 ships:
 - id: ship_richard_and_sarah_1705
   canonical_name: Richard & Sarah of London
@@ -30677,7 +32689,7 @@ ships:
 - id: ship_nuestra_senora_de_la_buenadicha_1721
   canonical_name: Nuestra Señora de la Buenadicha
   disambiguation_display: 1721 Carrera Register
-  attestations: *id007
+  attestations: *id008
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_2841
@@ -30688,7 +32700,7 @@ ships:
 - id: ship_santa_rosa_maria_americana_1686
   canonical_name: Santa Rosa María Americana
   disambiguation_display: 1686 Carrera Register
-  attestations: *id008
+  attestations: *id009
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6951
@@ -30698,7 +32710,7 @@ ships:
 - id: ship_nuestra_senora_del_rosario_y_san_miguel_1678
   canonical_name: Nuestra Señora del rosario y San Miguel
   disambiguation_display: 1678 Carrera Register
-  attestations: *id009
+  attestations: *id010
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6100
@@ -30710,7 +32722,7 @@ ships:
 - id: ship_senora_santa_ana_y_san_anton_1678
   canonical_name: Señora Santa Ana y San Antón
   disambiguation_display: 1678 Carrera Register
-  attestations: *id010
+  attestations: *id011
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6949
@@ -30720,7 +32732,7 @@ ships:
 - id: ship_san_ignacio_y_san_francisco_javier_1729
   canonical_name: San Ignacio y San Francisco Javier
   disambiguation_display: 1729 Carrera Register
-  attestations: *id011
+  attestations: *id012
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6931
@@ -30730,7 +32742,7 @@ ships:
 - id: ship_san_juan_bautista_1661
   canonical_name: San Juan Bautista
   disambiguation_display: 1661 Slave-Trade Record (AGI/AGS)
-  attestations: *id012
+  attestations: *id013
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_7113
@@ -30739,7 +32751,7 @@ ships:
 - id: ship_nuestra_senora_del_rosario_y_san_antonio_1673
   canonical_name: Nuestra Señora del Rosario y San Antonio
   disambiguation_display: 1673 Carrera Register
-  attestations: *id013
+  attestations: *id014
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6431
@@ -30751,7 +32763,7 @@ ships:
 - id: ship_el_santo_cristo_del_buen_viaje_1675
   canonical_name: El Santo Cristo del Buen Viaje
   disambiguation_display: 1675 Carrera Register
-  attestations: *id014
+  attestations: *id015
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_7488
@@ -30762,7 +32774,7 @@ ships:
 - id: ship_san_juan_bautista_1650
   canonical_name: San Juan Bautista
   disambiguation_display: 1650 Carrera Register
-  attestations: *id015
+  attestations: *id016
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_5921
@@ -30774,7 +32786,7 @@ ships:
 - id: ship_santo_cristo_de_zalamea_1674
   canonical_name: Santo Cristo de Zalamea y Nuestra Señora de Altagracia
   disambiguation_display: 1674–1675 Carrera Register
-  attestations: *id016
+  attestations: *id017
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6087
@@ -31324,7 +33336,7 @@ ships:
 - id: ship_inclination_rochelle_1665
   canonical_name: Inclination
   disambiguation_display: (1665, Master Elias Rulaud)
-  attestations: *id017
+  attestations: *id018
   evidence_state: documented
   occurrence_ids:
   - occ_ship_na_inclination_10_192
@@ -31336,7 +33348,7 @@ ships:
 - id: ship_st_peter_seville_1666
   canonical_name: St Peter
   disambiguation_display: (1666, Master Marcos de la Rombida)
-  attestations: *id018
+  attestations: *id019
   evidence_state: documented
   occurrence_ids:
   - occ_ship_na_st_peter_12_417
@@ -31348,7 +33360,7 @@ ships:
 - id: ship_mariana_le_havre_1673
   canonical_name: Mariana
   disambiguation_display: (1673, Master John Bogerd)
-  attestations: *id019
+  attestations: *id020
   evidence_state: documented
   occurrence_ids:
   - occ_ship_na_mariana_9_74
@@ -31360,7 +33372,7 @@ ships:
 - id: ship_st_michael_bordeaux_1674
   canonical_name: St Michael
   disambiguation_display: (1674, Master William Duke)
-  attestations: *id020
+  attestations: *id021
   evidence_state: documented
   occurrence_ids:
   - occ_ship_na_st_michael_9_116
@@ -31372,7 +33384,7 @@ ships:
 - id: ship_greyhound_levrier_nantes_1693
   canonical_name: Greyhound (Levrier)
   disambiguation_display: (1693, Master Patrice Lincolle)
-  attestations: *id021
+  attestations: *id022
   evidence_state: documented
   occurrence_ids:
   - occ_ship_na_greyhound_levrier_1827_71
@@ -31384,7 +33396,7 @@ ships:
 - id: ship_aimable_st_malo_1695
   canonical_name: Aimable
   disambiguation_display: (1695, Master Samsen)
-  attestations: *id022
+  attestations: *id023
   evidence_state: documented
   occurrence_ids:
   - occ_ship_na_aimable_1827_8
@@ -31396,7 +33408,7 @@ ships:
 - id: ship_crespo_5915
   canonical_name: Nuestra Señora de la O
   disambiguation_display: 1650 Carrera Register
-  attestations: *id023
+  attestations: *id024
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_5915
@@ -31408,7 +33420,7 @@ ships:
 - id: ship_crespo_6098
   canonical_name: Nuestra Señora del Pópulo, San Antonio y el Espiritu Santo
   disambiguation_display: 1678 Carrera Register
-  attestations: *id024
+  attestations: *id025
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6098
@@ -31420,7 +33432,7 @@ ships:
 - id: ship_crespo_6158
   canonical_name: Nuestra Señora del Carmen y las Animas
   disambiguation_display: 1684 Carrera Register
-  attestations: *id025
+  attestations: *id026
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6158
@@ -31432,7 +33444,7 @@ ships:
 - id: ship_crespo_6583
   canonical_name: Nuestra Señora del Rosario, San Antonio y San Diego
   disambiguation_display: 1695 Carrera Register
-  attestations: *id026
+  attestations: *id027
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6583
@@ -31444,7 +33456,7 @@ ships:
 - id: ship_crespo_6629
   canonical_name: Nuestra Señora de la Piedad y Señor Santiago
   disambiguation_display: 1706 Carrera Register
-  attestations: *id027
+  attestations: *id028
   evidence_state: documented
   occurrence_ids:
   - occ_crespo_6629
@@ -31875,6 +33887,95 @@ ships:
   notes: 'UKDA 852135 IdShip 1387 (HCA 32/63): voyage Guadeloupes a french island in the west indies ->
     Nantes (July 1711). Guadeloupe -> Nantes prize examined July 1711; single surviving Crew.csv deponent
     Honere Journes was ''nauta'', so master remains unpromoted.'
+- id: ship_hopewell_of_new_york_1683
+  canonical_name: Hopewell of New York (1683)
+  evidence_state: probable_match
+  occurrence_ids:
+  - occ_crespo_7631
+  - occ_crespo_2521
+  reported_burden_display: Tonnage unrecorded
+  voyage_display: Falmouth → New York · New York → Amsterdam (1683)
+  master_display: Master unrecorded (freighter Jacob Leisler)
+  capture_display: null
+  register_display: Recorded in Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 278
+  notes: Two 1683 Crespo rows from Postma & Enthoven p. 278 (ID 7631 Falmouth -> New York; ID 2521 New
+    York -> Amsterdam with 11 itemized MERCANCIAS cargo lines) linked as probable_match sharing compound
+    RUTA 'New York-Amsterdam-Falmouth-New York', freighter 'Jacob Leisler', and IDENTIFICADOR 1 '468'.
+- id: ship_reina_de_los_angeles_1723
+  canonical_name: La Reina de los Angeles y San Carlos (1723)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_1610
+  reported_burden_display: Tonnage unrecorded (Navío)
+  voyage_display: Cádiz → Nueva España (1723)
+  master_display: Luis Fco. De Utrera
+  capture_display: null
+  register_display: 'Registered in La pugna entre el Consulado…/García-Mauriño Mundi, M. p. 150, 170 ;A.G.I.:
+    CONTRATACION, 1299, N.1'
+  fleet_display: Flota de 1723
+  notes: Carries 10 itemized MERCANCIAS rows (iron, steel, paper, textiles). No individual port route
+    emitted because PUERTO DE LLEGADA is regional 'Nueva España'.
+- id: ship_concepcion_san_antonio_abad_1723
+  canonical_name: Nuestra Señora de la Concepción y San Antonio Abad (1723)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_crespo_1659
+  reported_burden_display: Tonnage unrecorded (Navío)
+  voyage_display: Cádiz → Tierra Firme (1723)
+  master_display: Pedro Ramos
+  capture_display: null
+  register_display: Registered in La pugna entre el Consulado…/García-Mauriño Mundi, M. p.163, 178, 179
+  fleet_display: Galeones de 1723
+  notes: Carries 9 itemized MERCANCIAS rows (palmos, presillas, crudo, cinnamon). No individual port route
+    emitted because PUERTO DE LLEGADA is regional 'Tierra Firme'.
+- id: ship_imlm_1677
+  canonical_name: Mary Rose de St Malo (1705)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_1677
+  reported_burden_display: 90 tons (French built)
+  voyage_display: St Domingo in the West Indies → Havre de Gras (1705)
+  master_display: Jacques Malhe
+  capture_display: Captured at Plymouth, Devon (June 1705)
+  register_display: Examined in June 1705 (TNA HCA 32/71)
+  notes: 'UKDA 852135 IdShip 1677 (HCA 32/71): French Caribbean prize voyage St Domingo in the West Indies
+    -> Havre de Gras (June 1705), captured at Plymouth, Devon.'
+- id: ship_imlm_2119
+  canonical_name: St Sebastian de Bordeaux (1712)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_2119
+  reported_burden_display: 110 tons (English built)
+  voyage_display: Bordeaux → St Domingo (1712)
+  master_display: Jean Bloinchard
+  capture_display: Captured at Guernsey (January 1712)
+  register_display: Examined in January 1712 (TNA HCA 32/82)
+  notes: 'UKDA 852135 IdShip 2119 (HCA 32/82): French Caribbean prize voyage Bordeaux -> St Domingo (January
+    1712), captured at Guernsey.'
+- id: ship_imlm_1923
+  canonical_name: Providence of St Malo (1703)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_1923
+  reported_burden_display: 60 tons (English built)
+  voyage_display: St Domingo → St Malo (1703)
+  master_display: Duchenes Battas
+  capture_display: Captured at Portsmouth (July 1703)
+  register_display: Examined in July 1703 (TNA HCA 32/76)
+  notes: 'UKDA 852135 IdShip 1923 (HCA 32/76): French Caribbean prize voyage St Domingo -> St Malo (July
+    1703), captured at Portsmouth.'
+- id: ship_imlm_2206
+  canonical_name: Vigilante of Nants (1711)
+  evidence_state: documented
+  occurrence_ids:
+  - occ_ship_imlm_2206
+  reported_burden_display: 100 tons (French built)
+  voyage_display: Guadeloupe in America → Nants (1711)
+  master_display: Pierre Bouxane
+  capture_display: Captured at Kinsale (January 1711)
+  register_display: Examined in January 1711 (TNA HCA 32/85)
+  notes: 'UKDA 852135 IdShip 2206 (HCA 32/85): French Caribbean prize voyage Guadeloupe in America ->
+    Nants (January 1711), captured at Kinsale.'
 persons:
 - id: person_bartolome_antonio_garrote
   canonical_name: Bartolomé Antonio Garrote
@@ -34138,6 +36239,168 @@ persons:
     normalized_search_key: giles kew de lags
   notes: Recorded as 'master' (CrewRelSkip='Is Master') aboard Lady de Loretto (Brest -> Martinicoe in
     the West Indies, 1710) in UKDA 852135 IdCrew 4135 (HCA 32/69).
+- id: person_luis_fco_de_utrera_1723
+  canonical_name: Luis Fco. De Utrera
+  raw_source_name: Luis Fco. De Utrera
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1723
+  - 1723
+  member_occurrence_years:
+  - 1723
+  active_year_range:
+  - 1723
+  - 1723
+  occurrence_ids:
+  - occ_person_crespo_1610_master
+  source_record_ids:
+  - sr_crespo_navio_1610
+  attestations:
+  - raw_name: Luis Fco. De Utrera
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_1610
+    normalized_search_key: luis fco de utrera
+  notes: Recorded as master of La Reina de los Angeles y San Carlos (Flota de 1723) in CrespoDynCoopNet
+    TODOSNAVIOS ID 1610.
+- id: person_pedro_ramos_1723
+  canonical_name: Pedro Ramos
+  raw_source_name: Pedro Ramos
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1723
+  - 1723
+  member_occurrence_years:
+  - 1723
+  active_year_range:
+  - 1723
+  - 1723
+  occurrence_ids:
+  - occ_person_crespo_1659_master
+  source_record_ids:
+  - sr_crespo_navio_1659
+  attestations:
+  - raw_name: Pedro Ramos
+    evidence_layer: scholarly_dataset_value
+    language: es
+    attestation_relationship: source_transcription
+    source_record_id: sr_crespo_navio_1659
+    normalized_search_key: pedro ramos
+  notes: Recorded as master of Nuestra Señora de la Concepción y San Antonio Abad (Galeones de 1723) in
+    CrespoDynCoopNet TODOSNAVIOS ID 1659.
+- id: person_jacques_malhe_1705
+  canonical_name: Jacques Malhe
+  raw_source_name: Jacques Malhe
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1705
+  - 1705
+  member_occurrence_years:
+  - 1705
+  active_year_range:
+  - 1705
+  - 1705
+  occurrence_ids:
+  - occ_person_imlm_4228_master
+  source_record_ids:
+  - sr_imlm_crew_4228
+  attestations:
+  - raw_name: Jacques Malhe
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4228
+    normalized_search_key: jacques malhe
+  notes: Recorded as 'Captainus navis' (CrewRelSkip='Is Master') aboard Mary Rose de St Malo (St Domingo
+    in the West Indies -> Havre de Gras, 1705) in UKDA 852135 IdCrew 4228 (HCA 32/71).
+- id: person_jean_bloinchard_1712
+  canonical_name: Jean Bloinchard
+  raw_source_name: Jean Bloinchard
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1712
+  - 1712
+  member_occurrence_years:
+  - 1712
+  active_year_range:
+  - 1712
+  - 1712
+  occurrence_ids:
+  - occ_person_imlm_5222_master
+  source_record_ids:
+  - sr_imlm_crew_5222
+  attestations:
+  - raw_name: Jean Bloinchard
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_5222
+    normalized_search_key: jean bloinchard
+  notes: Recorded as 'captain & Commander' (CrewRelSkip='Is Master') aboard St Sebastian de Bordeaux (Bordeaux
+    -> St Domingo, 1712) in UKDA 852135 IdCrew 5222 (HCA 32/82).
+- id: person_duchenes_battas_1703
+  canonical_name: Duchenes Battas
+  raw_source_name: Duchenes Battas
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1703
+  - 1703
+  member_occurrence_years:
+  - 1703
+  active_year_range:
+  - 1703
+  - 1703
+  occurrence_ids:
+  - occ_person_imlm_4732_master
+  source_record_ids:
+  - sr_imlm_crew_4732
+  attestations:
+  - raw_name: Duchenes Battas
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_4732
+    normalized_search_key: duchenes battas
+  notes: Recorded as 'master' (CrewRelSkip='Is Master') aboard Providence of St Malo (St Domingo -> St
+    Malo, 1703) in UKDA 852135 IdCrew 4732 (HCA 32/76).
+- id: person_pierre_bouxane_1711
+  canonical_name: Pierre Bouxane
+  raw_source_name: Pierre Bouxane
+  roles:
+  - master
+  evidence_state: documented
+  recorded_year_range:
+  - 1711
+  - 1711
+  member_occurrence_years:
+  - 1711
+  active_year_range:
+  - 1711
+  - 1711
+  occurrence_ids:
+  - occ_person_imlm_5435_master
+  source_record_ids:
+  - sr_imlm_crew_5435
+  attestations:
+  - raw_name: Pierre Bouxane
+    evidence_layer: scholarly_dataset_value
+    language: en
+    attestation_relationship: source_transcription
+    source_record_id: sr_imlm_crew_5435
+    normalized_search_key: pierre bouxane
+  notes: Recorded as 'captain' (CrewRelSkip='Is Master') aboard Vigilante of Nants (Guadeloupe in America
+    -> Nants, 1711) in UKDA 852135 IdCrew 5435 (HCA 32/85).
 entity_resolution_edges:
 - occurrence_id: occ_ship_imlm_2052
   target_entity_id: ship_richard_and_sarah_1705
@@ -34712,22 +36975,22 @@ entity_resolution_edges:
   target_entity_id: person_pedro_toscano_1686
   resolution_state: documented_identity
   resolver: project_phase3_person_network_promotion
-  evidence_assertions: *id028
+  evidence_assertions: *id029
 - occurrence_id: occ_person_crespo_6100_master
   target_entity_id: person_juan_antonio_de_esqueda_y_osorio_1678
   resolution_state: documented_identity
   resolver: project_phase3_person_network_promotion
-  evidence_assertions: *id029
+  evidence_assertions: *id030
 - occurrence_id: occ_person_crespo_2841_master
   target_entity_id: person_domingo_de_eguia_1721
   resolution_state: documented_identity
   resolver: project_phase3_person_network_promotion
-  evidence_assertions: *id030
+  evidence_assertions: *id031
 - occurrence_id: occ_person_crespo_6087_master
   target_entity_id: person_martin_de_echevarria_zornoza_1674
   resolution_state: documented_identity
   resolver: project_phase3_person_network_promotion
-  evidence_assertions: *id031
+  evidence_assertions: *id032
 - occurrence_id: occ_person_crespo_4494_master
   target_entity_id: person_crespo_4494_master
   resolution_state: documented_identity
@@ -34888,22 +37151,22 @@ entity_resolution_edges:
   target_entity_id: person_joseph_weste_1724_1725
   resolution_state: probable_match
   resolver: project_phase3_la_guaira_trade_promotion
-  evidence_assertions: *id032
+  evidence_assertions: *id033
 - occurrence_id: occ_person_crespo_4577_master
   target_entity_id: person_joseph_weste_1724_1725
   resolution_state: probable_match
   resolver: project_phase3_la_guaira_trade_promotion
-  evidence_assertions: *id033
+  evidence_assertions: *id034
 - occurrence_id: occ_person_crespo_4572_master
   target_entity_id: person_carlos_strahen_1724_1725
   resolution_state: probable_match
   resolver: project_phase3_la_guaira_trade_promotion
-  evidence_assertions: *id034
+  evidence_assertions: *id035
 - occurrence_id: occ_person_crespo_4579_master
   target_entity_id: person_carlos_strahen_1724_1725
   resolution_state: probable_match
   resolver: project_phase3_la_guaira_trade_promotion
-  evidence_assertions: *id035
+  evidence_assertions: *id036
 - occurrence_id: occ_ship_crespo_3302
   target_entity_id: ship_crespo_3302
   resolution_state: documented_identity
@@ -35115,32 +37378,32 @@ entity_resolution_edges:
   target_entity_id: person_mateo_nunez_de_loarca_1678
   resolution_state: probable_match
   resolver: project_phase3_carrera_multi_leg_promotion
-  evidence_assertions: *id036
+  evidence_assertions: *id037
 - occurrence_id: occ_person_crespo_7159_master
   target_entity_id: person_mateo_nunez_de_loarca_1678
   resolution_state: probable_match
   resolver: project_phase3_carrera_multi_leg_promotion
-  evidence_assertions: *id037
+  evidence_assertions: *id038
 - occurrence_id: occ_person_crespo_4540_master
   target_entity_id: person_jean_petti_1714_1715
   resolution_state: probable_match
   resolver: project_phase3_carrera_multi_leg_promotion
-  evidence_assertions: *id038
+  evidence_assertions: *id039
 - occurrence_id: occ_person_crespo_4551_master
   target_entity_id: person_jean_petti_1714_1715
   resolution_state: probable_match
   resolver: project_phase3_carrera_multi_leg_promotion
-  evidence_assertions: *id039
+  evidence_assertions: *id040
 - occurrence_id: occ_person_crespo_2810_master
   target_entity_id: person_juan_de_gante_1701
   resolution_state: probable_match
   resolver: project_phase3_carrera_multi_leg_promotion
-  evidence_assertions: *id040
+  evidence_assertions: *id041
 - occurrence_id: occ_person_crespo_3010_master
   target_entity_id: person_juan_de_gante_1701
   resolution_state: probable_match
   resolver: project_phase3_carrera_multi_leg_promotion
-  evidence_assertions: *id041
+  evidence_assertions: *id042
 - occurrence_id: occ_ship_na_inclination_10_192
   target_entity_id: ship_inclination_rochelle_1665
   resolution_state: documented_identity
@@ -35747,6 +38010,102 @@ entity_resolution_edges:
   evidence_assertions:
   - ast_1387_name
   - ast_1387_voyage
+- occurrence_id: occ_crespo_7631
+  target_entity_id: ship_hopewell_of_new_york_1683
+  resolution_state: probable_match
+  resolver: project_phase3_packet39_hopewell_multi_leg
+  evidence_assertions:
+  - ast_crespo_7631_name
+  - ast_crespo_7631_year
+  - ast_crespo_7631_charterer
+  - ast_crespo_7631_ident1
+- occurrence_id: occ_crespo_2521
+  target_entity_id: ship_hopewell_of_new_york_1683
+  resolution_state: probable_match
+  resolver: project_phase3_packet39_hopewell_multi_leg
+  evidence_assertions:
+  - ast_crespo_2521_name
+  - ast_crespo_2521_year
+  - ast_crespo_2521_charterer
+  - ast_crespo_2521_ident1
+- occurrence_id: occ_crespo_1610
+  target_entity_id: ship_reina_de_los_angeles_1723
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_carrera_cargo
+  evidence_assertions:
+  - ast_crespo_1610_name
+  - ast_crespo_1610_year
+- occurrence_id: occ_person_crespo_1610_master
+  target_entity_id: person_luis_fco_de_utrera_1723
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_carrera_cargo
+  evidence_assertions:
+  - ast_crespo_1610_master
+- occurrence_id: occ_crespo_1659
+  target_entity_id: ship_concepcion_san_antonio_abad_1723
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_carrera_cargo
+  evidence_assertions:
+  - ast_crespo_1659_name
+  - ast_crespo_1659_year
+- occurrence_id: occ_person_crespo_1659_master
+  target_entity_id: person_pedro_ramos_1723
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_carrera_cargo
+  evidence_assertions:
+  - ast_crespo_1659_master
+- occurrence_id: occ_ship_imlm_1677
+  target_entity_id: ship_imlm_1677
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_imlm_french_caribbean
+  evidence_assertions:
+  - ast_1677_name
+  - ast_1677_voyage
+- occurrence_id: occ_person_imlm_4228_master
+  target_entity_id: person_jacques_malhe_1705
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_imlm_french_caribbean
+  evidence_assertions:
+  - ast_crew_4228
+- occurrence_id: occ_ship_imlm_2119
+  target_entity_id: ship_imlm_2119
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_imlm_french_caribbean
+  evidence_assertions:
+  - ast_2119_name
+  - ast_2119_voyage
+- occurrence_id: occ_person_imlm_5222_master
+  target_entity_id: person_jean_bloinchard_1712
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_imlm_french_caribbean
+  evidence_assertions:
+  - ast_crew_5222
+- occurrence_id: occ_ship_imlm_1923
+  target_entity_id: ship_imlm_1923
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_imlm_french_caribbean
+  evidence_assertions:
+  - ast_1923_name
+  - ast_1923_voyage
+- occurrence_id: occ_person_imlm_4732_master
+  target_entity_id: person_duchenes_battas_1703
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_imlm_french_caribbean
+  evidence_assertions:
+  - ast_crew_4732
+- occurrence_id: occ_ship_imlm_2206
+  target_entity_id: ship_imlm_2206
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_imlm_french_caribbean
+  evidence_assertions:
+  - ast_2206_name
+  - ast_2206_voyage
+- occurrence_id: occ_person_imlm_5435_master
+  target_entity_id: person_pierre_bouxane_1711
+  resolution_state: documented_identity
+  resolver: project_phase3_packet39_imlm_french_caribbean
+  evidence_assertions:
+  - ast_crew_5435
 routes:
 - id: route_richard_and_sarah_1705
   vessel_id: ship_richard_and_sarah_1705
@@ -37181,6 +39540,100 @@ routes:
     IMLM 1387 (HCA 32/63); rendered line is schematic.
   source_assertion_ids:
   - ast_1387_voyage
+- id: route_crespo_7631
+  vessel_id: ship_hopewell_of_new_york_1683
+  origin_place_id: place_falmouth
+  destination_place_id: place_new_york
+  date_display: 1683 transatlantic voyage (Falmouth → New York)
+  year: 1683
+  temporal_basis: archival_record_year
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_7631_dep
+  - ast_crespo_7631_arr
+  - ast_crespo_7631_year
+  notes: Documented Falmouth -> New York voyage from Postma & Enthoven p. 278 via Crespo 7631; rendered
+    line is schematic.
+- id: route_crespo_2521
+  vessel_id: ship_hopewell_of_new_york_1683
+  origin_place_id: place_new_york
+  destination_place_id: place_amsterdam
+  date_display: 1683 transatlantic voyage (New York → Amsterdam)
+  year: 1683
+  temporal_basis: archival_record_year
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  source_assertion_ids:
+  - ast_crespo_2521_dep
+  - ast_crespo_2521_arr
+  - ast_crespo_2521_year
+  notes: Documented New York -> Amsterdam voyage with 11 cargo lines from Postma & Enthoven p. 278 via
+    Crespo 2521; rendered line is schematic.
+- id: route_imlm_1677_1705
+  vessel_id: ship_imlm_1677
+  origin_place_id: place_st_domingo
+  destination_place_id: place_le_havre
+  year: 1705
+  month: 6
+  date_display: Associated with June 1705 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented St Domingo in the West Indies -> Havre de Gras voyage relationship from IMLM 1677
+    (HCA 32/71); rendered line is schematic.
+  source_assertion_ids:
+  - ast_1677_voyage
+- id: route_imlm_2119_1712
+  vessel_id: ship_imlm_2119
+  origin_place_id: place_bordeaux
+  destination_place_id: place_st_domingo
+  year: 1712
+  month: 1
+  date_display: Associated with January 1712 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Bordeaux -> St Domingo voyage relationship from IMLM 2119 (HCA 32/82); rendered line
+    is schematic.
+  source_assertion_ids:
+  - ast_2119_voyage
+- id: route_imlm_1923_1703
+  vessel_id: ship_imlm_1923
+  origin_place_id: place_st_domingo
+  destination_place_id: place_st_malo
+  year: 1703
+  month: 7
+  date_display: Associated with July 1703 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented St Domingo -> St Malo voyage relationship from IMLM 1923 (HCA 32/76); rendered line
+    is schematic.
+  source_assertion_ids:
+  - ast_1923_voyage
+- id: route_imlm_2206_1711
+  vessel_id: ship_imlm_2206
+  origin_place_id: place_guadeloupe
+  destination_place_id: place_nantes
+  year: 1711
+  month: 1
+  date_display: Associated with January 1711 capture record
+  geometry_kind: endpoints_only
+  evidence_state: documented
+  is_track_observed: false
+  geometry_provenance: project visualization between resolved endpoint references
+  notes: Documented Guadeloupe in America -> Nants voyage relationship from IMLM 2206 (HCA 32/85); rendered
+    line is schematic.
+  source_assertion_ids:
+  - ast_2206_voyage
 events:
 - id: event_port_royal_earthquake_1692
   title: The Port Royal Earthquake of 1692
@@ -37529,8 +39982,8 @@ source_coverages:
     start_year: 1702
     end_year: 1712
     sample_type: continuous_chronological_sample
-    record_count: 55
-    caveat: Reviewed Queen Anne’s War prize sample (55 vessels spanning every year 1702–1712 continuously)
+    record_count: 59
+    caveat: Reviewed Queen Anne’s War prize sample (59 vessels spanning every year 1702–1712 continuously)
       from English High Court of Admiralty examinations (TNA HCA 32).
 - source_id: src_crespo_dyncoopnet
   short_label: Crespo Spanish Atlantic
@@ -37562,6 +40015,7 @@ source_coverages:
     - 1676
     - 1678
     - 1681
+    - 1683
     - 1684
     - 1686
     - 1687
@@ -37583,9 +40037,9 @@ source_coverages:
     - 1725
     - 1727
     - 1729
-    record_count: 59
+    record_count: 63
     caveat: Discrete reviewed CrespoDynCoopNet vessel occurrences across Spanish Atlantic, Western Atlantic,
-      and Caribbean ports (1650–1729, 59 reviewed ship occurrences plus 13 Carrera convoys); non-continuous
+      and Caribbean ports (1650–1729, 63 reviewed ship occurrences plus 14 Carrera convoys); non-continuous
       sample.
 - source_id: src_na_2_22_24_sailing_letters
   short_label: NA Sailing Letters (HCA 32)
@@ -44428,6 +46882,526 @@ goods_occurrences:
   - ast_crespo_merc_4513_meas
   - ast_crespo_merc_4513_commodity
   - ast_crespo_merc_4513_measure
+- id: occ_goods_crespo_102
+  source_record_id: sr_crespo_merc_102
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 415
+  recorded_commodity_label: Textiles alemanes
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_102_fk
+  - ast_crespo_merc_102_qty
+  - ast_crespo_merc_102_meas
+  - ast_crespo_merc_102_commodity
+- id: occ_goods_crespo_103
+  source_record_id: sr_crespo_merc_103
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 416
+  recorded_commodity_label: Textiles holandeses
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_103_fk
+  - ast_crespo_merc_103_qty
+  - ast_crespo_merc_103_meas
+  - ast_crespo_merc_103_commodity
+- id: occ_goods_crespo_104
+  source_record_id: sr_crespo_merc_104
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 417
+  recorded_commodity_label: Textiles asiaticos
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_104_fk
+  - ast_crespo_merc_104_qty
+  - ast_crespo_merc_104_meas
+  - ast_crespo_merc_104_commodity
+- id: occ_goods_crespo_105
+  source_record_id: sr_crespo_merc_105
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 267
+  recorded_commodity_label: Muebles
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_105_fk
+  - ast_crespo_merc_105_qty
+  - ast_crespo_merc_105_meas
+  - ast_crespo_merc_105_commodity
+- id: occ_goods_crespo_106
+  source_record_id: sr_crespo_merc_106
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 351
+  recorded_commodity_label: Ropas
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_106_fk
+  - ast_crespo_merc_106_qty
+  - ast_crespo_merc_106_meas
+  - ast_crespo_merc_106_commodity
+- id: occ_goods_crespo_107
+  source_record_id: sr_crespo_merc_107
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 299
+  recorded_commodity_label: Pelucas
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_107_fk
+  - ast_crespo_merc_107_qty
+  - ast_crespo_merc_107_meas
+  - ast_crespo_merc_107_commodity
+- id: occ_goods_crespo_108
+  source_record_id: sr_crespo_merc_108
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 296
+  recorded_commodity_label: Peines
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_108_fk
+  - ast_crespo_merc_108_qty
+  - ast_crespo_merc_108_meas
+  - ast_crespo_merc_108_commodity
+- id: occ_goods_crespo_109
+  source_record_id: sr_crespo_merc_109
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 202
+  recorded_commodity_label: Juguetes
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_109_fk
+  - ast_crespo_merc_109_qty
+  - ast_crespo_merc_109_meas
+  - ast_crespo_merc_109_commodity
+- id: occ_goods_crespo_110
+  source_record_id: sr_crespo_merc_110
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 254
+  recorded_commodity_label: Medias
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_110_fk
+  - ast_crespo_merc_110_qty
+  - ast_crespo_merc_110_meas
+  - ast_crespo_merc_110_commodity
+- id: occ_goods_crespo_111
+  source_record_id: sr_crespo_merc_111
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 177
+  recorded_commodity_label: Herramientas de Carpintero
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_111_fk
+  - ast_crespo_merc_111_qty
+  - ast_crespo_merc_111_meas
+  - ast_crespo_merc_111_commodity
+- id: occ_goods_crespo_112
+  source_record_id: sr_crespo_merc_112
+  ship_occurrence_id: occ_crespo_2521
+  commodity_ref_key: 409
+  recorded_commodity_label: Víveres
+  commodity_facet: null
+  raw_quantity: 0
+  parsed_quantity: null
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: null
+  assertion_ids:
+  - ast_crespo_merc_112_fk
+  - ast_crespo_merc_112_qty
+  - ast_crespo_merc_112_meas
+  - ast_crespo_merc_112_commodity
+- id: occ_goods_crespo_732
+  source_record_id: sr_crespo_merc_732
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 179
+  recorded_commodity_label: Hierro
+  commodity_facet: null
+  raw_quantity: 2178
+  parsed_quantity: 2178
+  measure_ref_key: 59
+  recorded_measure_label: Quintal
+  recorded_consignee: null
+  raw_notes: 'Encomendero: B. Coghen'
+  assertion_ids:
+  - ast_crespo_merc_732_fk
+  - ast_crespo_merc_732_qty
+  - ast_crespo_merc_732_meas
+  - ast_crespo_merc_732_commodity
+  - ast_crespo_merc_732_measure
+- id: occ_goods_crespo_733
+  source_record_id: sr_crespo_merc_733
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 288
+  recorded_commodity_label: Papel
+  commodity_facet: null
+  raw_quantity: 3090
+  parsed_quantity: 3090
+  measure_ref_key: 60
+  recorded_measure_label: Resma
+  recorded_consignee: null
+  raw_notes: 'Encomendero: B. Coghen'
+  assertion_ids:
+  - ast_crespo_merc_733_fk
+  - ast_crespo_merc_733_qty
+  - ast_crespo_merc_733_meas
+  - ast_crespo_merc_733_commodity
+  - ast_crespo_merc_733_measure
+- id: occ_goods_crespo_734
+  source_record_id: sr_crespo_merc_734
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 7
+  recorded_commodity_label: Acero
+  commodity_facet: null
+  raw_quantity: 4800
+  parsed_quantity: 4800
+  measure_ref_key: 59
+  recorded_measure_label: Quintal
+  recorded_consignee: null
+  raw_notes: 'Encomendero: F. Upton'
+  assertion_ids:
+  - ast_crespo_merc_734_fk
+  - ast_crespo_merc_734_qty
+  - ast_crespo_merc_734_meas
+  - ast_crespo_merc_734_commodity
+  - ast_crespo_merc_734_measure
+- id: occ_goods_crespo_735
+  source_record_id: sr_crespo_merc_735
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 277
+  recorded_commodity_label: Palmos
+  commodity_facet: null
+  raw_quantity: 1320
+  parsed_quantity: 1320
+  measure_ref_key: 54
+  recorded_measure_label: Pieza
+  recorded_consignee: null
+  raw_notes: 'Encomendero: F. Upton'
+  assertion_ids:
+  - ast_crespo_merc_735_fk
+  - ast_crespo_merc_735_qty
+  - ast_crespo_merc_735_meas
+  - ast_crespo_merc_735_commodity
+  - ast_crespo_merc_735_measure
+- id: occ_goods_crespo_736
+  source_record_id: sr_crespo_merc_736
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 338
+  recorded_commodity_label: Presillas
+  commodity_facet: null
+  raw_quantity: 1000
+  parsed_quantity: 1000
+  measure_ref_key: 54
+  recorded_measure_label: Pieza
+  recorded_consignee: null
+  raw_notes: 'Encomendero: F. Upton'
+  assertion_ids:
+  - ast_crespo_merc_736_fk
+  - ast_crespo_merc_736_qty
+  - ast_crespo_merc_736_meas
+  - ast_crespo_merc_736_commodity
+  - ast_crespo_merc_736_measure
+- id: occ_goods_crespo_737
+  source_record_id: sr_crespo_merc_737
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 127
+  recorded_commodity_label: Crudo
+  commodity_facet: null
+  raw_quantity: 28
+  parsed_quantity: 28
+  measure_ref_key: 54
+  recorded_measure_label: Pieza
+  recorded_consignee: null
+  raw_notes: 'Encomendero: F. Upton'
+  assertion_ids:
+  - ast_crespo_merc_737_fk
+  - ast_crespo_merc_737_qty
+  - ast_crespo_merc_737_meas
+  - ast_crespo_merc_737_commodity
+  - ast_crespo_merc_737_measure
+- id: occ_goods_crespo_738
+  source_record_id: sr_crespo_merc_738
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 288
+  recorded_commodity_label: Papel
+  commodity_facet: null
+  raw_quantity: 4832
+  parsed_quantity: 4832
+  measure_ref_key: 60
+  recorded_measure_label: Resma
+  recorded_consignee: null
+  raw_notes: 'Encomendero: F. Upton'
+  assertion_ids:
+  - ast_crespo_merc_738_fk
+  - ast_crespo_merc_738_qty
+  - ast_crespo_merc_738_meas
+  - ast_crespo_merc_738_commodity
+  - ast_crespo_merc_738_measure
+- id: occ_goods_crespo_739
+  source_record_id: sr_crespo_merc_739
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 127
+  recorded_commodity_label: Crudo
+  commodity_facet: null
+  raw_quantity: 67
+  parsed_quantity: 67
+  measure_ref_key: 44
+  recorded_measure_label: Media Pieza
+  recorded_consignee: null
+  raw_notes: 'Encomendero: F. Upton'
+  assertion_ids:
+  - ast_crespo_merc_739_fk
+  - ast_crespo_merc_739_qty
+  - ast_crespo_merc_739_meas
+  - ast_crespo_merc_739_commodity
+  - ast_crespo_merc_739_measure
+- id: occ_goods_crespo_740
+  source_record_id: sr_crespo_merc_740
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 277
+  recorded_commodity_label: Palmos
+  commodity_facet: null
+  raw_quantity: 196
+  parsed_quantity: 196
+  measure_ref_key: 54
+  recorded_measure_label: Pieza
+  recorded_consignee: null
+  raw_notes: 'Encomendero: J. Cuneo'
+  assertion_ids:
+  - ast_crespo_merc_740_fk
+  - ast_crespo_merc_740_qty
+  - ast_crespo_merc_740_meas
+  - ast_crespo_merc_740_commodity
+  - ast_crespo_merc_740_measure
+- id: occ_goods_crespo_741
+  source_record_id: sr_crespo_merc_741
+  ship_occurrence_id: occ_crespo_1610
+  commodity_ref_key: 277
+  recorded_commodity_label: Palmos
+  commodity_facet: null
+  raw_quantity: 240
+  parsed_quantity: 240
+  measure_ref_key: 54
+  recorded_measure_label: Pieza
+  recorded_consignee: null
+  raw_notes: 'Encomendero: M. Delfín'
+  assertion_ids:
+  - ast_crespo_merc_741_fk
+  - ast_crespo_merc_741_qty
+  - ast_crespo_merc_741_meas
+  - ast_crespo_merc_741_commodity
+  - ast_crespo_merc_741_measure
+- id: occ_goods_crespo_1045
+  source_record_id: sr_crespo_merc_1045
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 277
+  recorded_commodity_label: Palmos
+  commodity_facet: null
+  raw_quantity: 100
+  parsed_quantity: 100
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: J.V. y J. Pren y Castro'
+  assertion_ids:
+  - ast_crespo_merc_1045_fk
+  - ast_crespo_merc_1045_qty
+  - ast_crespo_merc_1045_meas
+  - ast_crespo_merc_1045_commodity
+- id: occ_goods_crespo_1046
+  source_record_id: sr_crespo_merc_1046
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 338
+  recorded_commodity_label: Presillas
+  commodity_facet: null
+  raw_quantity: 14
+  parsed_quantity: 14
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: J.V. y J. Pren y Castro'
+  assertion_ids:
+  - ast_crespo_merc_1046_fk
+  - ast_crespo_merc_1046_qty
+  - ast_crespo_merc_1046_meas
+  - ast_crespo_merc_1046_commodity
+- id: occ_goods_crespo_1047
+  source_record_id: sr_crespo_merc_1047
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 127
+  recorded_commodity_label: Crudo
+  commodity_facet: null
+  raw_quantity: 144
+  parsed_quantity: 144
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: G. Rice'
+  assertion_ids:
+  - ast_crespo_merc_1047_fk
+  - ast_crespo_merc_1047_qty
+  - ast_crespo_merc_1047_meas
+  - ast_crespo_merc_1047_commodity
+- id: occ_goods_crespo_1048
+  source_record_id: sr_crespo_merc_1048
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 338
+  recorded_commodity_label: Presillas
+  commodity_facet: null
+  raw_quantity: 160
+  parsed_quantity: 160
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: G. Rice'
+  assertion_ids:
+  - ast_crespo_merc_1048_fk
+  - ast_crespo_merc_1048_qty
+  - ast_crespo_merc_1048_meas
+  - ast_crespo_merc_1048_commodity
+- id: occ_goods_crespo_1049
+  source_record_id: sr_crespo_merc_1049
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 277
+  recorded_commodity_label: Palmos
+  commodity_facet: null
+  raw_quantity: 44
+  parsed_quantity: 44
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: J.F: Agens'
+  assertion_ids:
+  - ast_crespo_merc_1049_fk
+  - ast_crespo_merc_1049_qty
+  - ast_crespo_merc_1049_meas
+  - ast_crespo_merc_1049_commodity
+- id: occ_goods_crespo_1050
+  source_record_id: sr_crespo_merc_1050
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 277
+  recorded_commodity_label: Palmos
+  commodity_facet: null
+  raw_quantity: 608
+  parsed_quantity: 608
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: P. Furnex'
+  assertion_ids:
+  - ast_crespo_merc_1050_fk
+  - ast_crespo_merc_1050_qty
+  - ast_crespo_merc_1050_meas
+  - ast_crespo_merc_1050_commodity
+- id: occ_goods_crespo_1051
+  source_record_id: sr_crespo_merc_1051
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 84
+  recorded_commodity_label: Canela
+  commodity_facet: null
+  raw_quantity: 400
+  parsed_quantity: 400
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: P. Furnex'
+  assertion_ids:
+  - ast_crespo_merc_1051_fk
+  - ast_crespo_merc_1051_qty
+  - ast_crespo_merc_1051_meas
+  - ast_crespo_merc_1051_commodity
+- id: occ_goods_crespo_1052
+  source_record_id: sr_crespo_merc_1052
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 277
+  recorded_commodity_label: Palmos
+  commodity_facet: null
+  raw_quantity: 21
+  parsed_quantity: 21
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: J.V. Pren y Castro'
+  assertion_ids:
+  - ast_crespo_merc_1052_fk
+  - ast_crespo_merc_1052_qty
+  - ast_crespo_merc_1052_meas
+  - ast_crespo_merc_1052_commodity
+- id: occ_goods_crespo_1053
+  source_record_id: sr_crespo_merc_1053
+  ship_occurrence_id: occ_crespo_1659
+  commodity_ref_key: 277
+  recorded_commodity_label: Palmos
+  commodity_facet: null
+  raw_quantity: 60
+  parsed_quantity: 60
+  measure_ref_key: 0
+  recorded_measure_label: null
+  recorded_consignee: null
+  raw_notes: 'Encomendero: J.V. Pren y Castro'
+  assertion_ids:
+  - ast_crespo_merc_1053_fk
+  - ast_crespo_merc_1053_qty
+  - ast_crespo_merc_1053_meas
+  - ast_crespo_merc_1053_commodity
 convoys:
 - id: convoy_crespo_flota_127
   native_fleet_id: 127
@@ -44471,7 +47445,7 @@ convoys:
     M. p. 280'
   notes_raw: null
   dataset_linked_navio_row_count: 24
-  assertion_ids: *id042
+  assertion_ids: *id043
 - id: convoy_crespo_flota_138
   native_fleet_id: 138
   canonical_title: Galeones a Tierra Firme (1674–1675)
@@ -44492,7 +47466,7 @@ convoys:
   source_citation: 'A.G.I.: Contratación, 1225 ; 1226'
   notes_raw: null
   dataset_linked_navio_row_count: 12
-  assertion_ids: *id043
+  assertion_ids: *id044
 - id: convoy_crespo_flota_139
   native_fleet_id: 139
   canonical_title: Galeones de 1678
@@ -44629,7 +47603,7 @@ convoys:
     G., A. Vol. 1, p. 278 ; Incroyables gazettes et fabuleux…/Morineau, M. p. 360
   notes_raw: null
   dataset_linked_navio_row_count: 19
-  assertion_ids: *id044
+  assertion_ids: *id007
 - id: convoy_crespo_flota_136
   native_fleet_id: 136
   canonical_title: Galeones de 1669
@@ -44716,10 +47690,33 @@ convoys:
     Colonial. / Walker, G. p. 282 ; La pugna entre el Consulado…/García-Mauriño Mundi, M. p. 154 ; A.G.I.:
     CONTRATCION, 2902B, 323r-323v ; Cádiz y El Atlántico…/García-Baquero G., A. Vol. 1, p. 278'
   notes_raw: null
-  editorial_note: 'Source conflict in FLOTAS 21: DESTINO text reads ''Veracruz'' (consistent with Flota a Nueva
-    España), while raw FK DESTINO1 is ''498'' (LUGARES 498 = La Habana).'
+  editorial_note: 'Source conflict in FLOTAS 21: DESTINO text reads ''Veracruz'' (consistent with Flota
+    a Nueva España), while raw FK DESTINO1 is ''498'' (LUGARES 498 = La Habana).'
   dataset_linked_navio_row_count: 15
   assertion_ids: *id048
+- id: convoy_crespo_flota_19
+  native_fleet_id: 19
+  canonical_title: Galeones de 1723
+  raw_fleet_title: Galeones de 1723
+  raw_compound_description: Galeones (Carlos Grillo = Marqués de Grillo)
+  commander_display: Carlos Grillo = Marqués de Grillo
+  fleet_origin: Cádiz
+  fleet_destination: Portobelo
+  origin_place_id: place_cadiz
+  destination_place_id: place_portobelo
+  recorded_date_display: Partió el 31 de Diciembre de 1723
+  year: 1723
+  start_year: 1723
+  end_year: 1723
+  evidence_state: documented
+  source_id: src_crespo_dyncoopnet
+  source_record_id: sr_crespo_flota_19
+  source_citation: 'Política Española y Comercio Colonial. / Walker, G. p. 282 ; La pugna entre el Consulado…/García-Mauriño
+    Mundi, M. pp. 162-163 ; A.G.I.: CONTRATCION, 2902B, 321v-322r ; Memorias históricas…/Antúnez y Acevedo,
+    R. Apéndice VIII ; Cádiz y El Atlántico…/García-Baquero G., A. Vol. 1, p. 279'
+  notes_raw: null
+  dataset_linked_navio_row_count: 18
+  assertion_ids: *id049
 corrections:
 - id: CORR-20260906-01
   date: '2026-09-06'
