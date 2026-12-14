@@ -7,7 +7,7 @@
 # - Records explicit homonym exclusions so ambiguous or foreign-empire toponyms are never silently merged.
 # - Source-native IDs (e.g. Crespo LUGARES IDs) take precedence over string aliases when present.
 
-version: "1.6.0"
+version: "1.7.0"
 review_status: "reviewed_for_publication"
 
 places:
@@ -118,6 +118,7 @@ places:
       - "Saint-Domingue (Hispaniola)"
       - "St Domingue"
       - "St Domingo on the island of Hispaniola"
+      - "St Domingo on the Island Hispaniola"
       - "St Domingo in the West Indies"
       - "In the Creeks in St Domingo in the west indies"
     context_scoped_aliases:
@@ -575,3 +576,14 @@ places:
       - label: "Costa Virginia"
         crespo_lugar_id: 1141
         reason: "Distinct regional coastal label in Crespo LUGARES 1141."
+
+  - canonical_place_id: "place_dunkirk"
+    canonical_name: "Dunkirk"
+    geographic_precision: "port_city"
+    polity_context: "french_atlantic"
+    crespo_lugar_id: 312
+    aliases:
+      - "Dunkirk"
+      - "Dunkirke"
+      - "Dunkerque"
+    explicit_exclusions: []

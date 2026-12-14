@@ -1,0 +1,31 @@
+{
+  "packet": "packet41-dunkirk-flota-1720-and-galeones-1721",
+  "title": "Packet 41: Dunkirk (Flanders Corridor), Flota de 1720 & Galeones de 1721 Cargo Registers",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent 7587a01e-8454-40e1-948f-29ac9753afd3)",
+  "branch": "packet41-dunkirk-flota-1720-and-galeones-1721",
+  "corpus_version": "2.10.0",
+  "deliverables": [
+    "Map canonical place_dunkirk (LUGARES 312 'Dunkerque', 3 integer-year 1650–1730 baseline records) with Dunkirk/Bordeaux/St Domingo Ship.csv aliases in place_aliases.yml (v1.7.0).",
+    "Add place_dunkirk gateway in sailingLanes.ts and Dunkirk clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.10.0 (150 ships, 158 ship_occurrences, 99 persons, 164 crew_occurrences, 447 goods_occurrences, 16 convoys, 53 places, 125 routes) with Flota de 1720 (convoy_crespo_flota_15), Galeones de 1721 (convoy_crespo_flota_87), 4 Carrera cargo ships (1602, 1593, 1648, 1638) carrying 34 itemized MERCANCIAS rows (zero enslaved-person keys, zero fabricated Nueva España / Tierra Firme port routes), and 5 UKDA 852135 ships (988, 1655, 1319, 1163, 1388) with 15 verbatim Crew.csv rows.",
+    "Verify live 2.9.0 deployment from PR #42 on charted-currents.com and complete Packet 40 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

@@ -29,7 +29,7 @@ class TestPacket32LaGuairaCargo(unittest.TestCase):
             cls.sources = json.load(f)
 
     def test_corpus_2_3_0_counts_and_ethics(self):
-        self.assertGreaterEqual(self.manifest["version"], "2.3.0")
+        self.assertGreaterEqual(tuple(int(x) for x in str(self.manifest["version"]).split(".")), (2, 3, 0))
         counts = self.manifest["counts"]
         self.assertGreaterEqual(counts["ships"], 103)
         self.assertGreaterEqual(counts["goods_occurrences"], 361)

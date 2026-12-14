@@ -101,6 +101,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_texel: ["north_sea_ne", "north_sea_dutch"],
   place_amsterdam: ["north_sea_dutch", "north_sea_ne"],
   place_london: ["dover_strait", "north_sea_dutch"],
+  place_dunkirk: ["dover_strait"],
   place_le_havre: ["chan_east", "dover_strait"],
   place_guernsey: ["chan_mid", "st_malo_off"],
   place_dartmouth: ["chan_mid", "chan_east"],

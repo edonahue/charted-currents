@@ -1860,6 +1860,43 @@
         ],
         "notes": "Chesapeake / Hampton Roads tidewater region mapped to Crespo LUGARES ID 1361 ('Virginia'; 0 direct 1650–1730 Crespo rows; mapped-zero baseline parity alongside London and Liverpool); origin of TNA HCA 32 vessels Providence of Dartmouth (1707) and Increase of Bristoll (1709)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_dunkirk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3768,
+          51.0344
+        ]
+      },
+      "properties": {
+        "id": "place_dunkirk",
+        "canonical_name": "Dunkirk",
+        "raw_source_name": "Dunkirke",
+        "endonym": "Dunkerque",
+        "attestations": [
+          {
+            "raw_name": "Dunkirke",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_988",
+            "normalized_search_key": "dunkirke"
+          }
+        ],
+        "region": "Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_988_voyage",
+          "ast_1655_voyage"
+        ],
+        "notes": "Flemish North Sea / Dover Strait port mapped to Crespo LUGARES ID 312 ('Dunkerque'; 3 integer-year 1650–1730 Crespo rows); endpoint of TNA HCA 32 vessels St Anne di Dunkirke (988, 1711) and Liberty of Dunkirke (1655, 1708)."
+      }
     }
   ]
 }

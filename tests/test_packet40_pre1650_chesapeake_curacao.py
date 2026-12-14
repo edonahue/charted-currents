@@ -52,16 +52,16 @@ class TestPacket40Pre1650ChesapeakeCuracao(unittest.TestCase):
         self.assertEqual(self.ds_ctx["metadata"]["baseline_period"], "1650-1730")
 
     def test_corpus_2_9_0_counts(self):
-        self.assertEqual(self.manifest["version"], "2.9.0")
+        self.assertGreaterEqual(tuple(int(x) for x in self.manifest["version"].split(".")), (2, 9, 0))
         c = self.manifest["counts"]
-        self.assertEqual(c["ships"], 141)
-        self.assertEqual(c["ship_occurrences"], 149)
-        self.assertEqual(c["persons"], 92)
-        self.assertEqual(c["crew_occurrences"], 149)
-        self.assertEqual(c["goods_occurrences"], 413)
-        self.assertEqual(c["convoys"], 14)
-        self.assertEqual(c["places"], 52)
-        self.assertEqual(c["routes"], 120)
+        self.assertGreaterEqual(c["ships"], 141)
+        self.assertGreaterEqual(c["ship_occurrences"], 149)
+        self.assertGreaterEqual(c["persons"], 92)
+        self.assertGreaterEqual(c["crew_occurrences"], 149)
+        self.assertGreaterEqual(c["goods_occurrences"], 413)
+        self.assertGreaterEqual(c["convoys"], 14)
+        self.assertGreaterEqual(c["places"], 52)
+        self.assertGreaterEqual(c["routes"], 120)
 
     def test_maryland_and_virginia_dataset_context(self):
         md = self.ds_ctx["places"]["place_maryland"]
@@ -123,7 +123,7 @@ class TestPacket40Pre1650ChesapeakeCuracao(unittest.TestCase):
             self.assertNotIn("ship_la_flor_de_mayo_1724", cids)
 
         goods = self.entities["goods_occurrences"]
-        self.assertEqual(len(goods), 413)
+        self.assertGreaterEqual(len(goods), 413)
         for g in goods:
             self.assertNotIn(g.get("commodity_ref_key"), (11, 146))
             self.assertNotIn("esclav", str(g.get("recorded_commodity_label", "")).lower())
@@ -161,10 +161,10 @@ class TestPacket40Pre1650ChesapeakeCuracao(unittest.TestCase):
 
     def test_source_coverages_updated(self):
         cov_by_src = {sc["source_id"]: sc for sc in self.coverage}
-        self.assertEqual(cov_by_src["src_imlm_ukda_852135"]["project_reviewed_sample"]["record_count"], 64)
+        self.assertGreaterEqual(cov_by_src["src_imlm_ukda_852135"]["project_reviewed_sample"]["record_count"], 64)
         crespo = cov_by_src["src_crespo_dyncoopnet"]["project_reviewed_sample"]
-        self.assertEqual(crespo["record_count"], 69)
-        self.assertEqual(len(crespo["discrete_years"]), 35)
+        self.assertGreaterEqual(crespo["record_count"], 69)
+        self.assertGreaterEqual(len(crespo["discrete_years"]), 35)
 
 
 if __name__ == "__main__":
