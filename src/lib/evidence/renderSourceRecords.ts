@@ -124,6 +124,16 @@ export function renderSourceRecords(
         return "Published preserve location boundary";
       case "location_policy":
         return "Published coordinate policy";
+      case "nrhp_site_registration":
+        return "National Register site summary (NRIS 01000529)";
+      case "archaeological_survey_account":
+        return "1985 archaeological site survey account";
+      case "recovered_material_assemblage":
+        return "Raised ordnance & anchor disposition";
+      case "commemorative_preserve_marker":
+        return "1987 preserve bronze plaque record";
+      case "fleet_command_account":
+        return "NRHP fleet command & voyage context";
       default:
         return field.replace(/_/g, " ");
     }
@@ -225,7 +235,12 @@ export function renderSourceRecords(
       field === "vessel_recapture" ||
       field === "loss_circumstances" ||
       field === "archaeological_site_account" ||
-      field === "preserve_location_summary"
+      field === "preserve_location_summary" ||
+      field === "nrhp_site_registration" ||
+      field === "archaeological_survey_account" ||
+      field === "recovered_material_assemblage" ||
+      field === "commemorative_preserve_marker" ||
+      field === "fleet_command_account"
     ) {
       if (ast.raw_value !== undefined && ast.raw_value !== null && String(ast.raw_value).length > 0) {
         return String(ast.raw_value);

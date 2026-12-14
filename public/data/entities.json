@@ -20563,7 +20563,9 @@
       "site_name": "Urca de Lima Underwater Archaeological Preserve",
       "site_authority_ids": [
         "Florida Underwater Archaeological Preserve (1st state preserve)",
-        "U.S. National Register of Historic Places (via NPS Teaching with Historic Places)"
+        "U.S. National Register of Historic Places (via NPS Teaching with Historic Places)",
+        "NRIS 01000529",
+        "Florida Master Site File 8SL00024 (Wedge Wreck / SL24)"
       ],
       "discovery_date_display": "1928",
       "publication_precision": "named_area_only",
@@ -20576,7 +20578,8 @@
       "assertion_ids": [
         "ast_nps_urca_site",
         "ast_nps_urca_preserve",
-        "ast_nps_urca_preserve_policy"
+        "ast_nps_urca_preserve_policy",
+        "ast_nrhp_01000529_site"
       ]
     }
   ],
@@ -20586,13 +20589,14 @@
       "wreck_site_id": "wreck_site_urca_de_lima",
       "ship_id": "ship_urca_de_lima_1715",
       "resolution_state": "probable_match",
-      "evidence_basis": "Identified in U.S. National Park Service and Florida Division of Historical Resources public preserve interpretation as the 1715 Spanish plate flota storeship Urca de Lima; primary archival/NRHP nomination linkage has not yet been independently inspected by Charted Currents, and Crespo FLOTAS #10 Santísima Trinidad (1712) remains separate.",
+      "evidence_basis": "Documented in U.S. National Park Service public interpretation and direct inspection of NRHP Registration Form 01000529 (Florida Master Site File 8SL00024 / SL24) as the 1715 Urca de Lima wrecksite, attributed in NRHP Section 8 to Captain General Don Juan de Ubilla's 1715 New Spain flota. NRHP 01000529 does not independently name Santísima Trinidad, so ship_santisima_trinidad_1712 (Crespo TODOSNAVIOS 6666, FLOTAS #10) remains strictly separate pending A.G.I. Contratación 1274-1275 inspection.",
       "resolver": "charted_currents_editorial_review",
       "reviewed_at": "2026-12-14",
       "source_record_id": "sr_nps_urca_de_lima_article",
       "assertion_ids": [
         "ast_nps_urca_site",
-        "ast_nps_urca_loss"
+        "ast_nps_urca_loss",
+        "ast_nrhp_01000529_ubilla"
       ]
     }
   ],
@@ -20608,10 +20612,80 @@
       "assertion_ids": [
         "ast_nps_urca_site"
       ]
+    },
+    {
+      "id": "inv_urca_de_lima_survey_1985",
+      "wreck_site_id": "wreck_site_urca_de_lima",
+      "investigation_kind": "non_excavation_baseline_survey",
+      "date_range": "1985",
+      "institution_or_team": "State of Florida / Underwater Archaeological Preserve survey",
+      "summary": "1985 baseline and 90-degree offset triangulation survey mapping exposed hull timbers and the ballast mound on site 8SL00024 without excavation; ceramic sherds and encrusted fasteners were left in situ prior to the 1987 State Underwater Archaeological Preserve dedication.",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "assertion_ids": [
+        "ast_nrhp_01000529_survey_1985",
+        "ast_nrhp_01000529_plaque_1987"
+      ]
     }
   ],
-  "museum_objects": [],
-  "object_relations": [],
+  "museum_objects": [
+    {
+      "id": "obj_urca_ft_pierce_ordnance",
+      "title": "Raised Iron Cannons and Anchors Exhibited at Fort Pierce City Hall",
+      "object_type": "ordnance_and_ground_tackle_assemblage",
+      "material": "corroded iron",
+      "holding_institution": "City of Fort Pierce, Florida (municipal outdoor public display)",
+      "accession_or_catalog_id": "NRHP-01000529 / 8SL00024 (unaccessioned municipal display assemblage)",
+      "custody_note": "NRHP 01000529 (Section 7) documents cannons and anchors raised from Urca de Lima (8SL00024) after its 1928 rediscovery, some placed in front of Fort Pierce City Hall where they remain badly corroded and misshapen. The NRHP nomination records no formal museum accession IDs, and municipal outdoor display does not independently establish state vs. municipal legal title.",
+      "object_url": "https://npgallery.nps.gov/AssetDetail/NRIS/01000529",
+      "image_url": null,
+      "image_rights": "no_local_image_linked",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "assertion_ids": [
+        "ast_nrhp_01000529_ordnance"
+      ]
+    },
+    {
+      "id": "obj_urca_1987_preserve_plaque",
+      "title": "Florida Underwater Archaeological Preserve Bronze Dedication Plaque (1987)",
+      "object_type": "commemorative_preserve_marker",
+      "material": "bronze (mounted in cement)",
+      "holding_institution": "State of Florida — Division of Historical Resources (in situ submerged preserve marker, site 8SL00024)",
+      "accession_or_catalog_id": "NRHP-01000529 / 8SL00024 (1987 non-contributing preserve plaque)",
+      "custody_note": "Non-contributing 1987 bronze plaque mounted in cement on state-owned submerged lands at site 8SL00024 declaring Urca de Lima Florida's first State Underwater Archaeological Preserve (modern commemorative preserve installation distinct from 1715 hull remains).",
+      "object_url": "https://npgallery.nps.gov/AssetDetail/NRIS/01000529",
+      "image_url": null,
+      "image_rights": "no_local_image_linked",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "assertion_ids": [
+        "ast_nrhp_01000529_plaque_1987"
+      ]
+    }
+  ],
+  "object_relations": [
+    {
+      "id": "objrel_urca_ordnance_site",
+      "object_id": "obj_urca_ft_pierce_ordnance",
+      "relation_kind": "recovered_from_wreck_site",
+      "target_id": "wreck_site_urca_de_lima",
+      "evidence_state": "documented",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "assertion_ids": [
+        "ast_nrhp_01000529_ordnance"
+      ]
+    },
+    {
+      "id": "objrel_urca_plaque_ship",
+      "object_id": "obj_urca_1987_preserve_plaque",
+      "relation_kind": "commemorates_ship",
+      "target_id": "ship_urca_de_lima_1715",
+      "evidence_state": "documented",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "assertion_ids": [
+        "ast_nrhp_01000529_plaque_1987",
+        "ast_nrhp_01000529_site"
+      ]
+    }
+  ],
   "entity_resolution_edges": [
     {
       "occurrence_id": "occ_ship_imlm_2052",

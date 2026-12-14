@@ -37,7 +37,7 @@ class TestPacket36Hca3280HondurasAndCrossArchive(unittest.TestCase):
             cls.ds_ctx = json.load(f)
 
     def test_corpus_2_5_0_counts(self):
-        self.assertEqual(self.manifest["version"], "2.5.0")
+        self.assertGreaterEqual(tuple(int(x) for x in self.manifest["version"].split(".")), (2, 5, 0))
         c = self.manifest["counts"]
         self.assertEqual(c["ships"], 118)
         self.assertEqual(c["persons"], 75)

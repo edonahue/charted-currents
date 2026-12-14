@@ -293,6 +293,27 @@
           "notes": "Public-domain U.S. National Park Service heritage text inspected directly; third-party photography excluded."
         }
       ]
+    },
+    {
+      "id": "src_nps_nrhp_01000529",
+      "title": "National Register of Historic Places Registration Form: Urca de Lima (NRIS 01000529 / FMSF 8SL00024)",
+      "creator": "Florida Division of Historical Resources / U.S. National Park Service",
+      "holding_institution": "National Park Service, U.S. Department of the Interior (NPGallery)",
+      "stable_identifier": "NRIS 01000529 / FMSF 8SL00024",
+      "item_url": "https://npgallery.nps.gov/AssetDetail/NRIS/01000529",
+      "rights_posture": "public_domain",
+      "public_use_basis": "open_public_domain_us_federal",
+      "attribution_required": true,
+      "credit_line": "National Register of Historic Places Registration Form, Urca de Lima (NRIS 01000529, listed 2001-05-31), U.S. National Park Service NPGallery.",
+      "notes": "Public-domain U.S. Federal Government National Register nomination PDF (797,478 bytes, SHA-256 72fb9d4375787eae03083e9d1bf6a9a8796b47784c650b82ec08a08162be6253) retrieved 2026-12-14. Section 10 UTM coordinates are strictly omitted from public extraction and dataset publication.",
+      "component_rights": [
+        {
+          "component": "institutional_heritage_record",
+          "rights_state": "public_domain",
+          "hosting_policy": "publish_derived",
+          "notes": "Public-domain U.S. Federal National Register registration form inspected directly; UTM site coordinates withheld."
+        }
+      ]
     }
   ],
   "source_records": [
@@ -6181,6 +6202,14 @@
       "native_identifier": "7633",
       "inspection_state": "dataset_record_inspected",
       "source_citation": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 282"
+    },
+    {
+      "id": "sr_nps_nrhp_01000529",
+      "source_id": "src_nps_nrhp_01000529",
+      "record_type": "institutional_heritage_record",
+      "native_identifier": "NRIS 01000529 / FMSF 8SL00024",
+      "inspection_state": "digital_content_inspected",
+      "record_url": "https://npgallery.nps.gov/AssetDetail/NRIS/01000529"
     }
   ],
   "assertions": [
@@ -30191,6 +30220,41 @@
       "source_record_id": "sr_crespo_navio_7633",
       "field": "FUENTE",
       "raw_value": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 282"
+    },
+    {
+      "id": "ast_nrhp_01000529_site",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "field": "nrhp_site_registration",
+      "raw_value": "The Urca de Lima (8SL00024) is the site of a wooden-hulled sailing ship that was part of the 1715 Spanish Plate Fleet wrecked off the east coast of Florida in a hurricane. The wrecksite is in the Atlantic Ocean 200 yards off Jack Island Park and 1,000 yards north of Pepper Beach Park, St. Lucie County, in 10 to 15 feet of water on submerged lands belonging to the State of Florida. The site includes a 100 ft x 50 ft ballast mound and hull timbers that generally are covered with sand. Non-contributing resources include five replica cement cannons, an iron anchor from one of the 1715 wrecks, one marker buoy, three mooring buoys, and a bronze plaque designating the wreck as an Underwater Archaeological Preserve.",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_nrhp_01000529_survey_1985",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "field": "archaeological_survey_account",
+      "raw_value": "In 1985 the surviving hull structure and ballast mound were mapped and recorded to provide an accurate site plan (see attached). This was accomplished by placing a baseline along the longitudinal axis of the wreck site and taking 90° offsets and triangulations to accurately record the position of exposed timbers and to delineate the ballast mound; no excavation was performed. The few artifacts encountered, such as ceramic sherds and encrusted fasteners, were left in situ.",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_nrhp_01000529_ordnance",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "field": "recovered_material_assemblage",
+      "raw_value": "Not until 1928 was the wreck of Urca de Lima rediscovered. As the first 1715 fleet ship to be located in modern times, the Urca was heavily salvaged. Cannons and anchors were raised from the site and some were placed in front of the Ft. Pierce City Hall where, although badly corroded and misshapen, they can still be seen.",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_nrhp_01000529_plaque_1987",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "field": "commemorative_preserve_marker",
+      "raw_value": "Urca de Lima was designated the State of Florida's first Underwater Archaeological Preserve and was officially dedicated in 1987 with the placement of a bronze plaque declaring her status.",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_nrhp_01000529_ubilla",
+      "source_record_id": "sr_nps_nrhp_01000529",
+      "field": "fleet_command_account",
+      "raw_value": "Built strong and heavily-planked to ride through Atlantic swells, Urca de Lima was one of eleven vessels commanded by Capitán General Don Juan de Ubilla. Loaded with the products of Mexico and Manila, Ubilla's New Spain fleet had rendezvoused in Havana in the summer of 1715 with the South American Tierra Firme fleet to begin the long voyage back to Spain.",
+      "risk_class": "A"
     }
   ]
 }
