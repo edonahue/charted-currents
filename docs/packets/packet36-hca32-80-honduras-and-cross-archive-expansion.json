@@ -1,0 +1,31 @@
+{
+  "packet": "packet36-hca32-80-honduras-and-cross-archive-expansion",
+  "title": "Packet 36: Deeper Primary-Source Acquisition Expansion (TNA HCA 32/80, Bay of Honduras & Cross-Archive Coro Thread)",
+  "phase": "Phase 3 — Broader Greater Caribbean",
+  "status": "REVIEW_PENDING",
+  "branch": "packet36-hca32-80-honduras-and-cross-archive-expansion",
+  "corpus_version": "2.5.0",
+  "deliverables": [
+    "Add canonical places place_honduras (LUGARES 447 'Honduras') and place_brest across crespo_places.yml, place_aliases.yml (v1.3.0), sailingLanes.ts (honduras_off sea node & coastal clearances), and dataset_context.json (46 places).",
+    "Extract and verify 4 UKDA 852135 Ship.csv + 9 Crew.csv rows (1908, 2063, 2064, 2076) completing all 5 Greater Caribbean TNA HCA 32/80 prize cases plus the 1704 Sevilla -> Veracruz cross-archive Nostra Senora del Coro case (HCA 32/75).",
+    "Extract and promote 6 Crespo TODOSNAVIOS vessels/legs (6911 un-merged vs IMLM 1908 with FLOTA 204 as carrier_classification; Bay of Honduras Carrera convoy ships 6049, 6132, 6435 across FLOTA 136, 140, 160; and 2-leg probable_match Israel 1687 across 2524 + 7633).",
+    "Pass Historical Integrity Audit, audit-crespo-place-mappings, entity-resolution workbench, full playwright/a11y/spatial suites, and add tests/test_packet36_hca32_80_honduras_and_cross_archive.py."
+  ],
+  "required_checks": [
+    "npm run data:audit-places",
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

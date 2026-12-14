@@ -362,6 +362,65 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_brest_place_martinique",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.4861,
+            48.3904
+          ],
+          [
+            -61.0242,
+            14.6415
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_brest_place_martinique",
+        "origin_place_id": "place_brest",
+        "destination_place_id": "place_martinique",
+        "origin_name": "Brest",
+        "destination_name": "Martinique",
+        "route_group_id": "route_group_place_brest_place_martinique",
+        "constituent_vessel_ids": [
+          "ship_imlm_2076"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_jean_faurlow_1712"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_2076_1712"
+        ],
+        "constituent_assertion_ids": [
+          "ast_2076_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1712
+        ],
+        "associated_record_year": 1712,
+        "temporal_extent": {
+          "start_year": 1712,
+          "end_year": 1712,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Brest and Martinique."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_bristol_place_antigua",
       "geometry": {
         "type": "LineString",
@@ -697,6 +756,85 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Cádiz and Havana."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_cadiz_place_honduras",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -87.95,
+            15.85
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_honduras",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_honduras",
+        "origin_name": "Cádiz",
+        "destination_name": "Bay of Honduras",
+        "route_group_id": "route_group_place_cadiz_place_honduras",
+        "constituent_vessel_ids": [
+          "ship_crespo_6049",
+          "ship_crespo_6435",
+          "ship_crespo_6132"
+        ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_136",
+          "convoy_crespo_flota_140",
+          "convoy_crespo_flota_160"
+        ],
+        "constituent_person_ids": [
+          "person_diego_ochoa_de_garayo_1675",
+          "person_juan_ignacio_de_cuellar_1669",
+          "person_pedro_dionisio_sese_1681"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_6049",
+          "route_crespo_6435",
+          "route_crespo_6132"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_6049_dep",
+          "ast_crespo_6049_arr",
+          "ast_crespo_6049_year",
+          "ast_crespo_6435_dep",
+          "ast_crespo_6435_arr",
+          "ast_crespo_6435_year",
+          "ast_crespo_6132_dep",
+          "ast_crespo_6132_arr",
+          "ast_crespo_6132_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 3,
+        "member_years": [
+          1669,
+          1675,
+          1681
+        ],
+        "associated_record_year": 1669,
+        "temporal_extent": {
+          "start_year": 1669,
+          "end_year": 1681,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Cádiz and Bay of Honduras."
       }
     },
     {
@@ -2368,17 +2506,21 @@
         "destination_name": "Bordeaux",
         "route_group_id": "route_group_place_martinique_place_bordeaux",
         "constituent_vessel_ids": [
-          "ship_two_brothers_of_bordeaux_1702"
+          "ship_two_brothers_of_bordeaux_1702",
+          "ship_imlm_2063"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
-          "person_jean_gerans_1702"
+          "person_jean_gerans_1702",
+          "person_ludovic_calvet_1709"
         ],
         "constituent_route_ids": [
-          "route_two_brothers_of_bordeaux_1702"
+          "route_two_brothers_of_bordeaux_1702",
+          "route_imlm_2063_1709"
         ],
         "constituent_assertion_ids": [
-          "ast_2145_voyage"
+          "ast_2145_voyage",
+          "ast_2063_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -2386,21 +2528,22 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
-          1702
+          1702,
+          1709
         ],
         "associated_record_year": 1702,
         "temporal_extent": {
           "start_year": 1702,
-          "end_year": 1702,
+          "end_year": 1709,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Martinique and Bordeaux."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Martinique and Bordeaux."
       }
     },
     {
@@ -2507,11 +2650,13 @@
           "ship_john_and_james_1705",
           "ship_mary_of_rochelle_1709",
           "ship_providence_de_rochell_1704",
-          "ship_strong_de_curacau_1710"
+          "ship_strong_de_curacau_1710",
+          "ship_imlm_2064"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
           "person_bartholamey_butter_1709",
+          "person_daniel_dugua_1702",
           "person_gaspard_le_blanc_1704",
           "person_louis_guiochet_1710",
           "person_stephan_monsieur_1705"
@@ -2520,13 +2665,15 @@
           "route_john_and_james_1705",
           "route_mary_of_rochelle_1709",
           "route_providence_de_rochell_1704",
-          "route_strong_de_curacau_1710"
+          "route_strong_de_curacau_1710",
+          "route_imlm_2064_1702"
         ],
         "constituent_assertion_ids": [
           "ast_1516_voyage",
           "ast_1735_voyage",
           "ast_1942_voyage",
-          "ast_2121_voyage"
+          "ast_2121_voyage",
+          "ast_2064_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -2534,16 +2681,17 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 4,
+        "record_count": 5,
         "member_years": [
+          1702,
           1704,
           1705,
           1709,
           1710
         ],
-        "associated_record_year": 1704,
+        "associated_record_year": 1702,
         "temporal_extent": {
-          "start_year": 1704,
+          "start_year": 1702,
           "end_year": 1710,
           "temporal_basis": "historical_record"
         },
@@ -2551,7 +2699,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 4 documented maritime vessel voyages between Martinique and La Rochelle."
+        "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Martinique and La Rochelle."
       }
     },
     {
@@ -3050,6 +3198,63 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_seville_place_veracruz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.9845,
+            37.3891
+          ],
+          [
+            -96.1342,
+            19.1738
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_seville_place_veracruz",
+        "origin_place_id": "place_seville",
+        "destination_place_id": "place_veracruz",
+        "origin_name": "Sevilla",
+        "destination_name": "Veracruz",
+        "route_group_id": "route_group_place_seville_place_veracruz",
+        "constituent_vessel_ids": [
+          "ship_imlm_1908"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_1908_1704"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1908_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1704
+        ],
+        "associated_record_year": 1704,
+        "temporal_extent": {
+          "start_year": 1704,
+          "end_year": 1704,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Sevilla and Veracruz."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_south_carolina_place_biddeford",
       "geometry": {
         "type": "LineString",
@@ -3416,6 +3621,67 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Suriname and Amsterdam."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_suriname_place_barbados",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -55.1668,
+            5.852
+          ],
+          [
+            -59.5432,
+            13.1939
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_suriname_place_barbados",
+        "origin_place_id": "place_suriname",
+        "destination_place_id": "place_barbados",
+        "origin_name": "Suriname",
+        "destination_name": "Barbados",
+        "route_group_id": "route_group_place_suriname_place_barbados",
+        "constituent_vessel_ids": [
+          "ship_israel_1687"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_athur_huddy_1687"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_7633"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7633_dep",
+          "ast_crespo_7633_arr",
+          "ast_crespo_7633_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1687
+        ],
+        "associated_record_year": 1687,
+        "temporal_extent": {
+          "start_year": 1687,
+          "end_year": 1687,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Suriname and Barbados."
       }
     },
     {
@@ -5898,6 +6164,206 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": ""
+    },
+    {
+      "id": "route_imlm_1908_1704",
+      "vessel_id": "ship_imlm_1908",
+      "origin_place_id": "place_seville",
+      "destination_place_id": "place_veracruz",
+      "date_display": "Associated with October 1704 capture record",
+      "associated_record_year": 1704,
+      "associated_record_year_end": null,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1908_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Sevilla → La Vera Cruz in New Spain voyage relationship from IMLM 1908; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_2063_1709",
+      "vessel_id": "ship_imlm_2063",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_bordeaux",
+      "date_display": "Associated with October 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2063_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinicoe → Bordeaux voyage relationship from IMLM 2063; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_2064_1702",
+      "vessel_id": "ship_imlm_2064",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_rochelle",
+      "date_display": "Associated with October 1702 capture record",
+      "associated_record_year": 1702,
+      "associated_record_year_end": null,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2064_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinicoe → Rochell voyage relationship from IMLM 2064; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_2076_1712",
+      "vessel_id": "ship_imlm_2076",
+      "origin_place_id": "place_brest",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with August 1712 capture record",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": 8,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2076_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Brest → Martinicoe voyage relationship from IMLM 2076; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6049",
+      "vessel_id": "ship_crespo_6049",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_honduras",
+      "date_display": "1669 Carrera de Indias register (Cádiz → Bay of Honduras)",
+      "associated_record_year": 1669,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6049_dep",
+        "ast_crespo_6049_arr",
+        "ast_crespo_6049_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Honduras voyage register in Galeones de 1669 from AGI CONTRATACION, 1215, N. 1 in Crespo 6049; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6435",
+      "vessel_id": "ship_crespo_6435",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_honduras",
+      "date_display": "1675 Carrera de Indias register (Cádiz → Bay of Honduras)",
+      "associated_record_year": 1675,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6435_dep",
+        "ast_crespo_6435_arr",
+        "ast_crespo_6435_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Honduras voyage register in Flota de 1675 from AGI CONTRATACION, 1227, N.1 in Crespo 6435; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6132",
+      "vessel_id": "ship_crespo_6132",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_honduras",
+      "date_display": "1681 Carrera de Indias register (Cádiz → Bay of Honduras)",
+      "associated_record_year": 1681,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6132_dep",
+        "ast_crespo_6132_arr",
+        "ast_crespo_6132_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Honduras voyage register in Galeones de 1681 from AGI CONTRATACION, 1236, N.2 in Crespo 6132; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7633",
+      "vessel_id": "ship_israel_1687",
+      "origin_place_id": "place_suriname",
+      "destination_place_id": "place_barbados",
+      "date_display": "1687 commercial voyage leg (Surinam → Barbados)",
+      "associated_record_year": 1687,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7633_dep",
+        "ast_crespo_7633_arr",
+        "ast_crespo_7633_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Surinam → Barbados leg of Israel (New England-Surinam-Barbados, 1687) from Postma & Enthoven p. 282 via Crespo 7633; rendered line is schematic."
     }
   ]
 }

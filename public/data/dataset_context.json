@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "52f53324bbcd863095f819e8d13c6254c1e8fd65c9eb261c394f876b15653863",
+    "mapping_file_sha256": "f7338e3104d5ab82f08c82c02ec9dc92bce9d062dfb36b0c5df1e88edd20104a",
     "generator_version": "1.1.0",
     "generator_sha256": "2af5f3cd1cc2a4921dc7d3fa60392646556e9aa2fa1ca13cc03046f686123dec",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -2648,6 +2648,102 @@
       "crespo_lugar_id": null,
       "source_native_label": null,
       "geographic_precision": "colony_or_island",
+      "coverage_caveat": "No reviewed Crespo place mapping is currently established for this place. Dataset context is unavailable.",
+      "periods": null
+    },
+    "place_honduras": {
+      "canonical_place_id": "place_honduras",
+      "canonical_name": "Bay of Honduras",
+      "status": "mapped",
+      "crespo_lugar_id": 447,
+      "source_native_label": "Honduras",
+      "geographic_precision": "province_or_region",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 17,
+          "records_with_origin": 4,
+          "records_with_destination": 13,
+          "both_endpoint_records": 0,
+          "departure_records": 4,
+          "arrival_records": 13,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 10,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 9
+            },
+            {
+              "crespo_lugar_id": 41,
+              "source_label": "Amsterdam",
+              "total_records": 4,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 465,
+              "source_label": "Irlanda",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 514,
+              "source_label": "Las Palmas",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 719,
+              "source_label": "Panamá",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_brest": {
+      "canonical_place_id": "place_brest",
+      "canonical_name": "Brest",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "source_native_label": null,
+      "geographic_precision": "port_city",
       "coverage_caveat": "No reviewed Crespo place mapping is currently established for this place. Dataset context is unavailable.",
       "periods": null
     }

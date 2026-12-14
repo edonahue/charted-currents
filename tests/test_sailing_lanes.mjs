@@ -185,6 +185,36 @@ for (let i = 0; i < havanaStAug.length - 1; i++) {
   );
 }
 
+// 7g. Packet 36 open-water coastal clearances (Bay of Honduras, Brest, Seville-Veracruz, Suriname-Barbados)
+for (const edgeId of [
+  "display_edge_place_cadiz_place_honduras",
+  "display_edge_place_brest_place_martinique",
+  "display_edge_place_seville_place_veracruz",
+  "display_edge_place_suriname_place_barbados",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 36 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 2, `${edgeId} must have >= 2 vertices`);
+}
+const cadizHonduras = byId.get("display_edge_place_cadiz_place_honduras").geometry.coordinates;
+for (let i = 0; i < cadizHonduras.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(cadizHonduras[i], cadizHonduras[i + 1], [-84.50, 19.90, -74.50, 22.90]),
+    `display_edge_place_cadiz_place_honduras segment ${i} crosses Cuba`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(cadizHonduras[i], cadizHonduras[i + 1], [-90.20, 18.50, -87.10, 21.30]),
+    `display_edge_place_cadiz_place_honduras segment ${i} crosses Yucatán Peninsula`,
+  );
+}
+const brestMartinique = byId.get("display_edge_place_brest_place_martinique").geometry.coordinates;
+for (let i = 0; i < brestMartinique.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(brestMartinique[i], brestMartinique[i + 1], [-9.25, 36.70, -5.55, 41.80]),
+    `display_edge_place_brest_place_martinique segment ${i} crosses Iberian interior`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

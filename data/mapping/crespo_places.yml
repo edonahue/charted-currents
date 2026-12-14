@@ -410,3 +410,21 @@ mappings:
     geographic_precision: "colony_or_island"
     rationale: "No reviewed Crespo LUGARES resolution established for Danish West Indies colony St Thomas (candidate LUGARES IDs 820 'Saint Thomas', 901 'St. Thomas', and 1754 'Puerto de St. Thomas (Islas Virgenes)' deferred for future Crespo audit)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_honduras"
+    canonical_name: "Bay of Honduras"
+    status: "mapped"
+    crespo_lugar_id: 447
+    crespo_source_label: "Honduras"
+    geographic_precision: "province_or_region"
+    rationale: "Exact Crespo LUGARES ID 447 ('Honduras') verified in TODOSNAVIOS Carrera de Indias Bay of Honduras voyages; excludes distinct port rows (1280 Puerto Trujillo, 1364 San Fernando de Omoa, 1738 Puerto Cortes = Puerto Caballos)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_brest"
+    canonical_name: "Brest"
+    status: "unmapped"
+    crespo_lugar_id: null
+    crespo_source_label: null
+    geographic_precision: "port_city"
+    rationale: "No reviewed Crespo LUGARES resolution established for French Atlantic port Brest (candidate LUGARES ID 171 'Brest' deferred for future Crespo audit)."
+    editorial_review: "pending_external_review"
