@@ -1,0 +1,490 @@
+import type { PublishedRouteFeatureCollection } from "../domain/types";
+
+export type RouteGeometryMode = "sea_lanes" | "direct_chords";
+
+export type LonLat = [number, number];
+
+interface WaypointNode {
+  id: string;
+  coord: LonLat;
+}
+
+interface WaypointEdge {
+  to: string;
+  costFactor?: number;
+}
+
+const SEA_NODES: WaypointNode[] = [
+  // North Sea & English Channel
+  { id: "north_sea_ne", coord: [4.6, 53.35] },
+  { id: "north_sea_dutch", coord: [3.7, 52.35] },
+  { id: "dover_strait", coord: [1.55, 51.05] },
+  { id: "chan_east", coord: [-0.85, 50.32] },
+  { id: "chan_mid", coord: [-3.25, 49.95] },
+  { id: "bristol_chan", coord: [-4.9, 51.15] },
+  { id: "ushant_nw", coord: [-5.65, 48.55] },
+  { id: "st_malo_off", coord: [-2.65, 48.95] },
+
+  // Bay of Biscay, Iberia & Western Mediterranean
+  { id: "nantes_off", coord: [-2.55, 47.05] },
+  { id: "rochelle_off", coord: [-2.05, 46.05] },
+  { id: "bordeaux_off", coord: [-1.85, 45.2] },
+  { id: "biscay_w", coord: [-5.85, 46.6] },
+  { id: "finisterre_off", coord: [-9.95, 43.15] },
+  { id: "lisbon_off", coord: [-10.05, 38.65] },
+  { id: "st_vincent_off", coord: [-9.55, 36.65] },
+  { id: "cadiz_off", coord: [-6.85, 36.32] },
+  { id: "gibraltar_strait", coord: [-5.55, 35.95] },
+  { id: "alboran_sea", coord: [-2.1, 36.45] },
+  { id: "west_med", coord: [2.2, 39.25] },
+  { id: "lion_gulf", coord: [4.55, 42.35] },
+
+  // North Atlantic Subtropical Gyre (Asymmetric Westbound vs Eastbound Lanes)
+  { id: "azores_n", coord: [-28.5, 39.4] },
+  { id: "azores_w", coord: [-46.5, 38.2] },
+  { id: "bermuda_nw", coord: [-64.5, 34.8] },
+  { id: "azores_s", coord: [-23.5, 34.2] },
+  { id: "madeira_w", coord: [-16.6, 32.3] },
+  { id: "canary_w", coord: [-21.0, 26.8] },
+  { id: "trade_e", coord: [-34.5, 22.0] },
+  { id: "trade_w", coord: [-48.5, 18.4] },
+  { id: "antilles_e", coord: [-58.2, 15.8] },
+
+  // Western Atlantic / Gulf Stream & Gulf of Mexico
+  { id: "carolina_off", coord: [-77.1, 32.4] },
+  { id: "florida_straits_n", coord: [-79.35, 27.6] },
+  { id: "florida_straits_w", coord: [-80.4, 24.35] },
+  { id: "old_bahama_n", coord: [-77.2, 23.15] },
+  { id: "havana_off", coord: [-82.55, 23.75] },
+  { id: "yucatan_chan", coord: [-85.45, 21.75] },
+  { id: "gulf_center", coord: [-89.4, 22.7] },
+
+  // Caribbean Basins & Passages
+  { id: "caicos_pass", coord: [-72.3, 21.75] },
+  { id: "windward_pass", coord: [-73.75, 19.95] },
+  { id: "puerto_rico_n", coord: [-66.15, 19.2] },
+  { id: "anegada_pass", coord: [-63.75, 18.95] },
+  { id: "mona_pass", coord: [-67.85, 18.35] },
+  { id: "jamaica_w", coord: [-78.8, 18.1] },
+  { id: "jamaica_se", coord: [-76.25, 17.5] },
+  { id: "carib_n_hisp", coord: [-70.2, 17.4] },
+  { id: "carib_central", coord: [-71.5, 14.8] },
+  { id: "carib_e", coord: [-65.2, 14.6] },
+  { id: "barbados_se", coord: [-58.8, 12.9] },
+  { id: "guianas_shelf", coord: [-55.0, 7.6] },
+  { id: "la_guaira_off", coord: [-66.93, 11.05] },
+  { id: "curacao_off", coord: [-68.93, 12.65] },
+  { id: "aruba_off", coord: [-70.4, 12.65] },
+  { id: "maracaibo_mouth", coord: [-71.35, 11.7] },
+  { id: "cartagena_off", coord: [-75.75, 11.15] },
+  { id: "panama_off", coord: [-79.1, 10.35] },
+];
+
+const PLACE_GATEWAYS: Record<string, string[]> = {
+  place_ameland: ["north_sea_ne"],
+  place_texel: ["north_sea_ne", "north_sea_dutch"],
+  place_amsterdam: ["north_sea_dutch", "north_sea_ne"],
+  place_london: ["dover_strait", "north_sea_dutch"],
+  place_le_havre: ["chan_east", "dover_strait"],
+  place_guernsey: ["chan_mid", "st_malo_off"],
+  place_dartmouth: ["chan_mid", "chan_east"],
+  place_plymouth: ["chan_mid", "ushant_nw"],
+  place_biddeford: ["bristol_chan"],
+  place_bristol: ["bristol_chan"],
+  place_st_malo: ["st_malo_off", "chan_mid"],
+  place_nantes: ["nantes_off"],
+  place_rochelle: ["rochelle_off"],
+  place_bordeaux: ["bordeaux_off"],
+  place_seville: ["cadiz_off"],
+  place_cadiz: ["cadiz_off"],
+  place_port_mahon: ["west_med"],
+  place_marseille: ["lion_gulf"],
+  place_south_carolina: ["carolina_off"],
+  place_st_augustine: ["florida_straits_n"],
+  place_havana: ["havana_off", "florida_straits_w"],
+  place_campeche: ["gulf_center"],
+  place_veracruz: ["gulf_center"],
+  place_jamaica: ["jamaica_w", "jamaica_se"],
+  place_port_royal: ["jamaica_se"],
+  place_st_domingo: ["windward_pass", "jamaica_se"],
+  place_santo_domingo: ["carib_n_hisp", "mona_pass"],
+  place_puerto_rico: ["puerto_rico_n", "mona_pass"],
+  place_st_thomas: ["anegada_pass", "puerto_rico_n"],
+  place_st_christopher: ["anegada_pass", "carib_e"],
+  place_nevis: ["anegada_pass", "carib_e"],
+  place_montserrat: ["antilles_e", "carib_e"],
+  place_antigua: ["antilles_e", "carib_e"],
+  place_guadeloupe: ["antilles_e", "carib_e"],
+  place_martinique: ["antilles_e", "carib_e"],
+  place_barbados: ["barbados_se", "antilles_e"],
+  place_suriname: ["guianas_shelf"],
+  place_la_guaira: ["la_guaira_off"],
+  place_venezuela: ["la_guaira_off"],
+  place_caracas: ["la_guaira_off"],
+  place_curacao: ["curacao_off"],
+  place_maracaibo: ["maracaibo_mouth"],
+  place_cartagena: ["cartagena_off"],
+  place_portobelo: ["panama_off"],
+};
+
+const NODE_COORDS = new Map<string, LonLat>(SEA_NODES.map((n) => [n.id, n.coord]));
+const GRAPH = new Map<string, WaypointEdge[]>(SEA_NODES.map((n) => [n.id, []]));
+
+function linkBidirectional(a: string, b: string, factorAB = 1, factorBA = factorAB): void {
+  GRAPH.get(a)?.push({ to: b, costFactor: factorAB });
+  GRAPH.get(b)?.push({ to: a, costFactor: factorBA });
+}
+
+function linkDirected(a: string, b: string, costFactor = 1): void {
+  GRAPH.get(a)?.push({ to: b, costFactor });
+}
+
+// Build maritime topology (zero land intersections between linked sea nodes)
+linkBidirectional("north_sea_ne", "north_sea_dutch");
+linkBidirectional("north_sea_dutch", "dover_strait");
+linkBidirectional("dover_strait", "chan_east");
+linkBidirectional("chan_east", "chan_mid");
+linkBidirectional("chan_mid", "st_malo_off");
+linkBidirectional("chan_mid", "ushant_nw");
+linkBidirectional("st_malo_off", "ushant_nw");
+linkBidirectional("bristol_chan", "ushant_nw");
+linkBidirectional("ushant_nw", "biscay_w");
+linkBidirectional("nantes_off", "biscay_w");
+linkBidirectional("rochelle_off", "biscay_w");
+linkBidirectional("bordeaux_off", "biscay_w");
+linkBidirectional("nantes_off", "rochelle_off");
+linkBidirectional("rochelle_off", "bordeaux_off");
+linkBidirectional("biscay_w", "finisterre_off");
+linkBidirectional("finisterre_off", "lisbon_off");
+linkBidirectional("lisbon_off", "st_vincent_off");
+linkBidirectional("st_vincent_off", "cadiz_off");
+linkBidirectional("cadiz_off", "gibraltar_strait");
+linkBidirectional("gibraltar_strait", "alboran_sea");
+linkBidirectional("alboran_sea", "west_med");
+linkBidirectional("west_med", "lion_gulf");
+
+// Westbound NE Trade-Wind Belt (preferred Europe -> Caribbean)
+linkDirected("ushant_nw", "azores_s", 1.0);
+linkDirected("biscay_w", "azores_s", 1.0);
+linkDirected("finisterre_off", "madeira_w", 0.96);
+linkDirected("lisbon_off", "madeira_w", 0.92);
+linkDirected("st_vincent_off", "madeira_w", 0.88);
+linkDirected("cadiz_off", "madeira_w", 0.88);
+linkDirected("azores_s", "madeira_w", 0.95);
+linkDirected("azores_s", "trade_e", 0.92);
+linkDirected("madeira_w", "canary_w", 0.88);
+linkDirected("canary_w", "trade_e", 0.86);
+linkDirected("trade_e", "trade_w", 0.84);
+linkDirected("trade_w", "antilles_e", 0.84);
+linkDirected("trade_w", "anegada_pass", 0.9);
+linkDirected("trade_w", "barbados_se", 0.9);
+
+// Eastbound Gulf Stream & Westerly Corridor (preferred Caribbean/Americas -> Europe)
+linkDirected("florida_straits_w", "florida_straits_n", 0.82);
+linkDirected("florida_straits_n", "carolina_off", 0.84);
+linkDirected("carolina_off", "bermuda_nw", 0.84);
+linkDirected("bermuda_nw", "azores_w", 0.85);
+linkDirected("anegada_pass", "bermuda_nw", 0.92);
+linkDirected("puerto_rico_n", "bermuda_nw", 0.92);
+linkDirected("caicos_pass", "bermuda_nw", 0.9);
+linkDirected("caicos_pass", "azores_w", 0.9);
+linkDirected("anegada_pass", "azores_w", 0.92);
+linkDirected("antilles_e", "azores_w", 1.02);
+linkDirected("barbados_se", "azores_w", 1.06);
+linkDirected("azores_w", "azores_n", 0.84);
+linkDirected("azores_w", "azores_s", 0.96);
+linkDirected("azores_n", "ushant_nw", 0.88);
+linkDirected("azores_n", "biscay_w", 0.88);
+linkDirected("azores_n", "finisterre_off", 0.92);
+linkDirected("azores_n", "lisbon_off", 0.92);
+linkDirected("azores_s", "st_vincent_off", 0.95);
+linkDirected("azores_s", "cadiz_off", 0.96);
+// Fallback return connections so shortest-path always stays navigable
+linkDirected("barbados_se", "trade_w", 1.35);
+linkDirected("antilles_e", "trade_w", 1.35);
+linkDirected("florida_straits_n", "florida_straits_w", 1.5);
+linkDirected("carolina_off", "florida_straits_n", 1.1);
+linkDirected("bermuda_nw", "caicos_pass", 1.3);
+linkDirected("bermuda_nw", "anegada_pass", 1.3);
+
+// Gulf & Antilles Passages (clearing Cuba, Hispaniola, Jamaica, Puerto Rico)
+linkBidirectional("gulf_center", "yucatan_chan");
+linkBidirectional("gulf_center", "havana_off", 1.08);
+linkBidirectional("havana_off", "florida_straits_w", 0.92);
+linkBidirectional("havana_off", "yucatan_chan", 0.95);
+linkBidirectional("florida_straits_w", "old_bahama_n", 0.92);
+linkBidirectional("old_bahama_n", "caicos_pass", 0.94);
+linkBidirectional("yucatan_chan", "jamaica_w", 0.95);
+linkBidirectional("jamaica_w", "jamaica_se", 0.95);
+linkBidirectional("jamaica_se", "windward_pass", 0.95);
+linkBidirectional("windward_pass", "caicos_pass", 0.95);
+linkBidirectional("caicos_pass", "puerto_rico_n", 0.95);
+linkBidirectional("puerto_rico_n", "anegada_pass", 0.95);
+linkBidirectional("anegada_pass", "antilles_e", 0.95);
+linkBidirectional("anegada_pass", "mona_pass", 0.96);
+linkBidirectional("mona_pass", "puerto_rico_n", 0.96);
+linkBidirectional("mona_pass", "carib_n_hisp", 0.95);
+linkBidirectional("mona_pass", "carib_e", 0.96);
+linkBidirectional("carib_n_hisp", "jamaica_se", 0.95);
+linkBidirectional("carib_n_hisp", "carib_central", 0.95);
+linkBidirectional("jamaica_se", "carib_central", 0.98);
+linkBidirectional("carib_central", "carib_e", 0.95);
+linkBidirectional("carib_e", "antilles_e", 0.95);
+linkBidirectional("antilles_e", "barbados_se", 0.95);
+linkBidirectional("barbados_se", "guianas_shelf", 0.95);
+linkBidirectional("barbados_se", "carib_e", 0.96);
+
+// Southern Caribbean & Tierra Firme
+linkBidirectional("carib_e", "la_guaira_off", 0.95);
+linkBidirectional("antilles_e", "la_guaira_off", 1.02);
+linkBidirectional("barbados_se", "la_guaira_off", 0.98);
+linkBidirectional("la_guaira_off", "curacao_off", 0.92);
+linkBidirectional("curacao_off", "carib_central", 0.94);
+linkBidirectional("curacao_off", "mona_pass", 0.96);
+linkBidirectional("curacao_off", "aruba_off", 0.92);
+linkBidirectional("aruba_off", "maracaibo_mouth", 0.92);
+linkBidirectional("aruba_off", "carib_central", 0.95);
+linkBidirectional("aruba_off", "cartagena_off", 0.95);
+linkBidirectional("cartagena_off", "carib_central", 0.96);
+linkBidirectional("cartagena_off", "jamaica_se", 0.98);
+linkBidirectional("cartagena_off", "jamaica_w", 0.98);
+linkBidirectional("cartagena_off", "panama_off", 0.94);
+linkBidirectional("panama_off", "jamaica_w", 0.98);
+
+function haversineKm(a: LonLat, b: LonLat): number {
+  const toRad = Math.PI / 180;
+  const dLat = (b[1] - a[1]) * toRad;
+  const dLon = (b[0] - a[0]) * toRad;
+  const lat1 = a[1] * toRad;
+  const lat2 = b[1] * toRad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLon / 2) ** 2;
+  return 6371 * 2 * Math.atan2(Math.sqrt(h), Math.sqrt(1 - h));
+}
+
+function nearestGateways(coord: LonLat, count = 2): string[] {
+  return [...SEA_NODES]
+    .sort((a, b) => haversineKm(coord, a.coord) - haversineKm(coord, b.coord))
+    .slice(0, count)
+    .map((n) => n.id);
+}
+
+function findSeaPath(originId: string, originCoord: LonLat, destId: string, destCoord: LonLat): LonLat[] {
+  const startGates = PLACE_GATEWAYS[originId] || nearestGateways(originCoord);
+  const endGates = PLACE_GATEWAYS[destId] || nearestGateways(destCoord);
+  const endSet = new Set(endGates);
+
+  // Short adjacent harbor hop sharing a maritime gateway clears directly
+  if (startGates.some((g) => endSet.has(g))) {
+    const shared = startGates.find((g) => endSet.has(g))!;
+    const gateCoord = NODE_COORDS.get(shared)!;
+    return [originCoord, gateCoord, destCoord];
+  }
+
+  const dist = new Map<string, number>();
+  const prev = new Map<string, string>();
+  const visited = new Set<string>();
+  const queue: string[] = [];
+
+  for (const g of startGates) {
+    const c = haversineKm(originCoord, NODE_COORDS.get(g)!);
+    dist.set(g, c);
+    queue.push(g);
+  }
+
+  let bestGoal: { node: string; total: number } | null = null;
+  while (queue.length > 0) {
+    queue.sort((a, b) => (dist.get(a) ?? Infinity) - (dist.get(b) ?? Infinity));
+    const u = queue.shift()!;
+    if (visited.has(u)) continue;
+    visited.add(u);
+    const uDist = dist.get(u) ?? Infinity;
+    if (bestGoal && uDist > bestGoal.total) break;
+
+    if (endSet.has(u)) {
+      const total = uDist + haversineKm(NODE_COORDS.get(u)!, destCoord);
+      if (!bestGoal || total < bestGoal.total) bestGoal = { node: u, total };
+    }
+
+    const uCoord = NODE_COORDS.get(u)!;
+    for (const edge of GRAPH.get(u) || []) {
+      const vCoord = NODE_COORDS.get(edge.to)!;
+      const alt = uDist + haversineKm(uCoord, vCoord) * (edge.costFactor ?? 1);
+      if (alt < (dist.get(edge.to) ?? Infinity)) {
+        dist.set(edge.to, alt);
+        prev.set(edge.to, u);
+        queue.push(edge.to);
+      }
+    }
+  }
+
+  if (!bestGoal) return [originCoord, destCoord];
+
+  const chain: LonLat[] = [];
+  let cur: string | undefined = bestGoal.node;
+  while (cur) {
+    chain.unshift(NODE_COORDS.get(cur)!);
+    cur = prev.get(cur);
+  }
+  return [originCoord, ...chain, destCoord];
+}
+
+function smoothCatmullRom(points: LonLat[], subdivisions = 4): LonLat[] {
+  if (points.length <= 2) return points;
+  const out: LonLat[] = [points[0]];
+  for (let i = 0; i < points.length - 1; i++) {
+    const p0 = points[Math.max(0, i - 1)];
+    const p1 = points[i];
+    const p2 = points[i + 1];
+    const p3 = points[Math.min(points.length - 1, i + 2)];
+    for (let step = 1; step <= subdivisions; step++) {
+      if (i === points.length - 2 && step === subdivisions) {
+        out.push(points[points.length - 1]);
+        continue;
+      }
+      const t = step / subdivisions;
+      const t2 = t * t;
+      const t3 = t2 * t;
+      const lon =
+        0.5 *
+        (2 * p1[0] +
+          (-p0[0] + p2[0]) * t +
+          (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 +
+          (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3);
+      const lat =
+        0.5 *
+        (2 * p1[1] +
+          (-p0[1] + p2[1]) * t +
+          (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 +
+          (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3);
+      out.push([Number(lon.toFixed(4)), Number(lat.toFixed(4))]);
+    }
+  }
+  // Exact pinning guarantees endpoint coincidence with ports.geojson coordinates
+  out[0] = points[0];
+  out[out.length - 1] = points[points.length - 1];
+  return out;
+}
+
+function stableHash(value: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < value.length; i++) {
+    h ^= value.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function applyLateralCorridorOffset(
+  coords: LonLat[],
+  corridorRank: number,
+  corridorSize: number,
+  microOffset: number,
+  canonicalDirection: boolean,
+): LonLat[] {
+  if (coords.length <= 2) return coords;
+  const centeredIndex = corridorSize > 1 ? corridorRank - (corridorSize - 1) / 2 : 0;
+  const chordKm = haversineKm(coords[0], coords[coords.length - 1]);
+  const bandDeg = chordKm < 450 ? 0.18 : 0.28;
+  const maxOffsetDeg = bandDeg * centeredIndex + microOffset;
+  if (Math.abs(maxOffsetDeg) < 0.01) return coords;
+
+  const first = canonicalDirection ? coords[0] : coords[coords.length - 1];
+  const last = canonicalDirection ? coords[coords.length - 1] : coords[0];
+  const dx = last[0] - first[0];
+  const dy = last[1] - first[1];
+  const len = Math.hypot(dx, dy) || 1;
+  const nx = -dy / len;
+  const ny = dx / len;
+
+  return coords.map((pt, idx) => {
+    if (idx === 0 || idx === coords.length - 1) return pt;
+    const t = idx / (coords.length - 1);
+    const weight = Math.sin(Math.PI * t);
+    return [
+      Number((pt[0] + nx * maxOffsetDeg * weight).toFixed(4)),
+      Number((pt[1] + ny * maxOffsetDeg * weight).toFixed(4)),
+    ];
+  });
+}
+
+/**
+ * Project direct archival endpoint chords (`geometry_kind: "endpoints_only"`, `is_track_observed: false`)
+ * into clean land-avoiding schematic sea lanes or return raw 2-point chords when `"direct_chords"` is chosen.
+ */
+export function projectSeaLaneFeatureCollection(
+  routes: PublishedRouteFeatureCollection,
+  mode: RouteGeometryMode = "sea_lanes",
+): PublishedRouteFeatureCollection {
+  if (mode === "direct_chords") {
+    return {
+      ...routes,
+      features: routes.features.map((f) => ({
+        ...f,
+        properties: {
+          ...f.properties,
+          is_track_observed: false,
+          display_geometry_mode: "direct_chords",
+        } as any,
+      })),
+    };
+  }
+
+  const rawPaths = routes.features.map((f) => {
+    const coords = f.geometry.coordinates;
+    const origin = coords[0];
+    const dest = coords[coords.length - 1];
+    return {
+      feature: f,
+      origin,
+      dest,
+      polyline: findSeaPath(f.properties.origin_place_id, origin, f.properties.destination_place_id, dest),
+    };
+  });
+
+  // Group edges sharing unordered corridor pairs so bidirectional and parallel routes fan cleanly
+  const corridorGroups = new Map<string, string[]>();
+  for (const item of rawPaths) {
+    const pairKey = [item.feature.properties.origin_place_id, item.feature.properties.destination_place_id]
+      .sort()
+      .join("::");
+    const list = corridorGroups.get(pairKey) || [];
+    list.push(item.feature.id);
+    corridorGroups.set(pairKey, list);
+  }
+  for (const list of corridorGroups.values()) list.sort();
+
+  const projected = rawPaths.map(({ feature, polyline }) => {
+    const pairKey = [feature.properties.origin_place_id, feature.properties.destination_place_id].sort().join("::");
+    const group = corridorGroups.get(pairKey) || [feature.id];
+    const rank = group.indexOf(feature.id);
+    const canonicalDirection = feature.properties.origin_place_id < feature.properties.destination_place_id;
+    const microJitter = ((stableHash(feature.id) % 5) - 2) * 0.025;
+    const smooth = smoothCatmullRom(polyline, 4);
+    const dispersed = applyLateralCorridorOffset(
+      smooth,
+      rank,
+      group.length,
+      microJitter,
+      canonicalDirection,
+    );
+
+    return {
+      ...feature,
+      geometry: {
+        ...feature.geometry,
+        coordinates: dispersed,
+      },
+      properties: {
+        ...feature.properties,
+        geometry_kind: "endpoints_only" as const,
+        is_track_observed: false as const,
+        display_geometry_mode: "sea_lanes",
+      } as any,
+    };
+  });
+
+  return {
+    ...routes,
+    features: projected,
+  };
+}

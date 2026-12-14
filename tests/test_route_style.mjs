@@ -22,6 +22,7 @@ assert.equal(allFocus.inFocusCondition, true);
 const defaultStyle = buildRoutePaintStyle({ selection: null, ...allFocus });
 assert.equal(defaultStyle.lineColor, "#694d38");
 assert.deepEqual(defaultStyle.lineOpacity, ["case", true, 0.34, 0.04]);
+assert.equal(defaultStyle.directionOpacity, 0, "default map at rest hides route direction chevrons");
 
 // 2. Combined period + commodity filter uses constituent tokens (no cross-voyage false match)
 const combined = buildRouteFocusConditions({ id: "1702-1712", startYear: 1702, endYear: 1712 }, { id: "indigo" });
@@ -35,6 +36,7 @@ assert.ok(!JSON.stringify(combined.inFocusCondition).includes("member_years"), "
 // 3. Port and Event -> Port highlight origin/destination endpoints
 const portStyle = buildRoutePaintStyle({ selection: { kind: "port", id: "place_havana" }, ...allFocus });
 assert.ok(JSON.stringify(portStyle.lineOpacity).includes("place_havana"));
+assert.ok(JSON.stringify(portStyle.directionOpacity).includes("0.85"));
 const eventStyle = buildRoutePaintStyle({
   selection: { kind: "event", id: "ev_1692" },
   eventPlaceId: "place_port_royal",
@@ -54,6 +56,7 @@ for (const [kind, id, field] of [
   assert.ok(serialized.includes(id), `${kind} highlight should include ${id}`);
   assert.ok(serialized.includes(field), `${kind} highlight should target ${field}`);
   assert.ok(serialized.includes("#c85a32"), `${kind} highlight should accent #c85a32`);
+  assert.ok(JSON.stringify(st.directionOpacity).includes("0.88"), `${kind} highlight reveals midpoint chevrons`);
 }
 
 console.log("Route paint policy: focus conditions, port/event endpoints, and vessel/person/convoy/voyage highlights passed.");
