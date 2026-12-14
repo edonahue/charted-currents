@@ -39,6 +39,13 @@ assert.ok(repeated, "corpus should exercise a vessel in multiple route groups");
 assert.deepEqual(selectionCoordinates({ kind: "ship", id: repeated[0] }, null, routes), repeated[1]);
 assert.deepEqual(selectionCoordinates(null, null, routes), []);
 
+const multiEdgeConvoyRoutes = routes.features.filter((r) => (r.properties.constituent_convoy_ids || []).includes("convoy_crespo_flota_141"));
+assert.ok(multiEdgeConvoyRoutes.length >= 2, "Galeones de 1684 convoy should span multiple display edges");
+assert.deepEqual(
+  selectionCoordinates({ kind: "convoy", id: "convoy_crespo_flota_141" }, null, routes),
+  multiEdgeConvoyRoutes.flatMap((r) => r.geometry.coordinates),
+);
+
 const calls = [];
 const map = {
   getContainer: () => ({ getBoundingClientRect: () => ({ width: 1000, height: 700 }) }),

@@ -8,11 +8,13 @@ import AtlasSearch from "../components/exploration/AtlasSearch.astro";
 import entitiesJson from "../../public/data/entities.json";
 import eventsJson from "../../public/data/events.json";
 
+const featuredGaleones1684 = (entitiesJson.convoys || []).find((c) => c.id === "convoy_crespo_flota_141");
 const featuredRecords = [
-  { kind: "port", record: entitiesJson.places.find((place) => place.id === "place_port_royal") },
-  { kind: "ship", record: entitiesJson.ships.find((ship) => ship.id === "ship_richard_and_sarah_1705") },
-  { kind: "port", record: entitiesJson.places.find((place) => place.id === "place_cadiz") },
-].filter((entry) => entry.record);
+  { kind: "port", id: "place_port_royal", label: entitiesJson.places.find((place) => place.id === "place_port_royal")?.canonical_name },
+  { kind: "ship", id: "ship_richard_and_sarah_1705", label: entitiesJson.ships.find((ship) => ship.id === "ship_richard_and_sarah_1705")?.canonical_name },
+  { kind: "convoy", id: "convoy_crespo_flota_141", label: featuredGaleones1684 ? `${featuredGaleones1684.canonical_title} (Convoy)` : undefined },
+  { kind: "port", id: "place_cadiz", label: entitiesJson.places.find((place) => place.id === "place_cadiz")?.canonical_name },
+].filter((entry): entry is { kind: string; id: string; label: string } => Boolean(entry.label));
 
 const rawEvents = Array.isArray(eventsJson) ? eventsJson : eventsJson.events || [];
 const corpusYears: number[] = [];
@@ -48,8 +50,8 @@ const corpusMaxYear = corpusYears.length ? Math.max(...corpusYears) : 1729;
         <details class="app-discovery__suggestions">
           <summary>Explore records</summary>
           <nav aria-label="Explore published records">
-            {featuredRecords.map(({ kind, record }) => record && (
-              <a href={`?select=${encodeURIComponent(`${kind}:${record.id}`)}`} data-discovery-kind={kind} data-discovery-id={record.id}>{record.canonical_name}</a>
+            {featuredRecords.map(({ kind, id, label }) => (
+              <a href={`?select=${encodeURIComponent(`${kind}:${id}`)}`} data-discovery-kind={kind} data-discovery-id={id}>{label}</a>
             ))}
           </nav>
         </details>

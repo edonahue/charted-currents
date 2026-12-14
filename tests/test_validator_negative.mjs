@@ -485,5 +485,28 @@ function createTempDataCopy() {
   fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
+// Test 37: Coercing carrier_classification (FLOTA 189 Barco Holandés) with synthetic commander_display or into entities.convoys fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const entities = JSON.parse(fs.readFileSync(path.join(tmpDir, "entities.json"), "utf8"));
+  const occ = entities.ship_occurrences.find((o) => o.id === "occ_ship_crespo_4493");
+  occ.fleet_convoy.commander_display = "Dutch Carrier Context";
+  fs.writeFileSync(path.join(tmpDir, "entities.json"), JSON.stringify(entities));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when carrier_classification coerces synthetic commander_display");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// Test 38: Convoy referencing nonexistent vessel_id or dataset_linked_navio_row_count < vessel_ids.length fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const entities = JSON.parse(fs.readFileSync(path.join(tmpDir, "entities.json"), "utf8"));
+  entities.convoys[0].vessel_ids.push("ship_nonexistent_ghost");
+  fs.writeFileSync(path.join(tmpDir, "entities.json"), JSON.stringify(entities));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when convoy references nonexistent constituent vessel_id");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
 console.log(`\nNegative Test Summary: ${passedTests} passed, ${failedTests} failed.`);
 process.exit(failedTests > 0 ? 1 : 0);

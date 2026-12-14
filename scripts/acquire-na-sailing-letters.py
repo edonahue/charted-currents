@@ -6,11 +6,14 @@ Verifies archival metadata, EAD components, and METS digital object manifests fr
 Nationaal Archief, Den Haag:
 Archive 2.22.24 (High Court of Admiralty: Prize Papers / Sailing Letters).
 
-Covers all 7 pinned components (Packet 9 + Packet 14):
+Covers all 13 pinned components (Packet 9 + Packet 14 + Packet 29):
 - HCA 32-11.380, HCA 32-11.391 (Nostra Seniora Concepcion y St Joseph, 1666)
 - HCA 32-8B.58 (Endeavour, 1674), HCA 32-9.46 (Nevis Adventure, 1672),
   HCA 32-10.13 (St Peter, 1664), HCA 32-8A.44 (Elizabeth, 1655),
   HCA 32-10.112 (Mary, 1665)
+- HCA 32-10.192 (Inclination, 1665), HCA 32-12.417 (St Peter, Seville, 1666),
+  HCA 32-9.74 (Mariana, 1673), HCA 32-9.116 (St Michael, 1674),
+  HCA 32-1827.71 (Greyhound / Levrier, 1693), HCA 32-1827.8 (Aimable, 1695)
 
 Note: Full facsimile document scans are subject to Nationaal Archief non-commercial
 licensing restrictions and are accessed via official persistent handles; scans are
@@ -73,6 +76,42 @@ EXPECTED_COMPONENTS = {
         "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e00d-094f-e053-09f0900ae341",
         "scan_count": 3,
         "title_keyword": "Mary",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-10.192": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e05c-094f-e053-09f0900ae341",
+        "scan_count": 4,
+        "title_keyword": "Inclination",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-12.417": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e144-094f-e053-09f0900ae341",
+        "scan_count": 9,
+        "title_keyword": "St Peter",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-9.74": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-df6d-094f-e053-09f0900ae341",
+        "scan_count": 11,
+        "title_keyword": "Mariana",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-9.116": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-df97-094f-e053-09f0900ae341",
+        "scan_count": 9,
+        "title_keyword": "St Michael",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-1827.71": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e395-094f-e053-09f0900ae341",
+        "scan_count": 5,
+        "title_keyword": "Greyhound (Levrier)",
+        "forbidden_keyword": "Seniiora",
+    },
+    "HCA32-1827.8": {
+        "persistent_handle": "http://hdl.handle.net/10648/aa19a57e-e356-094f-e053-09f0900ae341",
+        "scan_count": 7,
+        "title_keyword": "Aimable",
         "forbidden_keyword": "Seniiora",
     },
 }
@@ -171,6 +210,20 @@ def verify_acquisition() -> bool:
     assert compute_sha256(p14_ead_file) == meta.get("local_packet14_ead_components_sha256"), (
         "Packet 14 EAD SHA mismatch"
     )
+
+    # Packet 29 EAD excerpt verification
+    p29_ead_file = os.path.join(ACQUISITION_DIR, meta.get("local_packet29_ead_components_file", ""))
+    assert os.path.exists(p29_ead_file), f"Packet 29 EAD file missing: {p29_ead_file}"
+    assert compute_sha256(p29_ead_file) == meta.get("local_packet29_ead_components_sha256"), (
+        "Packet 29 EAD SHA mismatch"
+    )
+
+    # Ensure zero scan images (.tif, .jpg, .png, .jp2, .webp) exist in acquisition dir
+    forbidden_exts = (".tif", ".tiff", ".jpg", ".jpeg", ".png", ".jp2", ".webp")
+    for fname in os.listdir(ACQUISITION_DIR):
+        assert not fname.lower().endswith(forbidden_exts), (
+            f"Forbidden hosted scan file found in acquisition dir: {fname}"
+        )
 
     print(f"[PASS] Nationaal Archief 2.22.24 acquisition verified successfully:")
     print(f"       - Archive: {meta['archive_id']} ({meta['archive_title']})")

@@ -25,7 +25,7 @@ export type PublishedSelectionIds = Record<EntityKind, string[]>;
 
 /** A small build-time index, derived from the published inspector inputs. */
 export function publishedSelectionIds(
-  entities: Pick<PublishedEntities, "ships" | "places" | "persons">,
+  entities: Pick<PublishedEntities, "ships" | "places" | "persons" | "convoys">,
   events: PublishedEvent[],
   routes: PublishedRouteFeatureCollection,
 ): PublishedSelectionIds {
@@ -33,6 +33,7 @@ export function publishedSelectionIds(
     ship: entities.ships.map(({ id }) => id),
     port: entities.places.map(({ id }) => id),
     person: (entities.persons || []).map(({ id }) => id),
+    convoy: (entities.convoys || []).map(({ id }) => id),
     event: events.map(({ id }) => id),
     voyage: [...new Set(routes.features.flatMap(({ properties }) =>
       [properties.id, properties.route_group_id].filter((id): id is string => Boolean(id))))],
@@ -46,7 +47,7 @@ export function selectionValidatorFromIds(index: PublishedSelectionIds): Selecti
 
 /** Validate against the same published IDs the inspector can actually render. */
 export function publishedSelectionValidator(
-  entities: Pick<PublishedEntities, "ships" | "places" | "persons">,
+  entities: Pick<PublishedEntities, "ships" | "places" | "persons" | "convoys">,
   events: PublishedEvent[],
   routes: PublishedRouteFeatureCollection,
 ): SelectionValidator {

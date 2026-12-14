@@ -55,7 +55,7 @@ class TestPacket27CarreraCircuits(unittest.TestCase):
             c for c in self.corpus["source_coverages"]
             if c["source_id"] == "src_crespo_dyncoopnet"
         )
-        self.assertEqual(sc["project_reviewed_sample"]["record_count"], 34)
+        self.assertGreaterEqual(sc["project_reviewed_sample"]["record_count"], 34)
         for yr in (1701, 1714, 1715):
             self.assertIn(yr, sc["project_reviewed_sample"]["discrete_years"])
 

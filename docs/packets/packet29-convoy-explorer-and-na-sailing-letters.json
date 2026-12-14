@@ -1,0 +1,55 @@
+{
+  "packet": 29,
+  "title": "First-Class Fleet & Convoy Explorer (CORR-20261206-02) + Deeper Nationaal Archief 2.22.24 Spanish/French Atlantic & Nine Years' War Prize Threads",
+  "status": "review_pending",
+  "base_commit": "96d3e53799152f9fd78e158962b659cdb5bd7d43",
+  "working_branch": "packet29-convoy-explorer-and-na-sailing-letters",
+  "objective": "Expand direct archival Nationaal Archief 2.22.24 (Sailing Letters / TNA HCA 32 Prize Papers) coverage with 6 SHA-256-pinned EAD/METS threads across Seville, La Rochelle, Le Havre, Bordeaux, Nantes, and Saint-Malo (1665–1695, metadata_only, zero local scans), promote 5 sister Carrera de Indias vessels (5915, 6098, 6158, 6583, 6629) from pinned CrespoDynCoopNetDATASETS.mdb, separate genuine commanded historical convoys from dataset carrier classifications (CORR-20261206-02 on FLOTA 189 Barco Holandés and withholding contradictory FK row 7488), compile 7 first-class convoys entities into corpus 2.1.0, and ship an end-to-end Fleet & Convoy Explorer across navigation URLs, AtlasSearch, EntityInspector, SourceDrawer, and MapViewport.",
+  "acceptance": [
+    {
+      "id": "P29-A01",
+      "requirement": "6 new Nationaal Archief 2.22.24 METS manifests (HCA32-10.192, HCA32-12.417, HCA32-9.74, HCA32-9.116, HCA32-1827.71, HCA32-1827.8) and the Packet 29 CC0 EAD excerpt are pinned with verified SHA-256 checksums, physical scan counts, and persistent hdl.handle.net links, with zero hosted scan images.",
+      "proof_class": "source",
+      "required_command": "npm run data:verify-na-acquisition"
+    },
+    {
+      "id": "P29-A02",
+      "requirement": "All 6 new NA prize threads and 5 Crespo sister convoy vessels (5915, 6098, 6158, 6583, 6629) are extracted via their source adapters, evaluated via ship_rubric.py (keeping Seville St Peter 1666 separate from Amsterdam St Peter 1664), and promoted into corpus 2.1.0 (91 ships, 57 persons, 7 convoys, 79 routes, 46 display edges).",
+      "proof_class": "source",
+      "required_command": "npm run data:build && npm run data:validate && npm run data:test && npm run data:test-negative"
+    },
+    {
+      "id": "P29-A03",
+      "requirement": "Only genuine commanded historical convoys compile into entities.convoys (7 Carrera convoys, 1650–1706); Crespo FLOTAS 189 ('Barco Holandés') is reclassified to convoy_kind='carrier_classification' (CORR-20261206-02) without coerced commander/route strings, and upstream contradictory FK row 7488 (1675 vs FLOTA 153 1664) is withheld from entities.convoys.",
+      "proof_class": "structural",
+      "required_command": "PYTHONPATH=. python3 -m unittest tests/test_packet29_convoys_and_na.py -v"
+    },
+    {
+      "id": "P29-A04",
+      "requirement": "First-class Fleet & Convoy Explorer supports ?select=convoy:<id> deep links, AtlasSearch indexing ('Convoy'), Convoy Inspector ([data-view-convoy]), Ship ↔ Convoy ↔ Port pivoting, MapLibre multi-route convoy highlighting & camera bounds, negative carrier_classification gating, and zero axe-core or layout collisions across required viewports.",
+      "proof_class": "behavioral",
+      "required_command": "npm run preflight && npm run test:interaction && npm run test:cartographic && npm run verify && npm run review:behavioral && npm run review:navigation && npm run review:quality && npm run review:spatial"
+    }
+  ],
+  "non_goals": [
+    "No download or local hosting of Nationaal Archief non-commercial scan images.",
+    "No fabricated voyage destinations or routes for origin-only Nationaal Archief finding-aid entries.",
+    "No promotion of dataset carrier/dispatch categories (Barco Holandés, Registro Suelto, Barco Británico, Naos Sueltas, Aviso) as historical sailing convoys."
+  ],
+  "required_commands": [
+    "npm run preflight",
+    "npm run data:verify-na-acquisition",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:quality",
+    "npm run review:spatial",
+    "npm run packet:report"
+  ]
+}

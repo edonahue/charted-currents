@@ -65,7 +65,7 @@ class TestNASailingLettersAdapter(unittest.TestCase):
         candidates = NASailingLettersAdapter.load_and_transform_candidates(
             DEFAULT_SOURCE_ROWS_PATH
         )
-        self.assertEqual(len(candidates), 7)
+        self.assertEqual(len(candidates), 13)
 
         by_unitid = {c["raw_record"]["unitid"]: c for c in candidates}
         expected_origins = {
@@ -76,6 +76,12 @@ class TestNASailingLettersAdapter(unittest.TestCase):
             "HCA32-10.13": "place_amsterdam",
             "HCA32-8A.44": "place_plymouth",
             "HCA32-10.112": "place_nantes",
+            "HCA32-10.192": "place_rochelle",
+            "HCA32-12.417": "place_seville",
+            "HCA32-9.74": "place_le_havre",
+            "HCA32-9.116": "place_bordeaux",
+            "HCA32-1827.71": "place_nantes",
+            "HCA32-1827.8": "place_st_malo",
         }
         for unitid, expected_origin in expected_origins.items():
             self.assertIn(unitid, by_unitid)

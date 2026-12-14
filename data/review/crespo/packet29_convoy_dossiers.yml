@@ -1,0 +1,177 @@
+# Packet 29 — Class C Convoy Membership Audit & Class D Sister-Vessel Resolution Dossiers
+# Audits all published CrespoDynCoopNet TODOSNAVIOS occurrences against pinned FLOTAS rows
+# in data/raw/crespo/CrespoDynCoopNetDATASETS.mdb and data/candidates/crespo/flotas_rows.json.
+
+packet: packet29-convoy-explorer-and-na-sailing-letters
+source_fixture: data/candidates/crespo/packet29_convoy_source_rows.json
+flotas_fixture: data/candidates/crespo/flotas_rows.json
+rubric_module: data/pipeline/resolution/ship_rubric.py
+
+convoy_classifications:
+  historical_convoys_promoted:
+    - convoy_id: convoy_crespo_flota_127
+      native_fleet_id: 127
+      canonical_title: "Galeones a Tierra Firme (1650)"
+      raw_flota_field: "Galeones a Tierra Firme (Juan Echeverri)"
+      commander: "Juan Echeverri"
+      year_raw: "1650"
+      dataset_linked_navio_row_count: 15
+      published_navio_ids: [5921, 5915]
+    - convoy_id: convoy_crespo_flota_159
+      native_fleet_id: 159
+      canonical_title: "Flota de 1673"
+      raw_flota_field: "Flota a Nueva España (Pedro Corbet o Corbetta)"
+      commander: "Pedro Corbet o Corbetta"
+      year_raw: "1672-1673"
+      dataset_linked_navio_row_count: 24
+      published_navio_ids: [6431]
+    - convoy_id: convoy_crespo_flota_138
+      native_fleet_id: 138
+      canonical_title: "Galeones a Tierra Firme (1674–1675)"
+      raw_flota_field: "Galones a Tierra Fime (Diego de Ibarra)"
+      commander: "Diego de Ibarra"
+      year_raw: "1674-1675"
+      dataset_linked_navio_row_count: 12
+      published_navio_ids: [6087]
+    - convoy_id: convoy_crespo_flota_139
+      native_fleet_id: 139
+      canonical_title: "Galeones de 1678"
+      raw_flota_field: "Galeones a tierra Firme (Enrique Enríquez Guzmán)"
+      commander: "Enrique Enríquez Guzmán"
+      year_raw: "1678"
+      dataset_linked_navio_row_count: 29
+      published_navio_ids: [6100, 6098]
+    - convoy_id: convoy_crespo_flota_141
+      native_fleet_id: 141
+      canonical_title: "Galeones de 1684"
+      raw_flota_field: "Galeones a Tierra Firme (Gonzalo Chacón Medina y Salazar)"
+      commander: "Gonzalo Chacón Medina y Salazar"
+      year_raw: "1684"
+      dataset_linked_navio_row_count: 25
+      published_navio_ids: [6156, 6158]
+    - convoy_id: convoy_crespo_flota_168
+      native_fleet_id: 168
+      canonical_title: "Flota? de 1695"
+      raw_flota_field: "Flota a Nueva España (Ignacio de Barrios Leal)"
+      commander: "Ignacio de Barrios Leal"
+      year_raw: "1695"
+      dataset_linked_navio_row_count: 24
+      published_navio_ids: [6587, 6583]
+    - convoy_id: convoy_crespo_flota_4
+      native_fleet_id: 4
+      canonical_title: "Flota a Nueva España de 1706"
+      raw_flota_field: "Flota (Diego Fernández Santillán)"
+      commander: "Diego Fernández Santillán"
+      year_raw: "1706"
+      dataset_linked_navio_row_count: 14
+      published_navio_ids: [6627, 6629]
+
+  excluded_upstream_fk_contradictions:
+    - navio_id: 7488
+      occurrence_id: occ_crespo_7488
+      raw_vessel_name: "El Santo Cristo del Buen Viaje"
+      recorded_year: 1675
+      fuente: "A.G.I.: CONTRATACION, 1227, N.10"
+      upstream_flotas_conocidas_fk: 153
+      flota_153_title: "Flota de 1664"
+      flota_153_year: "1664"
+      flota_153_fuente: "A.G.I.: Contratación, 1208"
+      decision: withhold_convoy_join
+      rationale: >-
+        Upstream Crespo TODOSNAVIOS row 7488 carries FLOTAS CONOCIDAS = 153 (Flota de 1664,
+        Contratación 1208), contradicting the row's own AÑO = 1675 and archival legajo
+        AGI Contratación 1227, N.10. Per docs/SCHOLARLY_INTEGRITY.md, this contradictory FK
+        is withheld rather than falsely placing a 1675 voyage into a 1664 convoy.
+
+  dataset_carrier_or_dispatch_classifications_excluded_from_convoys:
+    - native_fleet_id: 189
+      raw_flota_field: "Barco Holandés"
+      dataset_linked_navio_row_count: 2221
+      convoy_kind: carrier_classification
+      decision: reclassify_from_coerced_convoy_fields_CORR_20261206_02
+      rationale: >-
+        Crespo FLOTAS ID 189 ('Barco Holandés', 2,221 linked rows across 17th–18th centuries)
+        is a dataset carrier-nationality bucket, not a historical convoy sailing in company.
+        Reclassified with convoy_kind='carrier_classification' (CORR-20261206-02) and strictly
+        excluded from entities.convoys.
+    - native_fleet_ids: [82, 174, 175, 183, 203, 204, 206]
+      labels:
+        - "82: Barco Británico"
+        - "174: Registro Suelto"
+        - "175: Registro Suelto Ilegal"
+        - "183: Registro Negrero (Bargo Negrero)"
+        - "203: Naos Sueltas - Portobelo"
+        - "204: Naos Sueltas - Nueva España"
+        - "206: Aviso del Consulado"
+      decision: exclude_from_historical_convoys
+      rationale: >-
+        All seven are unconvoyed dispatch categories ('Registro Suelto', 'Naos Sueltas',
+        'Aviso') or carrier/trade typologies rather than commanded convoys sailing together.
+
+sister_vessel_decisions:
+  - candidate_id: occ_crespo_5915
+    navio_id: 5915
+    raw_vessel_name: "Nuestra Señora de la O"
+    recorded_year: 1650
+    recorded_master: "López de Noroña"
+    route: "place_cadiz -> place_jamaica"
+    convoy_id: convoy_crespo_flota_127
+    proposed_canonical_ship_id: ship_crespo_5915
+    proposed_canonical_person_id: person_lopez_de_norona_1650
+    proposed_resolution_state: distinct_occurrence
+    rationale: >-
+      Zero exact-name vessel or master collisions across 83 existing occurrences. Adds pre-1655
+      Spanish Jamaica Carrera register voyage (AGI Contratación 1197, N. 12) in Juan Echeverri's
+      1650 Galeones a Tierra Firme alongside occ_crespo_5921.
+  - candidate_id: occ_crespo_6098
+    navio_id: 6098
+    raw_vessel_name: "Nuestra Señora del Pópulo, San Antonio y el Espiritu Santo"
+    recorded_year: 1678
+    recorded_master: "Martín de Goicoechea"
+    route: "place_cadiz -> place_maracaibo"
+    convoy_id: convoy_crespo_flota_139
+    proposed_canonical_ship_id: ship_crespo_6098
+    proposed_canonical_person_id: person_martin_de_goicoechea_1678
+    proposed_resolution_state: distinct_occurrence
+    rationale: >-
+      Zero exact-name vessel or master collisions. Pairs with occ_crespo_6100 (Cádiz→Portobelo)
+      in Enrique Enríquez Guzmán's Galeones de 1678 (AGI Contratación 1231, N. 3).
+  - candidate_id: occ_crespo_6158
+    navio_id: 6158
+    raw_vessel_name: "Nuestra Señora del Carmen y las Animas"
+    recorded_year: 1684
+    recorded_master: "Francisco Franco"
+    route: "place_cadiz -> place_maracaibo"
+    convoy_id: convoy_crespo_flota_141
+    proposed_canonical_ship_id: ship_crespo_6158
+    proposed_canonical_person_id: person_francisco_franco_1684
+    proposed_resolution_state: distinct_occurrence
+    rationale: >-
+      Zero exact-name vessel or master collisions. Pairs with occ_crespo_6156 (Cádiz→La Habana)
+      in Gonzalo Chacón Medina y Salazar's Galeones de 1684 (AGI Contratación 1240, N.4).
+  - candidate_id: occ_crespo_6583
+    navio_id: 6583
+    raw_vessel_name: "Nuestra Señora del Rosario, San Antonio y San Diego"
+    recorded_year: 1695
+    recorded_master: "Juan Alonso Fernández de Chaves"
+    route: "place_cadiz -> place_puerto_rico"
+    convoy_id: convoy_crespo_flota_168
+    proposed_canonical_ship_id: ship_crespo_6583
+    proposed_canonical_person_id: person_juan_alonso_fernandez_de_chaves_1695
+    proposed_resolution_state: distinct_occurrence
+    rationale: >-
+      Zero exact-name vessel or master collisions. Pairs with occ_crespo_6587 (Cádiz→La Habana)
+      in Ignacio de Barrios Leal's Flota? de 1695 (AGI Contratación 1255, N.3).
+  - candidate_id: occ_crespo_6629
+    navio_id: 6629
+    raw_vessel_name: "Nuestra Señora de la Piedad y Señor Santiago"
+    recorded_year: 1706
+    recorded_master: "Martín Antonio Fernández"
+    route: "place_cadiz -> place_campeche"
+    convoy_id: convoy_crespo_flota_4
+    proposed_canonical_ship_id: ship_crespo_6629
+    proposed_canonical_person_id: person_martin_antonio_fernandez_1706
+    proposed_resolution_state: distinct_occurrence
+    rationale: >-
+      Zero exact-name vessel or master collisions. Pairs with occ_crespo_6627 (Cádiz→La Habana)
+      in Diego Fernández Santillán's Flota a Nueva España de 1706 (AGI Contratación 1266, N.7).

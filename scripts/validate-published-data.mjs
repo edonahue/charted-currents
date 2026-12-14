@@ -238,17 +238,29 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
     // Validate structured fleet convoy context if present
     if (occ.fleet_convoy) {
       const fc = occ.fleet_convoy;
+      const cKind = fc.convoy_kind || "historical_convoy";
+      assert(
+        cKind === "historical_convoy" || cKind === "carrier_classification",
+        `Ship occurrence ${occ.id} fleet_convoy has invalid convoy_kind: ${fc.convoy_kind}`
+      );
       assert(typeof fc.native_fleet_id === "number", `Ship occurrence ${occ.id} fleet_convoy missing native_fleet_id`);
       assert(sourceRecordIds.has(fc.source_record_id), `Ship occurrence ${occ.id} fleet_convoy references nonexistent source_record_id ${fc.source_record_id}`);
       assert(Array.isArray(fc.assertion_ids) && fc.assertion_ids.length > 0, `Ship occurrence ${occ.id} fleet_convoy missing assertion_ids`);
       for (const astId of fc.assertion_ids || []) {
         assert(assertionIds.has(astId), `Ship occurrence ${occ.id} fleet_convoy references nonexistent assertion ${astId}`);
       }
-      assert(typeof fc.fleet_title === "string", `Ship occurrence ${occ.id} fleet_convoy missing fleet_title`);
-      assert(typeof fc.commander_display === "string", `Ship occurrence ${occ.id} fleet_convoy missing commander_display`);
-      assert(typeof fc.fleet_origin === "string", `Ship occurrence ${occ.id} fleet_convoy missing fleet_origin`);
-      assert(typeof fc.fleet_destination === "string", `Ship occurrence ${occ.id} fleet_convoy missing fleet_destination`);
-      assert(typeof fc.year === "number", `Ship occurrence ${occ.id} fleet_convoy missing year`);
+      assert(typeof fc.fleet_title === "string" && fc.fleet_title.length > 0, `Ship occurrence ${occ.id} fleet_convoy missing fleet_title`);
+      if (cKind === "historical_convoy") {
+        assert(typeof fc.convoy_id === "string" && fc.convoy_id.length > 0, `Ship occurrence ${occ.id} historical_convoy missing convoy_id`);
+        assert(typeof fc.commander_display === "string" && fc.commander_display.length > 0, `Ship occurrence ${occ.id} fleet_convoy missing commander_display`);
+        assert(typeof fc.fleet_origin === "string" && fc.fleet_origin.length > 0, `Ship occurrence ${occ.id} fleet_convoy missing fleet_origin`);
+        assert(typeof fc.fleet_destination === "string" && fc.fleet_destination.length > 0, `Ship occurrence ${occ.id} fleet_convoy missing fleet_destination`);
+        assert(typeof fc.year === "number", `Ship occurrence ${occ.id} fleet_convoy missing year`);
+      } else {
+        assert(!fc.convoy_id, `Ship occurrence ${occ.id} carrier_classification must not reference historical convoy_id`);
+        assert(!fc.commander_display, `Ship occurrence ${occ.id} carrier_classification must not coerce synthetic commander_display`);
+        assert(!fc.fleet_origin && !fc.fleet_destination, `Ship occurrence ${occ.id} carrier_classification must not coerce fleet_origin/fleet_destination`);
+      }
     }
   }
 
@@ -353,6 +365,56 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
       assert(sourceRecordIds.has(srId), `Person ${p.id} references nonexistent source_record_id ${srId}`);
     }
     validateAttestations("Person", p.id, p.attestations);
+  }
+
+  const convoyIds = new Set();
+  for (const c of entities.convoys || []) {
+    assert(typeof c.id === "string" && c.id.length > 0, "Convoy missing id");
+    assert(!convoyIds.has(c.id), `Duplicate convoy ID: ${c.id}`);
+    convoyIds.add(c.id);
+    assert(typeof c.native_fleet_id === "number" && c.native_fleet_id !== 189, `Convoy ${c.id} invalid or carrier-classification native_fleet_id: ${c.native_fleet_id}`);
+    assert(typeof c.canonical_title === "string" && c.canonical_title.length > 0, `Convoy ${c.id} missing canonical_title`);
+    assert(!c.canonical_title.toLowerCase().includes("barco holand") && !c.canonical_title.toLowerCase().includes("registro suelto"), `Convoy ${c.id} conflates carrier/dispatch bucket with historical convoy`);
+    assert(typeof c.raw_compound_description === "string" && c.raw_compound_description.length > 0, `Convoy ${c.id} missing raw_compound_description`);
+    assert(typeof c.commander_display === "string" && c.commander_display.length > 0, `Convoy ${c.id} missing commander_display`);
+    assert(typeof c.fleet_origin === "string" && c.fleet_origin.length > 0, `Convoy ${c.id} missing fleet_origin`);
+    assert(typeof c.fleet_destination === "string" && c.fleet_destination.length > 0, `Convoy ${c.id} missing fleet_destination`);
+    if (c.origin_place_id != null) {
+      assert(placeIds.has(c.origin_place_id), `Convoy ${c.id} references nonexistent origin_place_id ${c.origin_place_id}`);
+    }
+    if (c.destination_place_id != null) {
+      assert(placeIds.has(c.destination_place_id), `Convoy ${c.id} references nonexistent destination_place_id ${c.destination_place_id}`);
+    }
+    assert(typeof c.year === "number" && c.year >= 1650 && c.year <= 1730, `Convoy ${c.id} year out of scope: ${c.year}`);
+    assert(typeof c.start_year === "number" && typeof c.end_year === "number" && c.end_year >= c.start_year, `Convoy ${c.id} invalid start_year/end_year`);
+    assert(c.evidence_state === "documented", `Convoy ${c.id} invalid evidence_state: ${c.evidence_state}`);
+    assert(sourceIds.has(c.source_id), `Convoy ${c.id} references nonexistent source_id ${c.source_id}`);
+    assert(sourceRecordIds.has(c.source_record_id), `Convoy ${c.id} references nonexistent source_record_id ${c.source_record_id}`);
+    assert(Array.isArray(c.assertion_ids) && c.assertion_ids.length > 0, `Convoy ${c.id} missing assertion_ids`);
+    for (const astId of c.assertion_ids || []) {
+      assert(assertionIds.has(astId), `Convoy ${c.id} references nonexistent assertion ${astId}`);
+    }
+    assert(Array.isArray(c.ship_occurrence_ids) && c.ship_occurrence_ids.length > 0, `Convoy ${c.id} must link at least one ship_occurrence`);
+    for (const oid of c.ship_occurrence_ids || []) {
+      assert(shipOccIds.has(oid), `Convoy ${c.id} references nonexistent ship_occurrence_id ${oid}`);
+    }
+    assert(Array.isArray(c.vessel_ids) && c.vessel_ids.length > 0, `Convoy ${c.id} must link at least one canonical vessel`);
+    for (const vid of c.vessel_ids || []) {
+      assert(shipIds.has(vid), `Convoy ${c.id} references nonexistent vessel_id ${vid}`);
+    }
+    assert(
+      typeof c.dataset_linked_navio_row_count === "number" && c.dataset_linked_navio_row_count >= c.vessel_ids.length,
+      `Convoy ${c.id} dataset_linked_navio_row_count (${c.dataset_linked_navio_row_count}) < published vessel_ids (${c.vessel_ids.length})`
+    );
+    for (const fct of c.commodity_facets || []) {
+      assert(VALID_COMMODITY_FACETS.has(fct), `Convoy ${c.id} has invalid commodity_facet: ${fct}`);
+    }
+  }
+  for (const occ of entities.ship_occurrences || []) {
+    const fc = occ.fleet_convoy;
+    if (fc && (fc.convoy_kind || "historical_convoy") === "historical_convoy") {
+      assert(convoyIds.has(fc.convoy_id), `Ship occurrence ${occ.id} references nonexistent convoy_id ${fc.convoy_id}`);
+    }
   }
 
   for (const edge of entities.entity_resolution_edges || []) {
@@ -629,6 +691,9 @@ export function validatePublishedData(dataDir = targetDir, isSilent = false) {
   assert(manifest.counts.assertions === sourcesData.assertions.length, "Manifest assertions count mismatch");
   assert(manifest.counts.goods_occurrences === (entities.goods_occurrences || []).length, "Manifest goods_occurrences count mismatch");
   assert(manifest.counts.ships === entities.ships.length, "Manifest ships count mismatch");
+  if (typeof manifest.counts.convoys === "number") {
+    assert(manifest.counts.convoys === (entities.convoys || []).length, "Manifest convoys count mismatch");
+  }
   assert(manifest.counts.routes === archivalRoutes.length, "Manifest routes count mismatch");
   assert(manifest.counts.display_edges === routes.features.length, "Manifest display_edges count mismatch");
   assert(manifest.counts.events === events.events.length, "Manifest events count mismatch");

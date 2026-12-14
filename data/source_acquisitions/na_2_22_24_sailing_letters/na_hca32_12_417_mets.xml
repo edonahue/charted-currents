@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<mets PROFILE="apeMETS" xmlns="http://www.loc.gov/METS/" xmlns:rts="http://www.archivesportaleurope.net/Portal/profiles/rights/" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <metsHdr CREATEDATE="2026-12-07T03:57:13.519Z" LASTMODDATE="2026-12-07T03:57:13.519Z" RECORDSTATUS="NEW">
+        <agent ROLE="CUSTODIAN">
+            <name>Nationaal Archief</name>
+        </agent>
+        <agent ROLE="DISSEMINATOR">
+            <name>Nationaal Archief</name>
+        </agent>
+        <agent ROLE="ARCHIVIST">
+            <name>Nationaal Archief</name>
+        </agent>
+        <altRecordID TYPE="apeID">95ee0a2d-a000-4e33-a71c-08f27712be36</altRecordID>
+        <metsDocumentID>95ee0a2d-a000-4e33-a71c-08f27712be36.xml</metsDocumentID>
+    </metsHdr>
+    <amdSec>
+        <rightsMD ID="rights1">
+            <mdWrap MDTYPE="OTHER" OTHERMDTYPE="apeMETSRights">
+                <xmlData>
+                    <rts:RightsDeclarationMD RIGHTSDECID="SET36392ada8767cc3c3548367d833b35e2" RIGHTSCATEGORY="PUBLIC DOMAIN">
+                        <rts:RightsDeclaration CONTEXT="Set B: Rechtenvrij / Publiek Domein"/>
+                        <rts:RightsHolder>
+                            <rts:RightsHolderName>Nationaal Archief</rts:RightsHolderName>
+                            <rts:RightsHolderComments>DIT betreft de collecties die wegens ouderdom inmiddels rechtenvrij zijn of in het publiek domein vallen: collecties Eerste Wereldoorlog, KNVB (let op: bij gebruik foto's KNVB moet toestemming aan KNVB gevraagd worden), Rijkswaterstaat en Van Houten.</rts:RightsHolderComments>
+                            <rts:RightsHolderContact>
+                                <rts:RightsHolderContactDesignation>Nationaal Archief</rts:RightsHolderContactDesignation>
+                                <rts:RightsHolderContactAddress>Prins Willem Alexanderhof 20, 2595 BE Den Haag, NL </rts:RightsHolderContactAddress>
+                                <rts:RightsHolderContactPhone PHONETYPE="BUSINESS">+31 (0)70 331 54 00</rts:RightsHolderContactPhone>
+                                <rts:RightsHolderContactEmail>info@nationaalarchief.nl</rts:RightsHolderContactEmail>
+                            </rts:RightsHolderContact>
+                        </rts:RightsHolder>
+                        <rts:Context CONTEXTCLASS="GENERAL PUBLIC">
+                            <rts:Permissions DISCOVER="true" DISPLAY="true" COPY="true" DUPLICATE="true" MODIFY="true" DELETE="true" PRINT="true"/>
+                        </rts:Context>
+                    </rts:RightsDeclarationMD>
+                </xmlData>
+            </mdWrap>
+        </rightsMD>
+    </amdSec>
+    <fileSec>
+        <fileGrp USE="DEFAULT">
+            <file ID="ID73eda3a7-76de-474f-88d5-040664014dcfDEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="28676788">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/73eda3a7-76de-474f-88d5-040664014dcf"/>
+            </file>
+            <file ID="IDb0cc6842-aecf-4f44-bd1f-03ca64de8dc5DEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="55339080">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/b0cc6842-aecf-4f44-bd1f-03ca64de8dc5"/>
+            </file>
+            <file ID="IDb030f7eb-115f-4435-a3c8-29b630b48986DEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="55294256">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/b030f7eb-115f-4435-a3c8-29b630b48986"/>
+            </file>
+            <file ID="ID6ff22da8-61bd-4c87-aff2-9a8805afca4dDEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="55131408">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/6ff22da8-61bd-4c87-aff2-9a8805afca4d"/>
+            </file>
+            <file ID="IDf515f122-ab4e-4516-871a-4a1bf5d8dc6cDEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="55112772">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/f515f122-ab4e-4516-871a-4a1bf5d8dc6c"/>
+            </file>
+            <file ID="IDea026de8-b12d-4df1-8184-5ff9fb966f4eDEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="54953904">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/ea026de8-b12d-4df1-8184-5ff9fb966f4e"/>
+            </file>
+            <file ID="IDad1fdc0f-39e7-4494-96f4-b0fd8ddf126aDEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="55623024">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/ad1fdc0f-39e7-4494-96f4-b0fd8ddf126a"/>
+            </file>
+            <file ID="IDbd402e7d-ae35-4368-8731-66e56bd7f6e0DEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="55754984">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/bd402e7d-ae35-4368-8731-66e56bd7f6e0"/>
+            </file>
+            <file ID="IDe71ebe1a-367f-47b9-a7d8-cea079bb060dDEF" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="28792036">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/default/e71ebe1a-367f-47b9-a7d8-cea079bb060d"/>
+            </file>
+        </fileGrp>
+        <fileGrp USE="THUMBS">
+            <file ID="ID73eda3a7-76de-474f-88d5-040664014dcfTHB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/73eda3a7-76de-474f-88d5-040664014dcf"/>
+            </file>
+            <file ID="IDb0cc6842-aecf-4f44-bd1f-03ca64de8dc5THB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/b0cc6842-aecf-4f44-bd1f-03ca64de8dc5"/>
+            </file>
+            <file ID="IDb030f7eb-115f-4435-a3c8-29b630b48986THB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/b030f7eb-115f-4435-a3c8-29b630b48986"/>
+            </file>
+            <file ID="ID6ff22da8-61bd-4c87-aff2-9a8805afca4dTHB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/6ff22da8-61bd-4c87-aff2-9a8805afca4d"/>
+            </file>
+            <file ID="IDf515f122-ab4e-4516-871a-4a1bf5d8dc6cTHB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/f515f122-ab4e-4516-871a-4a1bf5d8dc6c"/>
+            </file>
+            <file ID="IDea026de8-b12d-4df1-8184-5ff9fb966f4eTHB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/ea026de8-b12d-4df1-8184-5ff9fb966f4e"/>
+            </file>
+            <file ID="IDad1fdc0f-39e7-4494-96f4-b0fd8ddf126aTHB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/ad1fdc0f-39e7-4494-96f4-b0fd8ddf126a"/>
+            </file>
+            <file ID="IDbd402e7d-ae35-4368-8731-66e56bd7f6e0THB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/bd402e7d-ae35-4368-8731-66e56bd7f6e0"/>
+            </file>
+            <file ID="IDe71ebe1a-367f-47b9-a7d8-cea079bb060dTHB" USE="DISPLAY" MIMETYPE="image/jpeg" SIZE="0">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/api/file/v1/thumb/e71ebe1a-367f-47b9-a7d8-cea079bb060d"/>
+            </file>
+        </fileGrp>
+        <fileGrp USE="DISPLAY">
+            <file ID="ID73eda3a7-76de-474f-88d5-040664014dcfIIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/73eda3a7-76de-474f-88d5-040664014dcf.jp2/info.json"/>
+            </file>
+            <file ID="IDb0cc6842-aecf-4f44-bd1f-03ca64de8dc5IIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/b0cc6842-aecf-4f44-bd1f-03ca64de8dc5.jp2/info.json"/>
+            </file>
+            <file ID="IDb030f7eb-115f-4435-a3c8-29b630b48986IIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/b030f7eb-115f-4435-a3c8-29b630b48986.jp2/info.json"/>
+            </file>
+            <file ID="ID6ff22da8-61bd-4c87-aff2-9a8805afca4dIIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/6ff22da8-61bd-4c87-aff2-9a8805afca4d.jp2/info.json"/>
+            </file>
+            <file ID="IDf515f122-ab4e-4516-871a-4a1bf5d8dc6cIIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/f515f122-ab4e-4516-871a-4a1bf5d8dc6c.jp2/info.json"/>
+            </file>
+            <file ID="IDea026de8-b12d-4df1-8184-5ff9fb966f4eIIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/ea026de8-b12d-4df1-8184-5ff9fb966f4e.jp2/info.json"/>
+            </file>
+            <file ID="IDad1fdc0f-39e7-4494-96f4-b0fd8ddf126aIIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/ad1fdc0f-39e7-4494-96f4-b0fd8ddf126a.jp2/info.json"/>
+            </file>
+            <file ID="IDbd402e7d-ae35-4368-8731-66e56bd7f6e0IIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/bd402e7d-ae35-4368-8731-66e56bd7f6e0.jp2/info.json"/>
+            </file>
+            <file ID="IDe71ebe1a-367f-47b9-a7d8-cea079bb060dIIP" USE="DISPLAY" MIMETYPE="application/ld+json">
+                <FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://service.archief.nl/iip/iipsrv?IIIF=95/ee/0a/2d/a0/00/4e/33/a7/1c/08/f2/77/12/be/36/e71ebe1a-367f-47b9-a7d8-cea079bb060d.jp2/info.json"/>
+            </file>
+        </fileGrp>
+    </fileSec>
+    <structMap TYPE="PHYSICAL" LABEL="PHYSICAL">
+        <div LABEL="physSequence">
+            <div ID="ID73eda3a7-76de-474f-88d5-040664014dcf" ORDER="1" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0001.tif">
+                <fptr FILEID="ID73eda3a7-76de-474f-88d5-040664014dcfDEF"/>
+                <fptr FILEID="ID73eda3a7-76de-474f-88d5-040664014dcfTHB"/>
+                <fptr FILEID="ID73eda3a7-76de-474f-88d5-040664014dcfIIP"/>
+            </div>
+            <div ID="IDb0cc6842-aecf-4f44-bd1f-03ca64de8dc5" ORDER="2" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0002.tif">
+                <fptr FILEID="IDb0cc6842-aecf-4f44-bd1f-03ca64de8dc5DEF"/>
+                <fptr FILEID="IDb0cc6842-aecf-4f44-bd1f-03ca64de8dc5THB"/>
+                <fptr FILEID="IDb0cc6842-aecf-4f44-bd1f-03ca64de8dc5IIP"/>
+            </div>
+            <div ID="IDb030f7eb-115f-4435-a3c8-29b630b48986" ORDER="3" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0003.tif">
+                <fptr FILEID="IDb030f7eb-115f-4435-a3c8-29b630b48986DEF"/>
+                <fptr FILEID="IDb030f7eb-115f-4435-a3c8-29b630b48986THB"/>
+                <fptr FILEID="IDb030f7eb-115f-4435-a3c8-29b630b48986IIP"/>
+            </div>
+            <div ID="ID6ff22da8-61bd-4c87-aff2-9a8805afca4d" ORDER="4" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0004.tif">
+                <fptr FILEID="ID6ff22da8-61bd-4c87-aff2-9a8805afca4dDEF"/>
+                <fptr FILEID="ID6ff22da8-61bd-4c87-aff2-9a8805afca4dTHB"/>
+                <fptr FILEID="ID6ff22da8-61bd-4c87-aff2-9a8805afca4dIIP"/>
+            </div>
+            <div ID="IDf515f122-ab4e-4516-871a-4a1bf5d8dc6c" ORDER="5" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0005.tif">
+                <fptr FILEID="IDf515f122-ab4e-4516-871a-4a1bf5d8dc6cDEF"/>
+                <fptr FILEID="IDf515f122-ab4e-4516-871a-4a1bf5d8dc6cTHB"/>
+                <fptr FILEID="IDf515f122-ab4e-4516-871a-4a1bf5d8dc6cIIP"/>
+            </div>
+            <div ID="IDea026de8-b12d-4df1-8184-5ff9fb966f4e" ORDER="6" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0006.tif">
+                <fptr FILEID="IDea026de8-b12d-4df1-8184-5ff9fb966f4eDEF"/>
+                <fptr FILEID="IDea026de8-b12d-4df1-8184-5ff9fb966f4eTHB"/>
+                <fptr FILEID="IDea026de8-b12d-4df1-8184-5ff9fb966f4eIIP"/>
+            </div>
+            <div ID="IDad1fdc0f-39e7-4494-96f4-b0fd8ddf126a" ORDER="7" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0007.tif">
+                <fptr FILEID="IDad1fdc0f-39e7-4494-96f4-b0fd8ddf126aDEF"/>
+                <fptr FILEID="IDad1fdc0f-39e7-4494-96f4-b0fd8ddf126aTHB"/>
+                <fptr FILEID="IDad1fdc0f-39e7-4494-96f4-b0fd8ddf126aIIP"/>
+            </div>
+            <div ID="IDbd402e7d-ae35-4368-8731-66e56bd7f6e0" ORDER="8" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0008.tif">
+                <fptr FILEID="IDbd402e7d-ae35-4368-8731-66e56bd7f6e0DEF"/>
+                <fptr FILEID="IDbd402e7d-ae35-4368-8731-66e56bd7f6e0THB"/>
+                <fptr FILEID="IDbd402e7d-ae35-4368-8731-66e56bd7f6e0IIP"/>
+            </div>
+            <div ID="IDe71ebe1a-367f-47b9-a7d8-cea079bb060d" ORDER="9" ORDERLABEL="record (item)" LABEL="NL-HaNA_2.22.24_HCA32-12.417_0009.tif">
+                <fptr FILEID="IDe71ebe1a-367f-47b9-a7d8-cea079bb060dDEF"/>
+                <fptr FILEID="IDe71ebe1a-367f-47b9-a7d8-cea079bb060dTHB"/>
+                <fptr FILEID="IDe71ebe1a-367f-47b9-a7d8-cea079bb060dIIP"/>
+            </div>
+        </div>
+    </structMap>
+</mets>

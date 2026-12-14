@@ -35,8 +35,9 @@ class TestPacket28CommodityAndHispaniola(unittest.TestCase):
         with open(MANIFEST_PATH, "r", encoding="utf-8") as f:
             cls.manifest = json.load(f)
 
-    def test_corpus_version_2_0_0(self):
-        self.assertEqual(str(self.manifest["version"]), "2.0.0")
+    def test_corpus_version_at_least_2_0_0(self):
+        parts = tuple(int(x) for x in str(self.manifest["version"]).split("."))
+        self.assertGreaterEqual(parts, (2, 0, 0))
 
     def test_hispaniola_spatial_separation(self):
         places_by_id = {p["id"]: p for p in self.entities["places"]}

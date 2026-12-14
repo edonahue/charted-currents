@@ -163,6 +163,14 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
   }
   return { ...item, showLabel, staggerTier };
 });
+
+const covBySource = new Map((coverageData as any[]).map((c: any) => [c.source_id, c.project_reviewed_sample]));
+const imlmSpan = covBySource.get("src_imlm_ukda_852135");
+const crespoSpan = covBySource.get("src_crespo_dyncoopnet");
+const naSpan = covBySource.get("src_na_2_22_24_sailing_letters");
+const imlmSpanLabel = imlmSpan ? `${imlmSpan.start_year}–${imlmSpan.end_year}` : "1702–1712";
+const crespoSpanLabel = crespoSpan ? `${crespoSpan.start_year}–${crespoSpan.end_year}` : "1650–1729";
+const naSpanLabel = naSpan ? `${naSpan.start_year}–${naSpan.end_year}` : "1655–1695";
 ---
 
 <section
@@ -337,7 +345,7 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
 
   <div class="timeline-shell__footer">
     <span class="timeline-shell__note">
-      Focus highlights Prize Papers-derived sample (1702–1712), discrete Spanish Atlantic registers (1650–1729), and Nationaal Archief HCA 32 Sailing Letters metadata (1655–1674).
+      Focus highlights Prize Papers-derived sample ({imlmSpanLabel}), discrete Spanish Atlantic registers ({crespoSpanLabel}), and Nationaal Archief HCA 32 Sailing Letters metadata ({naSpanLabel}).
     </span>
     <button
       type="button"

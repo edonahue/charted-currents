@@ -62,9 +62,15 @@ export function initializeInspector(): void {
   const shipProvenanceTitle = document.querySelector<HTMLElement>("[data-ship-provenance-title]");
   const shipUpstreamRef = document.querySelector<HTMLElement>("[data-ship-upstream-ref]");
   const shipFleetContext = document.querySelector<HTMLElement>("[data-ship-fleet-context]");
+  const fleetKicker = document.querySelector<HTMLElement>("[data-fleet-kicker]");
+  const fleetTitleLabel = document.querySelector<HTMLElement>("[data-fleet-title-label]");
   const fleetTitle = document.querySelector<HTMLElement>("[data-fleet-title]");
+  const fleetCommanderRow = document.querySelector<HTMLElement>("[data-fleet-commander-row]");
   const fleetCommander = document.querySelector<HTMLElement>("[data-fleet-commander]");
+  const fleetRouteRow = document.querySelector<HTMLElement>("[data-fleet-route-row]");
   const fleetRoute = document.querySelector<HTMLElement>("[data-fleet-route]");
+  const fleetContextNote = document.querySelector<HTMLElement>("[data-fleet-context-note]");
+  const fleetInspectConvoyBtn = document.querySelector<HTMLButtonElement>("[data-fleet-inspect-convoy-btn]");
   const fleetEvidenceBtn = document.querySelector<HTMLButtonElement>("[data-fleet-evidence-btn]");
   const shipConnectionsWrap = document.querySelector<HTMLElement>("[data-ship-connections-wrap]");
   const shipConnectionsList = document.querySelector<HTMLElement>("[data-ship-connections-list]");
@@ -119,6 +125,19 @@ export function initializeInspector(): void {
   const personNotes = document.querySelector<HTMLElement>("[data-person-notes]");
   const personVoyagesList = document.querySelector<HTMLElement>("[data-person-voyages-list]");
   const personEvidenceBtn = document.querySelector<HTMLButtonElement>("[data-person-evidence-btn]");
+
+  const viewConvoy = document.querySelector<HTMLElement>("[data-view-convoy]");
+  const convoyRawCompound = document.querySelector<HTMLElement>("[data-convoy-raw-compound]");
+  const convoyCommander = document.querySelector<HTMLElement>("[data-convoy-commander]");
+  const convoyTrajectory = document.querySelector<HTMLElement>("[data-convoy-trajectory]");
+  const convoyDate = document.querySelector<HTMLElement>("[data-convoy-date]");
+  const convoySampleCoverage = document.querySelector<HTMLElement>("[data-convoy-sample-coverage]");
+  const convoyNotes = document.querySelector<HTMLElement>("[data-convoy-notes]");
+  const convoyVesselsList = document.querySelector<HTMLElement>("[data-convoy-vessels-list]");
+  const convoyPortsWrap = document.querySelector<HTMLElement>("[data-convoy-ports-wrap]");
+  const convoyPortsList = document.querySelector<HTMLElement>("[data-convoy-ports-list]");
+  const convoyCitation = document.querySelector<HTMLElement>("[data-convoy-citation]");
+  const convoyEvidenceBtn = document.querySelector<HTMLButtonElement>("[data-convoy-evidence-btn]");
 
   let entitiesCache: PublishedEntities | null = null;
   let routesCache: PublishedRouteFeatureCollection | null = null;
@@ -209,10 +228,10 @@ export function initializeInspector(): void {
   }
 
   function createRelationshipRow(
-    type: "LOCATION" | "VESSEL" | "EVENT" | "ROUTE" | "PERSON",
+    type: "LOCATION" | "VESSEL" | "EVENT" | "ROUTE" | "PERSON" | "CONVOY",
     role: string,
     label: string,
-    kind: "port" | "ship" | "event" | "voyage" | "person",
+    kind: "port" | "ship" | "event" | "voyage" | "person" | "convoy",
     id: string
   ): HTMLElement {
     const btn = document.createElement("button");
@@ -402,8 +421,30 @@ export function initializeInspector(): void {
         return !connectedRoutes.some((r) => r.properties.constituent_vessel_ids.includes(targetShipId || ""));
       });
 
-      if (connectedRoutes.length > 0 || connectedEvents.length > 0 || directVesselOccs.length > 0) {
+      const connectedConvoys = (entitiesCache.convoys || []).filter((c) =>
+        c.origin_place_id === place.id ||
+        c.destination_place_id === place.id ||
+        connectedRoutes.some((r) => (r.properties.constituent_convoy_ids || []).includes(c.id))
+      );
+
+      if (connectedRoutes.length > 0 || connectedEvents.length > 0 || directVesselOccs.length > 0 || connectedConvoys.length > 0) {
         placeConnectionsWrap.hidden = false;
+
+        for (const c of connectedConvoys) {
+          const isConvoyOrigin = c.origin_place_id === place.id;
+          const convoyRole = isConvoyOrigin
+            ? `Convoy Departure (${c.recorded_date_display})`
+            : `Convoy Vessel Arrival (${c.recorded_date_display})`;
+          placeConnectionsList.appendChild(
+            createRelationshipRow(
+              "CONVOY",
+              convoyRole,
+              `${c.canonical_title} (Commander ${c.commander_display})`,
+              "convoy",
+              c.id,
+            )
+          );
+        }
 
         for (const r of connectedRoutes) {
           const isOrigin = r.properties.origin_place_id === place.id;
@@ -472,6 +513,7 @@ export function initializeInspector(): void {
     viewEvent?.setAttribute("hidden", "");
     viewVoyage?.setAttribute("hidden", "");
     viewPerson?.setAttribute("hidden", "");
+    viewConvoy?.setAttribute("hidden", "");
   }
 
   function renderDatasetContext(placeId: string, filterState: TimeFilterState) {
@@ -703,10 +745,46 @@ export function initializeInspector(): void {
       }
     }
 
+    const shipFleetLabelEl = shipFleetRow?.querySelector("dt");
+    const linkedConvoyId = shipOcc?.fleet_convoy?.convoy_kind !== "carrier_classification"
+      ? shipOcc?.fleet_convoy?.convoy_id
+      : undefined;
+    const linkedConvoyObj = linkedConvoyId
+      ? (entitiesCache.convoys || []).find((c) => c.id === linkedConvoyId)
+      : undefined;
     if (shipFleetRow) {
       if (ship.fleet_display) {
         shipFleetRow.hidden = false;
-        if (shipFleet) shipFleet.textContent = ship.fleet_display;
+        if (shipFleetLabelEl) {
+          shipFleetLabelEl.textContent =
+            shipOcc?.fleet_convoy?.convoy_kind === "carrier_classification"
+              ? "Carrier Category"
+              : linkedConvoyObj
+                ? "Fleet Convoy"
+                : "Carrier / Dispatch Category";
+        }
+        if (shipFleet) {
+          shipFleet.replaceChildren();
+          if (linkedConvoyObj) {
+            const cBtn = document.createElement("button");
+            cBtn.type = "button";
+            cBtn.className = "inspector-link-btn";
+            cBtn.textContent = ship.fleet_display || linkedConvoyObj.canonical_title;
+            cBtn.addEventListener("click", () => {
+              const modality = lastInspectorModality;
+              recordSelectionTrigger({
+                origin: "inspector_connection",
+                modality,
+                returnTarget: cBtn,
+              });
+              lastInspectorModality = "pointer";
+              selectionStore.set({ kind: "convoy", id: linkedConvoyObj.id });
+            });
+            shipFleet.appendChild(cBtn);
+          } else {
+            shipFleet.textContent = ship.fleet_display;
+          }
+        }
       } else {
         shipFleetRow.hidden = true;
       }
@@ -764,14 +842,55 @@ export function initializeInspector(): void {
       }
     }
 
-    // Structured Fleet Convoy Context
+    // Structured Fleet Convoy Context (historical_convoy vs carrier_classification)
     if (shipFleetContext) {
       if (shipOcc?.fleet_convoy) {
         const fc = shipOcc.fleet_convoy;
+        const isCarrierClass = fc.convoy_kind === "carrier_classification";
         shipFleetContext.hidden = false;
         if (fleetTitle) fleetTitle.textContent = fc.fleet_title;
-        if (fleetCommander) fleetCommander.textContent = fc.commander_display;
-        if (fleetRoute) fleetRoute.textContent = `${fc.fleet_origin} → ${fc.fleet_destination} (${fc.year})`;
+        if (isCarrierClass) {
+          if (fleetKicker) fleetKicker.textContent = "Dataset Carrier Classification";
+          if (fleetTitleLabel) fleetTitleLabel.textContent = "Carrier Category";
+          if (fleetCommanderRow) fleetCommanderRow.hidden = true;
+          if (fleetRouteRow) fleetRouteRow.hidden = true;
+          if (fleetContextNote) {
+            const linkedRows = fc.project_derived_linked_navio_row_count
+              ? ` (${fc.project_derived_linked_navio_row_count.toLocaleString()} linked rows in Crespo TODOSNAVIOS)`
+              : "";
+            fleetContextNote.textContent = `Dataset carrier-typology category in Crespo FLOTAS${linkedRows}, not a single historical convoy sailing in company.`;
+          }
+          if (fleetInspectConvoyBtn) fleetInspectConvoyBtn.hidden = true;
+        } else {
+          if (fleetKicker) fleetKicker.textContent = "Fleet & Convoy Organization";
+          if (fleetTitleLabel) fleetTitleLabel.textContent = "Convoy Title";
+          if (fleetCommanderRow) fleetCommanderRow.hidden = false;
+          if (fleetRouteRow) fleetRouteRow.hidden = false;
+          if (fleetCommander) fleetCommander.textContent = fc.commander_display || "Unrecorded";
+          const fcDate = fc.recorded_date_display || (fc.year ? String(fc.year) : "");
+          if (fleetRoute) fleetRoute.textContent = `${fc.fleet_origin || "Unrecorded"} → ${fc.fleet_destination || "Unrecorded"}${fcDate ? ` (${fcDate})` : ""}`;
+          if (fleetContextNote) {
+            fleetContextNote.textContent = "Fleet-level context from the Crespo FLOTAS dataset record; the vessel's recorded voyage endpoint is shown separately above.";
+          }
+          if (fleetInspectConvoyBtn) {
+            if (linkedConvoyObj) {
+              fleetInspectConvoyBtn.hidden = false;
+              fleetInspectConvoyBtn.textContent = `Inspect Convoy in Atlas (${linkedConvoyObj.vessel_ids.length} reviewed vessels · ${linkedConvoyObj.dataset_linked_navio_row_count} dataset rows) ↗`;
+              fleetInspectConvoyBtn.onclick = () => {
+                const modality = lastInspectorModality;
+                recordSelectionTrigger({
+                  origin: "inspector_connection",
+                  modality,
+                  returnTarget: fleetInspectConvoyBtn,
+                });
+                lastInspectorModality = "pointer";
+                selectionStore.set({ kind: "convoy", id: linkedConvoyObj.id });
+              };
+            } else {
+              fleetInspectConvoyBtn.hidden = true;
+            }
+          }
+        }
         if (fleetEvidenceBtn) {
           fleetEvidenceBtn.onclick = () => {
             window.dispatchEvent(
@@ -1081,7 +1200,7 @@ export function initializeInspector(): void {
           )
         : null;
 
-      if (connectedEdges.length > 0 || connectedEvents.length > 0 || connectedPersons.length > 0 || unroutedOrigin) {
+      if (connectedEdges.length > 0 || connectedEvents.length > 0 || connectedPersons.length > 0 || unroutedOrigin || linkedConvoyObj) {
         shipConnectionsWrap.hidden = false;
 
         const seenLocations = new Set<string>();
@@ -1128,6 +1247,18 @@ export function initializeInspector(): void {
           );
         }
 
+        if (linkedConvoyObj) {
+          shipConnectionsList.appendChild(
+            createRelationshipRow(
+              "CONVOY",
+              `Convoy (${linkedConvoyObj.recorded_date_display})`,
+              `${linkedConvoyObj.canonical_title} (Commander ${linkedConvoyObj.commander_display})`,
+              "convoy",
+              linkedConvoyObj.id,
+            )
+          );
+        }
+
         for (const ev of connectedEvents) {
           const role = ev.kind.replace(/_/g, " ");
           shipConnectionsList.appendChild(
@@ -1163,6 +1294,7 @@ export function initializeInspector(): void {
     viewEvent?.setAttribute("hidden", "");
     viewVoyage?.setAttribute("hidden", "");
     viewPerson?.setAttribute("hidden", "");
+    viewConvoy?.setAttribute("hidden", "");
   }
 
   function renderEvent(eventId: string) {
@@ -1232,6 +1364,7 @@ export function initializeInspector(): void {
     viewShip?.setAttribute("hidden", "");
     viewVoyage?.setAttribute("hidden", "");
     viewPerson?.setAttribute("hidden", "");
+    viewConvoy?.setAttribute("hidden", "");
   }
 
   function renderVoyage(routeGroupId: string) {
@@ -1379,6 +1512,7 @@ export function initializeInspector(): void {
     viewShip?.setAttribute("hidden", "");
     viewEvent?.setAttribute("hidden", "");
     viewPerson?.setAttribute("hidden", "");
+    viewConvoy?.setAttribute("hidden", "");
   }
 
   function renderPerson(personId: string) {
@@ -1581,6 +1715,144 @@ export function initializeInspector(): void {
     viewShip?.setAttribute("hidden", "");
     viewEvent?.setAttribute("hidden", "");
     viewVoyage?.setAttribute("hidden", "");
+    viewConvoy?.setAttribute("hidden", "");
+  }
+
+  function renderConvoy(convoyId: string) {
+    if (!entitiesCache) return;
+    const convoy = (entitiesCache.convoys || []).find((c) => c.id === convoyId);
+    if (!convoy) return;
+
+    const convoyHasCommodity =
+      activeCommodityFilter.id === "all" ||
+      (convoy.commodity_facets || []).includes(activeCommodityFilter.id);
+    checkPeriodFocus([[convoy.start_year, convoy.end_year]], convoyHasCommodity);
+
+    if (kickerEl) kickerEl.textContent = "Documented Fleet Convoy";
+    if (badgeWrap && badgeEl) {
+      badgeWrap.hidden = false;
+      badgeEl.textContent = "Documented";
+      badgeEl.setAttribute("data-evidence-state", "documented");
+    }
+    if (titleEl) titleEl.textContent = convoy.canonical_title;
+    if (subtitleEl) {
+      subtitleEl.textContent = `${convoy.fleet_origin} → ${convoy.fleet_destination} (${convoy.recorded_date_display}) · Commander ${convoy.commander_display}`;
+    }
+
+    if (convoyRawCompound) convoyRawCompound.textContent = convoy.raw_compound_description;
+    if (convoyCommander) convoyCommander.textContent = convoy.commander_display;
+    if (convoyTrajectory) {
+      convoyTrajectory.replaceChildren();
+      const origPlace = convoy.origin_place_id
+        ? entitiesCache.places.find((p) => p.id === convoy.origin_place_id)
+        : undefined;
+      if (origPlace) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "inspector-link-btn";
+        btn.textContent = `${origPlace.canonical_name} ↗`;
+        btn.addEventListener("click", () => {
+          const modality = lastInspectorModality;
+          recordSelectionTrigger({
+            origin: "inspector_connection",
+            modality,
+            returnTarget: btn,
+          });
+          lastInspectorModality = "pointer";
+          selectionStore.set({ kind: "port", id: origPlace.id });
+        });
+        convoyTrajectory.appendChild(btn);
+      } else {
+        convoyTrajectory.appendChild(document.createTextNode(convoy.fleet_origin));
+      }
+      convoyTrajectory.appendChild(document.createTextNode(` → ${convoy.fleet_destination}`));
+    }
+    if (convoyDate) convoyDate.textContent = convoy.recorded_date_display;
+    if (convoySampleCoverage) {
+      const pubCnt = convoy.vessel_ids.length;
+      convoySampleCoverage.textContent = `${pubCnt} reviewed vessel${pubCnt === 1 ? "" : "s"} in atlas · ${convoy.dataset_linked_navio_row_count} linked rows in Crespo TODOSNAVIOS`;
+    }
+    if (convoyNotes) {
+      const baseCaveat = `Crespo FLOTAS (#${convoy.native_fleet_id}) records the imperial convoy theater (${convoy.fleet_origin} → ${convoy.fleet_destination}), while individual merchant registros record specific Caribbean destination ports. Published vessels below are a reviewed sample, not the complete convoy roster.`;
+      convoyNotes.textContent = convoy.notes_raw
+        ? `${baseCaveat} Source note: ${convoy.notes_raw}`
+        : baseCaveat;
+    }
+
+    if (convoyVesselsList) {
+      convoyVesselsList.replaceChildren();
+      for (const vid of convoy.vessel_ids) {
+        const ship = entitiesCache.ships.find((s) => s.id === vid);
+        if (!ship) continue;
+        const occ = entitiesCache.ship_occurrences.find((o) => ship.occurrence_ids.includes(o.id));
+        const routeDesc = occ?.recorded_voyage_origin && occ?.recorded_voyage_destination
+          ? `${occ.recorded_voyage_origin} → ${occ.recorded_voyage_destination}`
+          : ship.voyage_display;
+        const masterSuffix = occ?.recorded_master ? ` · Master ${occ.recorded_master}` : "";
+        convoyVesselsList.appendChild(
+          createRelationshipRow(
+            "VESSEL",
+            routeDesc,
+            `${ship.canonical_name}${masterSuffix}`,
+            "ship",
+            ship.id,
+          )
+        );
+      }
+    }
+
+    if (convoyPortsWrap && convoyPortsList) {
+      convoyPortsList.replaceChildren();
+      const seenPortIds = new Set<string>();
+      const addPortRow = (pid: string | null | undefined, role: string) => {
+        if (!pid || seenPortIds.has(pid)) return;
+        const p = entitiesCache?.places.find((pl) => pl.id === pid);
+        if (!p) return;
+        seenPortIds.add(pid);
+        convoyPortsList.appendChild(
+          createRelationshipRow("LOCATION", role, p.canonical_name, "port", p.id)
+        );
+      };
+      addPortRow(convoy.origin_place_id, "Convoy Departure");
+      for (const rid of convoy.route_ids || []) {
+        const ar = (entitiesCache.routes || []).find((r) => r.id === rid);
+        if (ar) {
+          addPortRow(ar.origin_place_id, "Vessel Departure");
+          addPortRow(ar.destination_place_id, "Caribbean Arrival");
+        }
+      }
+      convoyPortsWrap.hidden = seenPortIds.size === 0;
+    }
+
+    if (convoyCitation) {
+      if (convoy.source_citation) {
+        convoyCitation.hidden = false;
+        convoyCitation.textContent = `Recorded citation: ${convoy.source_citation}`;
+      } else {
+        convoyCitation.hidden = true;
+      }
+    }
+
+    if (convoyEvidenceBtn) {
+      convoyEvidenceBtn.onclick = () => {
+        window.dispatchEvent(
+          new CustomEvent("cc:open-source", {
+            detail: {
+              sourceId: convoy.source_id,
+              assertionIds: convoy.assertion_ids,
+              triggerEl: convoyEvidenceBtn,
+            },
+          })
+        );
+      };
+    }
+
+    viewConvoy?.removeAttribute("hidden");
+    viewPlace?.setAttribute("hidden", "");
+    viewShip?.setAttribute("hidden", "");
+    viewEvent?.setAttribute("hidden", "");
+    viewVoyage?.setAttribute("hidden", "");
+    viewPerson?.setAttribute("hidden", "");
   }
 
   const status = document.querySelector<HTMLElement>("[data-inspector-status]");
@@ -1599,12 +1871,13 @@ export function initializeInspector(): void {
     else if (selection.kind === "event") renderEvent(selection.id);
     else if (selection.kind === "voyage") renderVoyage(selection.id);
     else if (selection.kind === "person") renderPerson(selection.id);
+    else if (selection.kind === "convoy") renderConvoy(selection.id);
   }
 
   async function renderSelected(selection: NonNullable<Selection>, resetScroll = false) {
     const request = ++renderGeneration;
     const needsCore = !entitiesCache || !routesCache || !eventsCache;
-    const needsSource = (selection.kind === "ship" || selection.kind === "person") && !sourcesCache;
+    const needsSource = (selection.kind === "ship" || selection.kind === "person" || selection.kind === "convoy") && !sourcesCache;
     if (!needsCore && !needsSource) {
       if (status) status.hidden = true;
       if (retry) retry.hidden = true;
@@ -1613,7 +1886,7 @@ export function initializeInspector(): void {
       if (resetScroll) resetInspectorScroll();
       return;
     }
-    for (const view of [viewPlace, viewShip, viewEvent, viewVoyage, viewPerson]) if (view) view.hidden = true;
+    for (const view of [viewPlace, viewShip, viewEvent, viewVoyage, viewPerson, viewConvoy]) if (view) view.hidden = true;
     if (titleEl) titleEl.textContent = "Loading record…";
     if (subtitleEl) subtitleEl.textContent = "";
     if (badgeWrap) badgeWrap.hidden = true;

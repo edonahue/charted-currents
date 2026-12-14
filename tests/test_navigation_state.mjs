@@ -52,6 +52,7 @@ test("all inspector selection kinds validate published IDs and reject cross-kind
     ...entities.ships.map(({ id }) => ({ kind: "ship", id })),
     ...events.map(({ id }) => ({ kind: "event", id })),
     ...(entities.persons || []).map(({ id }) => ({ kind: "person", id })),
+    ...(entities.convoys || []).map(({ id }) => ({ kind: "convoy", id })),
     ...routes.features.flatMap(({ properties }) =>
       [properties.id, properties.route_group_id].filter(Boolean).map((id) => ({ kind: "voyage", id }))),
   ];

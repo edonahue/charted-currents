@@ -180,7 +180,7 @@ This log records substantive historical, provenance, and cartographic correction
 ## Correction Entry: `CORR-20261206-01`
 
 * **Date**: 2026-12-06
-* **Status**: `implemented — review_pending` (Packet 28 feature branch `packet28-commodity-discovery-and-hispaniola`; external review and acceptance required before merge/publication)
+* **Status**: `accepted — merged — hosted_verified` (external review accepted; [PR #30](https://github.com/edonahue/charted-currents/pull/30) merged via commit `96d3e53799152f9fd78e158962b659cdb5bd7d43`; hosted production verified 2026-12-06 on `https://charted-currents.com/data/manifest.json` `2.0.0`)
 * **First Corrected Corpus Version**: `2.0.0` (supersedes `0.1.0`–`1.9.0` for `place_st_domingo` navigation reference coordinate and `1.0.0` of `data/mapping/place_aliases.yml` for bare `"St Domingo"` alias scoping)
 * **Category**: Cartographic / geographic reference disambiguation (`colony_or_island` navigation coordinate) and cross-imperial toponym resolution guard
 * **Impacted Objects**:
@@ -211,3 +211,36 @@ This log records substantive historical, provenance, and cartographic correction
   * Verifies non-French IMLM rows with bare `"St Domingo"` (e.g. `London → St Domingo`) remain unresolved (`ambiguous_requires_context`).
 * `tests/test_packet28_commodity_and_hispaniola.py`:
   * Enforces `place_st_domingo` longitude `< -71.5` on western Hispaniola and great-circle separation `> 200 km` from `place_santo_domingo`.
+
+---
+
+## Correction Entry: `CORR-20261206-02`
+
+* **Date**: 2026-12-06
+* **Status**: `implemented — review_pending` (Packet 29 feature branch `packet29-convoy-explorer-and-na-sailing-letters`; external review and acceptance required before merge/publication)
+* **First Corrected Corpus Version**: `2.1.0` (supersedes `0.6.0`–`2.0.0` for `FLOTAS` row `189` `fleet_convoy` fields on `occ_ship_crespo_4493`, `occ_ship_crespo_4501`, `occ_ship_crespo_4494`, and `occ_ship_crespo_4495`)
+* **Category**: Source-neutral schema generalization (`GEMINI.md` Invariant #14) and historical convoy vs dataset carrier-typology separation
+* **Supporting Source & Manifest**:
+  * CrespoDynCoopNet `FLOTAS` row `189` (`sr_crespo_flota_189`, `ast_crespo_flota_189_title`, `FLOTA = "Barco Holandés"`, `2,221` linked `TODOSNAVIOS` rows; `ID FLOTA TOTAL`, `ORIGEN`, `DESTINO`, `FECHA`, and parenthetical commander all null in `data/candidates/crespo/flotas_rows.json`)
+* **Impacted Objects**:
+  * `data/reviewed_corpus.yml` (`occ_ship_crespo_4493`, `occ_ship_crespo_4501`, `occ_ship_crespo_4494`, `occ_ship_crespo_4495`)
+  * `public/data/entities.json`
+  * Schema, compiler, inspector, and validators: `src/lib/domain/types.ts`, `data/pipeline/build_corpus.py`, `src/lib/inspector/controller.ts`, `scripts/validate-published-data.mjs`
+  * Regression tests: `tests/test_validator_negative.mjs` (Test 37), `tests/test_packet29_convoys_and_na.py`
+
+### 1. Previous Claimed State (`0.6.0`–`2.0.0`)
+In Packets 6 and 24, `occ_ship_crespo_4493` (`1706`), `occ_ship_crespo_4501` (`1700`), `occ_ship_crespo_4494` (`1716`), and `occ_ship_crespo_4495` (`1727`) populated `fleet_convoy` for Crespo `FLOTAS` row `189` (`Barco Holandés`) using synthetic placeholder fields (`commander_display: "Dutch Carrier Context"`, `fleet_origin: "Curazao"`, `fleet_destination: "Amsterdam"`) because the early `FleetConvoyContext` validator required `commander_display`, `fleet_origin`, and `fleet_destination` on every `fleet_convoy` object.
+
+### 2. Nature of Challenge & Empirical Audit Findings
+* **Source Inspection:** In pinned `data/raw/crespo/CrespoDynCoopNetDATASETS.mdb` (`FLOTAS` table), `ID = 189` contains only `FLOTA = "Barco Holandés"` across `2,221` linked `TODOSNAVIOS` rows spanning multiple decades, with null commander, null origin, null destination, and null date. It is a scholarly dataset carrier-nationality classification, not a single historical convoy sailing together under a fleet commander.
+* **Product Risk:** When introducing the first-class Fleet & Convoy Explorer (`entities.convoys`) in Packet 29, treating `FLOTA 189` identically to commanded Spanish Carrera convoys (*Galeones de 1684*, *Flota a Nueva España de 1706*, etc.) would misrepresent a multi-decade carrier-typology bucket as a single sailing convoy and display `"Dutch Carrier Context"` under `"Fleet Commander"`.
+
+### 3. Corrected State & Rationale
+1. **Generalized `convoy_kind` Discrimination:** Added `convoy_kind: "historical_convoy" | "carrier_classification"` to `FleetConvoyContext`. Reclassified `occ_ship_crespo_4493`, `4501`, `4494`, and `4495` to `convoy_kind: "carrier_classification"` and removed the synthetic `commander_display`, `fleet_origin`, and `fleet_destination` strings.
+2. **Strict Exclusion from `entities.convoys`:** Only genuine commanded convoys (`convoy_kind: "historical_convoy"`) compile into `entities.convoys` (`7` Carrera convoys across `1650–1706`). In the Ship Inspector, `carrier_classification` renders under an honest **Dataset Carrier Classification** heading (`Carrier Category: Barco Holandés`) with an explicit caveat noting `2,221` linked rows in Crespo `FLOTAS`.
+
+### 4. Machine-Checkable Regression Invariants
+* `scripts/validate-published-data.mjs` & `tests/test_validator_negative.mjs` (Test 37):
+  * Rejects any `carrier_classification` entry carrying a synthetic `commander_display`, `fleet_origin`, `fleet_destination`, or `convoy_id`, and rejects any `entities.convoys` entry referencing `FLOTA 189` or carrier/dispatch bucket titles.
+* `tests/test_packet29_convoys_and_na.py`:
+  * Verifies all 7 published `entities.convoys` are genuine commanded historical convoys and verifies `occ_crespo_7488` (`1675` vs `FLOTA 153` `1664` upstream FK discrepancy) is excluded from `entities.convoys`.

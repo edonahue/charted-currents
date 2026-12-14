@@ -76,6 +76,20 @@ export function renderSourceRecords(
         return "Recorded goods valuation";
       case "FLOTA":
         return "Fleet register key (FLOTA)";
+      case "fleet_title":
+        return "Recorded fleet title (ID FLOTA TOTAL)";
+      case "fleet_compound_description":
+        return "Compound fleet & commander entry (FLOTA)";
+      case "fleet_commander":
+        return "Fleet commander";
+      case "fleet_origin":
+        return "Fleet departure theater (ORIGEN)";
+      case "fleet_destination":
+        return "Fleet destination theater (DESTINO)";
+      case "fleet_year":
+        return "Recorded fleet date (FECHA)";
+      case "fleet_merchants_recorded":
+        return "Recorded merchant vessels (Nº DE MERCANTES)";
       case "INCIDENCIAS":
         return "Recorded voyage note (INCIDENCIAS)";
       case "ShipName":
