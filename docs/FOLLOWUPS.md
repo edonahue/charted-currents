@@ -40,7 +40,11 @@
 - evaluate La Concorde / Queen Anne's Revenge as a second high-information archaeological example;
 - investigate Urca de Lima / 1715 fleet only as useful to actual corpus connections, not as a standalone treasure-fleet feature;
 - never publish sensitive archaeological coordinates merely because a research source exposes them;
-- evaluate sailing-line accuracy distinctions alongside secondary historical scholarship on trade-wind gyres, the Gulf Stream, and Spanish/English/Dutch/French convoy lanes before adopting any schematic curvature or directional styling.
+- evaluate sailing-line accuracy distinctions alongside secondary historical scholarship on trade-wind gyres, the Gulf Stream, and Spanish/English/Dutch/French convoy lanes before adopting any schematic curvature or directional styling;
+- consider how to record major shipwrecks and multi-vessel fleet losses — including Spanish treasure fleets wrecked off the Florida Keys and Florida Atlantic coast (e.g., 1622 *Tierra Firme* / *Atocha*–*Santa Margarita*, 1715 Plate Fleet / *Urca de Lima*, and 1733 New Spain *Flota*):
+  - link `ship_loss_event` to canonical `entities.convoys` and `ships` while keeping `wreck_site`, `ship_wreck_resolution`, `archaeological_investigation`, and `museum_object` entities strictly separate;
+  - enforce dual spatial precision so sensitive archaeological wreck coordinates remain private/withheld (`docs/PUBLIC_PRIVATE_BOUNDARY.md` & `docs/CONTENT_AND_HISTORICAL_ETHICS.md`), surfacing only generalized regional/historical loss areas and archival/institutional references publicly;
+  - preserve editorial tone (`Fate & material evidence` and convoy-loss provenance rather than treasure-hunting or gamified wreck layers).
 
 ## Geographic & historical map coverage
 - review and consider expanding historical map bounds, MapLibre camera defaults (`src/lib/map/cameraPolicy.ts`, `src/components/map/MapViewport.astro`), base cartography, and scale-appropriate public-domain period-map overlays northward along the western Atlantic coast (Bermuda, Chesapeake/Virginia, Carolina, Philadelphia, New York, Boston, New England / Cape Cod);
