@@ -241,7 +241,13 @@ function renderWreckCard(
   btn.textContent = "Inspect Site & Preserve Record ↗";
   bindEvidenceButton(btn, () => ({
     sourceId: resolveRecordSourceId(site.source_record_id, sources, "src_nps_urca_de_lima"),
-    assertionIds: Array.from(new Set([...site.assertion_ids, ...res.assertion_ids])),
+    assertionIds: Array.from(
+      new Set([
+        ...site.assertion_ids,
+        ...res.assertion_ids,
+        ...investigations.flatMap((inv) => inv.assertion_ids),
+      ]),
+    ),
   }));
   card.appendChild(btn);
 

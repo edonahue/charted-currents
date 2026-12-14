@@ -3352,6 +3352,25 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 200));
 
+    // Verify wreck evidence action exposes linked archaeological investigation assertions (NRIS 01000529)
+    await send("Runtime.evaluate", {
+      expression: `document.querySelector('[data-wreck-evidence-btn="wreck_site_urca_de_lima"]')?.click()`,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+    const p37WreckDrawerText = await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-cards-container]")?.textContent || ""`,
+      returnByValue: true,
+    });
+    const p37WreckDrawer = String(p37WreckDrawerText?.result?.value || "");
+    assert(
+      p37WreckDrawer.includes("NRIS 01000529") && p37WreckDrawer.includes("triangulation"),
+      `Packet 37 wreck evidence drawer exposes NRIS 01000529 1985 triangulation survey assertions`
+    );
+    await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-drawer-close]")?.click()`,
+    });
+    await new Promise((r) => setTimeout(r, 200));
+
     // 36. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
