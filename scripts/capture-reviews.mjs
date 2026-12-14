@@ -3130,7 +3130,60 @@ async function runReviewSuite() {
       `Packet 32 Bristol (1709) preserves FLOTA 189 as Carrier Category (got ${JSON.stringify(p32Carrier)})`
     );
 
-    // 32. Runtime Exceptions check
+    // 32. Packet 34 Maritime Sea-Lane Projection, Midpoint Direction Layer & Legend Toggle
+    const p34Check = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const btn = document.querySelector("[data-route-geometry-toggle]");
+        const mapEl = document.getElementById("charted-currents-map");
+        const m = window.__CC_MAP__;
+        const hasDirLayer = Boolean(m?.getLayer("historical-routes-direction"));
+        const initialPressed = btn?.getAttribute("aria-pressed");
+        const initialMode = mapEl?.dataset.routeGeometryMode;
+        const initialLabel = btn?.textContent?.trim();
+        const getAmsCadizLen = () => {
+          const serialized = m?.getSource("historical-routes")?.serialize?.()?.data;
+          const feat = serialized?.features?.find((f) => f.id === "display_edge_place_amsterdam_place_cadiz");
+          return feat?.geometry?.coordinates?.length || 0;
+        };
+        const initialCoordsLen = getAmsCadizLen();
+        btn?.click();
+        const toggledPressed = btn?.getAttribute("aria-pressed");
+        const toggledMode = mapEl?.dataset.routeGeometryMode;
+        const toggledLabel = btn?.textContent?.trim();
+        const directCoordsLen = getAmsCadizLen();
+        btn?.click();
+        const restoredPressed = btn?.getAttribute("aria-pressed");
+        const restoredMode = mapEl?.dataset.routeGeometryMode;
+        const restoredLabel = btn?.textContent?.trim();
+        const restoredCoordsLen = getAmsCadizLen();
+        return {
+          hasDirLayer,
+          initialPressed, initialMode, initialLabel, initialCoordsLen,
+          toggledPressed, toggledMode, toggledLabel, directCoordsLen,
+          restoredPressed, restoredMode, restoredLabel, restoredCoordsLen,
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p34Val = p34Check?.result?.value;
+    assert(
+      p34Val?.hasDirLayer &&
+      p34Val?.initialPressed === "true" &&
+      p34Val?.initialMode === "sea_lanes" &&
+      p34Val?.initialLabel === "Sea lanes" &&
+      (p34Val?.initialCoordsLen || 0) >= 6 &&
+      p34Val?.toggledPressed === "false" &&
+      p34Val?.toggledMode === "direct_chords" &&
+      p34Val?.toggledLabel === "Direct chords" &&
+      p34Val?.directCoordsLen === 2 &&
+      p34Val?.restoredPressed === "true" &&
+      p34Val?.restoredMode === "sea_lanes" &&
+      p34Val?.restoredLabel === "Sea lanes" &&
+      (p34Val?.restoredCoordsLen || 0) >= 6,
+      `Packet 34 sea-lane toggle switches cleanly between multi-vertex sea lanes and 2-point chords (got ${JSON.stringify(p34Val)})`
+    );
+
+    // 33. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

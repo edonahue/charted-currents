@@ -1,0 +1,207 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import ts from "typescript";
+
+function loadTs(relativePath) {
+  const source = readFileSync(new URL(relativePath, import.meta.url), "utf8");
+  const compiled = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+  });
+  const mod = { exports: {} };
+  new Function("require", "module", "exports", compiled.outputText)(() => ({}), mod, mod.exports);
+  return mod.exports;
+}
+
+const { projectSeaLaneFeatureCollection } = loadTs("../src/lib/map/sailingLanes.ts");
+const routes = JSON.parse(readFileSync(new URL("../public/data/routes.geojson", import.meta.url), "utf8"));
+
+function pointInBox(pt, [minLon, minLat, maxLon, maxLat]) {
+  return pt[0] >= minLon && pt[0] <= maxLon && pt[1] >= minLat && pt[1] <= maxLat;
+}
+
+function segmentIntersectsBox(a, b, box) {
+  for (let s = 0; s <= 5; s++) {
+    const u = s / 5;
+    if (pointInBox([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u], box)) return true;
+  }
+  return false;
+}
+
+// 1. Direct chords mode preserves exact 2-coordinate features & epistemic flags
+const direct = projectSeaLaneFeatureCollection(routes, "direct_chords");
+assert.equal(direct.features.length, routes.features.length);
+for (let i = 0; i < direct.features.length; i++) {
+  assert.equal(direct.features[i].geometry.coordinates.length, 2);
+  assert.equal(direct.features[i].properties.is_track_observed, false);
+  assert.equal(direct.features[i].properties.geometry_kind, "endpoints_only");
+}
+
+// 2. Sea lanes mode projects all 54 edges cleanly with exact pinned endpoints
+const lanes = projectSeaLaneFeatureCollection(routes, "sea_lanes");
+const byId = new Map(lanes.features.map((f) => [f.id, f]));
+assert.equal(lanes.features.length, routes.features.length);
+
+for (let i = 0; i < lanes.features.length; i++) {
+  const src = routes.features[i];
+  const feat = lanes.features[i];
+  const coords = feat.geometry.coordinates;
+  assert.ok(coords.length >= 3, `${feat.id} should project >= 3 sea-lane coordinates (got ${coords.length})`);
+  assert.ok(coords.every(([lon, lat]) => Number.isFinite(lon) && Number.isFinite(lat)), `${feat.id} has non-finite coords`);
+  assert.ok(Math.abs(coords[0][0] - src.geometry.coordinates[0][0]) < 1e-6, `${feat.id} origin lon altered`);
+  assert.ok(Math.abs(coords[0][1] - src.geometry.coordinates[0][1]) < 1e-6, `${feat.id} origin lat altered`);
+  assert.ok(Math.abs(coords.at(-1)[0] - src.geometry.coordinates[1][0]) < 1e-6, `${feat.id} dest lon altered`);
+  assert.ok(Math.abs(coords.at(-1)[1] - src.geometry.coordinates[1][1]) < 1e-6, `${feat.id} dest lat altered`);
+  assert.equal(feat.properties.is_track_observed, false, `${feat.id} must remain is_track_observed=false`);
+  assert.equal(feat.properties.geometry_kind, "endpoints_only", `${feat.id} preserves source geometry_kind`);
+}
+
+// 3. Amsterdam -> Cádiz clears France & Spain overland interior and rounds Cape Finisterre / St. Vincent
+const amsCadiz = byId.get("display_edge_place_amsterdam_place_cadiz").geometry.coordinates;
+const minLonAmsCadiz = Math.min(...amsCadiz.map((p) => p[0]));
+assert.ok(minLonAmsCadiz < -9.0, `Amsterdam->Cadiz must route west of Iberia (minLon=${minLonAmsCadiz})`);
+assert.ok(amsCadiz.every((p) => !pointInBox(p, [-4.0, 39.5, 2.5, 47.0])), "Amsterdam->Cadiz must avoid interior France/Castile");
+
+// 4. Asymmetric Atlantic wind-gyre separation: Cádiz->Havana (trade winds) vs Havana->St Malo (Florida Straits / westerlies)
+const cadizHavana = byId.get("display_edge_place_cadiz_place_havana").geometry.coordinates;
+const havanaStMalo = byId.get("display_edge_place_havana_place_st_malo").geometry.coordinates;
+const cadizMidAtlanticLats = cadizHavana.filter((p) => p[0] <= -25 && p[0] >= -50).map((p) => p[1]);
+const stMaloNorthLats = havanaStMalo.filter((p) => p[0] <= -25 && p[0] >= -65).map((p) => p[1]);
+assert.ok(cadizMidAtlanticLats.length > 0 && Math.max(...cadizMidAtlanticLats) < 33.5, "Westbound Cadiz->Havana uses southerly trade belt");
+assert.ok(stMaloNorthLats.length > 0 && Math.max(...stMaloNorthLats) > 33.5, "Eastbound Havana->St Malo uses Gulf Stream / northerly westerlies");
+assert.ok(cadizHavana.every((p) => !pointInBox(p, [-83.8, 20.5, -75.2, 22.3])), "Cadiz->Havana clears interior Cuba");
+assert.ok(havanaStMalo.every((p) => !pointInBox(p, [-83.8, 20.5, -75.2, 22.3])), "Havana->St Malo clears interior Cuba");
+
+// 5. Mediterranean transit via Strait of Gibraltar
+const cartagenaMarseille = byId.get("display_edge_place_cartagena_place_marseille").geometry.coordinates;
+assert.ok(cartagenaMarseille.some((p) => pointInBox(p, [-6.5, 35.4, -4.2, 36.6])), "Cartagena->Marseille passes through Strait of Gibraltar");
+assert.ok(cartagenaMarseille.every((p) => !pointInBox(p, [-5.0, 38.2, 0.0, 42.5])), "Cartagena->Marseille must not cross interior Spain");
+
+// 6. Hispaniola interior clearance on Curaçao -> Amsterdam & La Guaira -> Seville
+for (const edgeId of ["display_edge_place_curacao_place_amsterdam", "display_edge_place_la_guaira_place_seville"]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  assert.ok(coords.every((p) => !pointInBox(p, [-72.0, 18.6, -69.0, 19.7])), `${edgeId} clears interior Hispaniola`);
+}
+
+// 7. Regression coverage for coastal overshoot prevention (Codex PR #36 P2)
+// 7a. Bristol / Bideford channels clear Devon & West Cornwall offshore via Land's End approach
+for (const edgeId of [
+  "display_edge_place_bristol_place_antigua",
+  "display_edge_place_antigua_place_bristol",
+  "display_edge_place_bristol_place_barbados",
+  "display_edge_place_nevis_place_bristol",
+  "display_edge_place_south_carolina_place_biddeford",
+]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  assert.ok(
+    coords.every((p) => !pointInBox(p, [-4.65, 50.35, -2.90, 51.00]) && !pointInBox(p, [-5.68, 50.08, -4.65, 50.45])),
+    `${edgeId} must clear interior Devon & West Cornwall`,
+  );
+  assert.ok(
+    coords.some((p) => p[0] <= -5.75 && p[1] >= 49.5 && p[1] <= 51.0),
+    `${edgeId} must round Lands End offshore`,
+  );
+}
+
+// 7b. Outbound Cádiz departures never hook east inland behind Cádiz
+for (const feat of lanes.features) {
+  if (feat.properties.origin_place_id !== "place_cadiz") continue;
+  const interior = feat.geometry.coordinates.slice(1, -1);
+  assert.ok(
+    interior.every((p) => !pointInBox(p, [-6.25, 36.40, -5.30, 37.20])),
+    `${feat.id} must depart Cádiz offshore SW rather than hooking east inland`,
+  );
+}
+
+// 7c. Iberian return arrivals clear Portugal & SW Andalusia coastlines offshore
+for (const edgeId of [
+  "display_edge_place_veracruz_place_cadiz",
+  "display_edge_place_caracas_place_cadiz",
+  "display_edge_place_portobelo_place_cadiz",
+  "display_edge_place_cartagena_place_marseille",
+]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  assert.ok(
+    coords.every((p) => !pointInBox(p, [-9.25, 36.70, -5.55, 41.80])),
+    `${edgeId} must clear interior SW Iberia / Portugal`,
+  );
+}
+
+// 7d. Eastern Cuba (Oriente) & Santo Domingo Caribbean clearance
+for (const edgeId of [
+  "display_edge_place_cartagena_place_marseille",
+  "display_edge_place_portobelo_place_cadiz",
+  "display_edge_place_st_domingo_place_nantes",
+  "display_edge_place_st_domingo_place_rochelle",
+]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  assert.ok(
+    coords.every((p) => !pointInBox(p, [-76.80, 19.95, -74.25, 21.10])),
+    `${edgeId} must clear Eastern Cuba (Oriente)`,
+  );
+}
+const cadizSantoDomingo = byId.get("display_edge_place_cadiz_place_santo_domingo").geometry.coordinates;
+assert.ok(
+  cadizSantoDomingo.slice(1, -1).every((p) => !pointInBox(p, [-72.80, 18.25, -68.45, 19.75])),
+  "display_edge_place_cadiz_place_santo_domingo must clear eastern Hispaniola offshore",
+);
+
+// 7e. Mediterranean corridor clears Ibiza, Mallorca, and Menorca on all consecutive segments
+const medCoords = byId.get("display_edge_place_cartagena_place_marseille").geometry.coordinates;
+for (let i = 0; i < medCoords.length - 1; i++) {
+  const segA = medCoords[i];
+  const segB = medCoords[i + 1];
+  assert.ok(
+    !segmentIntersectsBox(segA, segB, [2.30, 39.20, 3.55, 40.00]),
+    `display_edge_place_cartagena_place_marseille segment ${i} (${segA} -> ${segB}) crosses Mallorca`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(segA, segB, [1.15, 38.65, 1.65, 39.15]),
+    `display_edge_place_cartagena_place_marseille segment ${i} (${segA} -> ${segB}) crosses Ibiza/Formentera`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(segA, segB, [3.78, 39.80, 4.24, 40.08]),
+    `display_edge_place_cartagena_place_marseille segment ${i} (${segA} -> ${segB}) crosses Menorca`,
+  );
+}
+
+// 7f. Campeche western offshore approach & St. Augustine Florida clearance
+for (const edgeId of [
+  "display_edge_place_cadiz_place_campeche",
+  "display_edge_place_campeche_place_amsterdam",
+]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-90.20, 18.50, -87.10, 21.30]),
+      `${edgeId} segment ${i} (${coords[i]} -> ${coords[i + 1]}) crosses Yucatán Peninsula`,
+    );
+  }
+}
+const havanaStAug = byId.get("display_edge_place_havana_place_st_augustine").geometry.coordinates;
+for (let i = 0; i < havanaStAug.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(havanaStAug[i], havanaStAug[i + 1], [-81.70, 25.30, -80.15, 29.80]),
+    `display_edge_place_havana_place_st_augustine segment ${i} (${havanaStAug[i]} -> ${havanaStAug[i + 1]}) crosses Florida peninsula`,
+  );
+}
+
+// 8. Bidirectional separation across paired corridors
+const pairedCorridors = [
+  ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],
+  ["display_edge_place_la_guaira_place_curacao", "display_edge_place_curacao_place_la_guaira"],
+  ["display_edge_place_havana_place_puerto_rico", "display_edge_place_puerto_rico_place_havana"],
+  ["display_edge_place_bristol_place_antigua", "display_edge_place_antigua_place_bristol"],
+  ["display_edge_place_london_place_antigua", "display_edge_place_antigua_place_london"],
+  ["display_edge_place_bordeaux_place_martinique", "display_edge_place_martinique_place_bordeaux"],
+  ["display_edge_place_rochelle_place_guadeloupe", "display_edge_place_guadeloupe_place_rochelle"],
+];
+for (const [aId, bId] of pairedCorridors) {
+  const aMid = byId.get(aId).geometry.coordinates;
+  const bMid = byId.get(bId).geometry.coordinates;
+  const maxSep = Math.max(
+    ...aMid.slice(1, -1).map((p) => Math.min(...bMid.map((q) => Math.hypot(p[0] - q[0], p[1] - q[1])))),
+  );
+  assert.ok(maxSep > 0.08, `Bidirectional pair ${aId} vs ${bId} must separate laterally (maxSep=${maxSep})`);
+}
+
+console.log(`Maritime sea lanes: projected ${lanes.features.length} display edges, verified open-water clearances & bidirectional separation.`);

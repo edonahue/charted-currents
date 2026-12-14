@@ -8,6 +8,7 @@ export interface RoutePaintStyle {
   lineOpacity: MapExpression;
   lineWidth: MapExpression;
   lineColor: MapExpression;
+  directionOpacity: MapExpression;
 }
 
 export interface RouteFocusState {
@@ -39,6 +40,7 @@ function buildSelectedEntityPaint(
     ],
     lineWidth: ["case", matchExpr, 2.8, 1.4],
     lineColor: ["case", matchExpr, SELECTED_ROUTE_COLOR, DEFAULT_ROUTE_COLOR],
+    directionOpacity: ["case", ["all", matchExpr, inFocusCondition], 0.88, matchExpr, 0.25, 0],
   };
 }
 
@@ -135,6 +137,7 @@ export function buildRoutePaintStyle(params: {
       lineColor: commodityActive
         ? ["case", inFocusCondition, COMMODITY_ROUTE_COLOR, DEFAULT_ROUTE_COLOR]
         : DEFAULT_ROUTE_COLOR,
+      directionOpacity: ["case", ["all", isConnectedToPort, inFocusCondition], 0.85, isConnectedToPort, 0.22, 0],
     };
   }
 
@@ -179,6 +182,7 @@ export function buildRoutePaintStyle(params: {
       lineOpacity: ["case", inFocusCondition, 0.82, 0.04],
       lineWidth: ["case", inFocusCondition, 2.0, 1.2],
       lineColor: ["case", inFocusCondition, COMMODITY_ROUTE_COLOR, DEFAULT_ROUTE_COLOR],
+      directionOpacity: 0,
     };
   }
 
@@ -186,5 +190,6 @@ export function buildRoutePaintStyle(params: {
     lineOpacity: ["case", inFocusCondition, 0.34, 0.04],
     lineWidth: ["case", inFocusCondition, 1.3, 1.2],
     lineColor: DEFAULT_ROUTE_COLOR,
+    directionOpacity: 0,
   };
 }

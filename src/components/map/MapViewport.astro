@@ -54,6 +54,15 @@ const hasMollLayer = Boolean(
   <aside class="map-epistemic-legend" aria-label="Map notation">
     <span class="map-epistemic-legend__icon" aria-hidden="true">┄</span>
     <span class="map-epistemic-legend__text">Dashed lines connect documented endpoints · Not observed sailing tracks</span>
+    <button
+      type="button"
+      class="map-epistemic-legend__toggle"
+      data-route-geometry-toggle
+      aria-pressed="true"
+      title="Switch between land-avoiding schematic sea lanes and direct endpoint chords"
+    >
+      Sea lanes
+    </button>
   </aside>
 
   <!-- Perceivable locator browser for keyboard, screen-reader, and quick place navigation -->
@@ -274,7 +283,7 @@ const hasMollLayer = Boolean(
 </section>
 
 <script>
-  import { AttributionControl, Map, NavigationControl, setWorkerUrl, type ImageSource } from "maplibre-gl";
+  import { AttributionControl, Map, NavigationControl, setWorkerUrl, type GeoJSONSource, type ImageSource } from "maplibre-gl";
   import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
   import type { PublishedEvents, PublishedPortFeatureCollection, PublishedRouteFeatureCollection, Selection } from "../../lib/domain/types";
   import { loadPublishedEvents, loadPublishedPorts, loadPublishedRoutes } from "../../lib/data/loadPublished";
@@ -286,6 +295,7 @@ const hasMollLayer = Boolean(
   import { recordSelectionTrigger } from "../../lib/map/interactionState";
   import { BASEMAP_WATER_LABEL_LAYER_ID, PROJECT_MARKER_VISUAL_POLICY } from "../../lib/map/visualPolicy";
   import { buildRouteFocusConditions, buildRoutePaintStyle } from "../../lib/map/routeStyle";
+  import { projectSeaLaneFeatureCollection, type RouteGeometryMode } from "../../lib/map/sailingLanes";
   import { commodityFilterStore, type CommodityFilterState } from "../../lib/state/commodityFilter";
   import { selectionStore } from "../../lib/state/selection";
   import { timeFilterStore, type TimeFilterState } from "../../lib/state/timeFilter";
@@ -410,7 +420,10 @@ const hasMollLayer = Boolean(
   let previousSelectedFeatureId: string | null = null;
   let hoveredFeatureId: string | null = null;
   let portsData: PublishedPortFeatureCollection | null = null;
+  let rawRoutesData: PublishedRouteFeatureCollection | null = null;
   let routesData: PublishedRouteFeatureCollection | null = null;
+  let routeGeometryMode: RouteGeometryMode = "sea_lanes";
+  if (container) container.dataset.routeGeometryMode = routeGeometryMode;
   let eventsData: PublishedEvents | null = null;
   let activeTimeFilter: TimeFilterState = timeFilterStore.get();
   let activeCommodityFilter: CommodityFilterState = commodityFilterStore.get();
@@ -572,12 +585,36 @@ const hasMollLayer = Boolean(
     }
   }
 
+  function createChevronImage(): { width: number; height: number; data: Uint8Array } {
+    const size = 14;
+    const data = new Uint8Array(size * size * 4);
+    const setPixel = (x: number, y: number, r: number, g: number, b: number, a: number) => {
+      if (x < 0 || x >= size || y < 0 || y >= size) return;
+      const idx = (y * size + x) * 4;
+      data[idx] = r;
+      data[idx + 1] = g;
+      data[idx + 2] = b;
+      data[idx + 3] = a;
+    };
+    // Crisp right-pointing chevron (terracotta #c85a32 with light paper outline)
+    for (let d = -4; d <= 4; d++) {
+      const x = 9 - Math.abs(d);
+      const y = 7 + d;
+      setPixel(x - 1, y, 250, 247, 240, 210);
+      setPixel(x + 1, y, 250, 247, 240, 210);
+      setPixel(x, y, 200, 90, 50, 255);
+      setPixel(x - 1, y, 200, 90, 50, 220);
+    }
+    return { width: size, height: size, data };
+  }
+
   async function loadHistoricalData(m: Map, geometry: Promise<[PublishedPortFeatureCollection, PublishedRouteFeatureCollection]>) {
     try {
       const [ports, routes] = await geometry;
       if (lifecycle.signal.aborted || map !== m) return;
       portsData = ports;
-      routesData = routes;
+      rawRoutesData = routes;
+      routesData = projectSeaLaneFeatureCollection(rawRoutesData, routeGeometryMode);
 
       // 1. Add Routes Source
       m.addSource("historical-routes", {
@@ -595,6 +632,28 @@ const hasMollLayer = Boolean(
           "line-width": 1.3,
           "line-opacity": 0.34,
           "line-dasharray": [2.4, 2.1],
+        },
+      });
+
+      if (!m.hasImage("cc-route-chevron")) {
+        m.addImage("cc-route-chevron", createChevronImage());
+      }
+
+      // Midpoint directional cue revealed only on active selection
+      m.addLayer({
+        id: "historical-routes-direction",
+        type: "symbol",
+        source: "historical-routes",
+        layout: {
+          "symbol-placement": "line-center",
+          "icon-image": "cc-route-chevron",
+          "icon-size": 0.85,
+          "icon-rotation-alignment": "map",
+          "icon-allow-overlap": true,
+          "icon-ignore-placement": true,
+        },
+        paint: {
+          "icon-opacity": 0,
         },
       });
 
@@ -894,6 +953,9 @@ const hasMollLayer = Boolean(
     map.setPaintProperty("historical-routes-line", "line-opacity", paint.lineOpacity);
     map.setPaintProperty("historical-routes-line", "line-width", paint.lineWidth);
     map.setPaintProperty("historical-routes-line", "line-color", paint.lineColor);
+    if (map.getLayer("historical-routes-direction")) {
+      map.setPaintProperty("historical-routes-direction", "icon-opacity", paint.directionOpacity);
+    }
   }
 
   function syncLocatorActiveState(selection: Selection): void {
@@ -997,6 +1059,27 @@ const hasMollLayer = Boolean(
       cancelCamera();
       map?.easeTo({ bearing: 0, pitch: 0, duration: reducedMotion.matches ? 0 : 300 });
       if (status) status.textContent = "Map reset to north up.";
+    });
+    const routeToggle = document.querySelector<HTMLButtonElement>("[data-route-geometry-toggle]");
+    listen(routeToggle, "click", () => {
+      if (!rawRoutesData || !map) return;
+      routeGeometryMode = routeGeometryMode === "sea_lanes" ? "direct_chords" : "sea_lanes";
+      routesData = projectSeaLaneFeatureCollection(rawRoutesData, routeGeometryMode);
+      const src = map.getSource("historical-routes") as GeoJSONSource | undefined;
+      src?.setData(routesData as any);
+      if (container) container.dataset.routeGeometryMode = routeGeometryMode;
+      if (routeToggle) {
+        const isLanes = routeGeometryMode === "sea_lanes";
+        routeToggle.setAttribute("aria-pressed", String(isLanes));
+        routeToggle.textContent = isLanes ? "Sea lanes" : "Direct chords";
+      }
+      layoutMapChrome();
+      if (status) {
+        status.textContent =
+          routeGeometryMode === "sea_lanes"
+            ? "Showing land-avoiding schematic sea lanes. Not observed sailing tracks."
+            : "Showing direct endpoint chords. Not observed sailing tracks.";
+      }
     });
   }
 
@@ -1612,6 +1695,38 @@ const hasMollLayer = Boolean(
     letter-spacing: 0.01em;
   }
 
+  .map-epistemic-legend__toggle {
+    pointer-events: auto;
+    margin-left: 0.2rem;
+    padding: 0.14rem 0.45rem;
+    border: 1px solid var(--cc-line-strong);
+    border-radius: var(--cc-radius-xs);
+    background: var(--cc-paper-raised);
+    color: var(--cc-atlantic);
+    font-family: var(--cc-font-mono);
+    font-size: 0.625rem;
+    font-weight: 500;
+    line-height: 1.3;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+  }
+
+  .map-epistemic-legend__toggle:hover {
+    border-color: var(--cc-atlantic);
+    background: var(--cc-paper-deep);
+  }
+
+  .map-epistemic-legend__toggle[aria-pressed="true"] {
+    background: color-mix(in srgb, var(--cc-atlantic) 10%, var(--cc-paper-raised));
+    border-color: var(--cc-atlantic);
+  }
+
+  .map-epistemic-legend__toggle:focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
+  }
+
   .map-locator-browser {
     position: absolute;
     top: 1rem;
@@ -2115,8 +2230,14 @@ const hasMollLayer = Boolean(
     .map-view-controls { left: 0.75rem; bottom: max(6.75rem, var(--cc-map-legend-clearance, 6.75rem)); }
     .map-view-controls button { min-height: 44px; }
     .map-epistemic-legend {
-      bottom: max(4.5rem, var(--cc-map-attribution-clearance, 4.5rem));
+      bottom: max(4.25rem, var(--cc-map-attribution-clearance, 4.25rem));
       left: 0.75rem;
+      max-width: calc(100vw - 4.25rem);
+      flex-wrap: wrap;
+      gap: 0.25rem 0.45rem;
+      padding: 0.3rem 0.55rem;
     }
+    .map-epistemic-legend__icon { display: none; }
+    .map-epistemic-legend__text { font-size: 0.625rem; line-height: 1.25; }
   }
 </style>

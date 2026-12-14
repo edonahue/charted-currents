@@ -1,0 +1,29 @@
+{
+  "packet": "packet34-maritime-sea-lane-geometry",
+  "title": "Packet 34: Historical Sailing-Line Research & Land-Avoiding Maritime Sea-Lane Visualization",
+  "phase": "Design & Cartographic Clarity",
+  "status": "REVIEW_PENDING",
+  "branch": "packet34-maritime-sea-lane-geometry",
+  "corpus_version": "2.3.0",
+  "deliverables": [
+    "Author docs/SAILING_LINE_RESEARCH.md defining the 3-tier route geometry taxonomy (endpoints_only source truth, sea_lane_schematic presentation projection, deferred Phase 5 observed_track / Class F reconstructed_route) and explicit non-observed epistemic boundaries.",
+    "Implement directed Atlantic/Caribbean open-water schematic sea-lane projection in src/lib/map/sailingLanes.ts using cartographic corridor heuristics, centripetal Catmull-Rom interior smoothing with coastal-clearance guard, and deterministic bidirectional/corridor fanning, plus regression tests in tests/test_sailing_lanes.mjs.",
+    "Keep public/data/routes.geojson completely unchanged (geometry_kind: 'endpoints_only', is_track_observed: false, coordinates.length === 2).",
+    "Wire selection-only midpoint directional chevrons (src/lib/map/routeStyle.ts), Sea lanes / Direct chords legend toggle (MapViewport.astro), and updated provenance copy (EntityInspector.astro, renderMethodologyReport.ts)."
+  ],
+  "required_checks": [
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:quality:full",
+    "npm run review:spatial",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

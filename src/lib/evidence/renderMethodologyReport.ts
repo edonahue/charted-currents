@@ -49,7 +49,7 @@ export function renderMethodologyReport(
     ],
     [
       "Route Geometry & Uncertainty",
-      "Dashed lines connect documented voyage endpoints only; they are schematic project visualizations, never observed open-ocean sailing tracks. Metadata-only prize threads without recorded destinations omit synthetic routes.",
+      "Published data files store endpoints_only connections (is_track_observed: false). At display time, dashed sea-lane arcs route corridors over open water (toggleable back to straight chords via the map legend) strictly as schematic presentation geometry, never observed logbook tracks. Metadata-only prize threads without recorded destinations omit synthetic routes.",
     ],
     [
       "Rights, Boundaries & Ethics",
