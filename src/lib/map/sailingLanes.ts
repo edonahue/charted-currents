@@ -60,6 +60,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "old_bahama_n", coord: [-77.2, 23.15] },
   { id: "havana_off", coord: [-82.55, 23.75] },
   { id: "yucatan_chan", coord: [-85.45, 21.75] },
+  { id: "honduras_off", coord: [-86.8, 16.6] },
   { id: "gulf_center", coord: [-89.4, 22.7] },
   { id: "campeche_w", coord: [-91.35, 20.55] },
 
@@ -97,6 +98,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_biddeford: ["bristol_chan"],
   place_bristol: ["bristol_chan"],
   place_st_malo: ["st_malo_off", "chan_mid"],
+  place_brest: ["ushant_nw", "biscay_w"],
   place_nantes: ["nantes_off"],
   place_rochelle: ["rochelle_off"],
   place_bordeaux: ["bordeaux_off"],
@@ -108,6 +110,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_st_augustine: ["st_aug_off"],
   place_havana: ["havana_off", "florida_straits_w"],
   place_campeche: ["campeche_w"],
+  place_honduras: ["honduras_off"],
   place_veracruz: ["gulf_center"],
   place_jamaica: ["jamaica_w", "jamaica_se"],
   place_port_royal: ["jamaica_se"],
@@ -171,7 +174,7 @@ linkBidirectional("cabrera_s", "menorca_e");
 linkBidirectional("menorca_e", "lion_gulf");
 
 // Westbound Corridor Heuristics (Europe -> Caribbean display paths)
-linkDirected("ushant_nw", "azores_s", 1.0);
+linkDirected("ushant_nw", "azores_s", 0.85);
 linkDirected("biscay_w", "azores_s", 1.0);
 linkDirected("finisterre_off", "madeira_w", 0.96);
 linkDirected("lisbon_off", "madeira_w", 0.92);
@@ -225,6 +228,8 @@ linkBidirectional("havana_off", "yucatan_chan", 0.95);
 linkBidirectional("florida_straits_w", "old_bahama_n", 0.92);
 linkBidirectional("old_bahama_n", "caicos_pass", 0.94);
 linkBidirectional("yucatan_chan", "jamaica_w", 0.95);
+linkBidirectional("honduras_off", "jamaica_w", 0.95);
+linkBidirectional("honduras_off", "yucatan_chan", 0.95);
 linkBidirectional("jamaica_w", "jamaica_se", 0.95);
 linkBidirectional("jamaica_se", "windward_pass", 0.95);
 linkBidirectional("windward_pass", "caicos_pass", 0.95);

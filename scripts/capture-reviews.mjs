@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(44)"),
-      `Locator browser shows current published places count of 44 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(46)"),
+      `Locator browser shows current published places count of 46 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 9, `Timeline renders 9 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 30, `Timeline renders 30 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 34, `Timeline renders 34 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape
@@ -3023,7 +3023,7 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 350));
     const ctVal = convoyTabCheck?.result?.value;
-    assert(ctVal?.countText === "9 convoys" && ctVal?.visibleConvoys === 9 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 9 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+    assert(ctVal?.countText === "12 convoys" && ctVal?.visibleConvoys === 12 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 12 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
 
     const convoySelectedFromLocator = await send("Runtime.evaluate", {
       expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
@@ -3256,7 +3256,56 @@ async function runReviewSuite() {
       `Packet 35 Flota de 1723 displays Documented Convoy Losses linking San Francisco Javier (got ${JSON.stringify(cvl)})`
     );
 
-    // 34. Runtime Exceptions check
+    // 34. Packet 36 HCA 32/80, Bay of Honduras, Cross-Archive Coro & Israel 1687
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "port", id: "place_honduras" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 550));
+    const p36Honduras = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const title = document.querySelector("[data-inspector-title]")?.textContent?.trim() || "";
+        const wrap = document.querySelector("[data-place-dataset-context-wrap]");
+        const visible = Boolean(wrap && !wrap.hidden);
+        const ctx = document.querySelector("[data-place-context-summary]")?.textContent?.trim() || "";
+        return { title, visible, ctx };
+      })()`,
+      returnByValue: true,
+    });
+    const ph = p36Honduras?.result?.value;
+    assert(
+      ph?.title === "Bay of Honduras" && ph?.visible && ph?.ctx?.includes("Crespo") && !ph?.ctx?.includes("No reviewed Crespo"),
+      `Packet 36 place_honduras renders mapped Crespo dataset context (got ${JSON.stringify(ph)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_1908" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 350));
+    const p36Coro = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length })`,
+      returnByValue: true,
+    });
+    const pc = p36Coro?.result?.value;
+    assert(
+      pc?.title?.includes("Nostra Senora del Coro") && pc?.crewRows === 3 && pc?.voyage?.includes("Sevilla"),
+      `Packet 36 ship_imlm_1908 renders Nostra Senora del Coro with 3 Crew.csv rows (got ${JSON.stringify(pc)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_israel_1687" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 350));
+    const p36Israel = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "" })`,
+      returnByValue: true,
+    });
+    const pi = p36Israel?.result?.value;
+    assert(
+      pi?.title === "Israel (1687)" && pi?.voyage?.includes("New England") && pi?.voyage?.includes("Barbados"),
+      `Packet 36 ship_israel_1687 renders two-leg probable_match voyage display (got ${JSON.stringify(pi)})`
+    );
+
+    // 35. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

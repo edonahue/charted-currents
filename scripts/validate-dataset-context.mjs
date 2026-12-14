@@ -80,8 +80,8 @@ console.log(`[PASS] Input provenance hashes verified for mapping (${meta.mapping
 // 4. Validate against Place Mapping Audit & Exact Inputs
 assert(audit.all_mapped_ids_verified === true, "place_mapping_audit.json must confirm all_mapped_ids_verified");
 assert(audit.all_labels_verified === true, "place_mapping_audit.json must confirm all_labels_verified");
-assert(audit.mapped_places_count === 28, `Audit must report exactly 28 mapped places (got ${audit.mapped_places_count})`);
-assert(audit.unmapped_places_count === 16, `Audit must report exactly 16 unmapped places (got ${audit.unmapped_places_count})`);
+assert(audit.mapped_places_count === 29, `Audit must report exactly 29 mapped places (got ${audit.mapped_places_count})`);
+assert(audit.unmapped_places_count === 17, `Audit must report exactly 17 unmapped places (got ${audit.unmapped_places_count})`);
 
 // Bind audit to exact inputs
 assert(
@@ -96,12 +96,12 @@ assert(
   audit.mapping_version === meta.mapping_version,
   `Audit mapping_version (${audit.mapping_version}) must match artifact mapping_version (${meta.mapping_version})`
 );
-console.log(`[PASS] Place mapping source-QA audit verified: 28 mapped, 16 unmapped, bound to exact inputs.`);
+console.log(`[PASS] Place mapping source-QA audit verified: 29 mapped, 17 unmapped, bound to exact inputs.`);
 
 // 5. Mapped vs. Unmapped & Arithmetic Validation
 const places = datasetContext.places || {};
 const placeIds = Object.keys(places);
-assert(placeIds.length === 44, `Exactly 44 canonical places must be present (got ${placeIds.length})`);
+assert(placeIds.length === 46, `Exactly 46 canonical places must be present (got ${placeIds.length})`);
 
 let mappedCount = 0;
 let unmappedCount = 0;
@@ -157,9 +157,9 @@ for (const [canId, place] of Object.entries(places)) {
   }
 }
 
-assert(mappedCount === 28, `Must have exactly 28 mapped places (got ${mappedCount})`);
-assert(unmappedCount === 16, `Must have exactly 16 unmapped places (got ${unmappedCount})`);
-console.log(`[PASS] All 44 places verified for mapped/unmapped semantics and union arithmetic.`);
+assert(mappedCount === 29, `Must have exactly 29 mapped places (got ${mappedCount})`);
+assert(unmappedCount === 17, `Must have exactly 17 unmapped places (got ${unmappedCount})`);
+console.log(`[PASS] All 46 places verified for mapped/unmapped semantics and union arithmetic.`);
 
 // 6. Prohibited Lexicon Check across entire published artifact
 const rawJson = JSON.stringify(datasetContext);

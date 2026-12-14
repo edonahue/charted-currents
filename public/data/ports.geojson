@@ -1565,6 +1565,80 @@
         ],
         "notes": "Danish West Indies port and colony of St Thomas (Charlotte Amalie navigation reference), departure and owner residence for Post de St Thomas (May 1709, IdShip 1968, TNA HCA 32/78) in UKDA 852135."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_honduras",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.95,
+          15.85
+        ]
+      },
+      "properties": {
+        "id": "place_honduras",
+        "canonical_name": "Bay of Honduras",
+        "raw_source_name": "Honduras",
+        "endonym": "Golfo de Honduras",
+        "attestations": [
+          {
+            "raw_name": "Honduras",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_6049",
+            "normalized_search_key": "honduras"
+          }
+        ],
+        "region": "Central America",
+        "geographic_precision": "province_or_region",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_6049_arr",
+          "ast_crespo_6435_arr",
+          "ast_crespo_6132_arr"
+        ],
+        "notes": "Regional Caribbean coastal navigation reference corresponding to Crespo LUGARES ID 447 ('Honduras') for Carrera de Indias Bay of Honduras voyages (1669, 1675, 1681)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_brest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.4861,
+          48.3904
+        ]
+      },
+      "properties": {
+        "id": "place_brest",
+        "canonical_name": "Brest",
+        "raw_source_name": "Brest",
+        "endonym": "Brest",
+        "attestations": [
+          {
+            "raw_name": "Brest",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_2076",
+            "normalized_search_key": "brest"
+          }
+        ],
+        "region": "France",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_2076_voyage"
+        ],
+        "notes": "French naval and Atlantic port recorded as departure port for Ruby de Havre de Grace (1712, IMLM IdShip 2076, TNA HCA 32/80)."
+      }
     }
   ]
 }

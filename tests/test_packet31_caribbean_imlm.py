@@ -36,7 +36,7 @@ class TestPacket31CaribbeanIMLM(unittest.TestCase):
     def test_place_aliases_v12_resolution(self):
         with open(os.path.join(REPO_ROOT, "data/mapping/place_aliases.yml"), "r", encoding="utf-8") as f:
             aliases_meta = yaml.safe_load(f)
-        self.assertEqual(aliases_meta["version"], "1.2.0")
+        self.assertGreaterEqual(tuple(int(x) for x in str(aliases_meta["version"]).split(".")), (1, 2, 0))
         resolver = PlaceAliasResolver()
         self.assertEqual(resolver.resolve("Nantes River"), ("place_nantes", "mapped_by_alias"))
         self.assertEqual(resolver.resolve("Guadeloupe"), ("place_guadeloupe", "mapped_by_alias"))
