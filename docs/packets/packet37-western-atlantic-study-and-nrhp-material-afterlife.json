@@ -1,0 +1,30 @@
+{
+  "packet": "packet37-western-atlantic-study-and-nrhp-material-afterlife",
+  "title": "Packet 37: Western Atlantic Coverage Research Study & NRHP 01000529 Urca de Lima Material-Afterlife Extension",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "branch": "packet37-western-atlantic-study-and-nrhp-material-afterlife",
+  "corpus_version": "2.6.0",
+  "deliverables": [
+    "Author docs/WESTERN_ATLANTIC_COVERAGE_RESEARCH.md covering current MapLibre bounds, Herman Moll [1715?] northern latitude limits, coastal sea-lane waypoint extensions, and phased archival/rights/ethics/resolution readiness for Whydah Gally (1715-1717), Sea Venture (1609-1610), and Stephen Hopkins (1609-1620), plus pinned UKDA 852135 and Crespo Western Atlantic inventories.",
+    "Pin public-domain U.S. Federal NRHP Registration Form 01000529 (Urca de Lima / 8SL00024) in data/acquisition/nps_nrhp_01000529_manifest.json and extract coordinate-free verified assertions into data/candidates/nps/nrhp_01000529_extract.json.",
+    "Promote Corpus 2.6.0 with src_nps_nrhp_01000529, inv_urca_de_lima_survey_1985 (archaeological_investigations -> 2), obj_urca_ft_pierce_ordnance (recovered_from_wreck_site -> wreck_site_urca_de_lima), and obj_urca_1987_preserve_plaque (commemorates_ship -> ship_urca_de_lima_1715) while preserving named_area_only coordinate withholding and non-merge with ship_santisima_trinidad_1712.",
+    "Verify via SourceDrawer NRHP field formatting, tests/test_packet37_nrhp_objects_and_western_atlantic.py, live UI checks in scripts/capture-reviews.mjs, Historical Integrity Audit, and full Playwright/a11y/spatial suites."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

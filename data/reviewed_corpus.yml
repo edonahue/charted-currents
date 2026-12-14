@@ -1,7 +1,7 @@
 metadata:
   corpus_id: greater_caribbean_public_beta
   corpus_title: The Greater Caribbean & Transatlantic Maritime Network (1650–1729)
-  version: 2.5.0
+  version: 2.6.0
   reviewed_at: '2026-12-14'
   review_status: reviewed_for_publication
 sources:
@@ -257,6 +257,26 @@ sources:
     hosting_policy: publish_derived
     notes: Public-domain U.S. National Park Service heritage text inspected directly; third-party photography
       excluded.
+- id: src_nps_nrhp_01000529
+  title: 'National Register of Historic Places Registration Form: Urca de Lima (NRIS 01000529 / FMSF 8SL00024)'
+  creator: Florida Division of Historical Resources / U.S. National Park Service
+  holding_institution: National Park Service, U.S. Department of the Interior (NPGallery)
+  stable_identifier: NRIS 01000529 / FMSF 8SL00024
+  item_url: https://npgallery.nps.gov/AssetDetail/NRIS/01000529
+  rights_posture: public_domain
+  public_use_basis: open_public_domain_us_federal
+  attribution_required: true
+  credit_line: National Register of Historic Places Registration Form, Urca de Lima (NRIS 01000529, listed
+    2001-05-31), U.S. National Park Service NPGallery.
+  notes: Public-domain U.S. Federal Government National Register nomination PDF (797,478 bytes, SHA-256 72fb9d4375787eae03083e9d1bf6a9a8796b47784c650b82ec08a08162be6253)
+    retrieved 2026-12-14. Section 10 UTM coordinates are strictly omitted from public extraction and dataset
+    publication.
+  component_rights:
+  - component: institutional_heritage_record
+    rights_state: public_domain
+    hosting_policy: publish_derived
+    notes: Public-domain U.S. Federal National Register registration form inspected directly; UTM site coordinates
+      withheld.
 source_records:
 - id: sr_csp_colonial_v22_1352
   source_id: src_csp_colonial_vol22
@@ -4847,6 +4867,12 @@ source_records:
   native_identifier: '7633'
   inspection_state: dataset_record_inspected
   source_citation: Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 282
+- id: sr_nps_nrhp_01000529
+  source_id: src_nps_nrhp_01000529
+  record_type: institutional_heritage_record
+  native_identifier: NRIS 01000529 / FMSF 8SL00024
+  inspection_state: digital_content_inspected
+  record_url: https://npgallery.nps.gov/AssetDetail/NRIS/01000529
 assertions:
 - id: ast_2052_name
   source_record_id: sr_imlm_ship_2052
@@ -22550,6 +22576,48 @@ assertions:
   source_record_id: sr_crespo_navio_7633
   field: FUENTE
   raw_value: Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 282
+- id: ast_nrhp_01000529_site
+  source_record_id: sr_nps_nrhp_01000529
+  field: nrhp_site_registration
+  raw_value: The Urca de Lima (8SL00024) is the site of a wooden-hulled sailing ship that was part of the 1715
+    Spanish Plate Fleet wrecked off the east coast of Florida in a hurricane. The wrecksite is in the Atlantic
+    Ocean 200 yards off Jack Island Park and 1,000 yards north of Pepper Beach Park, St. Lucie County, in 10
+    to 15 feet of water on submerged lands belonging to the State of Florida. The site includes a 100 ft x
+    50 ft ballast mound and hull timbers that generally are covered with sand. Non-contributing resources include
+    five replica cement cannons, an iron anchor from one of the 1715 wrecks, one marker buoy, three mooring
+    buoys, and a bronze plaque designating the wreck as an Underwater Archaeological Preserve.
+  risk_class: A
+- id: ast_nrhp_01000529_survey_1985
+  source_record_id: sr_nps_nrhp_01000529
+  field: archaeological_survey_account
+  raw_value: In 1985 the surviving hull structure and ballast mound were mapped and recorded to provide an
+    accurate site plan (see attached). This was accomplished by placing a baseline along the longitudinal axis
+    of the wreck site and taking 90° offsets and triangulations to accurately record the position of exposed
+    timbers and to delineate the ballast mound; no excavation was performed. The few artifacts encountered,
+    such as ceramic sherds and encrusted fasteners, were left in situ.
+  risk_class: A
+- id: ast_nrhp_01000529_ordnance
+  source_record_id: sr_nps_nrhp_01000529
+  field: recovered_material_assemblage
+  raw_value: Not until 1928 was the wreck of Urca de Lima rediscovered. As the first 1715 fleet ship to be
+    located in modern times, the Urca was heavily salvaged. Cannons and anchors were raised from the site and
+    some were placed in front of the Ft. Pierce City Hall where, although badly corroded and misshapen, they
+    can still be seen.
+  risk_class: A
+- id: ast_nrhp_01000529_plaque_1987
+  source_record_id: sr_nps_nrhp_01000529
+  field: commemorative_preserve_marker
+  raw_value: Urca de Lima was designated the State of Florida's first Underwater Archaeological Preserve and
+    was officially dedicated in 1987 with the placement of a bronze plaque declaring her status.
+  risk_class: A
+- id: ast_nrhp_01000529_ubilla
+  source_record_id: sr_nps_nrhp_01000529
+  field: fleet_command_account
+  raw_value: Built strong and heavily-planked to ride through Atlantic swells, Urca de Lima was one of eleven
+    vessels commanded by Capitán General Don Juan de Ubilla. Loaded with the products of Mexico and Manila,
+    Ubilla's New Spain fleet had rendezvoused in Havana in the summer of 1715 with the South American Tierra
+    Firme fleet to begin the long voyage back to Spain.
+  risk_class: A
 places:
 - id: place_jamaica
   canonical_name: Jamaica
@@ -30632,10 +30700,10 @@ ships:
   owner_display: Sevilla
   voyage_display: Sevilla → La Vera Cruz in New Spain
   capture_display: Lisbon (October 1704)
-  notes: "Captured October 1704 off Lisbon on Seville -> Veracruz voyage (UKDA 852135 IdShip 1908, HCA 32/75).
+  notes: 'Captured October 1704 off Lisbon on Seville -> Veracruz voyage (UKDA 852135 IdShip 1908, HCA 32/75).
     Same calendar year and Spain -> New Spain direction as Crespo TODOSNAVIOS ID 6911 (Nuestra Señora del Coro,
     A.G.I. CONTRATACION 1478, N.4), but kept strictly separate per docs/SHIP_RESOLUTION_RUBRIC.md (distinct_occurrence:
-    unaligned compound vessel name without attested alias and missing master/tonnage discriminators on ID 6911)."
+    unaligned compound vessel name without attested alias and missing master/tonnage discriminators on ID 6911).'
 - id: ship_imlm_2063
   canonical_name: Renomme
   evidence_state: documented
@@ -30714,11 +30782,11 @@ ships:
   capture_display: null
   register_display: 'Registered in A.G.I.: CONTRATACION, 1478, N.4'
   fleet_display: Naos Sueltas - Nueva España
-  notes: "Spanish Casa de la Contratación register for Fragata Nuestra Señora del Coro (Sevilla -> Nueva España,
+  notes: 'Spanish Casa de la Contratación register for Fragata Nuestra Señora del Coro (Sevilla -> Nueva España,
     1704; FLOTA 204 Naos Sueltas - Nueva España classified as carrier_classification). Kept distinct from IMLM
-    ship_imlm_1908 (HCA 32/75) per docs/SHIP_RESOLUTION_RUBRIC.md (distinct_occurrence: non-identical full name
-    without attested alias plus missing master and tonnage discriminators on ID 6911). No schematic port
-    route emitted because 'Nueva España' is a regional destination."
+    ship_imlm_1908 (HCA 32/75) per docs/SHIP_RESOLUTION_RUBRIC.md (distinct_occurrence: non-identical full
+    name without attested alias plus missing master and tonnage discriminators on ID 6911). No schematic port
+    route emitted because ''Nueva España'' is a regional destination.'
 - id: ship_israel_1687
   canonical_name: Israel (1687)
   evidence_state: probable_match
@@ -43331,6 +43399,8 @@ wreck_sites:
   site_authority_ids:
   - Florida Underwater Archaeological Preserve (1st state preserve)
   - U.S. National Register of Historic Places (via NPS Teaching with Historic Places)
+  - NRIS 01000529
+  - Florida Master Site File 8SL00024 (Wedge Wreck / SL24)
   discovery_date_display: '1928'
   publication_precision: named_area_only
   publication_geometry: null
@@ -43344,21 +43414,24 @@ wreck_sites:
   - ast_nps_urca_site
   - ast_nps_urca_preserve
   - ast_nps_urca_preserve_policy
+  - ast_nrhp_01000529_site
 ship_wreck_resolutions:
 - id: res_wreck_urca_de_lima
   wreck_site_id: wreck_site_urca_de_lima
   ship_id: ship_urca_de_lima_1715
   resolution_state: probable_match
-  evidence_basis: 'Identified in U.S. National Park Service and Florida Division of Historical Resources public
-    preserve interpretation as the 1715 Spanish plate flota storeship Urca de Lima; primary archival/NRHP nomination
-    linkage has not yet been independently inspected by Charted Currents, and Crespo FLOTAS #10 Santísima Trinidad
-    (1712) remains separate.'
+  evidence_basis: 'Documented in U.S. National Park Service public interpretation and direct inspection of
+    NRHP Registration Form 01000529 (Florida Master Site File 8SL00024 / SL24) as the 1715 Urca de Lima wrecksite,
+    attributed in NRHP Section 8 to Captain General Don Juan de Ubilla''s 1715 New Spain flota. NRHP 01000529
+    does not independently name Santísima Trinidad, so ship_santisima_trinidad_1712 (Crespo TODOSNAVIOS 6666,
+    FLOTAS #10) remains strictly separate pending A.G.I. Contratación 1274-1275 inspection.'
   resolver: charted_currents_editorial_review
   reviewed_at: '2026-12-14'
   source_record_id: sr_nps_urca_de_lima_article
   assertion_ids:
   - ast_nps_urca_site
   - ast_nps_urca_loss
+  - ast_nrhp_01000529_ubilla
 archaeological_investigations:
 - id: inv_urca_de_lima_preserve_1980s
   wreck_site_id: wreck_site_urca_de_lima
@@ -43371,5 +43444,66 @@ archaeological_investigations:
   source_record_id: sr_nps_urca_de_lima_article
   assertion_ids:
   - ast_nps_urca_site
-museum_objects: []
-object_relations: []
+- id: inv_urca_de_lima_survey_1985
+  wreck_site_id: wreck_site_urca_de_lima
+  investigation_kind: non_excavation_baseline_survey
+  date_range: '1985'
+  institution_or_team: State of Florida / Underwater Archaeological Preserve survey
+  summary: 1985 baseline and 90-degree offset triangulation survey mapping exposed hull timbers and the ballast
+    mound on site 8SL00024 without excavation; ceramic sherds and encrusted fasteners were left in situ prior
+    to the 1987 State Underwater Archaeological Preserve dedication.
+  source_record_id: sr_nps_nrhp_01000529
+  assertion_ids:
+  - ast_nrhp_01000529_survey_1985
+  - ast_nrhp_01000529_plaque_1987
+museum_objects:
+- id: obj_urca_ft_pierce_ordnance
+  title: Raised Iron Cannons and Anchors Exhibited at Fort Pierce City Hall
+  object_type: ordnance_and_ground_tackle_assemblage
+  material: corroded iron
+  holding_institution: City of Fort Pierce, Florida (municipal outdoor public display)
+  accession_or_catalog_id: NRHP-01000529 / 8SL00024 (unaccessioned municipal display assemblage)
+  custody_note: NRHP 01000529 (Section 7) documents cannons and anchors raised from Urca de Lima (8SL00024)
+    after its 1928 rediscovery, some placed in front of Fort Pierce City Hall where they remain badly corroded
+    and misshapen. The NRHP nomination records no formal museum accession IDs, and municipal outdoor display
+    does not independently establish state vs. municipal legal title.
+  object_url: https://npgallery.nps.gov/AssetDetail/NRIS/01000529
+  image_url: null
+  image_rights: no_local_image_linked
+  source_record_id: sr_nps_nrhp_01000529
+  assertion_ids:
+  - ast_nrhp_01000529_ordnance
+- id: obj_urca_1987_preserve_plaque
+  title: Florida Underwater Archaeological Preserve Bronze Dedication Plaque (1987)
+  object_type: commemorative_preserve_marker
+  material: bronze (mounted in cement)
+  holding_institution: State of Florida — Division of Historical Resources (in situ submerged preserve marker,
+    site 8SL00024)
+  accession_or_catalog_id: NRHP-01000529 / 8SL00024 (1987 non-contributing preserve plaque)
+  custody_note: Non-contributing 1987 bronze plaque mounted in cement on state-owned submerged lands at site
+    8SL00024 declaring Urca de Lima Florida's first State Underwater Archaeological Preserve (modern commemorative
+    preserve installation distinct from 1715 hull remains).
+  object_url: https://npgallery.nps.gov/AssetDetail/NRIS/01000529
+  image_url: null
+  image_rights: no_local_image_linked
+  source_record_id: sr_nps_nrhp_01000529
+  assertion_ids:
+  - ast_nrhp_01000529_plaque_1987
+object_relations:
+- id: objrel_urca_ordnance_site
+  object_id: obj_urca_ft_pierce_ordnance
+  relation_kind: recovered_from_wreck_site
+  target_id: wreck_site_urca_de_lima
+  evidence_state: documented
+  source_record_id: sr_nps_nrhp_01000529
+  assertion_ids:
+  - ast_nrhp_01000529_ordnance
+- id: objrel_urca_plaque_ship
+  object_id: obj_urca_1987_preserve_plaque
+  relation_kind: commemorates_ship
+  target_id: ship_urca_de_lima_1715
+  evidence_state: documented
+  source_record_id: sr_nps_nrhp_01000529
+  assertion_ids:
+  - ast_nrhp_01000529_plaque_1987
+  - ast_nrhp_01000529_site

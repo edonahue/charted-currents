@@ -3305,7 +3305,73 @@ async function runReviewSuite() {
       `Packet 36 ship_israel_1687 renders two-leg probable_match voyage display (got ${JSON.stringify(pi)})`
     );
 
-    // 35. Runtime Exceptions check
+    // 35. Packet 37 NRHP 01000529 Urca de Lima Material-Afterlife Objects & Surveys
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_urca_de_lima_1715" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p37Objects = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const objsWrap = document.querySelector("[data-ship-objects-wrap]");
+        const ordCard = document.querySelector('[data-ship-object-card="obj_urca_ft_pierce_ordnance"]');
+        const plaqueCard = document.querySelector('[data-ship-object-card="obj_urca_1987_preserve_plaque"]');
+        const relKinds = Array.from(document.querySelectorAll("[data-object-relation-kind]")).map((el) => el.getAttribute("data-object-relation-kind"));
+        const wreckText = document.querySelector('[data-ship-wreck-card="wreck_site_urca_de_lima"]')?.textContent || "";
+        ordCard?.querySelector(".inspector-evidence-btn")?.click();
+        return {
+          wrapVisible: Boolean(objsWrap && !objsWrap.hidden),
+          hasOrdnance: Boolean(ordCard),
+          hasPlaque: Boolean(plaqueCard),
+          relKinds,
+          has1985Survey: wreckText.includes("1985"),
+          has1980sPreserve: wreckText.includes("1980s"),
+        };
+      })()`,
+      returnByValue: true,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+    const p37DrawerText = await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-cards-container]")?.textContent || ""`,
+      returnByValue: true,
+    });
+    const p37v = p37Objects?.result?.value;
+    const p37Drawer = String(p37DrawerText?.result?.value || "");
+    assert(
+      p37v?.wrapVisible &&
+      p37v?.hasOrdnance &&
+      p37v?.hasPlaque &&
+      p37v?.relKinds?.includes("recovered_from_wreck_site") &&
+      p37v?.relKinds?.includes("commemorates_ship") &&
+      p37v?.has1985Survey &&
+      p37v?.has1980sPreserve &&
+      p37Drawer.includes("NRIS 01000529"),
+      `Packet 37 Urca de Lima renders 2 investigations, 2 object cards & opens NRIS 01000529 SourceDrawer (got ${JSON.stringify(p37v)})`
+    );
+    await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-drawer-close]")?.click()`,
+    });
+    await new Promise((r) => setTimeout(r, 200));
+
+    // Verify wreck evidence action exposes linked archaeological investigation assertions (NRIS 01000529)
+    await send("Runtime.evaluate", {
+      expression: `document.querySelector('[data-wreck-evidence-btn="wreck_site_urca_de_lima"]')?.click()`,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+    const p37WreckDrawerText = await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-cards-container]")?.textContent || ""`,
+      returnByValue: true,
+    });
+    const p37WreckDrawer = String(p37WreckDrawerText?.result?.value || "");
+    assert(
+      p37WreckDrawer.includes("NRIS 01000529") && p37WreckDrawer.includes("triangulation"),
+      `Packet 37 wreck evidence drawer exposes NRIS 01000529 1985 triangulation survey assertions`
+    );
+    await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-drawer-close]")?.click()`,
+    });
+    await new Promise((r) => setTimeout(r, 200));
+
+    // 36. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();
