@@ -3436,17 +3436,24 @@ async function runReviewSuite() {
     const p38Flota25 = await send("Runtime.evaluate", {
       expression: `(() => {
         const wrap = document.querySelector("[data-convoy-losses-wrap]");
+        const notes = document.querySelector("[data-convoy-notes]")?.textContent || "";
         return {
           visible: Boolean(wrap && !wrap.hidden),
           text: wrap?.textContent || "",
+          notes,
         };
       })()`,
       returnByValue: true,
     });
     const p38fl = p38Flota25?.result?.value;
     assert(
-      p38fl?.visible && String(p38fl?.text || "").includes("San Bartolomé (1725)"),
-      `Packet 38 Flota de 1725 displays Documented Convoy Losses linking San Bartolomé (got ${JSON.stringify(p38fl)})`
+      p38fl?.visible &&
+      String(p38fl?.text || "").includes("Recorded & Linked Convoy Losses") &&
+      String(p38fl?.text || "").includes("Probable match") &&
+      String(p38fl?.text || "").includes("San Bartolomé (1725)") &&
+      String(p38fl?.notes || "").includes("Editorial note:") &&
+      !String(p38fl?.notes || "").includes("Source note:"),
+      `Packet 38 Flota de 1725 renders editorial conflict note cleanly and qualifies probable_match loss (got ${JSON.stringify(p38fl)})`
     );
 
     await send("Runtime.evaluate", {

@@ -359,6 +359,7 @@ export interface PublishedConvoy {
   source_record_id: string;
   source_citation?: string | null;
   notes_raw?: string | null;
+  editorial_note?: string | null;
   dataset_linked_navio_row_count: number;
   ship_occurrence_ids: string[];
   vessel_ids: string[];

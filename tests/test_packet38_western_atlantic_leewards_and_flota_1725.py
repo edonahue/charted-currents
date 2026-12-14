@@ -99,7 +99,8 @@ class TestPacket38WesternAtlanticLeewardsAndFlota1725(unittest.TestCase):
         self.assertEqual(loss["raw_incidence_text"], "Ardio en el seno mejicano.")
         self.assertIn("ast_crespo_784_inc_lugar", loss["assertion_ids"])
         self.assertIn("ast_crespo_flota_21_dest_fk", fl25["assertion_ids"])
-        self.assertIn("498", fl25["notes_raw"])
+        self.assertIsNone(fl25["notes_raw"])
+        self.assertIn("498", fl25["editorial_note"])
 
     def test_five_new_imlm_vessels_and_crew_fidelity(self):
         ships_by_id = {s["id"]: s for s in self.entities["ships"]}

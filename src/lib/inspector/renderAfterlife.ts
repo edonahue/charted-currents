@@ -359,4 +359,4 @@ export function renderShipAfterlifeSection(
   }
 }
 
-export { humanizeLossKind };
+export { humanizeEvidenceLabel, humanizeLossKind };
