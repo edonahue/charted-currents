@@ -89,15 +89,20 @@
         "destination_name": "Bristol",
         "route_group_id": "route_group_place_antigua_place_bristol",
         "constituent_vessel_ids": [
-          "ship_stapleton_1703"
+          "ship_stapleton_1703",
+          "ship_imlm_1231"
         ],
         "constituent_convoy_ids": [],
-        "constituent_person_ids": [],
+        "constituent_person_ids": [
+          "person_willis_webb_1709"
+        ],
         "constituent_route_ids": [
-          "route_stapleton_1703"
+          "route_stapleton_1703",
+          "route_imlm_1231_1709"
         ],
         "constituent_assertion_ids": [
-          "ast_2155_voyage"
+          "ast_2155_voyage",
+          "ast_1231_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -105,21 +110,22 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
-          1703
+          1703,
+          1709
         ],
         "associated_record_year": 1703,
         "temporal_extent": {
           "start_year": 1703,
-          "end_year": 1703,
+          "end_year": 1709,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Antigua and Bristol."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Antigua and Bristol."
       }
     },
     {
@@ -362,6 +368,67 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_boston_place_amsterdam",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.0589,
+            42.3601
+          ],
+          [
+            4.9041,
+            52.3676
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_boston_place_amsterdam",
+        "origin_place_id": "place_boston",
+        "destination_place_id": "place_amsterdam",
+        "origin_name": "Boston",
+        "destination_name": "Amsterdam",
+        "route_group_id": "route_group_place_boston_place_amsterdam",
+        "constituent_vessel_ids": [
+          "ship_dove_of_boston_1675"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_nicholas_skimer_1675"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_2519"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_2519_dep",
+          "ast_crespo_2519_arr",
+          "ast_crespo_2519_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1675
+        ],
+        "associated_record_year": 1675,
+        "temporal_extent": {
+          "start_year": 1675,
+          "end_year": 1675,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Boston and Amsterdam."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_brest_place_martinique",
       "geometry": {
         "type": "LineString",
@@ -384,17 +451,21 @@
         "destination_name": "Martinique",
         "route_group_id": "route_group_place_brest_place_martinique",
         "constituent_vessel_ids": [
-          "ship_imlm_2076"
+          "ship_imlm_2076",
+          "ship_imlm_1645"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
+          "person_giles_kew_de_lags_1710",
           "person_jean_faurlow_1712"
         ],
         "constituent_route_ids": [
-          "route_imlm_2076_1712"
+          "route_imlm_2076_1712",
+          "route_imlm_1645_1710"
         ],
         "constituent_assertion_ids": [
-          "ast_2076_voyage"
+          "ast_2076_voyage",
+          "ast_1645_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -402,13 +473,14 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
+          1710,
           1712
         ],
-        "associated_record_year": 1712,
+        "associated_record_year": 1710,
         "temporal_extent": {
-          "start_year": 1712,
+          "start_year": 1710,
           "end_year": 1712,
           "temporal_basis": "historical_record"
         },
@@ -416,7 +488,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Brest and Martinique."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Brest and Martinique."
       }
     },
     {
@@ -1811,6 +1883,69 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_guadeloupe_place_nantes",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -61.7064,
+            15.9985
+          ],
+          [
+            -1.5536,
+            47.2184
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_guadeloupe_place_nantes",
+        "origin_place_id": "place_guadeloupe",
+        "destination_place_id": "place_nantes",
+        "origin_name": "Guadeloupe",
+        "destination_name": "Nantes",
+        "route_group_id": "route_group_place_guadeloupe_place_nantes",
+        "constituent_vessel_ids": [
+          "ship_imlm_2009",
+          "ship_imlm_1387"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_pierre_suatt_1712"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_2009_1712",
+          "route_imlm_1387_1711"
+        ],
+        "constituent_assertion_ids": [
+          "ast_2009_voyage",
+          "ast_1387_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 2,
+        "member_years": [
+          1711,
+          1712
+        ],
+        "associated_record_year": 1711,
+        "temporal_extent": {
+          "start_year": 1711,
+          "end_year": 1712,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Guadeloupe and Nantes."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_guadeloupe_place_rochelle",
       "geometry": {
         "type": "LineString",
@@ -2700,6 +2835,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Martinique and La Rochelle."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_montserrat_place_liverpool",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -62.1874,
+            16.7425
+          ],
+          [
+            -2.9916,
+            53.4084
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_montserrat_place_liverpool",
+        "origin_place_id": "place_montserrat",
+        "destination_place_id": "place_liverpool",
+        "origin_name": "Montserrat",
+        "destination_name": "Liverpool",
+        "route_group_id": "route_group_place_montserrat_place_liverpool",
+        "constituent_vessel_ids": [
+          "ship_imlm_1271"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_thomas_meneby_1707"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1271_1707"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1271_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1707
+        ],
+        "associated_record_year": 1707,
+        "temporal_extent": {
+          "start_year": 1707,
+          "end_year": 1707,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Montserrat and Liverpool."
       }
     },
     {
@@ -6364,6 +6558,152 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": "Documented Surinam → Barbados leg of Israel (New England-Surinam-Barbados, 1687) from Postma & Enthoven p. 282 via Crespo 7633; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_2519",
+      "vessel_id": "ship_dove_of_boston_1675",
+      "origin_place_id": "place_boston",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "1675 commercial voyage (1675 (15 de julio))",
+      "associated_record_year": 1675,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_2519_dep",
+        "ast_crespo_2519_arr",
+        "ast_crespo_2519_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Boston -> Amsterdam relationship from Postma & Enthoven p. 276, 450 via Crespo 2519; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1271_1707",
+      "vessel_id": "ship_imlm_1271",
+      "origin_place_id": "place_montserrat",
+      "destination_place_id": "place_liverpool",
+      "date_display": "Associated with December 1707 capture record",
+      "associated_record_year": 1707,
+      "associated_record_year_end": null,
+      "associated_record_month": 12,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1271_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Monteserrat -> Leverpool voyage relationship from IMLM 1271 (HCA 32/59); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1231_1709",
+      "vessel_id": "ship_imlm_1231",
+      "origin_place_id": "place_antigua",
+      "destination_place_id": "place_bristol",
+      "date_display": "Associated with October 1709 examination record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1231_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented St John on the island of Antigua -> Bristol voyage relationship from IMLM 1231 (HCA 32/57); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_2009_1712",
+      "vessel_id": "ship_imlm_2009",
+      "origin_place_id": "place_guadeloupe",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with October 1712 capture record",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2009_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Guadeloupe -> Nantes voyage relationship from IMLM 2009 (HCA 32/79); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1645_1710",
+      "vessel_id": "ship_imlm_1645",
+      "origin_place_id": "place_brest",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with July 1710 capture record",
+      "associated_record_year": 1710,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1645_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Brest -> Martinicoe in the West Indies voyage relationship from IMLM 1645 (HCA 32/69); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1387_1711",
+      "vessel_id": "ship_imlm_1387",
+      "origin_place_id": "place_guadeloupe",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with July 1711 examination record",
+      "associated_record_year": 1711,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1387_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Guadeloupes a french island in the west indies -> Nantes voyage relationship from IMLM 1387 (HCA 32/63); rendered line is schematic."
     }
   ]
 }

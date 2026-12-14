@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(46)"),
-      `Locator browser shows current published places count of 46 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(48)"),
+      `Locator browser shows current published places count of 48 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -3023,7 +3023,7 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 350));
     const ctVal = convoyTabCheck?.result?.value;
-    assert(ctVal?.countText === "12 convoys" && ctVal?.visibleConvoys === 12 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 12 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+    assert(ctVal?.countText === "13 convoys" && ctVal?.visibleConvoys === 13 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 13 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
 
     const convoySelectedFromLocator = await send("Runtime.evaluate", {
       expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
@@ -3371,7 +3371,119 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 200));
 
-    // 36. Runtime Exceptions check
+    // 36. Packet 38 Western Atlantic Coastal (Boston, Liverpool), Flota de 1725 & San Bartolomé Fire Loss
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_dove_of_boston_1675" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p38Dove = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const title = document.querySelector("[data-inspector-title]")?.textContent?.trim() || "";
+        const voyage = document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "";
+        const master = document.querySelector("[data-ship-master]")?.textContent?.trim() || "";
+        const btn = document.querySelector("[data-ship-evidence-btn]");
+        btn?.click();
+        return { title, voyage, master };
+      })()`,
+      returnByValue: true,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+    const p38DoveDrawer = await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-cards-container]")?.textContent || ""`,
+      returnByValue: true,
+    });
+    const p38dv = p38Dove?.result?.value;
+    assert(
+      p38dv?.title?.includes("Dove of Boston") &&
+      p38dv?.voyage?.includes("Boston") &&
+      p38dv?.voyage?.includes("Amsterdam") &&
+      p38dv?.master?.includes("Nicholas Skimer") &&
+      String(p38DoveDrawer?.result?.value || "").includes("Sin pasar por Inglaterra"),
+      `Packet 38 Dove of Boston renders Boston -> Amsterdam, Nicholas Skimer & Sin pasar por Inglaterra (got ${JSON.stringify(p38dv)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-source-drawer-close]")?.click(); window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_san_bartolome_1725" } }));`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p38Bartolome = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const sec = document.querySelector("[data-ship-afterlife-section]");
+        const visible = Boolean(sec && !sec.hidden);
+        const hasLossCard = Boolean(document.querySelector('[data-ship-loss-card="loss_san_bartolome_1725"]'));
+        const wreckCards = document.querySelectorAll("[data-ship-wreck-card]").length;
+        const text = sec?.textContent || "";
+        return {
+          visible,
+          hasLossCard,
+          wreckCards,
+          hasFire: text.includes("Shipboard fire"),
+          hasQuote: text.includes("Ardio en el seno mejicano."),
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p38sb = p38Bartolome?.result?.value;
+    assert(
+      p38sb?.visible && p38sb?.hasLossCard && p38sb?.wreckCards === 0 && p38sb?.hasFire && p38sb?.hasQuote,
+      `Packet 38 San Bartolomé renders Shipboard fire loss with zero wreck_site card (got ${JSON.stringify(p38sb)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_21" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p38Flota25 = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const wrap = document.querySelector("[data-convoy-losses-wrap]");
+        const notes = document.querySelector("[data-convoy-notes]")?.textContent || "";
+        return {
+          visible: Boolean(wrap && !wrap.hidden),
+          text: wrap?.textContent || "",
+          notes,
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p38fl = p38Flota25?.result?.value;
+    assert(
+      p38fl?.visible &&
+      String(p38fl?.text || "").includes("Recorded & Linked Convoy Losses") &&
+      String(p38fl?.text || "").includes("Probable match") &&
+      String(p38fl?.text || "").includes("San Bartolomé (1725)") &&
+      String(p38fl?.notes || "").includes("Editorial note:") &&
+      !String(p38fl?.notes || "").includes("Source note:"),
+      `Packet 38 Flota de 1725 renders editorial conflict note cleanly and qualifies probable_match loss (got ${JSON.stringify(p38fl)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_1271" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p38Fleece = await send("Runtime.evaluate", {
+      expression: `(() => {
+        return {
+          title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "",
+          voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "",
+          master: document.querySelector("[data-ship-master]")?.textContent?.trim() || "",
+          capture: document.querySelector("[data-ship-capture]")?.textContent?.trim() || "",
+          crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length,
+        };
+      })()`,
+      returnByValue: true,
+    });
+    const p38f = p38Fleece?.result?.value;
+    assert(
+      p38f?.title?.includes("Fleece of Liverpool") &&
+      p38f?.voyage?.includes("Monteserrat") &&
+      p38f?.voyage?.includes("Leverpool") &&
+      p38f?.master?.includes("Thomas Meneby") &&
+      p38f?.capture?.includes("Newfoundland") &&
+      p38f?.crewRows === 3,
+      `Packet 38 Fleece of Liverpool renders Montserrat -> Leverpool, Thomas Meneby, Newfoundland capture & 3 Crew.csv rows (got ${JSON.stringify(p38f)})`
+    );
+
+    // 37. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

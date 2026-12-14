@@ -22,6 +22,9 @@ const SEA_NODES: WaypointNode[] = [
   { id: "chan_east", coord: [-0.85, 50.32] },
   { id: "chan_mid", coord: [-3.25, 49.95] },
   { id: "bristol_chan", coord: [-5.05, 51.25] },
+  { id: "st_georges_chan", coord: [-5.55, 52.2] },
+  { id: "anglesey_nw", coord: [-4.75, 53.55] },
+  { id: "liverpool_off", coord: [-3.65, 53.52] },
   { id: "lands_end_w", coord: [-6.05, 50.05] },
   { id: "ushant_nw", coord: [-5.65, 48.55] },
   { id: "st_malo_off", coord: [-2.65, 48.95] },
@@ -53,6 +56,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "antilles_e", coord: [-58.2, 15.8] },
 
   // Western Atlantic & Gulf of Mexico Sea Nodes
+  { id: "boston_off", coord: [-70.45, 42.42] },
+  { id: "cape_cod_off", coord: [-69.55, 42.05] },
   { id: "carolina_off", coord: [-77.1, 32.4] },
   { id: "st_aug_off", coord: [-80.10, 29.90] },
   { id: "florida_straits_n", coord: [-79.35, 27.6] },
@@ -97,6 +102,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_plymouth: ["chan_mid", "ushant_nw"],
   place_biddeford: ["bristol_chan"],
   place_bristol: ["bristol_chan"],
+  place_liverpool: ["liverpool_off"],
   place_st_malo: ["st_malo_off", "chan_mid"],
   place_brest: ["ushant_nw", "biscay_w"],
   place_nantes: ["nantes_off"],
@@ -106,6 +112,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_cadiz: ["cadiz_off"],
   place_port_mahon: ["menorca_e"],
   place_marseille: ["lion_gulf"],
+  place_boston: ["boston_off"],
   place_south_carolina: ["carolina_off"],
   place_st_augustine: ["st_aug_off"],
   place_havana: ["havana_off", "florida_straits_w"],
@@ -156,6 +163,10 @@ linkBidirectional("chan_mid", "st_malo_off");
 linkBidirectional("chan_mid", "ushant_nw");
 linkBidirectional("st_malo_off", "ushant_nw");
 linkBidirectional("bristol_chan", "lands_end_w");
+linkBidirectional("lands_end_w", "st_georges_chan");
+linkBidirectional("st_georges_chan", "bristol_chan");
+linkBidirectional("st_georges_chan", "anglesey_nw");
+linkBidirectional("anglesey_nw", "liverpool_off");
 linkBidirectional("lands_end_w", "ushant_nw");
 linkBidirectional("ushant_nw", "biscay_w");
 linkBidirectional("nantes_off", "biscay_w");
@@ -174,6 +185,7 @@ linkBidirectional("cabrera_s", "menorca_e");
 linkBidirectional("menorca_e", "lion_gulf");
 
 // Westbound Corridor Heuristics (Europe -> Caribbean display paths)
+linkDirected("lands_end_w", "azores_s", 0.9);
 linkDirected("ushant_nw", "azores_s", 0.85);
 linkDirected("biscay_w", "azores_s", 1.0);
 linkDirected("finisterre_off", "madeira_w", 0.96);
@@ -194,6 +206,9 @@ linkDirected("florida_straits_w", "florida_straits_n", 0.82);
 linkDirected("florida_straits_n", "carolina_off", 0.84);
 linkDirected("carolina_off", "bermuda_nw", 0.84);
 linkDirected("bermuda_nw", "azores_w", 0.85);
+linkBidirectional("boston_off", "cape_cod_off", 0.9);
+linkBidirectional("bermuda_nw", "cape_cod_off", 0.92);
+linkDirected("cape_cod_off", "azores_w", 0.88);
 linkDirected("anegada_pass", "bermuda_nw", 0.92);
 linkDirected("puerto_rico_n", "bermuda_nw", 0.92);
 linkDirected("caicos_pass", "bermuda_nw", 0.9);
@@ -203,6 +218,7 @@ linkDirected("antilles_e", "azores_w", 1.02);
 linkDirected("barbados_se", "azores_w", 1.06);
 linkDirected("azores_w", "azores_n", 0.84);
 linkDirected("azores_w", "azores_s", 0.96);
+linkDirected("azores_n", "lands_end_w", 0.9);
 linkDirected("azores_n", "ushant_nw", 0.88);
 linkDirected("azores_n", "biscay_w", 0.88);
 linkDirected("azores_n", "finisterre_off", 0.92);
@@ -345,6 +361,8 @@ function findSeaPath(originId: string, originCoord: LonLat, destId: string, dest
 }
 
 const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
+  [-4.80, 51.45, -3.10, 53.30], // Wales interior
+  [-70.65, 41.55, -69.98, 42.10], // Cape Cod interior arm
   [-4.65, 50.35, -2.90, 51.00], // Devon & East Cornwall inland (south of Bideford harbor)
   [-5.68, 50.08, -4.65, 50.45], // West Cornwall peninsula interior
   [-4.60, 47.65, -1.60, 48.65], // Brittany

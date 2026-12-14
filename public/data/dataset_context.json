@@ -8,9 +8,9 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "f7338e3104d5ab82f08c82c02ec9dc92bce9d062dfb36b0c5df1e88edd20104a",
+    "mapping_file_sha256": "e6befd323ad04d1e21aa036ad0661f8369d7812602ec1f72a64a0980f42c322a",
     "generator_version": "1.1.0",
-    "generator_sha256": "2af5f3cd1cc2a4921dc7d3fa60392646556e9aa2fa1ca13cc03046f686123dec",
+    "generator_sha256": "8efa8a5eff7bc5da34aa2da78bcf867c444cb8039643b907072639e59641760c",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
     "baseline_period": "1650-1730",
     "total_records_in_baseline": 1928,
@@ -1460,7 +1460,7 @@
       "crespo_lugar_id": 37,
       "source_native_label": "Ameland",
       "geographic_precision": "colony_or_island",
-      "coverage_caveat": "No Crespo vessel records record Ameland as an endpoint in 1650–1730.",
+      "coverage_caveat": "2 Crespo vessel records carry a non-integer date string naming Ameland in 1650–1730 and are excluded from the integer-year baseline table.",
       "periods": {
         "all": {
           "period_id": "all",
@@ -2088,7 +2088,7 @@
       "crespo_lugar_id": 503,
       "source_native_label": "La Rochelle",
       "geographic_precision": "port_city",
-      "coverage_caveat": "No Crespo vessel records record La Rochelle as an endpoint in 1650–1730.",
+      "coverage_caveat": "2 Crespo vessel records carry a non-integer date string naming La Rochelle in 1650–1730 and are excluded from the integer-year baseline table.",
       "periods": {
         "all": {
           "period_id": "all",
@@ -2746,6 +2746,106 @@
       "geographic_precision": "port_city",
       "coverage_caveat": "No reviewed Crespo place mapping is currently established for this place. Dataset context is unavailable.",
       "periods": null
+    },
+    "place_boston": {
+      "canonical_place_id": "place_boston",
+      "canonical_name": "Boston",
+      "status": "mapped",
+      "crespo_lugar_id": 161,
+      "source_native_label": "Boston",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "1 Crespo vessel record carries a non-integer date string naming Boston in 1650–1730 and is excluded from the integer-year baseline table.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_liverpool": {
+      "canonical_place_id": "place_liverpool",
+      "canonical_name": "Liverpool",
+      "status": "mapped",
+      "crespo_lugar_id": 551,
+      "source_native_label": "Liverpool",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "No Crespo vessel records record Liverpool as an endpoint in 1650–1730.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
     }
   }
 }

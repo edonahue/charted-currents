@@ -1,0 +1,30 @@
+{
+  "packet": "packet38-western-atlantic-coastal-leewards-and-flota-1725-loss",
+  "title": "Packet 38: Western Atlantic Coastal (Boston, Liverpool), Leewards Prize Papers & Flota de 1725 Fire Loss Extension",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "branch": "packet38-western-atlantic-coastal-leewards-and-flota-1725-loss",
+  "corpus_version": "2.7.0",
+  "deliverables": [
+    "Map canonical place_boston (LUGARES 161 'Boston') and place_liverpool (LUGARES 551 'Liverpool', mapped-zero in 1650-1730) with Leewards raw Ship.csv aliases in place_aliases.yml (v1.4.0).",
+    "Extend sailingLanes.ts with boston_off, cape_cod_off, liverpool_off, and st_georges_chan open-water nodes and coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.7.0 (125 ships, 81 persons, 130 crew_occurrences, 13 convoys, 5 ship_loss_events, 48 places) with Dove of Boston (1675), Flota de 1725 & San Bartolome (1725) cross-witness probable_match shipboard fire (1622+784, zero fabricated Veracruz route or wreck_site), and 5 net-new UKDA 852135 ships (1271, 1231, 2009, 1645, 1387).",
+    "Update source_coverages reviewed counts, add tests/test_packet38_western_atlantic_leewards_and_flota_1725.py & capture-reviews.mjs behavioral/visual verification, and pass independent Historical Integrity Audit."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

@@ -74,6 +74,12 @@ export function renderSourceRecords(
         return "Recorded consignee (CONSIGNATARIO)";
       case "VALOR DE LA MERCANCIA":
         return "Recorded goods valuation";
+      case "FLETADOR/PROPIETARIO DE MERCANCIA":
+        return "Recorded charterer / freighter (FLETADOR)";
+      case "ALIAS":
+        return "Recorded vessel alias (ALIAS)";
+      case "IDENTIFICADOR 1":
+        return "Dataset spectrum identifier (IDENTIFICADOR 1)";
       case "FLOTA":
         return "Fleet register key (FLOTA)";
       case "fleet_title":
@@ -86,6 +92,8 @@ export function renderSourceRecords(
         return "Fleet departure theater (ORIGEN)";
       case "fleet_destination":
         return "Fleet destination theater (DESTINO)";
+      case "DESTINO1":
+        return "Fleet destination FK conflict (DESTINO1)";
       case "fleet_year":
         return "Recorded fleet date (FECHA)";
       case "fleet_merchants_recorded":
@@ -94,6 +102,8 @@ export function renderSourceRecords(
         return "Recorded voyage note (INCIDENCIAS)";
       case "TIPO DE INCIDENCIA":
         return "Incident type key (TIPO DE INCIDENCIA)";
+      case "LUGAR DE INCIDENCIA":
+        return "Incident location key (LUGAR DE INCIDENCIA)";
       case "recorded_incident_type_label":
         return "Resolved incident classification (INCIDENCIA)";
       case "ShipName":
@@ -206,10 +216,14 @@ export function renderSourceRecords(
       field === "PUERTO DE SALIDA" ||
       field === "PUERTO DE LLEGADA" ||
       field === "CAPITAN / MAESTRE" ||
+      field === "FLETADOR/PROPIETARIO DE MERCANCIA" ||
+      field === "ALIAS" ||
+      field === "IDENTIFICADOR 1" ||
       field === "AÑO" ||
       field === "FLOTA" ||
       field === "INCIDENCIAS" ||
       field === "TIPO DE INCIDENCIA" ||
+      field === "LUGAR DE INCIDENCIA" ||
       field === "tipoMercancia" ||
       field === "tipoMedida" ||
       field === "recorded_commodity_label" ||
@@ -226,6 +240,7 @@ export function renderSourceRecords(
       field === "fleet_commander" ||
       field === "fleet_origin" ||
       field === "fleet_destination" ||
+      field === "DESTINO1" ||
       field === "fleet_year" ||
       field === "fleet_compound_description" ||
       field === "fleet_merchants_recorded" ||

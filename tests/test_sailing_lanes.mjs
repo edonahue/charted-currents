@@ -215,6 +215,35 @@ for (let i = 0; i < brestMartinique.length - 1; i++) {
   );
 }
 
+// 7h. Packet 38 Western Atlantic coastal & Irish Sea clearances (Boston -> Amsterdam, Montserrat -> Liverpool, Guadeloupe -> Nantes)
+for (const edgeId of [
+  "display_edge_place_boston_place_amsterdam",
+  "display_edge_place_montserrat_place_liverpool",
+  "display_edge_place_guadeloupe_place_nantes",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 38 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+const bostonAms = byId.get("display_edge_place_boston_place_amsterdam").geometry.coordinates;
+for (let i = 0; i < bostonAms.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(bostonAms[i], bostonAms[i + 1], [-70.65, 41.55, -69.98, 42.10]),
+    `display_edge_place_boston_place_amsterdam segment ${i} crosses Cape Cod interior`,
+  );
+}
+const montLiv = byId.get("display_edge_place_montserrat_place_liverpool").geometry.coordinates;
+for (let i = 0; i < montLiv.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(montLiv[i], montLiv[i + 1], [-4.80, 51.45, -3.10, 53.30]),
+    `display_edge_place_montserrat_place_liverpool segment ${i} crosses Wales interior`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(montLiv[i], montLiv[i + 1], [-5.68, 50.08, -4.65, 50.45]),
+    `display_edge_place_montserrat_place_liverpool segment ${i} crosses West Cornwall interior`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

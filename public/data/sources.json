@@ -6210,6 +6210,184 @@
       "native_identifier": "NRIS 01000529 / FMSF 8SL00024",
       "inspection_state": "digital_content_inspected",
       "record_url": "https://npgallery.nps.gov/AssetDetail/NRIS/01000529"
+    },
+    {
+      "id": "sr_crespo_flota_21",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_fleet_record",
+      "native_identifier": "21",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Incroyables gazettes et fabuleux…/Morineau, M. p. 360 ; Política Española y Comercio Colonial. / Walker, G. p. 282 ; La pugna entre el Consulado…/García-Mauriño Mundi, M. p. 154 ; A.G.I.: CONTRATCION, 2902B, 323r-323v ; Cádiz y El Atlántico…/García-Baquero G., A. Vol. 1, p. 278"
+    },
+    {
+      "id": "sr_crespo_navio_2519",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "2519",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 276, 450"
+    },
+    {
+      "id": "sr_crespo_navio_1622",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "1622",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 2902B, 323r-323v, 414v-415r"
+    },
+    {
+      "id": "sr_crespo_navio_784",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "784",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Cádiz y el Atlántico…/García-Baquero G. A. Vol. 1, p. 388"
+    },
+    {
+      "id": "sr_imlm_ship_1271",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1271",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/59"
+    },
+    {
+      "id": "sr_imlm_crew_3204",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 3204",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1271",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/59"
+    },
+    {
+      "id": "sr_imlm_crew_3205",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 3205",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1271",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/59"
+    },
+    {
+      "id": "sr_imlm_crew_3206",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 3206",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1271",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/59"
+    },
+    {
+      "id": "sr_imlm_ship_1231",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1231",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/57"
+    },
+    {
+      "id": "sr_imlm_crew_3126",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 3126",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1231",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/57"
+    },
+    {
+      "id": "sr_imlm_ship_2009",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 2009",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/79"
+    },
+    {
+      "id": "sr_imlm_crew_4942",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4942",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2009",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/79"
+    },
+    {
+      "id": "sr_imlm_crew_4943",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4943",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2009",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/79"
+    },
+    {
+      "id": "sr_imlm_ship_1645",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1645",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/69"
+    },
+    {
+      "id": "sr_imlm_crew_4135",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4135",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1645",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/69"
+    },
+    {
+      "id": "sr_imlm_crew_4136",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4136",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1645",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/69"
+    },
+    {
+      "id": "sr_imlm_crew_4137",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4137",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1645",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/69"
+    },
+    {
+      "id": "sr_imlm_ship_1387",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1387",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/63"
+    },
+    {
+      "id": "sr_imlm_crew_3501",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 3501",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1387",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/63"
     }
   ],
   "assertions": [
@@ -30255,6 +30433,530 @@
       "field": "fleet_command_account",
       "raw_value": "Built strong and heavily-planked to ride through Atlantic swells, Urca de Lima was one of eleven vessels commanded by Capitán General Don Juan de Ubilla. Loaded with the products of Mexico and Manila, Ubilla's New Spain fleet had rendezvoused in Havana in the summer of 1715 with the South American Tierra Firme fleet to begin the long voyage back to Spain.",
       "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_flota_21_title",
+      "source_record_id": "sr_crespo_flota_21",
+      "field": "fleet_title",
+      "raw_value": "Flota de 1725"
+    },
+    {
+      "id": "ast_crespo_flota_21_compound",
+      "source_record_id": "sr_crespo_flota_21",
+      "field": "fleet_compound_description",
+      "raw_value": "Flota a Nueva España(Antonio Serrano)"
+    },
+    {
+      "id": "ast_crespo_flota_21_commander",
+      "source_record_id": "sr_crespo_flota_21",
+      "field": "fleet_commander",
+      "derived_value": "Antonio Serrano",
+      "derivation_method": "regex_parenthetical_extraction",
+      "source_assertion_id": "ast_crespo_flota_21_compound"
+    },
+    {
+      "id": "ast_crespo_flota_21_origin",
+      "source_record_id": "sr_crespo_flota_21",
+      "field": "fleet_origin",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_flota_21_destination",
+      "source_record_id": "sr_crespo_flota_21",
+      "field": "fleet_destination",
+      "raw_value": "Veracruz"
+    },
+    {
+      "id": "ast_crespo_flota_21_dest_fk",
+      "source_record_id": "sr_crespo_flota_21",
+      "field": "DESTINO1",
+      "raw_value": "498",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_flota_21_year",
+      "source_record_id": "sr_crespo_flota_21",
+      "field": "fleet_year",
+      "raw_value": "15 de Julio de 1725"
+    },
+    {
+      "id": "ast_crespo_2519_name",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Dove of Boston"
+    },
+    {
+      "id": "ast_crespo_2519_year",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "AÑO",
+      "raw_value": "1675 (15 de julio)"
+    },
+    {
+      "id": "ast_crespo_2519_dep",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Boston"
+    },
+    {
+      "id": "ast_crespo_2519_arr",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Amsterdam"
+    },
+    {
+      "id": "ast_crespo_2519_master",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Nicholas Skimer"
+    },
+    {
+      "id": "ast_crespo_2519_charterer",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "FLETADOR/PROPIETARIO DE MERCANCIA",
+      "raw_value": "Jacob Leisler"
+    },
+    {
+      "id": "ast_crespo_2519_incidencias",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "INCIDENCIAS",
+      "raw_value": "Sin pasar por Inglaterra"
+    },
+    {
+      "id": "ast_crespo_2519_inc_fk",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "TIPO DE INCIDENCIA",
+      "raw_value": "7",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_2519_inc_label",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "recorded_incident_type_label",
+      "derived_value": "DESVIADO DE SU RUTA",
+      "derivation_method": "relational_join_via_INCIDENCIA",
+      "source_assertion_id": "ast_crespo_2519_inc_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_2519_fuente",
+      "source_record_id": "sr_crespo_navio_2519",
+      "field": "FUENTE",
+      "raw_value": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 276, 450"
+    },
+    {
+      "id": "ast_crespo_1622_name",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "San Bartolome"
+    },
+    {
+      "id": "ast_crespo_1622_alias",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "ALIAS",
+      "raw_value": "El Combi"
+    },
+    {
+      "id": "ast_crespo_1622_year",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "AÑO",
+      "raw_value": "1725"
+    },
+    {
+      "id": "ast_crespo_1622_dep",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_1622_arr",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Nueva España"
+    },
+    {
+      "id": "ast_crespo_1622_master",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Martín de Agesta"
+    },
+    {
+      "id": "ast_crespo_1622_ident1",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "IDENTIFICADOR 1",
+      "raw_value": "931"
+    },
+    {
+      "id": "ast_crespo_1622_incidencias",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "INCIDENCIAS",
+      "raw_value": "Capitana de la Flota a Nueva España en 1725"
+    },
+    {
+      "id": "ast_crespo_1622_inc_fk",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "TIPO DE INCIDENCIA",
+      "raw_value": "12",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1622_inc_label",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "recorded_incident_type_label",
+      "derived_value": "INCENDIO",
+      "derivation_method": "relational_join_via_INCIDENCIA",
+      "source_assertion_id": "ast_crespo_1622_inc_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_1622_fuente",
+      "source_record_id": "sr_crespo_navio_1622",
+      "field": "FUENTE",
+      "raw_value": "La pugna entre el Consulado…/García-Mauriño Mundi, M. p. 154 ; A.G.I.: CONTRATACION, 2902B, 323r-323v, 414v-415r"
+    },
+    {
+      "id": "ast_crespo_784_name",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "San Bartolomé"
+    },
+    {
+      "id": "ast_crespo_784_alias",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "ALIAS",
+      "raw_value": "El Cambi"
+    },
+    {
+      "id": "ast_crespo_784_year",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "AÑO",
+      "raw_value": "1725"
+    },
+    {
+      "id": "ast_crespo_784_ident1",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "IDENTIFICADOR 1",
+      "raw_value": "931"
+    },
+    {
+      "id": "ast_crespo_784_incidencias",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "INCIDENCIAS",
+      "raw_value": "Ardio en el seno mejicano."
+    },
+    {
+      "id": "ast_crespo_784_inc_fk",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "TIPO DE INCIDENCIA",
+      "raw_value": "12",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_784_inc_lugar",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "LUGAR DE INCIDENCIA",
+      "raw_value": "614",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_784_inc_label",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "recorded_incident_type_label",
+      "derived_value": "INCENDIO",
+      "derivation_method": "relational_join_via_INCIDENCIA",
+      "source_assertion_id": "ast_crespo_784_inc_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_784_fuente",
+      "source_record_id": "sr_crespo_navio_784",
+      "field": "FUENTE",
+      "raw_value": "Cádiz y el Atlántico…/García-Baquero G. A. Vol. 1, p. 388"
+    },
+    {
+      "id": "ast_1271_name",
+      "source_record_id": "sr_imlm_ship_1271",
+      "field": "ship_name",
+      "raw_value": "Fleece of Liverpool"
+    },
+    {
+      "id": "ast_1271_tonnage",
+      "source_record_id": "sr_imlm_ship_1271",
+      "field": "tonnage",
+      "raw_value": "100"
+    },
+    {
+      "id": "ast_1271_owner",
+      "source_record_id": "sr_imlm_ship_1271",
+      "field": "owner_residence",
+      "raw_value": "Leverpool"
+    },
+    {
+      "id": "ast_1271_voyage",
+      "source_record_id": "sr_imlm_ship_1271",
+      "field": "voyage",
+      "origin_raw": "Monteserrat",
+      "destination_raw": "Leverpool"
+    },
+    {
+      "id": "ast_1271_capture",
+      "source_record_id": "sr_imlm_ship_1271",
+      "field": "capture",
+      "year_as_recorded": 1707,
+      "month_as_recorded": 12,
+      "precision": "month",
+      "display": "December 1707",
+      "location_raw": "Newfoundland"
+    },
+    {
+      "id": "ast_1271_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1271",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/59"
+    },
+    {
+      "id": "ast_crew_3204",
+      "source_record_id": "sr_imlm_crew_3204",
+      "field": "crew_member",
+      "raw_value": "Walter Welch (Passenger and marriner, b. Leverpool, res. Leverpool)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_3205",
+      "source_record_id": "sr_imlm_crew_3205",
+      "field": "crew_member",
+      "raw_value": "Thomas Meneby (master, b. Leverpool, res. Leverpool)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_3206",
+      "source_record_id": "sr_imlm_crew_3206",
+      "field": "crew_member",
+      "raw_value": "Robert Banks (Foremastman, b. Leverpool, res. Leverpool)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_1231_name",
+      "source_record_id": "sr_imlm_ship_1231",
+      "field": "ship_name",
+      "raw_value": "Elizabeth de Bristol"
+    },
+    {
+      "id": "ast_1231_tonnage",
+      "source_record_id": "sr_imlm_ship_1231",
+      "field": "tonnage",
+      "raw_value": "60"
+    },
+    {
+      "id": "ast_1231_construction",
+      "source_record_id": "sr_imlm_ship_1231",
+      "field": "construction_place",
+      "raw_value": "Irish built",
+      "reported_age_years": 8
+    },
+    {
+      "id": "ast_1231_owner",
+      "source_record_id": "sr_imlm_ship_1231",
+      "field": "owner_residence",
+      "raw_value": "Bristol"
+    },
+    {
+      "id": "ast_1231_voyage",
+      "source_record_id": "sr_imlm_ship_1231",
+      "field": "voyage",
+      "origin_raw": "St John on the island of Antigua",
+      "destination_raw": "Bristol"
+    },
+    {
+      "id": "ast_1231_capture",
+      "source_record_id": "sr_imlm_ship_1231",
+      "field": "capture",
+      "year_as_recorded": 1709,
+      "month_as_recorded": 10,
+      "precision": "month",
+      "display": "October 1709"
+    },
+    {
+      "id": "ast_1231_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1231",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/57"
+    },
+    {
+      "id": "ast_crew_3126",
+      "source_record_id": "sr_imlm_crew_3126",
+      "field": "crew_member",
+      "raw_value": "Willis Webb (magister navis, b. Bristol, res. Bristol)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_2009_name",
+      "source_record_id": "sr_imlm_ship_2009",
+      "field": "ship_name",
+      "raw_value": "Providence"
+    },
+    {
+      "id": "ast_2009_tonnage",
+      "source_record_id": "sr_imlm_ship_2009",
+      "field": "tonnage",
+      "raw_value": "110"
+    },
+    {
+      "id": "ast_2009_owner",
+      "source_record_id": "sr_imlm_ship_2009",
+      "field": "owner_residence",
+      "raw_value": "Guadeloupe"
+    },
+    {
+      "id": "ast_2009_voyage",
+      "source_record_id": "sr_imlm_ship_2009",
+      "field": "voyage",
+      "origin_raw": "Guadeloupe",
+      "destination_raw": "Nantes"
+    },
+    {
+      "id": "ast_2009_capture",
+      "source_record_id": "sr_imlm_ship_2009",
+      "field": "capture",
+      "year_as_recorded": 1712,
+      "month_as_recorded": 10,
+      "precision": "month",
+      "display": "October 1712",
+      "location_raw": "Liverpool"
+    },
+    {
+      "id": "ast_2009_upstream_hca",
+      "source_record_id": "sr_imlm_ship_2009",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/79"
+    },
+    {
+      "id": "ast_crew_4942",
+      "source_record_id": "sr_imlm_crew_4942",
+      "field": "crew_member",
+      "raw_value": "Pierre Suatt (master, b. Marenne in the province Xaintonge, res. Guadeloupe)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_4943",
+      "source_record_id": "sr_imlm_crew_4943",
+      "field": "crew_member",
+      "raw_value": "Pierre Rochett (marriner, b. Bordeaux, res. Guadeloupe)",
+      "signature_recorded": "Cross"
+    },
+    {
+      "id": "ast_1645_name",
+      "source_record_id": "sr_imlm_ship_1645",
+      "field": "ship_name",
+      "raw_value": "Lady de Loretto"
+    },
+    {
+      "id": "ast_1645_tonnage",
+      "source_record_id": "sr_imlm_ship_1645",
+      "field": "tonnage",
+      "raw_value": "80"
+    },
+    {
+      "id": "ast_1645_owner",
+      "source_record_id": "sr_imlm_ship_1645",
+      "field": "owner_residence",
+      "raw_value": "Brest"
+    },
+    {
+      "id": "ast_1645_voyage",
+      "source_record_id": "sr_imlm_ship_1645",
+      "field": "voyage",
+      "origin_raw": "Brest",
+      "destination_raw": "Martinicoe in the West Indies"
+    },
+    {
+      "id": "ast_1645_capture",
+      "source_record_id": "sr_imlm_ship_1645",
+      "field": "capture",
+      "year_as_recorded": 1710,
+      "month_as_recorded": 7,
+      "precision": "month",
+      "display": "July 1710",
+      "location_raw": "Falmouth, Cornwall"
+    },
+    {
+      "id": "ast_1645_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1645",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/69"
+    },
+    {
+      "id": "ast_crew_4135",
+      "source_record_id": "sr_imlm_crew_4135",
+      "field": "crew_member",
+      "raw_value": "Giles Kew de Lags (master, b. Brest, res. Brest)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_4136",
+      "source_record_id": "sr_imlm_crew_4136",
+      "field": "crew_member",
+      "raw_value": "Julian Rowland (mate and supercargo, b. Brest, res. Brest)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_4137",
+      "source_record_id": "sr_imlm_crew_4137",
+      "field": "crew_member",
+      "raw_value": "Lewis de Lewuns (third mate, b. Brest, res. Brest)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_1387_name",
+      "source_record_id": "sr_imlm_ship_1387",
+      "field": "ship_name",
+      "raw_value": "Hope of Nantes"
+    },
+    {
+      "id": "ast_1387_tonnage",
+      "source_record_id": "sr_imlm_ship_1387",
+      "field": "tonnage",
+      "raw_value": "90"
+    },
+    {
+      "id": "ast_1387_construction",
+      "source_record_id": "sr_imlm_ship_1387",
+      "field": "construction_place",
+      "raw_value": "New England built"
+    },
+    {
+      "id": "ast_1387_owner",
+      "source_record_id": "sr_imlm_ship_1387",
+      "field": "owner_residence",
+      "raw_value": "Nantes"
+    },
+    {
+      "id": "ast_1387_voyage",
+      "source_record_id": "sr_imlm_ship_1387",
+      "field": "voyage",
+      "origin_raw": "Guadeloupes a french island in the west indies",
+      "destination_raw": "Nantes"
+    },
+    {
+      "id": "ast_1387_capture",
+      "source_record_id": "sr_imlm_ship_1387",
+      "field": "capture",
+      "year_as_recorded": 1711,
+      "month_as_recorded": 7,
+      "precision": "month",
+      "display": "July 1711"
+    },
+    {
+      "id": "ast_1387_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1387",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/63"
+    },
+    {
+      "id": "ast_crew_3501",
+      "source_record_id": "sr_imlm_crew_3501",
+      "field": "crew_member",
+      "raw_value": "Honere Journes (nauta, b. Nantes, res. Nantes)",
+      "signature_recorded": "Signed"
     }
   ]
 }

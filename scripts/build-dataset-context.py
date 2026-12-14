@@ -241,10 +241,25 @@ def compute_dataset_context():
                 "top_counterparts": top_cps
             }
 
-        # Format place-level caveat
+        # Format place-level caveat (check non-integer AÑO rows if integer-year baseline is 0)
         all_period = periods_data.get("all")
         if all_period and all_period["total_records"] == 0:
-            coverage_caveat = f"No Crespo vessel records record {mapping['canonical_name']} as an endpoint in 1650–1730."
+            non_int_count = con.execute("""
+                SELECT count(*)
+                FROM raw_todosnavios
+                WHERE try_cast("AÑO" as INTEGER) IS NULL
+                  AND try_cast(nullif(regexp_extract("AÑO", '^(\\d{4})', 1), '') as INTEGER) BETWEEN 1650 AND 1730
+                  AND ("PUERTO DE PARTIDA" = ? OR "PUERTO DE ARRIBADA" = ?)
+            """, [crespo_id, crespo_id]).fetchone()[0]
+            if non_int_count > 0:
+                noun = "record carries" if non_int_count == 1 else "records carry"
+                verb = "is" if non_int_count == 1 else "are"
+                coverage_caveat = (
+                    f"{non_int_count} Crespo vessel {noun} a non-integer date string naming "
+                    f"{mapping['canonical_name']} in 1650–1730 and {verb} excluded from the integer-year baseline table."
+                )
+            else:
+                coverage_caveat = f"No Crespo vessel records record {mapping['canonical_name']} as an endpoint in 1650–1730."
         else:
             coverage_caveat = "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic."
 

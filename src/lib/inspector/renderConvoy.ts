@@ -1,5 +1,5 @@
 import { bindEvidenceButton, createRelationshipRow } from "./formatters";
-import { humanizeLossKind } from "./renderAfterlife";
+import { humanizeEvidenceLabel, humanizeLossKind } from "./renderAfterlife";
 import type { InspectorContext } from "./types";
 
 /** Populate the fleet / convoy explorer inspector view. */
@@ -49,7 +49,10 @@ export function renderConvoyView(convoyId: string, ctx: InspectorContext): void 
   }
   if (dom.convoy.notes) {
     const baseCaveat = `Crespo FLOTAS (#${convoy.native_fleet_id}) records the imperial convoy theater (${convoy.fleet_origin} → ${convoy.fleet_destination}), while individual merchant registros record specific Caribbean destination ports. Published vessels below are a reviewed sample, not the complete convoy roster.`;
-    dom.convoy.notes.textContent = convoy.notes_raw ? `${baseCaveat} Source note: ${convoy.notes_raw}` : baseCaveat;
+    const noteParts = [baseCaveat];
+    if (convoy.notes_raw) noteParts.push(`Source note: ${convoy.notes_raw}`);
+    if (convoy.editorial_note) noteParts.push(`Editorial note: ${convoy.editorial_note}`);
+    dom.convoy.notes.textContent = noteParts.join(" ");
   }
 
   if (dom.convoy.vesselsList) {
@@ -75,10 +78,14 @@ export function renderConvoyView(convoyId: string, ctx: InspectorContext): void 
     for (const loss of convoyLosses) {
       const ship = entities.ships.find((s) => s.id === loss.ship_id);
       if (!ship) continue;
+      const qual =
+        loss.evidence_state && loss.evidence_state !== "documented"
+          ? ` · ${humanizeEvidenceLabel(loss.evidence_state)}`
+          : "";
       dom.convoy.lossesList.appendChild(
         createRelationshipRow(
           "EVENT",
-          `${humanizeLossKind(loss.loss_kind)} (${loss.recorded_date_display})`,
+          `${humanizeLossKind(loss.loss_kind)} (${loss.recorded_date_display}${qual})`,
           ship.canonical_name,
           "ship",
           ship.id,
