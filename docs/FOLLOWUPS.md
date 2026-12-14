@@ -27,7 +27,8 @@
 - choose typography from actual screen comps;
 - create original Charted Currents design tokens;
 - later prototype a restrained `Fate & material evidence` inspector section rather than a global treasure-wreck layer;
-- [x] address `.inspector-dataset-context-badge` color contrast in future design pass to eliminate baseline ratchet exception (Completed in Product Polish Interstitial 1 with `--cc-ink-soft`, achieving 5.83:1 contrast and zero axe-core violations).
+- [x] address `.inspector-dataset-context-badge` color contrast in future design pass to eliminate baseline ratchet exception (Completed in Product Polish Interstitial 1 with `--cc-ink-soft`, achieving 5.83:1 contrast and zero axe-core violations);
+- research more compelling and historically accurate maritime sailing-line representations on the map (preserving Invariant #10 so schematic endpoint connectors are never mistaken for observed GPS/logbook tracks): evaluate land-avoiding maritime sea-lane splines (so Caribbean/transatlantic connectors route around Cuba, Hispaniola, Florida, and Iberia rather than crossing landmasses), distinct visual encoding for logbook-observed tracks vs prevailing trade-wind / Gulf Stream / Carrera schematic corridors, corridor bundling/offset strokes, subtle directional cues respecting `prefers-reduced-motion`, and visual hierarchy aligned with `design/reference-board/`.
 
 ## Research
 - [x] identify first 10–20 vessels with robust reusable documentation (Completed in Packets 3, 5, 6, 9, 11);
@@ -38,7 +39,16 @@
 - prefer `Henrietta Marie` as the first full ship -> wreck -> artifact -> museum proof if it appears naturally in the source corpus;
 - evaluate La Concorde / Queen Anne's Revenge as a second high-information archaeological example;
 - investigate Urca de Lima / 1715 fleet only as useful to actual corpus connections, not as a standalone treasure-fleet feature;
-- never publish sensitive archaeological coordinates merely because a research source exposes them.
+- never publish sensitive archaeological coordinates merely because a research source exposes them;
+- evaluate sailing-line accuracy distinctions alongside secondary historical scholarship on trade-wind gyres, the Gulf Stream, and Spanish/English/Dutch/French convoy lanes before adopting any schematic curvature or directional styling.
+
+## Geographic & historical map coverage
+- review and consider expanding historical map bounds, MapLibre camera defaults (`src/lib/map/cameraPolicy.ts`, `src/components/map/MapViewport.astro`), base cartography, and scale-appropriate public-domain period-map overlays northward along the western Atlantic coast (Bermuda, Chesapeake/Virginia, Carolina, Philadelphia, New York, Boston, New England / Cape Cod);
+- scope primary-source acquisition, temporal-window expansion (early 1600s–1720s), entity-resolution rubrics, rights/custody modeling, heritage-coordinate protection, and ethics review (`docs/CONTENT_AND_HISTORICAL_ETHICS.md`) for candidate western Atlantic coastal narratives:
+  - ***Sea Venture* (1609):** Third Supply Bermuda wreck and Bermuda-to-Jamestown pinnaces (Strachey *True Reportory*, Jourdain *Discovery of the Barmudas*, Virginia Company records, plus sensitive wreck-coordinate withholding);
+  - **Stephen Hopkins's Atlantic journeys (1609–1620):** 1609–1610 *Sea Venture* / Bermuda / Jamestown and 1620 *Mayflower* / Plymouth occurrences modeled via strict occurrence-level resolution without collapsing evidence gaps;
+  - ***Whydah Gally* (1715–1717):** London-to-Caribbean-to-Cape Cod wreck / Bellamy episode grounded in Admiralty and Massachusetts Vice-Admiralty depositions, museum/archaeological custody distinctions, sensitive wreck-coordinate withholding, and strict non-cargo handling of enslaved people prior to capture;
+  - connected western Atlantic coastal ports and coasters intersecting Greater Caribbean prize, trade, and convoy networks.
 
 ## Infrastructure
 - benchmark GeoJSON before PMTiles;
