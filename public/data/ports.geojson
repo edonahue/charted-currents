@@ -1897,6 +1897,80 @@
         ],
         "notes": "Flemish North Sea / Dover Strait port mapped to Crespo LUGARES ID 312 ('Dunkerque'; 3 integer-year 1650–1730 Crespo rows); endpoint of TNA HCA 32 vessels St Anne di Dunkirke (988, 1711) and Liberty of Dunkirke (1655, 1708)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_bilbao",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.935,
+          43.263
+        ]
+      },
+      "properties": {
+        "id": "place_bilbao",
+        "canonical_name": "Bilbao",
+        "raw_source_name": "Bilboa",
+        "endonym": "Bilbao",
+        "attestations": [
+          {
+            "raw_name": "Bilboa",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_928",
+            "normalized_search_key": "bilboa"
+          }
+        ],
+        "region": "Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_1549_dep",
+          "ast_928_voyage"
+        ],
+        "notes": "Basque Cantabrian port mapped to Crespo LUGARES ID 149 ('Bilbao'; 17 integer-year 1650–1730 Crespo baseline records, 7 origin and 10 destination); endpoint of Margarett (1549), Mayflower (1539), St Antonio (IMLM 928), and St Peter (IMLM 2972)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_san_sebastian",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9812,
+          43.3183
+        ]
+      },
+      "properties": {
+        "id": "place_san_sebastian",
+        "canonical_name": "San Sebastián",
+        "raw_source_name": "St Sebastian",
+        "endonym": "San Sebastián",
+        "attestations": [
+          {
+            "raw_name": "St Sebastian",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_1909",
+            "normalized_search_key": "st sebastian"
+          }
+        ],
+        "region": "Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_1540_arr",
+          "ast_1909_voyage"
+        ],
+        "notes": "Guipúzcoan Basque port mapped to Crespo LUGARES ID 841 ('San Sebastián'; 20 integer-year 1650–1730 Crespo baseline records, 11 origin and 9 destination); endpoint of Walvish Vanger (4372, 1658), Dilligence (1540, 1730), and Nostra Senora de Porta Celi (IMLM 1909, 1704)."
+      }
     }
   ]
 }
