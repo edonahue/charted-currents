@@ -190,13 +190,13 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 80 verified vessels (74 prior + 6 Packet 27 Carrera/La Guaira) and 74 archival routes across 44 display edges."""
+        """Corpus must contain exactly 91 verified vessels (80 prior + 6 Packet 29 NA 2.22.24 + 5 Packet 29 Crespo sister convoy ships) and 79 archival routes across 46 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 80, f"Expected 80 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 91, f"Expected 91 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
-        self.assertEqual(len(archival_routes), 74, f"Expected 74 archival routes, found {len(archival_routes)}")
+        self.assertEqual(len(archival_routes), 79, f"Expected 79 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
-        self.assertEqual(len(display_edges), 44, f"Expected 44 display edges, found {len(display_edges)}")
+        self.assertEqual(len(display_edges), 46, f"Expected 46 display edges, found {len(display_edges)}")
 
     def test_packet16_imlm_expansion_invariants(self):
         """Packet 16 IMLM UKDA 852135 vessels must preserve raw spellings, TNA HCA 32 citations, and crew depositions."""
@@ -256,9 +256,9 @@ class TestHistoricalInvariants(unittest.TestCase):
         for sid in expected_ship_ids:
             self.assertNotIn(sid, route_vessel_ids, f"Packet 14 ship must not have fabricated route: {sid}")
 
-        # Verify 46 total persons (43 prior + 3 Packet 27 multi-voyage probable_match masters)
+        # Verify 57 total persons (46 prior + 11 Packet 29 NA 2.22.24 & Crespo convoy masters)
         persons = self.entities.get("persons", [])
-        self.assertEqual(len(persons), 46, f"Expected 46 persons, found {len(persons)}")
+        self.assertEqual(len(persons), 57, f"Expected 57 persons, found {len(persons)}")
         persons_by_id = {p["id"]: p for p in persons}
         for pid in (
             "person_marvin_chantreau_1705",
@@ -436,7 +436,7 @@ class TestHistoricalInvariants(unittest.TestCase):
 
         # Verify Francisco Antonio Garrote does NOT exist as a canonical person
         for p in persons.values():
-            self.assertNotIn("francisco", p["canonical_name"].lower())
+            self.assertNotIn("francisco antonio garrote", p["canonical_name"].lower())
 
     def test_packet6_review_bundle_cohort_derivation(self):
         """Review bundle cohort dossiers must be mechanically derived from authoritative records without hardcoded constants."""

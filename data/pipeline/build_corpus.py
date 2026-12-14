@@ -45,6 +45,7 @@ def main():
     goods_occurrences = data.get("goods_occurrences", [])
     ships = data.get("ships", [])
     persons = data.get("persons", [])
+    convoys_raw = data.get("convoys", [])
     entity_resolution_edges = data.get("entity_resolution_edges", [])
     routes = data.get("routes", [])
     events = data.get("events", [])
@@ -80,6 +81,19 @@ def main():
         sr_id = ast.get("source_record_id")
         if sr_id in sr_to_source:
             ast_to_source[ast["id"]] = sr_to_source[sr_id]
+
+    # Map ship_id -> sorted unique convoy_ids (historical_convoy only)
+    ship_to_convoy_ids = {}
+    for ship in ships:
+        cids = set()
+        for occ_id in ship.get("occurrence_ids", []):
+            for occ in ship_occurrences:
+                if occ["id"] == occ_id:
+                    fc = occ.get("fleet_convoy") or {}
+                    if fc.get("convoy_kind", "historical_convoy") == "historical_convoy" and fc.get("convoy_id"):
+                        cids.add(fc["convoy_id"])
+                    break
+        ship_to_convoy_ids[ship["id"]] = sorted(cids)
 
     # Map ships to capture dates and primary source IDs
     ship_to_capture_date = {}
@@ -166,6 +180,11 @@ def main():
     display_edge_features = []
     for (orig_id, dest_id), group in sorted(pair_groups.items(), key=lambda x: (x[0][0], x[0][1])):
         constituent_vessels = [r["vessel_id"] for r in group]
+        constituent_convoys = sorted({
+            cid
+            for vid in constituent_vessels
+            for cid in ship_to_convoy_ids.get(vid, [])
+        })
         constituent_routes = [r["id"] for r in group]
         all_ast_ids = []
         all_src_ids = []
@@ -238,6 +257,7 @@ def main():
                 "destination_name": dest_name,
                 "route_group_id": route_group_id,
                 "constituent_vessel_ids": constituent_vessels,
+                "constituent_convoy_ids": constituent_convoys,
                 "constituent_route_ids": constituent_routes,
                 "constituent_assertion_ids": all_ast_ids,
                 "constituent_source_ids": all_src_ids,
@@ -296,6 +316,54 @@ def main():
         "archival_routes": archival_routes
     }
 
+    # Deterministically join constituent vessels, occurrences, routes, display edges, and cargo facets onto convoys
+    occ_to_ship_id = {}
+    for ship in ships:
+        for oid in ship.get("occurrence_ids", []):
+            occ_to_ship_id[oid] = ship["id"]
+
+    vessel_to_routes = {}
+    for ar in archival_routes:
+        vessel_to_routes.setdefault(ar["vessel_id"], []).append(ar)
+
+    route_to_edge_id = {}
+    for edge_feat in display_edge_features:
+        eid = edge_feat["properties"]["id"]
+        for rid in edge_feat["properties"].get("constituent_route_ids", []):
+            route_to_edge_id[rid] = eid
+
+    compiled_convoys = []
+    for c in convoys_raw:
+        cid = c["id"]
+        c_occ_ids = []
+        c_ship_ids = []
+        c_route_ids = []
+        c_edge_ids = []
+        c_facets = set()
+        for occ in ship_occurrences:
+            fc = occ.get("fleet_convoy") or {}
+            if fc.get("convoy_kind", "historical_convoy") == "historical_convoy" and fc.get("convoy_id") == cid:
+                oid = occ["id"]
+                c_occ_ids.append(oid)
+                sid = occ_to_ship_id.get(oid)
+                if sid and sid not in c_ship_ids:
+                    c_ship_ids.append(sid)
+                    c_facets.update(ship_to_facets.get(sid, []))
+                    for ar in vessel_to_routes.get(sid, []):
+                        if ar["id"] not in c_route_ids:
+                            c_route_ids.append(ar["id"])
+                        eid = route_to_edge_id.get(ar["id"])
+                        if eid and eid not in c_edge_ids:
+                            c_edge_ids.append(eid)
+
+        compiled_convoy = dict(c)
+        compiled_convoy["ship_occurrence_ids"] = c_occ_ids
+        compiled_convoy["vessel_ids"] = c_ship_ids
+        compiled_convoy["route_ids"] = c_route_ids
+        compiled_convoy["display_edge_ids"] = c_edge_ids
+        compiled_convoy["commodity_facets"] = sorted(c_facets)
+        compiled_convoys.append(compiled_convoy)
+
     # 3. entities.json
     entities_json = {
         "ship_occurrences": ship_occurrences,
@@ -304,6 +372,7 @@ def main():
         "goods_occurrences": goods_occurrences,
         "ships": ships,
         "persons": persons,
+        "convoys": compiled_convoys,
         "entity_resolution_edges": entity_resolution_edges,
         "places": places,
         "routes": archival_routes,
@@ -343,6 +412,7 @@ def main():
             "goods_occurrences": len(goods_occurrences),
             "ships": len(ships),
             "persons": len(persons),
+            "convoys": len(compiled_convoys),
             "entity_resolution_edges": len(entity_resolution_edges),
             "places": len(places),
             "routes": len(archival_routes),

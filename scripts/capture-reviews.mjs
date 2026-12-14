@@ -2547,7 +2547,7 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     const tlCovVal = timelineCovCheck?.result?.value;
-    assert(tlCovVal?.naCount === 6, `Timeline renders 6 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
+    assert(tlCovVal?.naCount === 9, `Timeline renders 9 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
     assert(tlCovVal?.crespoCount === 25, `Timeline renders 25 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
@@ -2576,7 +2576,7 @@ async function runReviewSuite() {
           cards,
           hasImlmScope: text.includes("1650–1815") && text.includes("1702–1712"),
           hasCrespoScope: text.includes("1648–1778") && text.includes("13,767"),
-          hasNaScope: text.includes("1564–1830") && text.includes("1655–1674") && text.includes("metadata_only"),
+          hasNaScope: text.includes("1564–1830") && text.includes("1655–1695") && text.includes("metadata_only"),
         };
       })()`,
       returnByValue: true,
@@ -2850,7 +2850,7 @@ async function runReviewSuite() {
     });
     const p28Cv = p28CrossVoyageCheck?.result?.value;
     assert(
-      p28Cv?.railStatus?.startsWith("0 of 44 route edges carry reviewed Indigo manifests in 1702–1712"),
+      p28Cv?.railStatus?.startsWith("0 of 46 route edges carry reviewed Indigo manifests in 1702–1712"),
       `Combined period+commodity filter avoids cross-voyage false match in TimelineRail (got "${p28Cv?.railStatus}")`
     );
     assert(
@@ -2865,6 +2865,134 @@ async function runReviewSuite() {
       })()`,
     });
     await new Promise((r) => setTimeout(r, 200));
+
+    // 28C. Packet 29: First-Class Fleet & Convoy Explorer + CORR-20261206-02 Carrier Separation + NA 1693 Thread
+    console.log("\nTesting Packet 29 Fleet & Convoy Explorer, CORR-20261206-02 carrier separation, and 1693 NA thread...");
+
+    // A. AtlasSearch indexes convoys by title and commander
+    const convoySearchCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const input = document.getElementById("atlas-search-input");
+        if (!input) return { foundGaleones: false, foundEcheverri: false };
+        input.value = "Galeones de 1684";
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        const g1684 = document.querySelector('[data-search-entry]:not([hidden]) a[data-search-kind="convoy"][data-search-id="convoy_crespo_flota_141"]');
+        const g1684Kind = g1684?.querySelector(".atlas-search__kind")?.textContent?.trim();
+        input.value = "Juan Echeverri";
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        const ech = document.querySelector('[data-search-entry]:not([hidden]) a[data-search-kind="convoy"][data-search-id="convoy_crespo_flota_127"]');
+        input.value = "";
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        return { foundGaleones: Boolean(g1684), g1684Kind, foundEcheverri: Boolean(ech) };
+      })()`,
+      returnByValue: true,
+    });
+    const csVal = convoySearchCheck?.result?.value;
+    assert(csVal?.foundGaleones && csVal?.g1684Kind === "Convoy", "AtlasSearch indexes Galeones de 1684 under Kind: Convoy");
+    assert(csVal?.foundEcheverri, "AtlasSearch finds 1650 Galeones convoy by commander Juan Echeverri");
+
+    // B. Ship -> Inspect Convoy button -> Convoy View -> Sister Vessel pivot + MapLibre highlight
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_nuestra_senora_de_la_estrella_1684" } }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        document.querySelector("[data-fleet-inspect-convoy-btn]")?.click();
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 450));
+
+    const convoyInspectorCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const viewConvoy = document.querySelector("[data-view-convoy]");
+        const isVisible = Boolean(viewConvoy && !viewConvoy.hidden);
+        const kicker = document.querySelector("[data-inspector-kicker]")?.textContent?.trim() || "";
+        const title = document.querySelector("[data-inspector-title]")?.textContent?.trim() || "";
+        const commander = document.querySelector("[data-convoy-commander]")?.textContent?.trim() || "";
+        const sample = document.querySelector("[data-convoy-sample-coverage]")?.textContent?.trim() || "";
+        const vesselBtns = Array.from(document.querySelectorAll("[data-convoy-vessels-list] [data-selection-id]")).map((el) => el.getAttribute("data-selection-id"));
+        const portBtns = Array.from(document.querySelectorAll("[data-convoy-ports-list] [data-selection-id]")).map((el) => el.getAttribute("data-selection-id"));
+        const urlParam = new URL(location.href).searchParams.get("select");
+        const m = window.__CC_MAP__;
+        const lineColor = m?.getPaintProperty("historical-routes-line", "line-color");
+        return { isVisible, kicker, title, commander, sample, vesselBtns, portBtns, urlParam, hasHighlightExpr: Array.isArray(lineColor) && JSON.stringify(lineColor).includes("convoy_crespo_flota_141") };
+      })()`,
+      returnByValue: true,
+    });
+    const cvVal = convoyInspectorCheck?.result?.value;
+    assert(cvVal?.isVisible && cvVal?.kicker === "Documented Fleet Convoy", "Ship Inspect Convoy button opens Convoy View");
+    assert(cvVal?.title === "Galeones de 1684" && cvVal?.commander === "Gonzalo Chacón Medina y Salazar", "Convoy View renders Galeones de 1684 title and commander");
+    assert(cvVal?.sample?.includes("2 reviewed vessels in atlas") && cvVal?.sample?.includes("25 linked rows"), `Convoy View renders honest reviewed sample vs total dataset count (got "${cvVal?.sample}")`);
+    assert(cvVal?.vesselBtns?.includes("ship_nuestra_senora_de_la_estrella_1684") && cvVal?.vesselBtns?.includes("ship_crespo_6158"), "Convoy View lists both Estrella (Havana) and Carmen y las Animas (Maracaibo)");
+    assert(cvVal?.portBtns?.includes("place_cadiz") && cvVal?.portBtns?.includes("place_havana") && cvVal?.portBtns?.includes("place_maracaibo"), "Convoy View lists connected ports Cádiz, La Habana, and Maracaibo");
+    assert(cvVal?.urlParam === "convoy:convoy_crespo_flota_141", `URL syncs ?select=convoy:convoy_crespo_flota_141 (got "${cvVal?.urlParam}")`);
+    assert(cvVal?.hasHighlightExpr, "MapLibre route paint highlights constituent edges of convoy_crespo_flota_141");
+
+    // Pivot from Convoy View to sister ship Carmen y las Animas (6158)
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        document.querySelector('[data-convoy-vessels-list] [data-selection-id="ship_crespo_6158"]')?.click();
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const sisterPivotCheck = await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
+      returnByValue: true,
+    });
+    assert(sisterPivotCheck?.result?.value === "Nuestra Señora del Carmen y las Animas", "Clicking sister vessel in Convoy View pivots to Nuestra Señora del Carmen y las Animas");
+
+    // C. Negative proof (CORR-20261206-02): Barco Holandés on 4493 renders as Carrier Classification, never Historical Convoy
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_crespo_4493" } }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+
+    const carrierSeparationCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const fkicker = document.querySelector("[data-fleet-kicker]")?.textContent?.trim() || "";
+        const flabel = document.querySelector("[data-fleet-title-label]")?.textContent?.trim() || "";
+        const ftitle = document.querySelector("[data-fleet-title]")?.textContent?.trim() || "";
+        const cmdHidden = document.querySelector("[data-fleet-commander-row]")?.hidden ?? false;
+        const routeHidden = document.querySelector("[data-fleet-route-row]")?.hidden ?? false;
+        const inspectBtnHidden = document.querySelector("[data-fleet-inspect-convoy-btn]")?.hidden ?? false;
+        const note = document.querySelector("[data-fleet-context-note]")?.textContent?.trim() || "";
+        return { fkicker, flabel, ftitle, cmdHidden, routeHidden, inspectBtnHidden, note };
+      })()`,
+      returnByValue: true,
+    });
+    const csSep = carrierSeparationCheck?.result?.value;
+    assert(csSep?.fkicker === "Dataset Carrier Classification" && csSep?.flabel === "Carrier Category" && csSep?.ftitle === "Barco Holandés", "West Indische Gally (FLOTA 189) renders Dataset Carrier Classification heading");
+    assert(csSep?.cmdHidden && csSep?.routeHidden && csSep?.inspectBtnHidden, "Carrier classification strictly hides commander, fleet route, and Inspect Convoy button");
+    assert(csSep?.note?.includes("2,221 linked rows") && csSep?.note?.includes("not a single historical convoy"), "Carrier classification displays honest 2,221-row carrier-typology caveat");
+
+    // D. Nine Years' War NA 2.22.24 thread (1693 Greyhound / Levrier of Nantes)
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_greyhound_levrier_nantes_1693" } }));
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const na1693Check = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const title = document.querySelector("[data-inspector-title]")?.textContent?.trim() || "";
+        const voyageLabel = document.querySelector("[data-ship-voyage-label]")?.textContent?.trim() || "";
+        const voyage = document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "";
+        return { title, voyageLabel, voyage };
+      })()`,
+      returnByValue: true,
+    });
+    assert(
+      na1693Check?.result?.value?.title === "Greyhound (Levrier)" &&
+      na1693Check?.result?.value?.voyageLabel === "Recorded Origin" &&
+      na1693Check?.result?.value?.voyage?.includes("Recorded origin: Nantes · Destination unrecorded (1693)"),
+      "1693 NA 2.22.24 thread Greyhound (Levrier) renders origin-only Nantes metadata without fabricated destination"
+    );
 
     // 29. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);

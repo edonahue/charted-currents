@@ -232,22 +232,25 @@ const selectionIds = publishedSelectionIds(
 
         <!-- Fleet Convoy Context -->
         <section class="inspector-section" data-ship-fleet-context hidden aria-label="Fleet convoy context">
-          <p class="panel-kicker">Fleet & Convoy Organization</p>
+          <p class="panel-kicker" data-fleet-kicker>Fleet &amp; Convoy Organization</p>
           <dl class="inspector-meta">
             <div class="inspector-meta__row">
-              <dt>Convoy Title</dt>
+              <dt data-fleet-title-label>Convoy Title</dt>
               <dd data-fleet-title></dd>
             </div>
-            <div class="inspector-meta__row">
+            <div class="inspector-meta__row" data-fleet-commander-row>
               <dt>Fleet Commander</dt>
               <dd data-fleet-commander></dd>
             </div>
-            <div class="inspector-meta__row">
+            <div class="inspector-meta__row" data-fleet-route-row>
               <dt>Fleet-level Origin / Destination</dt>
               <dd data-fleet-route></dd>
             </div>
           </dl>
-          <p class="inspector-field-note">Fleet-level context from the Crespo FLOTAS dataset record; the vessel's recorded voyage endpoint is shown separately above.</p>
+          <p class="inspector-field-note" data-fleet-context-note>Fleet-level context from the Crespo FLOTAS dataset record; the vessel's recorded voyage endpoint is shown separately above.</p>
+          <button type="button" class="inspector-evidence-btn" data-fleet-inspect-convoy-btn hidden style="margin-bottom: 0.45rem;">
+            Inspect Convoy in Atlas ↗
+          </button>
           <button type="button" class="inspector-evidence-btn" data-fleet-evidence-btn>
             Inspect Fleet Register Provenance ↗
           </button>
@@ -433,6 +436,54 @@ const selectionIds = publishedSelectionIds(
           <p class="panel-kicker">Archival Provenance</p>
           <button type="button" class="inspector-evidence-btn" data-person-evidence-btn>
             Inspect Supporting Sourced Evidence ↗
+          </button>
+        </section>
+      </div>
+
+      <!-- CONVOY VIEW -->
+      <div data-view-convoy hidden>
+        <section class="inspector-section" aria-label="Convoy recorded facts">
+          <p class="panel-kicker">Fleet &amp; Convoy Register</p>
+          <dl class="inspector-meta">
+            <div class="inspector-meta__row">
+              <dt>Raw Register Entry</dt>
+              <dd data-convoy-raw-compound class="inspector-mono"></dd>
+            </div>
+            <div class="inspector-meta__row">
+              <dt>Fleet Commander</dt>
+              <dd data-convoy-commander></dd>
+            </div>
+            <div class="inspector-meta__row">
+              <dt>Convoy Trajectory</dt>
+              <dd data-convoy-trajectory></dd>
+            </div>
+            <div class="inspector-meta__row">
+              <dt>Recorded Date</dt>
+              <dd data-convoy-date class="inspector-mono"></dd>
+            </div>
+            <div class="inspector-meta__row">
+              <dt>Reviewed Sample Scope</dt>
+              <dd data-convoy-sample-coverage class="inspector-mono"></dd>
+            </div>
+          </dl>
+          <p class="inspector-field-note" data-convoy-notes></p>
+        </section>
+
+        <section class="inspector-section" aria-label="Constituent vessel records">
+          <p class="panel-kicker">Reviewed Constituent Vessels</p>
+          <div class="inspector-connections-list" data-convoy-vessels-list></div>
+        </section>
+
+        <section class="inspector-section" data-convoy-ports-wrap hidden aria-label="Connected endpoints">
+          <p class="panel-kicker">Connected Endpoints</p>
+          <div class="inspector-connections-list" data-convoy-ports-list></div>
+        </section>
+
+        <section class="inspector-section" aria-label="Convoy provenance">
+          <p class="panel-kicker">Archival &amp; Dataset Provenance</p>
+          <p class="inspector-field-note" data-convoy-citation hidden></p>
+          <button type="button" class="inspector-evidence-btn" data-convoy-evidence-btn>
+            Inspect Fleet Register Provenance ↗
           </button>
         </section>
       </div>

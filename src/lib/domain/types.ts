@@ -1,4 +1,4 @@
-export const ENTITY_KINDS = ["ship", "port", "voyage", "person", "event"] as const;
+export const ENTITY_KINDS = ["ship", "port", "voyage", "person", "event", "convoy"] as const;
 export type EntityKind = (typeof ENTITY_KINDS)[number];
 
 export const EVIDENCE_STATES = [
@@ -166,6 +166,7 @@ export interface PublishedDisplayEdgeFeature {
     destination_name: string;
     route_group_id: string;
     constituent_vessel_ids: string[];
+    constituent_convoy_ids?: string[];
     constituent_route_ids: string[];
     constituent_assertion_ids: string[];
     constituent_source_ids?: string[];
@@ -313,17 +314,52 @@ export interface PublishedShipOccurrence {
   assertion_ids: string[];
 }
 
+export type ConvoyKind = "historical_convoy" | "carrier_classification";
+
 export interface FleetConvoyContext {
+  convoy_kind?: ConvoyKind;
+  convoy_id?: string;
   native_fleet_id: number;
   source_record_id: string;
   assertion_ids: string[];
   fleet_title: string;
+  raw_compound_description?: string;
+  commander_display?: string;
+  fleet_origin?: string;
+  fleet_destination?: string;
+  recorded_date_display?: string;
+  year?: number;
+  project_derived_linked_navio_row_count?: number;
+  source_citation?: string;
+}
+
+export interface PublishedConvoy {
+  id: string;
+  native_fleet_id: number;
+  canonical_title: string;
+  raw_fleet_title?: string | null;
+  raw_compound_description: string;
   commander_display: string;
   fleet_origin: string;
   fleet_destination: string;
+  origin_place_id?: string | null;
+  destination_place_id?: string | null;
+  recorded_date_display: string;
   year: number;
-  project_derived_linked_navio_row_count?: number;
-  source_citation?: string;
+  start_year: number;
+  end_year: number;
+  evidence_state: EvidenceState;
+  source_id: string;
+  source_record_id: string;
+  source_citation?: string | null;
+  notes_raw?: string | null;
+  dataset_linked_navio_row_count: number;
+  ship_occurrence_ids: string[];
+  vessel_ids: string[];
+  route_ids: string[];
+  display_edge_ids: string[];
+  commodity_facets: CommodityFacet[];
+  assertion_ids: string[];
 }
 
 export interface PublishedPersonOccurrence {
@@ -484,6 +520,7 @@ export interface PublishedEntities {
   goods_occurrences?: PublishedGoodsOccurrence[];
   ships: PublishedShip[];
   persons?: PublishedPerson[];
+  convoys?: PublishedConvoy[];
   entity_resolution_edges: PublishedEntityResolutionEdge[];
   places: PublishedPlace[];
   routes?: PublishedArchivalRoute[];

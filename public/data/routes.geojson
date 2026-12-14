@@ -27,6 +27,7 @@
         "constituent_vessel_ids": [
           "ship_stapleton_1703"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_stapleton_1703"
         ],
@@ -82,6 +83,7 @@
         "constituent_vessel_ids": [
           "ship_hopewell_of_london_1705"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_hopewell_of_london_1705"
         ],
@@ -137,6 +139,7 @@
         "constituent_vessel_ids": [
           "ship_crespo_4579"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_4579"
         ],
@@ -193,6 +196,7 @@
         "constituent_vessel_ids": [
           "ship_sarah_galley_1703"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_sarah_galley_1703"
         ],
@@ -249,6 +253,7 @@
           "ship_providence_de_bordeuax_1711",
           "ship_ameriquain_1706"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_providence_de_bordeuax_1711",
           "route_ameriquain_1706"
@@ -307,6 +312,7 @@
         "constituent_vessel_ids": [
           "ship_anne_and_dorothy_1709"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_anne_and_dorothy_1709"
         ],
@@ -362,6 +368,7 @@
         "constituent_vessel_ids": [
           "ship_john_and_susanna_1705"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_john_and_susanna_1705"
         ],
@@ -415,14 +422,22 @@
         "destination_name": "Campeche",
         "route_group_id": "route_group_place_cadiz_place_campeche",
         "constituent_vessel_ids": [
-          "ship_crespo_3010"
+          "ship_crespo_3010",
+          "ship_crespo_6629"
+        ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_4"
         ],
         "constituent_route_ids": [
-          "route_crespo_3010"
+          "route_crespo_3010",
+          "route_crespo_6629_cadiz_campeche"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_3010_dep",
-          "ast_crespo_3010_arr"
+          "ast_crespo_3010_arr",
+          "ast_crespo_6629_dep",
+          "ast_crespo_6629_arr",
+          "ast_crespo_6629_fuente"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -430,21 +445,22 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
-          1701
+          1701,
+          1706
         ],
         "associated_record_year": 1701,
         "temporal_extent": {
           "start_year": 1701,
-          "end_year": 1701,
+          "end_year": 1706,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Campeche."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Cádiz and Campeche."
       }
     },
     {
@@ -473,6 +489,7 @@
         "constituent_vessel_ids": [
           "ship_san_ignacio_y_san_francisco_javier_1729"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_6931_cadiz_cartagena"
         ],
@@ -534,6 +551,12 @@
           "ship_nuestra_senora_del_rosario_y_san_antonio_1673",
           "ship_crespo_6108"
         ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_141",
+          "convoy_crespo_flota_159",
+          "convoy_crespo_flota_168",
+          "convoy_crespo_flota_4"
+        ],
         "constituent_route_ids": [
           "route_crespo_6156_cadiz_havana",
           "route_crespo_6587_cadiz_havana",
@@ -586,6 +609,133 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_cadiz_place_jamaica",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -77.2975,
+            18.1096
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_jamaica",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_jamaica",
+        "origin_name": "Cádiz",
+        "destination_name": "Jamaica",
+        "route_group_id": "route_group_place_cadiz_place_jamaica",
+        "constituent_vessel_ids": [
+          "ship_crespo_5915"
+        ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_127"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_5915_cadiz_jamaica"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_5915_dep",
+          "ast_crespo_5915_arr",
+          "ast_crespo_5915_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1650
+        ],
+        "associated_record_year": 1650,
+        "temporal_extent": {
+          "start_year": 1650,
+          "end_year": 1650,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Jamaica."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_cadiz_place_maracaibo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -71.6125,
+            10.6427
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_maracaibo",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_maracaibo",
+        "origin_name": "Cádiz",
+        "destination_name": "Maracaibo",
+        "route_group_id": "route_group_place_cadiz_place_maracaibo",
+        "constituent_vessel_ids": [
+          "ship_crespo_6098",
+          "ship_crespo_6158"
+        ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_139",
+          "convoy_crespo_flota_141"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_6098_cadiz_maracaibo",
+          "route_crespo_6158_cadiz_maracaibo"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_6098_dep",
+          "ast_crespo_6098_arr",
+          "ast_crespo_6098_fuente",
+          "ast_crespo_6158_dep",
+          "ast_crespo_6158_arr",
+          "ast_crespo_6158_fuente"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 2,
+        "member_years": [
+          1678,
+          1684
+        ],
+        "associated_record_year": 1678,
+        "temporal_extent": {
+          "start_year": 1678,
+          "end_year": 1684,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Cádiz and Maracaibo."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_cadiz_place_portobelo",
       "geometry": {
         "type": "LineString",
@@ -609,6 +759,9 @@
         "route_group_id": "route_group_place_cadiz_place_portobelo",
         "constituent_vessel_ids": [
           "ship_nuestra_senora_del_rosario_y_san_miguel_1678"
+        ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_139"
         ],
         "constituent_route_ids": [
           "route_crespo_6100_cadiz_portobelo"
@@ -665,14 +818,22 @@
         "destination_name": "Puerto Rico",
         "route_group_id": "route_group_place_cadiz_place_puerto_rico",
         "constituent_vessel_ids": [
-          "ship_crespo_2810"
+          "ship_crespo_2810",
+          "ship_crespo_6583"
+        ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_168"
         ],
         "constituent_route_ids": [
-          "route_crespo_2810"
+          "route_crespo_2810",
+          "route_crespo_6583_cadiz_puerto_rico"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_2810_dep",
-          "ast_crespo_2810_arr"
+          "ast_crespo_2810_arr",
+          "ast_crespo_6583_dep",
+          "ast_crespo_6583_arr",
+          "ast_crespo_6583_fuente"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -680,13 +841,14 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
+          1695,
           1701
         ],
-        "associated_record_year": 1701,
+        "associated_record_year": 1695,
         "temporal_extent": {
-          "start_year": 1701,
+          "start_year": 1695,
           "end_year": 1701,
           "temporal_basis": "historical_record"
         },
@@ -694,7 +856,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Puerto Rico."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Cádiz and Puerto Rico."
       }
     },
     {
@@ -723,6 +885,10 @@
         "constituent_vessel_ids": [
           "ship_san_juan_bautista_1650",
           "ship_santo_cristo_de_zalamea_1674"
+        ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_127",
+          "convoy_crespo_flota_138"
         ],
         "constituent_route_ids": [
           "route_crespo_5921_cadiz_santo_domingo",
@@ -787,6 +953,7 @@
         "constituent_vessel_ids": [
           "ship_nuestra_senora_de_la_buenadicha_1721"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_2841_cadiz_veracruz"
         ],
@@ -844,6 +1011,7 @@
         "constituent_vessel_ids": [
           "ship_crespo_3302"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_3302"
         ],
@@ -904,6 +1072,7 @@
         "constituent_vessel_ids": [
           "ship_crespo_4998"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_4998"
         ],
@@ -966,6 +1135,7 @@
         "constituent_vessel_ids": [
           "ship_crespo_7566"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_7566"
         ],
@@ -1026,6 +1196,7 @@
         "constituent_vessel_ids": [
           "ship_st_patrick_and_st_paul_1709"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_st_patrick_and_st_paul_1709"
         ],
@@ -1081,6 +1252,7 @@
         "constituent_vessel_ids": [
           "ship_san_juan_bautista_1661"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_7113_cartagena_portobelo"
         ],
@@ -1143,6 +1315,7 @@
           "ship_crespo_5007",
           "ship_crespo_7782"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_4493",
           "route_crespo_4501",
@@ -1258,6 +1431,7 @@
           "ship_crespo_4577",
           "ship_crespo_4572"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_4570",
           "route_crespo_4577",
@@ -1321,6 +1495,7 @@
         "constituent_vessel_ids": [
           "ship_crespo_7159"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_7159"
         ],
@@ -1377,6 +1552,7 @@
         "constituent_vessel_ids": [
           "ship_st_john_baptiste_augustine_1712"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_st_john_baptiste_augustine_1712"
         ],
@@ -1432,6 +1608,7 @@
         "constituent_vessel_ids": [
           "ship_victory_of_st_malo_1709"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_victory_of_st_malo_1709"
         ],
@@ -1488,6 +1665,7 @@
           "ship_richard_and_sarah_1705",
           "ship_william_1702"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_richard_and_sarah_1705",
           "route_william_1702"
@@ -1547,6 +1725,7 @@
           "ship_crespo_4540",
           "ship_crespo_4551"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_4540",
           "route_crespo_4551"
@@ -1612,6 +1791,7 @@
         "constituent_vessel_ids": [
           "ship_parfait_1708"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_parfait_1708"
         ],
@@ -1667,6 +1847,7 @@
         "constituent_vessel_ids": [
           "ship_carlisle_merchant_1703"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_carlisle_merchant_1703"
         ],
@@ -1722,6 +1903,7 @@
         "constituent_vessel_ids": [
           "ship_crespo_7862"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_7862"
         ],
@@ -1790,6 +1972,7 @@
         "constituent_vessel_ids": [
           "ship_two_brothers_of_bordeaux_1702"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_two_brothers_of_bordeaux_1702"
         ],
@@ -1849,6 +2032,7 @@
           "ship_welcome_1702",
           "ship_marquis_de_nantes_1708"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_benjamin_1705",
           "route_st_lewis_de_nantes_1703",
@@ -1919,6 +2103,7 @@
           "ship_providence_de_rochell_1704",
           "ship_strong_de_curacau_1710"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_john_and_james_1705",
           "route_mary_of_rochelle_1709",
@@ -1984,6 +2169,7 @@
           "ship_success_of_boston_1704",
           "ship_st_mary_of_london_1703"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_success_of_boston_1704",
           "route_st_mary_of_london_1703"
@@ -2046,6 +2232,7 @@
           "ship_st_paul_de_nantes_1706",
           "ship_notre_dame_de_bon_secur_1706"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_francis_ameriquain_1710",
           "route_st_marke_of_nantes_1702",
@@ -2111,6 +2298,7 @@
         "constituent_vessel_ids": [
           "ship_thomas_and_john_1702"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_thomas_and_john_1702"
         ],
@@ -2166,6 +2354,7 @@
         "constituent_vessel_ids": [
           "ship_senora_santa_ana_y_san_anton_1678"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_6949_portobelo_cadiz"
         ],
@@ -2223,6 +2412,7 @@
         "constituent_vessel_ids": [
           "ship_el_santo_cristo_del_buen_viaje_1675"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_7488_puerto_rico_havana"
         ],
@@ -2280,6 +2470,7 @@
         "constituent_vessel_ids": [
           "ship_hardie_la_rochelle_1709"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_hardie_la_rochelle_1709"
         ],
@@ -2335,6 +2526,7 @@
         "constituent_vessel_ids": [
           "ship_port_royal_biddeford_1709"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_port_royal_biddeford_1709"
         ],
@@ -2390,6 +2582,7 @@
         "constituent_vessel_ids": [
           "ship_samuel_1704"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_samuel_1704"
         ],
@@ -2446,6 +2639,7 @@
           "ship_hope_of_peace_de_nantes_1707",
           "ship_royal_of_nantes_1709"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_hope_of_peace_de_nantes_1707",
           "route_royal_of_nantes_1709"
@@ -2506,6 +2700,7 @@
           "ship_st_peter_galley_1711",
           "ship_le_michael_galere_de_rochelle_1704"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_st_francis_de_rochelle_1709",
           "route_st_peter_galley_1711",
@@ -2567,6 +2762,7 @@
         "constituent_vessel_ids": [
           "ship_crespo_5890"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_5890"
         ],
@@ -2627,6 +2823,7 @@
         "constituent_vessel_ids": [
           "ship_santa_rosa_maria_americana_1686"
         ],
+        "constituent_convoy_ids": [],
         "constituent_route_ids": [
           "route_crespo_6951_veracruz_cadiz"
         ],
@@ -4532,6 +4729,136 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": ""
+    },
+    {
+      "id": "route_crespo_5915_cadiz_jamaica",
+      "vessel_id": "ship_crespo_5915",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_jamaica",
+      "date_display": "1650 Carrera de Indias register (Cádiz → Jamaica)",
+      "associated_record_year": 1650,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_5915_dep",
+        "ast_crespo_5915_arr",
+        "ast_crespo_5915_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Jamaica voyage register in Galeones a Tierra Firme (1650) from AGI CONTRATACION, 1197, N. 12 in Crespo 5915."
+    },
+    {
+      "id": "route_crespo_6098_cadiz_maracaibo",
+      "vessel_id": "ship_crespo_6098",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1678 Carrera de Indias register (Cádiz → Maracaibo)",
+      "associated_record_year": 1678,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6098_dep",
+        "ast_crespo_6098_arr",
+        "ast_crespo_6098_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Maracaibo voyage register in Galeones de 1678 from AGI CONTRATACION, 1231, N. 3 in Crespo 6098."
+    },
+    {
+      "id": "route_crespo_6158_cadiz_maracaibo",
+      "vessel_id": "ship_crespo_6158",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1684 Carrera de Indias register (Cádiz → Maracaibo)",
+      "associated_record_year": 1684,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6158_dep",
+        "ast_crespo_6158_arr",
+        "ast_crespo_6158_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Maracaibo voyage register in Galeones de 1684 from AGI CONTRATACION, 1240, N.4 in Crespo 6158."
+    },
+    {
+      "id": "route_crespo_6583_cadiz_puerto_rico",
+      "vessel_id": "ship_crespo_6583",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_puerto_rico",
+      "date_display": "1695 Carrera de Indias register (Cádiz → Puerto Rico)",
+      "associated_record_year": 1695,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6583_dep",
+        "ast_crespo_6583_arr",
+        "ast_crespo_6583_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Puerto Rico voyage register in Flota? de 1695 from AGI CONTRATACION, 1255, N.3 in Crespo 6583."
+    },
+    {
+      "id": "route_crespo_6629_cadiz_campeche",
+      "vessel_id": "ship_crespo_6629",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_campeche",
+      "date_display": "1706 Carrera de Indias register (Cádiz → Campeche)",
+      "associated_record_year": 1706,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "register_record",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6629_dep",
+        "ast_crespo_6629_arr",
+        "ast_crespo_6629_fuente"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz → Campeche voyage register in Flota a Nueva España de 1706 from AGI CONTRATACION, 1266, N.7 in Crespo 6629."
     }
   ]
 }

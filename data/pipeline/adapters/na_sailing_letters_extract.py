@@ -79,7 +79,11 @@ def extract_rows(
 
     if ead_xml_paths is None:
         ead_xml_paths = []
-        for key in ("local_ead_components_file", "local_packet14_ead_components_file"):
+        for key in (
+            "local_ead_components_file",
+            "local_packet14_ead_components_file",
+            "local_packet29_ead_components_file",
+        ):
             fname = meta.get(key)
             if fname:
                 ead_xml_paths.append(os.path.join(acq_dir, fname))

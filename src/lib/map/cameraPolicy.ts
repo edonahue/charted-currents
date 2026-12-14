@@ -36,7 +36,9 @@ export function selectionCoordinates(selection: Selection, ports: PublishedPortF
   }
   return (routes?.features ?? []).filter((route) => selection.kind === "ship"
     ? route.properties.constituent_vessel_ids.includes(selection.id)
-    : selection.kind === "voyage" && (route.properties.route_group_id === selection.id || route.properties.id === selection.id))
+    : selection.kind === "convoy"
+      ? (route.properties.constituent_convoy_ids ?? []).includes(selection.id)
+      : selection.kind === "voyage" && (route.properties.route_group_id === selection.id || route.properties.id === selection.id))
     .flatMap((route) => route.geometry.coordinates as Coordinate[]);
 }
 
