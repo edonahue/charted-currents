@@ -37,7 +37,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "cadiz_off", coord: [-6.85, 36.32] },
   { id: "gibraltar_strait", coord: [-5.55, 35.95] },
   { id: "alboran_sea", coord: [-2.1, 36.45] },
-  { id: "west_med", coord: [2.2, 39.25] },
+  { id: "cabrera_s", coord: [3.15, 38.65] },
+  { id: "menorca_e", coord: [5.15, 39.95] },
   { id: "lion_gulf", coord: [4.55, 42.35] },
 
   // Project-Selected Trans-Atlantic Corridor Heuristics (Westbound vs Eastbound Visual Separation)
@@ -99,7 +100,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_bordeaux: ["bordeaux_off"],
   place_seville: ["cadiz_off"],
   place_cadiz: ["cadiz_off"],
-  place_port_mahon: ["west_med"],
+  place_port_mahon: ["menorca_e"],
   place_marseille: ["lion_gulf"],
   place_south_carolina: ["carolina_off"],
   place_st_augustine: ["florida_straits_n"],
@@ -163,8 +164,9 @@ linkBidirectional("lisbon_off", "st_vincent_off");
 linkBidirectional("st_vincent_off", "cadiz_off");
 linkBidirectional("cadiz_off", "gibraltar_strait");
 linkBidirectional("gibraltar_strait", "alboran_sea");
-linkBidirectional("alboran_sea", "west_med");
-linkBidirectional("west_med", "lion_gulf");
+linkBidirectional("alboran_sea", "cabrera_s");
+linkBidirectional("cabrera_s", "menorca_e");
+linkBidirectional("menorca_e", "lion_gulf");
 
 // Westbound Corridor Heuristics (Europe -> Caribbean display paths)
 linkDirected("ushant_nw", "azores_s", 1.0);
@@ -346,6 +348,9 @@ const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
   [-78.15, 17.85, -76.35, 18.42], // Jamaica interior
   [-67.15, 18.05, -65.65, 18.42], // Puerto Rico interior
   [-90.20, 18.50, -87.10, 21.30], // Yucatán Peninsula
+  [1.15, 38.65, 1.65, 39.15],     // Ibiza & Formentera
+  [2.30, 39.20, 3.55, 40.00],     // Mallorca
+  [3.78, 39.80, 4.24, 40.08],     // Menorca interior
 ];
 
 function isInCoastalExclusionZone([lon, lat]: LonLat): boolean {
@@ -497,8 +502,11 @@ function applyLateralCorridorOffset(
       Number((pt[0] + nx * maxOffsetDeg * weight).toFixed(4)),
       Number((pt[1] + ny * maxOffsetDeg * weight).toFixed(4)),
     ];
-    // Preserve coastal clearance: if shifting an offshore point moves it into an exclusion zone, keep unshifted point
-    if (!isInCoastalExclusionZone(pt) && isInCoastalExclusionZone(candidate)) {
+    const prevPt = result[result.length - 1];
+    const hitsPoint = !isInCoastalExclusionZone(pt) && isInCoastalExclusionZone(candidate);
+    const hitsSeg = !segmentHitsCoastalExclusion(prevPt, pt) && segmentHitsCoastalExclusion(prevPt, candidate);
+    // Preserve coastal clearance: if shifting an offshore point or its connecting segment hits land, keep unshifted point
+    if (hitsPoint || hitsSeg) {
       result.push(pt);
     } else {
       result.push(candidate);

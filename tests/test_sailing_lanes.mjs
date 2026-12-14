@@ -19,6 +19,14 @@ function pointInBox(pt, [minLon, minLat, maxLon, maxLat]) {
   return pt[0] >= minLon && pt[0] <= maxLon && pt[1] >= minLat && pt[1] <= maxLat;
 }
 
+function segmentIntersectsBox(a, b, box) {
+  for (let s = 0; s <= 5; s++) {
+    const u = s / 5;
+    if (pointInBox([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u], box)) return true;
+  }
+  return false;
+}
+
 // 1. Direct chords mode preserves exact 2-coordinate features & epistemic flags
 const direct = projectSeaLaneFeatureCollection(routes, "direct_chords");
 assert.equal(direct.features.length, routes.features.length);
@@ -136,6 +144,25 @@ assert.ok(
   cadizSantoDomingo.slice(1, -1).every((p) => !pointInBox(p, [-72.80, 18.25, -68.45, 19.75])),
   "display_edge_place_cadiz_place_santo_domingo must clear eastern Hispaniola offshore",
 );
+
+// 7e. Mediterranean corridor clears Ibiza, Mallorca, and Menorca on all consecutive segments
+const medCoords = byId.get("display_edge_place_cartagena_place_marseille").geometry.coordinates;
+for (let i = 0; i < medCoords.length - 1; i++) {
+  const segA = medCoords[i];
+  const segB = medCoords[i + 1];
+  assert.ok(
+    !segmentIntersectsBox(segA, segB, [2.30, 39.20, 3.55, 40.00]),
+    `display_edge_place_cartagena_place_marseille segment ${i} (${segA} -> ${segB}) crosses Mallorca`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(segA, segB, [1.15, 38.65, 1.65, 39.15]),
+    `display_edge_place_cartagena_place_marseille segment ${i} (${segA} -> ${segB}) crosses Ibiza/Formentera`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(segA, segB, [3.78, 39.80, 4.24, 40.08]),
+    `display_edge_place_cartagena_place_marseille segment ${i} (${segA} -> ${segB}) crosses Menorca`,
+  );
+}
 
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
