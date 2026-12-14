@@ -190,13 +190,13 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertIn("Library of Congress", vis["holding_institution"])
 
     def test_vessels_in_public_corpus(self):
-        """Corpus must contain exactly 97 verified vessels (91 prior + 6 Packet 31 UKDA 852135 ships) and 85 archival routes across 51 display edges."""
+        """Corpus must contain exactly 103 verified vessels (97 prior + 6 Packet 32 Crespo ships) and 91 archival routes across 54 display edges."""
         ships = self.entities["ships"]
-        self.assertEqual(len(ships), 97, f"Expected 97 vessels, found {len(ships)}")
+        self.assertEqual(len(ships), 103, f"Expected 103 vessels, found {len(ships)}")
         archival_routes = self.entities.get("routes", [])
-        self.assertEqual(len(archival_routes), 85, f"Expected 85 archival routes, found {len(archival_routes)}")
+        self.assertEqual(len(archival_routes), 91, f"Expected 91 archival routes, found {len(archival_routes)}")
         display_edges = self.routes_geojson["features"]
-        self.assertEqual(len(display_edges), 51, f"Expected 51 display edges, found {len(display_edges)}")
+        self.assertEqual(len(display_edges), 54, f"Expected 54 display edges, found {len(display_edges)}")
 
     def test_packet16_imlm_expansion_invariants(self):
         """Packet 16 IMLM UKDA 852135 vessels must preserve raw spellings, TNA HCA 32 citations, and crew depositions."""
@@ -256,9 +256,9 @@ class TestHistoricalInvariants(unittest.TestCase):
         for sid in expected_ship_ids:
             self.assertNotIn(sid, route_vessel_ids, f"Packet 14 ship must not have fabricated route: {sid}")
 
-        # Verify 61 total persons (57 prior + 4 Packet 31 IMLM masters/commanders)
+        # Verify 65 total persons (61 prior + 4 Packet 32 Crespo masters/captains)
         persons = self.entities.get("persons", [])
-        self.assertEqual(len(persons), 61, f"Expected 61 persons, found {len(persons)}")
+        self.assertEqual(len(persons), 65, f"Expected 65 persons, found {len(persons)}")
         persons_by_id = {p["id"]: p for p in persons}
         for pid in (
             "person_marvin_chantreau_1705",
@@ -292,9 +292,9 @@ class TestHistoricalInvariants(unittest.TestCase):
             )
 
     def test_packet6_recorded_goods_invariants(self):
-        """Packet 6 + Packet 21 + Packet 23 + Packet 24 + Packet 27 Recorded Goods occurrences must preserve exact counts, provenance, and ethical boundaries."""
+        """Packet 6 + Packet 21 + Packet 23 + Packet 24 + Packet 27 + Packet 32 Recorded Goods occurrences must preserve exact counts, provenance, and ethical boundaries."""
         goods = self.entities.get("goods_occurrences", [])
-        self.assertEqual(len(goods), 249, f"Expected exactly 249 goods occurrences (247 prior + 2 Packet 27 cacao), found {len(goods)}")
+        self.assertEqual(len(goods), 361, f"Expected exactly 361 goods occurrences (249 prior + 112 Packet 32), found {len(goods)}")
 
         # Vessel 5890: 135 lines of Cacao, 86 distinct nonblank consignees
         v5890_goods = [g for g in goods if g["ship_occurrence_id"] == "occ_ship_crespo_5890"]
@@ -317,7 +317,7 @@ class TestHistoricalInvariants(unittest.TestCase):
 
         # Ethical invariant: no commercial goods occurrence may represent enslaved persons
         for g in goods:
-            self.assertNotEqual(g["commodity_ref_key"], 11)
+            self.assertNotIn(g["commodity_ref_key"], (11, 146))
             self.assertNotIn("esclavo", g["recorded_commodity_label"].lower())
 
         # Relational Class A/C/B assertion integrity

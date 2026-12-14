@@ -1,0 +1,30 @@
+{
+  "packet": "packet32-la-guaira-seville-and-multi-voyage-cargo",
+  "title": "Packet 32: La Guaira–Seville Cacao Register & Multi-Commodity Caribbean Cargoes (corpus 2.3.0)",
+  "phase": "Phase 3 - Commodity & Route Expansion",
+  "status": "REVIEW_PENDING",
+  "branch": "packet32-la-guaira-seville-and-multi-voyage-cargo",
+  "corpus_version": "2.3.0",
+  "deliverables": [
+    "Harden scripts/validate-published-data.mjs and tests/test_validator_negative.mjs (Test 41) to reject TIPOMERCANCIA key 146 ('Esclavo') alongside key 11.",
+    "Extract 6 verified non-enslaved 1650–1730 Crespo TODOSNAVIOS + 112 MERCANCIAS rows (5888, 4581, 4567, 3287, 3301, 4612) into data/candidates/crespo/packet32_*.json.",
+    "Document ethical exclusion of 4560/4564/4568/4574/4582, 3287 quantity discrepancy (100 vs 1000), 3301 Campeche? uncertainty, and 4612 FLOTA 189 carrier classification in data/review/crespo/packet32_resolution_dossiers.yml.",
+    "Promote 6 vessels (103 total), 112 itemized goods_occurrences (361 total), 4 documented masters (65 total), and 6 routes (+3 new display edges: La Guaira->Seville, Amsterdam->Cádiz, Curaçao->Caracas) into corpus 2.3.0."
+  ],
+  "required_checks": [
+    "npm run preflight",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:quality:full",
+    "npm run review:spatial",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

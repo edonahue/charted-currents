@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 9, `Timeline renders 9 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 25, `Timeline renders 25 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 28, `Timeline renders 28 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape
@@ -3078,7 +3078,59 @@ async function runReviewSuite() {
       `Packet 31 Post de St Thomas (1709) renders with 3 Crew.csv rows (got ${JSON.stringify(p31Val)})`
     );
 
-    // 31. Runtime Exceptions check
+    // 31. Packet 32 La Guaira–Seville Cacao & Inter-Imperial Cargo Expansion
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_crespo_5888" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 350));
+    const p32CacaoCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const title = document.querySelector("[data-inspector-title]")?.textContent?.trim() || "";
+        const voyage = document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "";
+        const goodsCardText = document.querySelector("[data-ship-goods-badges] .inspector-goods-card")?.textContent?.trim() || "";
+        const consigneeText = document.querySelector("[data-ship-goods-consignees-text]")?.textContent?.trim() || "";
+        return { title, voyage, goodsCardText, consigneeText };
+      })()`,
+      returnByValue: true,
+    });
+    const p32Cacao = p32CacaoCheck?.result?.value;
+    assert(
+      p32Cacao?.title === "Nuestra Señora de la Soledad y Santo Rey San Fernando (1676)" &&
+      p32Cacao?.voyage?.includes("La Guaira") &&
+      p32Cacao?.voyage?.includes("Seville") &&
+      p32Cacao?.goodsCardText?.includes("70 recorded goods lines") &&
+      p32Cacao?.goodsCardText?.includes("1,623 Fanegas") &&
+      p32Cacao?.goodsCardText?.includes("308 Libras") &&
+      p32Cacao?.consigneeText?.includes("Recorded consignees:"),
+      `Packet 32 ship_crespo_5888 (1676) renders La Guaira -> Seville with generalized 70-line cacao rollup (got ${JSON.stringify(p32Cacao)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_crespo_4612" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 350));
+    const p32CarrierCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const title = document.querySelector("[data-inspector-title]")?.textContent?.trim() || "";
+        const fkicker = document.querySelector("[data-fleet-kicker]")?.textContent?.trim() || "";
+        const flabel = document.querySelector("[data-fleet-title-label]")?.textContent?.trim() || "";
+        const ftitle = document.querySelector("[data-fleet-title]")?.textContent?.trim() || "";
+        const inspectBtnHidden = document.querySelector("[data-fleet-inspect-convoy-btn]")?.hidden ?? false;
+        return { title, fkicker, flabel, ftitle, inspectBtnHidden };
+      })()`,
+      returnByValue: true,
+    });
+    const p32Carrier = p32CarrierCheck?.result?.value;
+    assert(
+      p32Carrier?.title === "Bristol (1709)" &&
+      p32Carrier?.fkicker === "Dataset Carrier Classification" &&
+      p32Carrier?.flabel === "Carrier Category" &&
+      p32Carrier?.ftitle === "Barco Holandés" &&
+      p32Carrier?.inspectBtnHidden,
+      `Packet 32 Bristol (1709) preserves FLOTA 189 as Carrier Category (got ${JSON.stringify(p32Carrier)})`
+    );
+
+    // 32. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();
