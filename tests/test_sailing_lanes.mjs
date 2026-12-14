@@ -164,6 +164,27 @@ for (let i = 0; i < medCoords.length - 1; i++) {
   );
 }
 
+// 7f. Campeche western offshore approach & St. Augustine Florida clearance
+for (const edgeId of [
+  "display_edge_place_cadiz_place_campeche",
+  "display_edge_place_campeche_place_amsterdam",
+]) {
+  const coords = byId.get(edgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-90.20, 18.50, -87.10, 21.30]),
+      `${edgeId} segment ${i} (${coords[i]} -> ${coords[i + 1]}) crosses Yucatán Peninsula`,
+    );
+  }
+}
+const havanaStAug = byId.get("display_edge_place_havana_place_st_augustine").geometry.coordinates;
+for (let i = 0; i < havanaStAug.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(havanaStAug[i], havanaStAug[i + 1], [-81.70, 25.30, -80.15, 29.80]),
+    `display_edge_place_havana_place_st_augustine segment ${i} (${havanaStAug[i]} -> ${havanaStAug[i + 1]}) crosses Florida peninsula`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

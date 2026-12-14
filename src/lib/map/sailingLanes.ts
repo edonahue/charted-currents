@@ -54,12 +54,14 @@ const SEA_NODES: WaypointNode[] = [
 
   // Western Atlantic & Gulf of Mexico Sea Nodes
   { id: "carolina_off", coord: [-77.1, 32.4] },
+  { id: "st_aug_off", coord: [-80.10, 29.90] },
   { id: "florida_straits_n", coord: [-79.35, 27.6] },
   { id: "florida_straits_w", coord: [-80.4, 24.35] },
   { id: "old_bahama_n", coord: [-77.2, 23.15] },
   { id: "havana_off", coord: [-82.55, 23.75] },
   { id: "yucatan_chan", coord: [-85.45, 21.75] },
   { id: "gulf_center", coord: [-89.4, 22.7] },
+  { id: "campeche_w", coord: [-91.35, 20.55] },
 
   // Caribbean Basins & Passages
   { id: "caicos_pass", coord: [-72.3, 21.75] },
@@ -103,9 +105,9 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_port_mahon: ["menorca_e"],
   place_marseille: ["lion_gulf"],
   place_south_carolina: ["carolina_off"],
-  place_st_augustine: ["florida_straits_n"],
+  place_st_augustine: ["st_aug_off"],
   place_havana: ["havana_off", "florida_straits_w"],
-  place_campeche: ["gulf_center"],
+  place_campeche: ["campeche_w"],
   place_veracruz: ["gulf_center"],
   place_jamaica: ["jamaica_w", "jamaica_se"],
   place_port_royal: ["jamaica_se"],
@@ -213,6 +215,9 @@ linkDirected("bermuda_nw", "caicos_pass", 1.3);
 linkDirected("bermuda_nw", "anegada_pass", 1.3);
 
 // Gulf & Antilles Passages (clearing Cuba, Hispaniola, Jamaica, Puerto Rico)
+linkBidirectional("florida_straits_n", "st_aug_off");
+linkBidirectional("st_aug_off", "carolina_off");
+linkBidirectional("campeche_w", "gulf_center");
 linkBidirectional("gulf_center", "yucatan_chan");
 linkBidirectional("gulf_center", "havana_off", 1.08);
 linkBidirectional("havana_off", "florida_straits_w", 0.92);
