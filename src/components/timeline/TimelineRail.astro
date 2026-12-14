@@ -347,14 +347,24 @@ const naSpanLabel = naSpan ? `${naSpan.start_year}–${naSpan.end_year}` : "1655
     <span class="timeline-shell__note">
       Focus highlights Prize Papers-derived sample ({imlmSpanLabel}), discrete Spanish Atlantic registers ({crespoSpanLabel}), and Nationaal Archief HCA 32 Sailing Letters metadata ({naSpanLabel}).
     </span>
-    <button
-      type="button"
-      class="timeline-coverage-trigger"
-      data-open-coverage
-      aria-label="Inspect corpus source coverage and sample scope"
-    >
-      Corpus Coverage
-    </button>
+    <div class="timeline-shell__actions">
+      <button
+        type="button"
+        class="timeline-coverage-trigger"
+        data-open-coverage
+        aria-label="Inspect corpus source coverage and sample scope"
+      >
+        Corpus Coverage
+      </button>
+      <button
+        type="button"
+        class="timeline-coverage-trigger"
+        data-open-methodology
+        aria-label="Inspect editorial methodology, uncertainty standards, and corrections log"
+      >
+        Methodology &amp; Log
+      </button>
+    </div>
   </div>
 </section>
 
@@ -371,6 +381,7 @@ const naSpanLabel = naSpan ? `${naSpan.start_year}–${naSpan.end_year}` : "1655
   const commoditySelect = document.querySelector<HTMLSelectElement>("[data-commodity-filter]");
   const commodityReset = document.querySelector<HTMLButtonElement>("[data-commodity-reset]");
   const coverageBtn = document.querySelector<HTMLButtonElement>("[data-open-coverage]");
+  const methodologyBtn = document.querySelector<HTMLButtonElement>("[data-open-methodology]");
   const routeFacetMeta = JSON.parse(
     document.querySelector("[data-timeline-route-facets]")?.textContent || "[]"
   ) as Array<{ facets: string[]; tokens: string[] }>;
@@ -380,6 +391,10 @@ const naSpanLabel = naSpan ? `${naSpan.start_year}–${naSpan.end_year}` : "1655
 
   coverageBtn?.addEventListener("click", () => {
     window.dispatchEvent(new CustomEvent("cc:open-coverage", { detail: { triggerEl: coverageBtn } }));
+  }, { signal: lifecycle.signal });
+
+  methodologyBtn?.addEventListener("click", () => {
+    window.dispatchEvent(new CustomEvent("cc:open-methodology", { detail: { triggerEl: methodologyBtn } }));
   }, { signal: lifecycle.signal });
 
   [...markers, ...listEvents].forEach((btn) => {
@@ -918,6 +933,13 @@ const naSpanLabel = naSpan ? `${naSpan.start_year}–${naSpan.end_year}` : "1655
 
   .timeline-shell__note {
     font-style: italic;
+  }
+
+  .timeline-shell__actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-wrap: wrap;
   }
 
   .timeline-filter-btn__short {

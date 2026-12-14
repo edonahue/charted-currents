@@ -1,0 +1,75 @@
+{
+  "log_doc": "docs/CORRECTIONS_LOG.md",
+  "policy_doc": "docs/CORRECTIONS_POLICY.md",
+  "issue_report_url": "https://github.com/edonahue/charted-currents/issues/new",
+  "corrections": [
+    {
+      "id": "CORR-20260906-01",
+      "date": "2026-09-06",
+      "status": "accepted — merged — hosted_verified",
+      "first_corrected_version": "0.7.0",
+      "category": "Cartographic georeference & affine transformation",
+      "summary": "Replaced 2nd-order polynomial warp (LOOCV RMSE 209.65 km) with 13-GCP 1st-order affine transform (LOOCV RMSE 107.68 km) and masked 5 inset harbor draughts on Herman Moll [1715?] map while preserving Bermuda as continuous North Atlantic geography.",
+      "impacted_objects": [
+        "visual_moll_west_indies_1715",
+        "ast_loc_moll_georeference"
+      ]
+    },
+    {
+      "id": "CORR-20261117-01",
+      "date": "2026-11-17",
+      "status": "proposal — inspection_state_presentation",
+      "first_corrected_version": "pending",
+      "category": "Inspection-state presentation & evidence labeling",
+      "summary": "Clarified EntityInspector and SourceDrawer labels so IMLM dataset_record_inspected rows explicitly distinguish inspected research dataset records from physical Kew manuscripts.",
+      "impacted_objects": [
+        "sr_imlm_ship_2052",
+        "sr_imlm_crew_5035",
+        "sr_imlm_crew_5036",
+        "sr_imlm_crew_5037"
+      ]
+    },
+    {
+      "id": "CORR-20261204-01",
+      "date": "2026-12-04",
+      "status": "accepted — merged — hosted_verified",
+      "first_corrected_version": "1.2.1",
+      "category": "Source transcription & dataset-row fidelity (Class A)",
+      "summary": "Audited all 63 IMLM crew dataset rows and replaced 22 mismatched legacy rows across 13 ships with exact pinned Crew.csv records; preserved 1674–1675 recorded date range on occ_person_crespo_6087_master.",
+      "impacted_objects": [
+        "occ_person_crespo_6087_master",
+        "src_imlm_ukda_852135"
+      ]
+    },
+    {
+      "id": "CORR-20261206-01",
+      "date": "2026-12-06",
+      "status": "accepted — merged — hosted_verified",
+      "first_corrected_version": "2.0.0",
+      "category": "Geography & cross-imperial toponym scoping",
+      "summary": "Moved place_st_domingo generalized reference coordinate from southeastern Santo Domingo to Léogâne on western Hispaniola (~279 km separation) and restricted bare 'St Domingo' in place_aliases.yml (v1.1.0) to French Atlantic contexts.",
+      "impacted_objects": [
+        "place_st_domingo",
+        "display_edge_place_st_domingo_place_nantes",
+        "display_edge_place_st_domingo_place_rochelle",
+        "display_edge_place_rochelle_place_st_domingo"
+      ]
+    },
+    {
+      "id": "CORR-20261206-02",
+      "date": "2026-12-06",
+      "status": "accepted — merged — hosted_verified",
+      "first_corrected_version": "2.1.0",
+      "category": "Source-neutral convoy vs carrier classification",
+      "summary": "Separated Crespo FLOTA 189 ('Barco Holandés', 2,221 rows with null commander/route) from commanded historical convoys under convoy_kind: carrier_classification, removed synthetic commander/route strings, and withheld contradictory FK row 7488 (1675 vs FLOTA 153 1664).",
+      "impacted_objects": [
+        "sr_crespo_flota_189",
+        "occ_ship_crespo_4493",
+        "occ_ship_crespo_4501",
+        "occ_ship_crespo_4494",
+        "occ_ship_crespo_4495",
+        "occ_crespo_7488"
+      ]
+    }
+  ]
+}

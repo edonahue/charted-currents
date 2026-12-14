@@ -46,6 +46,22 @@ assert.deepEqual(
   multiEdgeConvoyRoutes.flatMap((r) => r.geometry.coordinates),
 );
 
+const ports = JSON.parse(readFileSync(new URL("../public/data/ports.geojson", import.meta.url), "utf8"));
+const events = JSON.parse(readFileSync(new URL("../public/data/events.json", import.meta.url), "utf8"));
+const personIdWithMultiRoutes = "person_carlos_strahen_1724_1725";
+const personRoutes = routes.features.filter((r) => (r.properties.constituent_person_ids || []).includes(personIdWithMultiRoutes));
+assert.ok(personRoutes.length >= 2, "Joseph Weste should resolve across multiple display edges");
+assert.deepEqual(
+  selectionCoordinates({ kind: "person", id: personIdWithMultiRoutes }, ports, routes, events),
+  personRoutes.flatMap((r) => r.geometry.coordinates),
+);
+const sampleEvent = events.events[0];
+const expectedEventPort = ports.features.find((p) => p.properties.id === sampleEvent.place_id);
+assert.deepEqual(
+  selectionCoordinates({ kind: "event", id: sampleEvent.id }, ports, routes, events),
+  [expectedEventPort.geometry.coordinates],
+);
+
 const calls = [];
 const map = {
   getContainer: () => ({ getBoundingClientRect: () => ({ width: 1000, height: 700 }) }),

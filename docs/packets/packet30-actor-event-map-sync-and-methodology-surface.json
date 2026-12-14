@@ -1,0 +1,31 @@
+{
+  "packet": "packet30-actor-event-map-sync-and-methodology-surface",
+  "title": "Packet 30: Full-Graph Person/Event Map Sync, In-Locator Places/Convoys Tabs & Public Methodology Surface",
+  "phase": "Phase 3 - Editorial & Analytical Completion",
+  "status": "IMPLEMENTING",
+  "branch": "packet30-actor-event-map-sync-and-methodology-surface",
+  "corpus_version": "2.1.0",
+  "deliverables": [
+    "Compile constituent_person_ids onto routes.geojson display edges and validate against entities.persons in validate-published-data.mjs and test_validator_negative.mjs (Test 39).",
+    "Extend cameraPolicy.selectionCoordinates and MapViewport visual sync so person selections highlight and frame constituent person routes and event selections highlight and frame the event place_id port.",
+    "Add accessible role=tablist Places (41) | Convoys (7) switcher inside [data-locator-menu] without modifying the Browse places toggle semantics or adding extra map HUD chrome.",
+    "Compile corrections array in data/reviewed_corpus.yml into public/data/corrections.json + manifest.json counts.corrections, validated in validate-published-data.mjs (Test 40).",
+    "Add public Methodology & Log trigger in TimelineRail footer, lazy loadPublishedCorrections() + renderMethodologyReport.ts, SourceDrawer data-mode='methodology', and pre-filled GitHub concern reporting link."
+  ],
+  "required_checks": [
+    "npm run preflight",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:quality:full",
+    "npm run review:spatial",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

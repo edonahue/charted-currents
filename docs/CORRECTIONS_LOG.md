@@ -217,7 +217,7 @@ This log records substantive historical, provenance, and cartographic correction
 ## Correction Entry: `CORR-20261206-02`
 
 * **Date**: 2026-12-06
-* **Status**: `implemented — review_pending` (Packet 29 feature branch `packet29-convoy-explorer-and-na-sailing-letters`; external review and acceptance required before merge/publication)
+* **Status**: `accepted — merged — hosted_verified` (external review & historical audit passed; [PR #31](https://github.com/edonahue/charted-currents/pull/31) merged via commit `1f8d745`; hosted production verified on `https://charted-currents.com/data/manifest.json` `2.1.0`)
 * **First Corrected Corpus Version**: `2.1.0` (supersedes `0.6.0`–`2.0.0` for `FLOTAS` row `189` `fleet_convoy` fields on `occ_ship_crespo_4493`, `occ_ship_crespo_4501`, `occ_ship_crespo_4494`, and `occ_ship_crespo_4495`)
 * **Category**: Source-neutral schema generalization (`GEMINI.md` Invariant #14) and historical convoy vs dataset carrier-typology separation
 * **Supporting Source & Manifest**:

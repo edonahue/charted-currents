@@ -167,6 +167,7 @@ export interface PublishedDisplayEdgeFeature {
     route_group_id: string;
     constituent_vessel_ids: string[];
     constituent_convoy_ids?: string[];
+    constituent_person_ids?: string[];
     constituent_route_ids: string[];
     constituent_assertion_ids: string[];
     constituent_source_ids?: string[];
@@ -545,6 +546,23 @@ export interface PublishedManifest {
   publishedAt: string;
   reviewStatus: string;
   counts: Record<string, number>;
+}
+
+export interface PublishedCorrectionEntry {
+  id: string;
+  date: string;
+  status: string;
+  first_corrected_version: string;
+  category: string;
+  summary: string;
+  impacted_objects: string[];
+}
+
+export interface PublishedCorrections {
+  log_doc: string;
+  policy_doc: string;
+  issue_report_url: string;
+  corrections: PublishedCorrectionEntry[];
 }
 
 export interface DatasetContextCounterpart {

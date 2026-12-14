@@ -2994,7 +2994,71 @@ async function runReviewSuite() {
       "1693 NA 2.22.24 thread Greyhound (Levrier) renders origin-only Nantes metadata without fabricated destination"
     );
 
-    // 29. Runtime Exceptions check
+    // 29. Packet 30 In-Locator Convoys Tab, Person Map Sync & Public Methodology Drawer
+    await send("Runtime.evaluate", {
+      expression: `(() => {
+        document.querySelector("[data-locator-toggle]")?.click();
+      })()`,
+    });
+    await new Promise((r) => setTimeout(r, 200));
+
+    const convoyTabCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const convoysTab = document.querySelector('[data-locator-tab="convoys"]');
+        convoysTab?.click();
+        const countText = document.querySelector("[data-locator-filter-count]")?.textContent?.trim() || "";
+        const visibleConvoys = Array.from(document.querySelectorAll("[data-convoy-item-wrap]:not([hidden])")).length;
+        const input = document.querySelector("[data-locator-filter-input]");
+        if (input) {
+          input.value = "1684";
+          input.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+        const filteredConvoys = Array.from(document.querySelectorAll("[data-convoy-item-wrap]:not([hidden])")).length;
+        document.querySelector('[data-convoy-id="convoy_crespo_flota_141"]')?.click();
+        const placesTab = document.querySelector('[data-locator-tab="places"]');
+        placesTab?.click();
+        return { countText, visibleConvoys, filteredConvoys };
+      })()`,
+      returnByValue: true,
+    });
+    await new Promise((r) => setTimeout(r, 350));
+    const ctVal = convoyTabCheck?.result?.value;
+    assert(ctVal?.countText === "7 convoys" && ctVal?.visibleConvoys === 7 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 7 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+
+    const convoySelectedFromLocator = await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
+      returnByValue: true,
+    });
+    assert(convoySelectedFromLocator?.result?.value === "Galeones de 1684", "Clicking convoy item inside MapViewport locator selects Galeones de 1684");
+
+    // Methodology & Log drawer check
+    await send("Runtime.evaluate", {
+      expression: `document.querySelector("[data-open-methodology]")?.click()`,
+    });
+    await new Promise((r) => setTimeout(r, 500));
+    const methodologyCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const drawer = document.getElementById("source-drawer");
+        const mode = drawer?.getAttribute("data-mode") || "";
+        const state = drawer?.getAttribute("data-state") || "";
+        const corrCards = Array.from(document.querySelectorAll("[data-correction-card]")).map((el) => el.getAttribute("data-correction-card"));
+        const linkHref = document.querySelector("[data-methodology-report-link]")?.getAttribute("href") || "";
+        document.querySelector("[data-source-drawer-close]")?.click();
+        return { mode, state, corrCards, linkHref };
+      })()`,
+      returnByValue: true,
+    });
+    const mVal = methodologyCheck?.result?.value;
+    assert(
+      mVal?.state === "open" &&
+      mVal?.mode === "methodology" &&
+      mVal?.corrCards?.length === 5 &&
+      mVal?.corrCards?.includes("CORR-20261206-02") &&
+      mVal?.linkHref?.startsWith("https://github.com/edonahue/charted-currents/issues/new?"),
+      `Methodology & Log drawer renders standards, 5 corrections, and GitHub issue link (got ${JSON.stringify(mVal)})`
+    );
+
+    // 30. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

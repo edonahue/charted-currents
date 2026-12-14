@@ -20,6 +20,17 @@ const PLACES = [...(entitiesData.places || [])]
     precision: p.geographic_precision.replace(/_/g, " "),
   }));
 
+const CONVOYS = [...(entitiesData.convoys || [])]
+  .sort((a, b) => (a.year - b.year) || a.canonical_title.localeCompare(b.canonical_title, "en"))
+  .map((c) => ({
+    id: c.id,
+    label: c.canonical_title,
+    commander: c.commander_display,
+    dateDisplay: c.recorded_date_display,
+    vesselCount: (c.vessel_ids || []).length,
+    foldedSearch: fold([c.canonical_title, c.raw_fleet_title, c.raw_compound_description, c.commander_display, c.fleet_origin, c.fleet_destination, c.recorded_date_display].filter(Boolean).join(" ")),
+  }));
+
 const MOLL_VISUAL = (entitiesData.visuals || []).find((v) => v.id === "visual_moll_west_indies_1715");
 const hasMollLayer = Boolean(
   MOLL_VISUAL?.rectified_asset_path &&
@@ -72,8 +83,32 @@ const hasMollLayer = Boolean(
     >
       <div class="map-locator-browser__header">
         <div class="map-locator-browser__header-top">
-          <p class="panel-kicker">Historical Places</p>
+          <p class="panel-kicker" data-locator-kicker>Historical Places</p>
           <span class="map-locator-browser__caption">Reviewed Corpus</span>
+        </div>
+        <div class="map-locator-browser__tabs" role="tablist" aria-label="Browse places or convoys">
+          <button
+            type="button"
+            role="tab"
+            id="locator-tab-places"
+            class="map-locator-browser__tab"
+            aria-selected="true"
+            aria-controls="locator-list-panel"
+            data-locator-tab="places"
+          >
+            Places ({PLACES.length})
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="locator-tab-convoys"
+            class="map-locator-browser__tab"
+            aria-selected="false"
+            aria-controls="locator-list-panel"
+            data-locator-tab="convoys"
+          >
+            Convoys ({CONVOYS.length})
+          </button>
         </div>
         <div class="map-locator-browser__search-box">
           <svg class="map-locator-browser__search-icon" width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
@@ -96,7 +131,7 @@ const hasMollLayer = Boolean(
           </span>
         </div>
       </div>
-      <ul class="map-locator-browser__list">
+      <ul id="locator-list-panel" class="map-locator-browser__list">
         {PLACES.map((place) => (
           <li data-place-item-wrap data-place-search={place.foldedSearch} data-place-name={place.label.toLowerCase()} data-place-region={place.region.toLowerCase()}>
             <button
@@ -110,8 +145,21 @@ const hasMollLayer = Boolean(
             </button>
           </li>
         ))}
+        {CONVOYS.map((convoy) => (
+          <li data-convoy-item-wrap data-convoy-search={convoy.foldedSearch} hidden>
+            <button
+              type="button"
+              class="map-locator-browser__convoy-item"
+              data-convoy-id={convoy.id}
+              data-selection-id={convoy.id}
+            >
+              <span class="map-locator-browser__convoy-label">{convoy.label}</span>
+              <span class="map-locator-browser__convoy-meta">{convoy.dateDisplay} · {convoy.vesselCount}v</span>
+            </button>
+          </li>
+        ))}
         <li class="map-locator-browser__empty" data-locator-empty hidden>
-          No places match "<span data-locator-empty-query></span>"
+          No <span data-locator-empty-kind>places</span> match "<span data-locator-empty-query></span>"
         </li>
       </ul>
     </nav>
@@ -228,8 +276,8 @@ const hasMollLayer = Boolean(
 <script>
   import { AttributionControl, Map, NavigationControl, setWorkerUrl, type ImageSource } from "maplibre-gl";
   import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
-  import type { PublishedPortFeatureCollection, PublishedRouteFeatureCollection, Selection } from "../../lib/domain/types";
-  import { loadPublishedPorts, loadPublishedRoutes } from "../../lib/data/loadPublished";
+  import type { PublishedEvents, PublishedPortFeatureCollection, PublishedRouteFeatureCollection, Selection } from "../../lib/domain/types";
+  import { loadPublishedEvents, loadPublishedPorts, loadPublishedRoutes } from "../../lib/data/loadPublished";
   import { applyCoastlineLayers, syncPeriodMapComparisonStyling, transformBasemapStyle } from "../../lib/map/applyVisualPolicy";
   import { syncCoordinateGrid } from "../../lib/map/graticule";
   import { INITIAL_MAP_STYLE_URL, INITIAL_MAP_VIEW, MAP_VIEWS, globeOrientationZoom } from "../../lib/map/config";
@@ -249,11 +297,17 @@ const hasMollLayer = Boolean(
   const locatorToggle = document.querySelector<HTMLButtonElement>("[data-locator-toggle]");
   const locatorMenu = document.querySelector<HTMLElement>("[data-locator-menu]");
   const locatorItems = Array.from(document.querySelectorAll<HTMLButtonElement>(".map-locator-browser__item"));
+  const locatorConvoyItems = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-convoy-id]"));
+  const locatorTabs = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-locator-tab]"));
+  const locatorKicker = document.querySelector<HTMLElement>("[data-locator-kicker]");
   const locatorFilterInput = document.querySelector<HTMLInputElement>("[data-locator-filter-input]");
   const locatorFilterCount = document.querySelector<HTMLElement>("[data-locator-filter-count]");
   const locatorEmptyState = document.querySelector<HTMLElement>("[data-locator-empty]");
+  const locatorEmptyKind = document.querySelector<HTMLElement>("[data-locator-empty-kind]");
   const locatorEmptyQuery = document.querySelector<HTMLElement>("[data-locator-empty-query]");
   const locatorItemWraps = Array.from(document.querySelectorAll<HTMLElement>("[data-place-item-wrap]"));
+  const locatorConvoyWraps = Array.from(document.querySelectorAll<HTMLElement>("[data-convoy-item-wrap]"));
+  let activeLocatorTab: "places" | "convoys" = "places";
 
   const layerControl = document.querySelector<HTMLElement>("[data-layer-control]");
   const layerToggle = document.querySelector<HTMLButtonElement>("[data-layer-toggle]");
@@ -346,7 +400,7 @@ const hasMollLayer = Boolean(
       if (!map || !container || cameraSuppressed || lifecycle.signal.aborted) return;
       const inspector = document.getElementById("entity-inspector");
       const inspectorRect = inspector && !inspector.hidden ? inspector.getBoundingClientRect() : null;
-      revealSelection(map, selectionCoordinates(selectionStore.get(), portsData, routesData),
+      revealSelection(map, selectionCoordinates(selectionStore.get(), portsData, routesData, eventsData),
         visibleMapPadding(container.getBoundingClientRect(), inspectorRect), reducedMotion.matches);
     }, reducedMotion.matches ? 0 : 240);
   }
@@ -356,6 +410,7 @@ const hasMollLayer = Boolean(
   let hoveredFeatureId: string | null = null;
   let portsData: PublishedPortFeatureCollection | null = null;
   let routesData: PublishedRouteFeatureCollection | null = null;
+  let eventsData: PublishedEvents | null = null;
   let activeTimeFilter: TimeFilterState = timeFilterStore.get();
   let activeCommodityFilter: CommodityFilterState = commodityFilterStore.get();
 
@@ -873,11 +928,16 @@ const hasMollLayer = Boolean(
             ? inCommodityCondition
             : true;
 
-    if (selection && selection.kind === "port") {
+    const selectedEventPlaceId = selection?.kind === "event"
+      ? eventsData?.events.find((ev) => ev.id === selection.id)?.place_id
+      : undefined;
+    const focusedPortId = selection?.kind === "port" ? selection.id : selectedEventPlaceId;
+
+    if (focusedPortId) {
       const isConnectedToPort: any = [
         "any",
-        ["==", ["get", "origin_place_id"], selection.id],
-        ["==", ["get", "destination_place_id"], selection.id],
+        ["==", ["get", "origin_place_id"], focusedPortId],
+        ["==", ["get", "destination_place_id"], focusedPortId],
       ];
 
       map.setPaintProperty("historical-routes-line", "line-opacity", [
@@ -930,6 +990,35 @@ const hasMollLayer = Boolean(
       map.setPaintProperty("historical-routes-line", "line-color", [
         "case",
         isSelectedShip,
+        "#c85a32",
+        "#694d38",
+      ]);
+    } else if (selection && selection.kind === "person") {
+      const isSelectedPerson: any = [
+        "in",
+        selection.id,
+        ["coalesce", ["get", "constituent_person_ids"], ["literal", []]],
+      ];
+
+      map.setPaintProperty("historical-routes-line", "line-opacity", [
+        "case",
+        ["all", isSelectedPerson, inFocusCondition],
+        1.0,
+        isSelectedPerson,
+        0.28,
+        inFocusCondition,
+        commodityActive ? 0.28 : 0.12,
+        0.02,
+      ]);
+      map.setPaintProperty("historical-routes-line", "line-width", [
+        "case",
+        isSelectedPerson,
+        2.8,
+        1.4,
+      ]);
+      map.setPaintProperty("historical-routes-line", "line-color", [
+        "case",
+        isSelectedPerson,
         "#c85a32",
         "#694d38",
       ]);
@@ -1038,10 +1127,25 @@ const hasMollLayer = Boolean(
         btn.removeAttribute("aria-current");
       }
     }
+    for (const btn of locatorConvoyItems) {
+      if (selection?.kind === "convoy" && btn.dataset.convoyId === selection.id) {
+        btn.setAttribute("aria-current", "true");
+      } else {
+        btn.removeAttribute("aria-current");
+      }
+    }
   }
 
   function syncMapToSelection(selection: Selection): void {
     syncLocatorActiveState(selection);
+    if (selection?.kind === "event" && !eventsData) {
+      void loadPublishedEvents().then((events) => {
+        if (lifecycle.signal.aborted) return;
+        eventsData = events;
+        const current = selectionStore.get();
+        if (current?.kind === "event") syncMapToSelection(current);
+      }).catch(() => {});
+    }
     if (!map || !map.getSource("historical-ports")) return;
 
     if (previousSelectedFeatureId) {
@@ -1052,8 +1156,13 @@ const hasMollLayer = Boolean(
       previousSelectedFeatureId = null;
     }
 
-    if (selection?.kind === "port") {
-      const port = portsData?.features.find((feature) => feature.properties.id === selection.id);
+    const portTargetId = selection?.kind === "port"
+      ? selection.id
+      : selection?.kind === "event"
+        ? eventsData?.events.find((ev) => ev.id === selection.id)?.place_id
+        : undefined;
+    if (portTargetId) {
+      const port = portsData?.features.find((feature) => feature.properties.id === portTargetId);
       if (port) {
         previousSelectedFeatureId = port.id;
         map.setFeatureState({ source: "historical-ports", id: port.id }, { selected: true });
@@ -1129,6 +1238,12 @@ const hasMollLayer = Boolean(
   }
 
   function getVisibleLocatorButtons(): HTMLButtonElement[] {
+    if (activeLocatorTab === "convoys") {
+      return locatorConvoyWraps
+        .filter((wrap) => !wrap.hidden)
+        .map((wrap) => wrap.querySelector<HTMLButtonElement>("[data-convoy-id]"))
+        .filter((btn): btn is HTMLButtonElement => btn !== null);
+    }
     return locatorItemWraps
       .filter((wrap) => !wrap.hidden)
       .map((wrap) => wrap.querySelector<HTMLButtonElement>(".map-locator-browser__item"))
@@ -1139,9 +1254,20 @@ const hasMollLayer = Boolean(
 
   function applyPlaceFilter(rawQuery: string): void {
     const q = foldSearch(rawQuery.trim());
+    const isConvoys = activeLocatorTab === "convoys";
+    const activeWraps = isConvoys ? locatorConvoyWraps : locatorItemWraps;
+    const inactiveWraps = isConvoys ? locatorItemWraps : locatorConvoyWraps;
+    const kindLabel = isConvoys ? "convoys" : "places";
+
+    for (const wrap of inactiveWraps) {
+      wrap.hidden = true;
+    }
+
     let visibleCount = 0;
-    for (const wrap of locatorItemWraps) {
-      const hay = wrap.dataset.placeSearch || `${wrap.dataset.placeName || ""} ${wrap.dataset.placeRegion || ""}`;
+    for (const wrap of activeWraps) {
+      const hay = isConvoys
+        ? (wrap.dataset.convoySearch || "")
+        : (wrap.dataset.placeSearch || `${wrap.dataset.placeName || ""} ${wrap.dataset.placeRegion || ""}`);
       const matches = !q || hay.includes(q);
       wrap.hidden = !matches;
       if (matches) visibleCount++;
@@ -1149,12 +1275,13 @@ const hasMollLayer = Boolean(
 
     if (locatorFilterCount) {
       if (!q) {
-        locatorFilterCount.textContent = `${locatorItemWraps.length} places`;
+        locatorFilterCount.textContent = `${activeWraps.length} ${kindLabel}`;
       } else {
-        locatorFilterCount.textContent = `${visibleCount} of ${locatorItemWraps.length} places`;
+        locatorFilterCount.textContent = `${visibleCount} of ${activeWraps.length} ${kindLabel}`;
       }
     }
 
+    if (locatorEmptyKind) locatorEmptyKind.textContent = kindLabel;
     if (locatorEmptyState) {
       if (visibleCount === 0 && q) {
         locatorEmptyState.hidden = false;
@@ -1163,6 +1290,27 @@ const hasMollLayer = Boolean(
         locatorEmptyState.hidden = true;
       }
     }
+  }
+
+  function switchLocatorTab(nextTab: "places" | "convoys"): void {
+    activeLocatorTab = nextTab;
+    for (const tab of locatorTabs) {
+      const isSelected = tab.dataset.locatorTab === nextTab;
+      tab.setAttribute("aria-selected", String(isSelected));
+    }
+    if (locatorKicker) {
+      locatorKicker.textContent = nextTab === "convoys" ? "Fleet Convoys" : "Historical Places";
+    }
+    if (locatorFilterInput) {
+      locatorFilterInput.placeholder = nextTab === "convoys" ? "Filter convoys or commanders..." : "Filter places or regions...";
+      locatorFilterInput.setAttribute(
+        "aria-label",
+        nextTab === "convoys"
+          ? `Filter ${locatorConvoyWraps.length} documented fleet convoys`
+          : `Filter ${locatorItemWraps.length} historical places by name or region`
+      );
+    }
+    applyPlaceFilter(locatorFilterInput?.value || "");
   }
 
   function openLocatorMenu(focusFirstItem = false): void {
@@ -1472,6 +1620,21 @@ const hasMollLayer = Boolean(
       }
     });
 
+    locatorTabs.forEach((tab) => {
+      listen(tab, "click", () => {
+        const nextTab = tab.dataset.locatorTab === "convoys" ? "convoys" : "places";
+        switchLocatorTab(nextTab);
+      });
+      listen(tab, "keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+          e.preventDefault();
+          const nextTab = activeLocatorTab === "places" ? "convoys" : "places";
+          switchLocatorTab(nextTab);
+          locatorTabs.find((t) => t.dataset.locatorTab === nextTab)?.focus();
+        }
+      });
+    });
+
     locatorItems.forEach((btn) => {
       listen(btn, "click", () => {
         const placeId = btn.dataset.placeId;
@@ -1482,6 +1645,22 @@ const hasMollLayer = Boolean(
             returnTarget: locatorToggle,
           });
           selectionStore.set({ kind: "port", id: placeId });
+          closeLocatorMenu();
+          locatorToggle.focus();
+        }
+      });
+    });
+
+    locatorConvoyItems.forEach((btn) => {
+      listen(btn, "click", () => {
+        const convoyId = btn.dataset.convoyId;
+        if (convoyId) {
+          recordSelectionTrigger({
+            modality: "pointer",
+            origin: "locator_menu",
+            returnTarget: locatorToggle,
+          });
+          selectionStore.set({ kind: "convoy", id: convoyId });
           closeLocatorMenu();
           locatorToggle.focus();
         }
@@ -1505,6 +1684,7 @@ const hasMollLayer = Boolean(
         if (activeIdx >= 0) {
           e.preventDefault();
           const placeId = activeBtn.dataset.placeId;
+          const convoyId = activeBtn.dataset.convoyId;
           if (placeId) {
             recordSelectionTrigger({
               modality: "keyboard",
@@ -1512,6 +1692,15 @@ const hasMollLayer = Boolean(
               returnTarget: locatorToggle,
             });
             selectionStore.set({ kind: "port", id: placeId });
+            closeLocatorMenu();
+            locatorToggle.focus();
+          } else if (convoyId) {
+            recordSelectionTrigger({
+              modality: "keyboard",
+              origin: "locator_menu",
+              returnTarget: locatorToggle,
+            });
+            selectionStore.set({ kind: "convoy", id: convoyId });
             closeLocatorMenu();
             locatorToggle.focus();
           }
@@ -1695,7 +1884,7 @@ const hasMollLayer = Boolean(
 
   .map-locator-browser__menu {
     margin-top: 0.35rem;
-    width: 270px;
+    width: 286px;
     max-height: 380px;
     background: var(--cc-paper-raised);
     border: 1px solid var(--cc-line);
@@ -1724,12 +1913,48 @@ const hasMollLayer = Boolean(
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+    gap: 0.5rem;
   }
 
   .map-locator-browser__caption {
     font-family: var(--cc-font-mono);
     font-size: 0.65rem;
     color: var(--cc-ink-muted);
+  }
+
+  .map-locator-browser__tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.25rem;
+    padding: 0.15rem;
+    background: color-mix(in srgb, var(--cc-line) 28%, transparent);
+    border-radius: var(--cc-radius-xs);
+  }
+
+  .map-locator-browser__tab {
+    appearance: none;
+    border: 1px solid transparent;
+    background: transparent;
+    padding: 0.28rem 0.45rem;
+    border-radius: var(--cc-radius-xs);
+    font-family: var(--cc-font-sans);
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--cc-ink-muted);
+    cursor: pointer;
+    transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+  }
+
+  .map-locator-browser__tab[aria-selected="true"] {
+    background: var(--cc-paper-raised);
+    color: var(--cc-ink);
+    border-color: var(--cc-line);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  }
+
+  .map-locator-browser__tab:focus-visible {
+    outline: 2px solid var(--cc-atlantic);
+    outline-offset: 1px;
   }
 
   .map-locator-browser__search-box {
@@ -1799,7 +2024,8 @@ const hasMollLayer = Boolean(
     display: none;
   }
 
-  .map-locator-browser__item {
+  .map-locator-browser__item,
+  .map-locator-browser__convoy-item {
     width: 100%;
     text-align: left;
     background: transparent;
@@ -1808,6 +2034,7 @@ const hasMollLayer = Boolean(
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 0.45rem;
     font-family: var(--cc-font-sans);
     font-size: var(--cc-text-xs);
     color: var(--cc-ink);
@@ -1816,20 +2043,25 @@ const hasMollLayer = Boolean(
   }
 
   .map-locator-browser__item:hover,
-  .map-locator-browser__item:focus-visible {
+  .map-locator-browser__item:focus-visible,
+  .map-locator-browser__convoy-item:hover,
+  .map-locator-browser__convoy-item:focus-visible {
     background: color-mix(in srgb, var(--cc-paper) 70%, transparent);
   }
 
-  .map-locator-browser__item:focus-visible {
+  .map-locator-browser__item:focus-visible,
+  .map-locator-browser__convoy-item:focus-visible {
     outline: 2px solid var(--cc-focus);
     outline-offset: -2px;
   }
 
-  .map-locator-browser__item-label {
+  .map-locator-browser__item-label,
+  .map-locator-browser__convoy-label {
     font-weight: 500;
   }
 
-  .map-locator-browser__item-region {
+  .map-locator-browser__item-region,
+  .map-locator-browser__convoy-meta {
     font-family: var(--cc-font-mono);
     font-size: 0.65rem;
     color: var(--cc-ink-muted);

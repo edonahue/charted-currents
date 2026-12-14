@@ -71,8 +71,8 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
 </aside>
 
 <script>
-  import type { PublishedSourceCoverage, PublishedSources } from "../../lib/domain/types";
-  import { loadPublishedCoverage, loadPublishedSources } from "../../lib/data/loadPublished";
+  import type { PublishedCorrections, PublishedManifest, PublishedSourceCoverage, PublishedSources } from "../../lib/domain/types";
+  import { loadPublishedCorrections, loadPublishedCoverage, loadPublishedManifest, loadPublishedSources } from "../../lib/data/loadPublished";
   import { selectionStore } from "../../lib/state/selection";
   import { CURRENT_SELECTION_FOCUS_EVENT } from "../../lib/map/interactionState";
 
@@ -86,6 +86,8 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
 
   let sourcesCache: PublishedSources | null = null;
   let coverageCache: PublishedSourceCoverage[] | null = null;
+  let correctionsCache: PublishedCorrections | null = null;
+  let manifestCache: PublishedManifest | null = null;
   let returnElement: HTMLElement | null = null;
   let openingRequest = 0;
   const lifecycle = new AbortController();
@@ -122,6 +124,62 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
     } catch {
       return null;
     }
+  }
+
+  async function loadCorrections(): Promise<PublishedCorrections | null> {
+    if (correctionsCache) return correctionsCache;
+    try {
+      correctionsCache = await loadPublishedCorrections();
+      return correctionsCache;
+    } catch {
+      return null;
+    }
+  }
+
+  async function loadManifestSafe(): Promise<PublishedManifest | null> {
+    if (manifestCache) return manifestCache;
+    try {
+      manifestCache = await loadPublishedManifest();
+      return manifestCache;
+    } catch {
+      return null;
+    }
+  }
+
+  export async function openMethodologyDrawer(options: {
+    triggerEl?: HTMLElement | null;
+  } = {}): Promise<void> {
+    if (!drawer || !container) return;
+    const request = ++openingRequest;
+    returnElement = options.triggerEl || (document.activeElement as HTMLElement);
+    container.replaceChildren();
+    const loading = document.createElement("p");
+    loading.className = "inspector-note";
+    loading.setAttribute("role", "status");
+    loading.textContent = "Loading methodology and corrections log…";
+    container.appendChild(loading);
+    if (titleEl) titleEl.textContent = "Methodology & Corrections Log";
+    if (subtitleEl) subtitleEl.textContent = "";
+    drawer.hidden = false;
+    drawer.setAttribute("data-state", "open");
+    drawer.setAttribute("data-mode", "methodology");
+    syncReadingLayout();
+    container.setAttribute("aria-busy", "true");
+    titleEl?.focus();
+
+    const [correctionsData, manifest, renderer] = await Promise.all([
+      loadCorrections(),
+      loadManifestSafe(),
+      import("../../lib/evidence/renderMethodologyReport").catch(() => null),
+    ]);
+    if (request !== openingRequest) return;
+    container.removeAttribute("aria-busy");
+    if (!renderer || !correctionsData) {
+      loading.textContent = "Methodology and corrections metadata could not be loaded. You can close this view and try again.";
+      return;
+    }
+
+    renderer.renderMethodologyReport(correctionsData, manifest, container, titleEl, subtitleEl);
   }
 
   export async function openCoverageDrawer(options: {
@@ -294,6 +352,10 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
 
   window.addEventListener("cc:open-coverage", ((e: CustomEvent<{ triggerEl?: HTMLElement }>) => {
     openCoverageDrawer({ triggerEl: e.detail?.triggerEl ?? null });
+  }) as EventListener, { signal });
+
+  window.addEventListener("cc:open-methodology", ((e: CustomEvent<{ triggerEl?: HTMLElement }>) => {
+    openMethodologyDrawer({ triggerEl: e.detail?.triggerEl ?? null });
   }) as EventListener, { signal });
 </script>
 
@@ -561,6 +623,49 @@ const referenceImages = entities.visuals.filter((visual) => visual.rights_state 
   .source-drawer-panel :global(.coverage-source-btn:focus-visible) {
     outline: 2px solid var(--cc-atlantic);
     outline-offset: 2px;
+  }
+
+  .source-drawer-panel :global(.methodology-dl) {
+    margin: 0;
+    display: grid;
+    gap: 0.55rem;
+  }
+
+  .source-drawer-panel :global(.methodology-dl dt) {
+    font-family: var(--cc-font-sans);
+    font-size: var(--cc-text-xs);
+    font-weight: 600;
+    color: var(--cc-ink);
+  }
+
+  .source-drawer-panel :global(.methodology-dl dd) {
+    margin: 0.15rem 0 0;
+    font-size: var(--cc-text-xs);
+    line-height: 1.48;
+    color: var(--cc-ink-soft);
+  }
+
+  .source-drawer-panel :global(.methodology-section-heading) {
+    margin: 0.35rem 0 0;
+    font-family: var(--cc-font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--cc-ink-muted);
+  }
+
+  .source-drawer-panel :global(.methodology-impact-list) {
+    margin: 0;
+    font-family: var(--cc-font-mono);
+    font-size: 0.65rem;
+    line-height: 1.45;
+    color: var(--cc-ink-muted);
+    overflow-wrap: anywhere;
+  }
+
+  .source-drawer-panel :global(.methodology-issue-link) {
+    display: inline-block;
+    text-decoration: none;
   }
 
   @media (max-width: 767px) {
