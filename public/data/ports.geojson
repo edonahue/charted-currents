@@ -1740,8 +1740,12 @@
         "region": "North America",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
-        "commodity_facets": [],
-        "commodity_year_tokens": [],
+        "commodity_facets": [
+          "tobacco"
+        ],
+        "commodity_year_tokens": [
+          "tobacco:1687"
+        ],
         "source_assertion_ids": [
           "ast_crespo_7631_arr",
           "ast_crespo_2521_dep"
@@ -1777,12 +1781,92 @@
         "region": "Europe",
         "geographic_precision": "port_town",
         "geometry_provenance": "modern_navigation_reference_coordinate",
-        "commodity_facets": [],
-        "commodity_year_tokens": [],
+        "commodity_facets": [
+          "tobacco"
+        ],
+        "commodity_year_tokens": [
+          "tobacco:1687"
+        ],
         "source_assertion_ids": [
           "ast_crespo_7631_dep"
         ],
         "notes": "Cornish Channel port mapped to Crespo LUGARES ID 1057 ('Falmouth (Inglaterra)'); departure port of Hopewell of New York (1683, Crespo 7631) and recurring TNA HCA 32 examination port."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_maryland",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4922,
+          38.9784
+        ]
+      },
+      "properties": {
+        "id": "place_maryland",
+        "canonical_name": "Maryland",
+        "raw_source_name": "Maryland",
+        "endonym": "Maryland",
+        "attestations": [
+          {
+            "raw_name": "Maryland",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_2522",
+            "normalized_search_key": "maryland"
+          }
+        ],
+        "region": "North America",
+        "geographic_precision": "colony_or_region",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [
+          "tobacco"
+        ],
+        "commodity_year_tokens": [
+          "tobacco:1687"
+        ],
+        "source_assertion_ids": [
+          "ast_crespo_2522_dep"
+        ],
+        "notes": "Chesapeake Bay colony/province mapped to Crespo LUGARES ID 598 ('Maryland'); endpoint of Happy Return (1687, Crespo 2522) and TNA HCA 32 examination vessel John (1710)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_virginia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.34,
+          36.99
+        ]
+      },
+      "properties": {
+        "id": "place_virginia",
+        "canonical_name": "Virginia",
+        "raw_source_name": "Virginia",
+        "endonym": "Virginia",
+        "attestations": [
+          {
+            "raw_name": "Virginia",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_1589",
+            "normalized_search_key": "virginia"
+          }
+        ],
+        "region": "North America",
+        "geographic_precision": "colony_or_region",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_1589_voyage"
+        ],
+        "notes": "Chesapeake / Hampton Roads tidewater region mapped to Crespo LUGARES ID 1361 ('Virginia'; 0 direct 1650–1730 Crespo rows; mapped-zero baseline parity alongside London and Liverpool); origin of TNA HCA 32 vessels Providence of Dartmouth (1707) and Increase of Bristoll (1709)."
       }
     }
   ]

@@ -1964,39 +1964,51 @@
         "destination_name": "New York",
         "route_group_id": "route_group_place_falmouth_place_new_york",
         "constituent_vessel_ids": [
-          "ship_hopewell_of_new_york_1683"
+          "ship_hopewell_of_new_york_1683",
+          "ship_happy_return_1687"
         ],
         "constituent_convoy_ids": [],
-        "constituent_person_ids": [],
+        "constituent_person_ids": [
+          "person_william_measure_1687"
+        ],
         "constituent_route_ids": [
-          "route_crespo_7631"
+          "route_crespo_7631",
+          "route_crespo_7597"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_7631_dep",
           "ast_crespo_7631_arr",
-          "ast_crespo_7631_year"
+          "ast_crespo_7631_year",
+          "ast_crespo_7597_dep",
+          "ast_crespo_7597_arr",
+          "ast_crespo_7597_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
         ],
-        "commodity_facets": [],
-        "commodity_year_tokens": [],
-        "commodity_vessel_count": 0,
-        "record_count": 1,
+        "commodity_facets": [
+          "tobacco"
+        ],
+        "commodity_year_tokens": [
+          "tobacco:1687"
+        ],
+        "commodity_vessel_count": 1,
+        "record_count": 2,
         "member_years": [
-          1683
+          1683,
+          1687
         ],
         "associated_record_year": 1683,
         "temporal_extent": {
           "start_year": 1683,
-          "end_year": 1683,
+          "end_year": 1687,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Falmouth, Cornwall and New York."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Falmouth, Cornwall and New York."
       }
     },
     {
@@ -2577,17 +2589,21 @@
         "destination_name": "Martinique",
         "route_group_id": "route_group_place_le_havre_place_martinique",
         "constituent_vessel_ids": [
-          "ship_parfait_1708"
+          "ship_parfait_1708",
+          "ship_imlm_956"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
+          "person_claude_de_prevot_1709",
           "person_ludovic_doupere_1708"
         ],
         "constituent_route_ids": [
-          "route_parfait_1708"
+          "route_parfait_1708",
+          "route_imlm_956_1709"
         ],
         "constituent_assertion_ids": [
-          "ast_1970_voyage"
+          "ast_1970_voyage",
+          "ast_956_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -2595,21 +2611,22 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
-          1708
+          1708,
+          1709
         ],
         "associated_record_year": 1708,
         "temporal_extent": {
           "start_year": 1708,
-          "end_year": 1708,
+          "end_year": 1709,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Le Havre and Martinique."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Le Havre and Martinique."
       }
     },
     {
@@ -2961,6 +2978,124 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_martinique_place_st_malo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -61.0242,
+            14.6415
+          ],
+          [
+            -2.0257,
+            48.6493
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_martinique_place_st_malo",
+        "origin_place_id": "place_martinique",
+        "destination_place_id": "place_st_malo",
+        "origin_name": "Martinique",
+        "destination_name": "Saint-Malo",
+        "route_group_id": "route_group_place_martinique_place_st_malo",
+        "constituent_vessel_ids": [
+          "ship_imlm_949"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_charles_debaunde_1709"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_949_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_949_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1709
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Martinique and Saint-Malo."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_maryland_place_plymouth",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.4922,
+            38.9784
+          ],
+          [
+            -4.1427,
+            50.3755
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_maryland_place_plymouth",
+        "origin_place_id": "place_maryland",
+        "destination_place_id": "place_plymouth",
+        "origin_name": "Maryland",
+        "destination_name": "Plymouth, Devon",
+        "route_group_id": "route_group_place_maryland_place_plymouth",
+        "constituent_vessel_ids": [
+          "ship_imlm_1586"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_jonni_stevens_1710"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1586_1710"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1586_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1710
+        ],
+        "associated_record_year": 1710,
+        "temporal_extent": {
+          "start_year": 1710,
+          "end_year": 1710,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Maryland and Plymouth, Devon."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_montserrat_place_liverpool",
       "geometry": {
         "type": "LineString",
@@ -3300,17 +3435,22 @@
         "destination_name": "Amsterdam",
         "route_group_id": "route_group_place_new_york_place_amsterdam",
         "constituent_vessel_ids": [
-          "ship_hopewell_of_new_york_1683"
+          "ship_hopewell_of_new_york_1683",
+          "ship_st_michiel_1674"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [],
         "constituent_route_ids": [
-          "route_crespo_2521"
+          "route_crespo_2521",
+          "route_crespo_2518"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_2521_dep",
           "ast_crespo_2521_arr",
-          "ast_crespo_2521_year"
+          "ast_crespo_2521_year",
+          "ast_crespo_2518_dep",
+          "ast_crespo_2518_arr",
+          "ast_crespo_2518_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -3318,13 +3458,14 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
+          1674,
           1683
         ],
-        "associated_record_year": 1683,
+        "associated_record_year": 1674,
         "temporal_extent": {
-          "start_year": 1683,
+          "start_year": 1674,
           "end_year": 1683,
           "temporal_basis": "historical_record"
         },
@@ -3332,7 +3473,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between New York and Amsterdam."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between New York and Amsterdam."
       }
     },
     {
@@ -4298,6 +4439,120 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Veracruz and Cádiz."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_virginia_place_bristol",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.34,
+            36.99
+          ],
+          [
+            -2.5879,
+            51.4545
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_virginia_place_bristol",
+        "origin_place_id": "place_virginia",
+        "destination_place_id": "place_bristol",
+        "origin_name": "Virginia",
+        "destination_name": "Bristol",
+        "route_group_id": "route_group_place_virginia_place_bristol",
+        "constituent_vessel_ids": [
+          "ship_imlm_1589"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_1589_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1589_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1709
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Virginia and Bristol."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_virginia_place_dartmouth",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.34,
+            36.99
+          ],
+          [
+            -3.5786,
+            50.3517
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_virginia_place_dartmouth",
+        "origin_place_id": "place_virginia",
+        "destination_place_id": "place_dartmouth",
+        "origin_name": "Virginia",
+        "destination_name": "Dartmouth, Devon",
+        "route_group_id": "route_group_place_virginia_place_dartmouth",
+        "constituent_vessel_ids": [
+          "ship_imlm_1981"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_1981_1707"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1981_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1707
+        ],
+        "associated_record_year": 1707,
+        "temporal_extent": {
+          "start_year": 1707,
+          "end_year": 1707,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Virginia and Dartmouth, Devon."
       }
     }
   ],
@@ -7151,6 +7406,180 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Guadeloupe in America -> Nants voyage relationship from IMLM 2206 (HCA 32/85); rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_2518",
+      "vessel_id": "ship_st_michiel_1674",
+      "origin_place_id": "place_new_york",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "1674 transatlantic voyage (New York → Amsterdam)",
+      "associated_record_year": 1674,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_2518_dep",
+        "ast_crespo_2518_arr",
+        "ast_crespo_2518_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented New York -> Amsterdam voyage from Postma & Enthoven p. 275 via Crespo 2518; rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7597",
+      "vessel_id": "ship_happy_return_1687",
+      "origin_place_id": "place_falmouth",
+      "destination_place_id": "place_new_york",
+      "date_display": "1687 transatlantic voyage (Falmouth → New York)",
+      "associated_record_year": 1687,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [
+        "tobacco"
+      ],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7597_dep",
+        "ast_crespo_7597_arr",
+        "ast_crespo_7597_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Falmouth -> New York return leg from Postma & Enthoven p. 281 via Crespo 7597; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1981_1707",
+      "vessel_id": "ship_imlm_1981",
+      "origin_place_id": "place_virginia",
+      "destination_place_id": "place_dartmouth",
+      "date_display": "Associated with March 1707 capture record",
+      "associated_record_year": 1707,
+      "associated_record_year_end": null,
+      "associated_record_month": 3,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1981_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Nausammen river in Virginia -> Dartmouth voyage relationship from IMLM 1981 (HCA 32/78); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1589_1709",
+      "vessel_id": "ship_imlm_1589",
+      "origin_place_id": "place_virginia",
+      "destination_place_id": "place_bristol",
+      "date_display": "Associated with December 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 12,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1589_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Virginia -> Bristoll voyage relationship from IMLM 1589 (HCA 32/67); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1586_1710",
+      "vessel_id": "ship_imlm_1586",
+      "origin_place_id": "place_maryland",
+      "destination_place_id": "place_plymouth",
+      "date_display": "Associated with April 1710 capture record",
+      "associated_record_year": 1710,
+      "associated_record_year_end": null,
+      "associated_record_month": 4,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1586_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Proteplicoe in Maryland -> Plymouth voyage relationship from IMLM 1586 (HCA 32/67); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_956_1709",
+      "vessel_id": "ship_imlm_956",
+      "origin_place_id": "place_le_havre",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with June 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 6,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_956_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Havre de Gras -> Martinique voyage relationship from IMLM 956 (HCA 32/50); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_949_1709",
+      "vessel_id": "ship_imlm_949",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_st_malo",
+      "date_display": "Associated with February 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 2,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_949_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Island of Martinique -> St Malo voyage relationship from IMLM 949 (HCA 32/50); rendered line is schematic."
     }
   ]
 }

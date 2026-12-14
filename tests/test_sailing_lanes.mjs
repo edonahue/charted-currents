@@ -279,6 +279,37 @@ for (let i = 0; i < nyAms.length - 1; i++) {
   );
 }
 
+// 7j. Packet 40 Chesapeake (Virginia/Maryland -> British ports) & Martinique sea-lane clearances
+for (const edgeId of [
+  "display_edge_place_virginia_place_dartmouth",
+  "display_edge_place_virginia_place_bristol",
+  "display_edge_place_maryland_place_plymouth",
+  "display_edge_place_le_havre_place_martinique",
+  "display_edge_place_martinique_place_st_malo",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 40 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+const vaBr = byId.get("display_edge_place_virginia_place_bristol").geometry.coordinates;
+for (let i = 0; i < vaBr.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(vaBr[i], vaBr[i + 1], [-76.35, 35.15, -75.48, 36.25]),
+    `display_edge_place_virginia_place_bristol segment ${i} crosses Outer Banks / Cape Hatteras interior`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(vaBr[i], vaBr[i + 1], [-5.68, 50.08, -4.65, 50.45]),
+    `display_edge_place_virginia_place_bristol segment ${i} crosses West Cornwall interior`,
+  );
+}
+const mdPly = byId.get("display_edge_place_maryland_place_plymouth").geometry.coordinates;
+for (let i = 0; i < mdPly.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(mdPly[i], mdPly[i + 1], [-75.95, 37.15, -75.35, 38.45]),
+    `display_edge_place_maryland_place_plymouth segment ${i} crosses Delmarva Peninsula`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

@@ -1,0 +1,32 @@
+{
+  "packet": "packet40-pre1650-scope-study-chesapeake-and-curacao",
+  "title": "Packet 40: Pre-1650 Chronological Scope Study & Chesapeake / Curaçao Continuation",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent f9fa449b-c095-4db9-868d-ce3a03cbda5a)",
+  "branch": "packet40-pre1650-scope-study-chesapeake-and-curacao",
+  "corpus_version": "2.9.0",
+  "deliverables": [
+    "Author docs/PRE_1650_CHRONOLOGICAL_SCOPE_STUDY.md and update docs/FOLLOWUPS.md documenting 1650–1730 code/validator couplings, pinned pre-1650 MDB inventory (15 rows including ID 3458 '1515' source-date anomaly) + UKDA 852135 typo outliers, and an opt-in 'Early Foundations (1609–1649)' ADR design.",
+    "Map canonical place_maryland (LUGARES 598 'Maryland') and place_virginia (LUGARES 1361 'Virginia', mapped-zero in 1650–1730) with Chesapeake/Martinique Ship.csv aliases in place_aliases.yml (v1.6.0).",
+    "Extend sailingLanes.ts with hatteras_off and chesapeake_off open-water gateways plus Chesapeake/Atlantic links and clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.9.0 (141 ships, 149 ship_occurrences, 92 persons, 149 crew_occurrences, 413 goods_occurrences, 14 convoys, 52 places) with St. Michiel (2518), Happy Return (1687, probable_match 2522+7597, zero Penrys route), Sara (2505, Curaçao, Barco Holandés, 9 textiles, zero route), La Catalina (4581+4597 probable_match with George Cunnighan), La Flor de Mayo (4585, Thomas Porter, Barco Británico), zero enslaved-person keys, and 5 UKDA 852135 vessels (1981, 1589, 1586, 956, 949) with 9 verbatim Crew.csv rows.",
+    "Verify live 2.8.0 deployment from PR #41 on charted-currents.com and complete Packet 39 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

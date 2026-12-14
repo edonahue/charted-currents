@@ -464,3 +464,21 @@ mappings:
     geographic_precision: "port_town"
     rationale: "Direct reviewed toponym resolution: canonical 'Falmouth, Cornwall' ↔ Crespo 'Falmouth (Inglaterra)' LUGARES 1057, verified in TODOSNAVIOS 7631 (Hopewell of New York, 1683) and TNA HCA 32 captures."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_maryland"
+    canonical_name: "Maryland"
+    status: "mapped"
+    crespo_lugar_id: 598
+    crespo_source_label: "Maryland"
+    geographic_precision: "colony_or_region"
+    rationale: "Direct reviewed toponym resolution: canonical 'Maryland' ↔ Crespo 'Maryland' LUGARES 598, verified in TODOSNAVIOS 2522 (Happy Return, integer AÑO '1687' — 1 record in the 1650–1730 integer-year dataset_context baseline; 2520 '1677 (Julio)' is excluded by non-integer AÑO) and TNA HCA 32 Maryland prize captures."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_virginia"
+    canonical_name: "Virginia"
+    status: "mapped"
+    crespo_lugar_id: 1361
+    crespo_source_label: "Virginia"
+    geographic_precision: "colony_or_region"
+    rationale: "Direct reviewed toponym resolution: canonical 'Virginia' ↔ Crespo 'Virginia' LUGARES 1361 (0 direct 1650–1730 TODOSNAVIOS rows; mapped-zero baseline parity alongside London and Liverpool; Chesapeake anchor for TNA HCA 32 captures)."
+    editorial_review: "pending_external_review"

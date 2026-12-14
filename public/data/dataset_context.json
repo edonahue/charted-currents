@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "5e91c38ffe17eae954d0c6cc8e2157901595c529aa0e481821fab5e91ed4572d",
+    "mapping_file_sha256": "1f49674419cf0d62eb6a279fab97962b6b077b55e90dcbc9b500cdec10ffffba",
     "generator_version": "1.1.0",
     "generator_sha256": "8efa8a5eff7bc5da34aa2da78bcf867c444cb8039643b907072639e59641760c",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -2991,6 +2991,122 @@
               "recorded_as_origin": 2
             }
           ]
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_maryland": {
+      "canonical_place_id": "place_maryland",
+      "canonical_name": "Maryland",
+      "status": "mapped",
+      "crespo_lugar_id": 598,
+      "source_native_label": "Maryland",
+      "geographic_precision": "colony_or_region",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 1,
+          "records_with_origin": 1,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 1,
+          "arrival_records": 0,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 1056,
+              "source_label": "Penrys (Inglaterra)",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 1,
+          "records_with_origin": 1,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 1,
+          "arrival_records": 0,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 1056,
+              "source_label": "Penrys (Inglaterra)",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_virginia": {
+      "canonical_place_id": "place_virginia",
+      "canonical_name": "Virginia",
+      "status": "mapped",
+      "crespo_lugar_id": 1361,
+      "source_native_label": "Virginia",
+      "geographic_precision": "colony_or_region",
+      "coverage_caveat": "No Crespo vessel records record Virginia as an endpoint in 1650–1730.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
         },
         "1702-1712": {
           "period_id": "1702-1712",

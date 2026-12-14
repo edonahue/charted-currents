@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(50)"),
-      `Locator browser shows current published places count of 50 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(52)"),
+      `Locator browser shows current published places count of 52 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -3559,7 +3559,97 @@ async function runReviewSuite() {
       `Packet 39 St Sebastian de Bordeaux renders Bordeaux -> St Domingo & 3 Crew.csv rows (got ${JSON.stringify(p39s)})`
     );
 
-    // 38. Runtime Exceptions check
+    // 38. Packet 40 Chesapeake, Curaçao & Multi-Occurrence La Catalina Checks
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_happy_return_1687" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p40Happy = await send("Runtime.evaluate", {
+      expression: `(() => ({
+        title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "",
+        voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "",
+        badge: document.querySelector("[data-inspector-badge]")?.textContent?.trim() || "",
+        goodsCards: document.querySelectorAll("[data-ship-goods-badges] .inspector-goods-card").length,
+        goodsText: document.querySelector("[data-ship-goods-section]")?.textContent || "",
+      }))()`,
+      returnByValue: true,
+    });
+    const p40h = p40Happy?.result?.value;
+    assert(
+      p40h?.title?.includes("Happy Return") &&
+      p40h?.voyage?.includes("Maryland") &&
+      p40h?.voyage?.includes("Penrys") &&
+      p40h?.voyage?.includes("Falmouth") &&
+      p40h?.voyage?.includes("New York") &&
+      p40h?.badge === "Probable Match" &&
+      p40h?.goodsCards === 2 &&
+      p40h?.goodsText?.includes("Tabaco"),
+      `Packet 40 Happy Return renders probable_match Maryland->Penrys & Falmouth->New York with Tabaco (got ${JSON.stringify(p40h)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_crespo_4581" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p40Catalina = await send("Runtime.evaluate", {
+      expression: `(() => ({
+        title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "",
+        badge: document.querySelector("[data-inspector-badge]")?.textContent?.trim() || "",
+        master: document.querySelector("[data-ship-master]")?.textContent?.trim() || "",
+        voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "",
+      }))()`,
+      returnByValue: true,
+    });
+    const p40c = p40Catalina?.result?.value;
+    assert(
+      p40c?.title?.includes("La Catalina") &&
+      p40c?.badge === "Probable Match" &&
+      p40c?.master?.includes("George Cunnighan") &&
+      p40c?.voyage?.includes("Curaçao"),
+      `Packet 40 La Catalina renders probable_match with George Cunnighan & Curaçao-La Guaira voyages (got ${JSON.stringify(p40c)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_sara_curacao_1714" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p40Sara = await send("Runtime.evaluate", {
+      expression: `(() => ({
+        title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "",
+        goodsCards: document.querySelectorAll("[data-ship-goods-badges] .inspector-goods-card").length,
+        goodsText: document.querySelector("[data-ship-goods-section]")?.textContent || "",
+      }))()`,
+      returnByValue: true,
+    });
+    const p40s = p40Sara?.result?.value;
+    assert(
+      p40s?.title?.includes("Sara") &&
+      p40s?.goodsCards === 9 &&
+      p40s?.goodsText?.includes("Platilla"),
+      `Packet 40 Sara renders Curaçao register with 9 textile/hat cargo cards (got ${JSON.stringify(p40s)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_1981" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p40Prov = await send("Runtime.evaluate", {
+      expression: `(() => ({
+        title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "",
+        voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "",
+        crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length,
+      }))()`,
+      returnByValue: true,
+    });
+    const p40p = p40Prov?.result?.value;
+    assert(
+      p40p?.title?.includes("Providence of Dartmouth") &&
+      p40p?.voyage?.includes("Virginia") &&
+      p40p?.crewRows === 2,
+      `Packet 40 Providence of Dartmouth renders Virginia -> Dartmouth & 2 Crew.csv rows (got ${JSON.stringify(p40p)})`
+    );
+
+    // 39. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

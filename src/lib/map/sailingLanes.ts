@@ -60,6 +60,9 @@ const SEA_NODES: WaypointNode[] = [
   { id: "boston_off", coord: [-70.45, 42.42] },
   { id: "cape_cod_off", coord: [-69.55, 42.05] },
   { id: "new_york_off", coord: [-73.5, 40.3] },
+  { id: "chesapeake_bay_s", coord: [-76.02, 37.02] },
+  { id: "chesapeake_off", coord: [-75.2, 36.8] },
+  { id: "hatteras_off", coord: [-74.8, 35.2] },
   { id: "carolina_off", coord: [-77.1, 32.4] },
   { id: "st_aug_off", coord: [-80.10, 29.90] },
   { id: "florida_straits_n", coord: [-79.35, 27.6] },
@@ -117,6 +120,8 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_marseille: ["lion_gulf"],
   place_boston: ["boston_off"],
   place_new_york: ["new_york_off"],
+  place_maryland: ["chesapeake_bay_s"],
+  place_virginia: ["chesapeake_bay_s", "chesapeake_off"],
   place_south_carolina: ["carolina_off"],
   place_st_augustine: ["st_aug_off"],
   place_havana: ["havana_off", "florida_straits_w"],
@@ -218,6 +223,13 @@ linkBidirectional("boston_off", "cape_cod_off", 0.9);
 linkBidirectional("cape_cod_off", "new_york_off", 0.9);
 linkBidirectional("bermuda_nw", "cape_cod_off", 0.92);
 linkBidirectional("bermuda_nw", "new_york_off", 0.9);
+linkBidirectional("carolina_off", "hatteras_off", 0.92);
+linkBidirectional("hatteras_off", "chesapeake_off", 0.92);
+linkBidirectional("chesapeake_bay_s", "chesapeake_off", 0.9);
+linkBidirectional("chesapeake_off", "new_york_off", 0.92);
+linkDirected("bermuda_nw", "chesapeake_off", 0.92);
+linkDirected("chesapeake_off", "bermuda_nw", 0.9);
+linkDirected("chesapeake_off", "azores_w", 0.88);
 linkDirected("cape_cod_off", "azores_w", 0.88);
 linkDirected("new_york_off", "azores_w", 0.88);
 linkDirected("anegada_pass", "bermuda_nw", 0.92);
