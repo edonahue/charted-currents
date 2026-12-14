@@ -132,15 +132,25 @@ class TestHistoricalInvariants(unittest.TestCase):
                 self.assertIn(ast_id, assertion_ids)
 
     def test_capture_locations_decoupled_from_voyage_routes(self):
-        """Capture roadsteads (Dartmouth, Plymouth) must not be inserted into transatlantic route lines."""
-        places_by_id = {p["id"]: p for p in self.entities["places"]}
-        dartmouth_coords = places_by_id["place_dartmouth"]["coordinates"]
-        plymouth_coords = places_by_id["place_plymouth"]["coordinates"]
+        """Capture roadsteads (Dartmouth, Plymouth) must only appear on routes whose documented voyage endpoints actually name them."""
+        ship_occs_by_vessel = {}
+        for occ in self.entities["ship_occurrences"]:
+            ship_occs_by_vessel.setdefault(occ["source_record_id"], occ)
+        ships_by_id = {s["id"]: s for s in self.entities["ships"]}
+        occs_by_id = {o["id"]: o for o in self.entities["ship_occurrences"]}
 
-        for feature in self.routes_geojson["features"]:
-            coords = feature["geometry"]["coordinates"]
-            self.assertNotIn(dartmouth_coords, coords)
-            self.assertNotIn(plymouth_coords, coords)
+        for route in self.entities.get("routes", []):
+            for pid, kw in (("place_dartmouth", "dartmouth"), ("place_plymouth", "plymouth")):
+                if pid in (route.get("origin_place_id"), route.get("destination_place_id")):
+                    ship = ships_by_id[route["vessel_id"]]
+                    voyage_texts = [
+                        f"{occs_by_id[oid].get('recorded_voyage_origin', '')} {occs_by_id[oid].get('recorded_voyage_destination', '')}".lower()
+                        for oid in ship.get("occurrence_ids", [])
+                    ]
+                    self.assertTrue(
+                        any(kw in vt for vt in voyage_texts),
+                        f"Route {route['id']} uses capture roadstead {pid} without recorded voyage endpoint naming {kw}",
+                    )
 
     def test_tonnage_and_construction_values_preserved(self):
         """Raw metrics match source documentation and canonical displays avoid unmodeled inferences."""

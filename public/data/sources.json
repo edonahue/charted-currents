@@ -7003,6 +7003,554 @@
       "parent_ship_record_id": "sr_imlm_ship_2206",
       "upstream_archive_source_id": "src_tna_hca_32",
       "upstream_archive_reference": "TNA HCA 32/85"
+    },
+    {
+      "id": "sr_crespo_flota_82",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_fleet_record",
+      "native_identifier": "82",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_2518",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "2518",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 275"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_527",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "527",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomedida_96",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMEDIDA",
+      "native_identifier": "96",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_4409",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "4409",
+      "parent_ship_record_id": "sr_crespo_navio_2518",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_312",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "312",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_4410",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "4410",
+      "parent_ship_record_id": "sr_crespo_navio_2518",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_309",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "309",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_4411",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "4411",
+      "parent_ship_record_id": "sr_crespo_navio_2518",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_308",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "308",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_4412",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "4412",
+      "parent_ship_record_id": "sr_crespo_navio_2518",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_311",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "311",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_4413",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "4413",
+      "parent_ship_record_id": "sr_crespo_navio_2518",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_197",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "197",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_4414",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "4414",
+      "parent_ship_record_id": "sr_crespo_navio_2518",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_528",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "528",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_4415",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "4415",
+      "parent_ship_record_id": "sr_crespo_navio_2518",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_2522",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "2522",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 281"
+    },
+    {
+      "id": "sr_crespo_navio_7597",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "7597",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 281"
+    },
+    {
+      "id": "sr_crespo_merc_3300",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "3300",
+      "parent_ship_record_id": "sr_crespo_navio_2522",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_3301",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "3301",
+      "parent_ship_record_id": "sr_crespo_navio_2522",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_2505",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "2505",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Riches from Atlantic Commerce./Postma, J.  ; Enthoven, V. (eds.) p. 212"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_492",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "492",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1945",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1945",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_321",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "321",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1946",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1946",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_115",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "115",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1947",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1947",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_348",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "348",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1948",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1948",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_229",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "229",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1949",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1949",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_52",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "52",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1950",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1950",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_1",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "1",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomedida_65",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMEDIDA",
+      "native_identifier": "65",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1951",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1951",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_358",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "358",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1952",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1952",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_364",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "364",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1953",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1953",
+      "parent_ship_record_id": "sr_crespo_navio_2505",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_4597",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "4597",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I, p. 234"
+    },
+    {
+      "id": "sr_crespo_merc_1910",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1910",
+      "parent_ship_record_id": "sr_crespo_navio_4597",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_136",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "136",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1911",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1911",
+      "parent_ship_record_id": "sr_crespo_navio_4597",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_4585",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "4585",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I, p. 233"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_483",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "483",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1417",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1417",
+      "parent_ship_record_id": "sr_crespo_navio_4585",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1418",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1418",
+      "parent_ship_record_id": "sr_crespo_navio_4585",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_imlm_ship_1981",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1981",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_4880",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4880",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1981",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_4881",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4881",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1981",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_ship_1589",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1589",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/67"
+    },
+    {
+      "id": "sr_imlm_crew_4009",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4009",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1589",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/67"
+    },
+    {
+      "id": "sr_imlm_crew_4010",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4010",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1589",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/67"
+    },
+    {
+      "id": "sr_imlm_ship_1586",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1586",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/67"
+    },
+    {
+      "id": "sr_imlm_crew_4004",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4004",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1586",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/67"
+    },
+    {
+      "id": "sr_imlm_ship_956",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 956",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/50"
+    },
+    {
+      "id": "sr_imlm_crew_2441",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2441",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_956",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/50"
+    },
+    {
+      "id": "sr_imlm_crew_2442",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2442",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_956",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/50"
+    },
+    {
+      "id": "sr_imlm_ship_949",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 949",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/50"
+    },
+    {
+      "id": "sr_imlm_crew_2429",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2429",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_949",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/50"
+    },
+    {
+      "id": "sr_imlm_crew_2430",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2430",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_949",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/50"
     }
   ],
   "assertions": [
@@ -33040,6 +33588,1459 @@
       "source_record_id": "sr_imlm_crew_5436",
       "field": "crew_member",
       "raw_value": "Peter Morin (second captain, b. Nants, res. Nants)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crespo_flota_82_title",
+      "source_record_id": "sr_crespo_flota_82",
+      "field": "FLOTA",
+      "raw_value": "Barco Británico"
+    },
+    {
+      "id": "ast_crespo_2518_name",
+      "source_record_id": "sr_crespo_navio_2518",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "St. Michiel"
+    },
+    {
+      "id": "ast_crespo_2518_year",
+      "source_record_id": "sr_crespo_navio_2518",
+      "field": "AÑO",
+      "raw_value": "1674"
+    },
+    {
+      "id": "ast_crespo_2518_dep",
+      "source_record_id": "sr_crespo_navio_2518",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "New York"
+    },
+    {
+      "id": "ast_crespo_2518_arr",
+      "source_record_id": "sr_crespo_navio_2518",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Amsterdam"
+    },
+    {
+      "id": "ast_crespo_2518_charterer",
+      "source_record_id": "sr_crespo_navio_2518",
+      "field": "FLETADOR/PROPIETARIO DE MERCANCIA",
+      "raw_value": "Jacob Leisler y Gabriel Minvielle"
+    },
+    {
+      "id": "ast_crespo_2518_consignee",
+      "source_record_id": "sr_crespo_navio_2518",
+      "field": "CONSIGNATARIO",
+      "raw_value": "Cornelis Jacobs Moy"
+    },
+    {
+      "id": "ast_crespo_2518_goods_summary",
+      "source_record_id": "sr_crespo_navio_2518",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "18 grandes pieles de benado, 14  pieles más, 4 pieles de lobo, 4 pieles de lince, ``a fisher´´, 9 pieles de zorro y 84 jamones."
+    },
+    {
+      "id": "ast_crespo_2518_fuente",
+      "source_record_id": "sr_crespo_navio_2518",
+      "field": "FUENTE",
+      "raw_value": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 275"
+    },
+    {
+      "id": "ast_crespo_merc_4409_fk",
+      "source_record_id": "sr_crespo_merc_4409",
+      "field": "MERCANCIA",
+      "raw_value": "527",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4409_qty",
+      "source_record_id": "sr_crespo_merc_4409",
+      "field": "CANTIDAD",
+      "raw_value": "18",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4409_meas",
+      "source_record_id": "sr_crespo_merc_4409",
+      "field": "MEDIDAS",
+      "raw_value": "96",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4409_commodity",
+      "source_record_id": "sr_crespo_merc_4409",
+      "field": "recorded_commodity_label",
+      "derived_value": "Grandes pieles de benado",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_4409_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4409_measure",
+      "source_record_id": "sr_crespo_merc_4409",
+      "field": "recorded_measure_label",
+      "derived_value": "Unidades",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_4409_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4410_fk",
+      "source_record_id": "sr_crespo_merc_4410",
+      "field": "MERCANCIA",
+      "raw_value": "312",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4410_qty",
+      "source_record_id": "sr_crespo_merc_4410",
+      "field": "CANTIDAD",
+      "raw_value": "140",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4410_meas",
+      "source_record_id": "sr_crespo_merc_4410",
+      "field": "MEDIDAS",
+      "raw_value": "96",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4410_commodity",
+      "source_record_id": "sr_crespo_merc_4410",
+      "field": "recorded_commodity_label",
+      "derived_value": "Pieles",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_4410_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4410_measure",
+      "source_record_id": "sr_crespo_merc_4410",
+      "field": "recorded_measure_label",
+      "derived_value": "Unidades",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_4410_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4411_fk",
+      "source_record_id": "sr_crespo_merc_4411",
+      "field": "MERCANCIA",
+      "raw_value": "309",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4411_qty",
+      "source_record_id": "sr_crespo_merc_4411",
+      "field": "CANTIDAD",
+      "raw_value": "4",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4411_meas",
+      "source_record_id": "sr_crespo_merc_4411",
+      "field": "MEDIDAS",
+      "raw_value": "96",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4411_commodity",
+      "source_record_id": "sr_crespo_merc_4411",
+      "field": "recorded_commodity_label",
+      "derived_value": "Piel de lobo",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_4411_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4411_measure",
+      "source_record_id": "sr_crespo_merc_4411",
+      "field": "recorded_measure_label",
+      "derived_value": "Unidades",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_4411_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4412_fk",
+      "source_record_id": "sr_crespo_merc_4412",
+      "field": "MERCANCIA",
+      "raw_value": "308",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4412_qty",
+      "source_record_id": "sr_crespo_merc_4412",
+      "field": "CANTIDAD",
+      "raw_value": "4",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4412_meas",
+      "source_record_id": "sr_crespo_merc_4412",
+      "field": "MEDIDAS",
+      "raw_value": "96",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4412_commodity",
+      "source_record_id": "sr_crespo_merc_4412",
+      "field": "recorded_commodity_label",
+      "derived_value": "Piel de lince",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_4412_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4412_measure",
+      "source_record_id": "sr_crespo_merc_4412",
+      "field": "recorded_measure_label",
+      "derived_value": "Unidades",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_4412_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4413_fk",
+      "source_record_id": "sr_crespo_merc_4413",
+      "field": "MERCANCIA",
+      "raw_value": "311",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4413_qty",
+      "source_record_id": "sr_crespo_merc_4413",
+      "field": "CANTIDAD",
+      "raw_value": "9",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4413_meas",
+      "source_record_id": "sr_crespo_merc_4413",
+      "field": "MEDIDAS",
+      "raw_value": "96",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4413_commodity",
+      "source_record_id": "sr_crespo_merc_4413",
+      "field": "recorded_commodity_label",
+      "derived_value": "Piel de zorro",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_4413_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4413_measure",
+      "source_record_id": "sr_crespo_merc_4413",
+      "field": "recorded_measure_label",
+      "derived_value": "Unidades",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_4413_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4414_fk",
+      "source_record_id": "sr_crespo_merc_4414",
+      "field": "MERCANCIA",
+      "raw_value": "197",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4414_qty",
+      "source_record_id": "sr_crespo_merc_4414",
+      "field": "CANTIDAD",
+      "raw_value": "84",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4414_meas",
+      "source_record_id": "sr_crespo_merc_4414",
+      "field": "MEDIDAS",
+      "raw_value": "96",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4414_commodity",
+      "source_record_id": "sr_crespo_merc_4414",
+      "field": "recorded_commodity_label",
+      "derived_value": "Jamones",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_4414_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4414_measure",
+      "source_record_id": "sr_crespo_merc_4414",
+      "field": "recorded_measure_label",
+      "derived_value": "Unidades",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_4414_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4415_fk",
+      "source_record_id": "sr_crespo_merc_4415",
+      "field": "MERCANCIA",
+      "raw_value": "528",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4415_qty",
+      "source_record_id": "sr_crespo_merc_4415",
+      "field": "CANTIDAD",
+      "raw_value": "1",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4415_meas",
+      "source_record_id": "sr_crespo_merc_4415",
+      "field": "MEDIDAS",
+      "raw_value": "96",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_4415_commodity",
+      "source_record_id": "sr_crespo_merc_4415",
+      "field": "recorded_commodity_label",
+      "derived_value": "``A fisher´´",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_4415_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_4415_measure",
+      "source_record_id": "sr_crespo_merc_4415",
+      "field": "recorded_measure_label",
+      "derived_value": "Unidades",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_4415_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_2522_name",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Happy Return"
+    },
+    {
+      "id": "ast_crespo_2522_year",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "AÑO",
+      "raw_value": "1687"
+    },
+    {
+      "id": "ast_crespo_2522_dep",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Maryland"
+    },
+    {
+      "id": "ast_crespo_2522_arr",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Penrys"
+    },
+    {
+      "id": "ast_crespo_2522_master",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "William Measure"
+    },
+    {
+      "id": "ast_crespo_2522_charterer",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "FLETADOR/PROPIETARIO DE MERCANCIA",
+      "raw_value": "Jacob Leisler"
+    },
+    {
+      "id": "ast_crespo_2522_goods_summary",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "23000 libras de tabaco y 45 pieles"
+    },
+    {
+      "id": "ast_crespo_2522_ident1",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "IDENTIFICADOR 1",
+      "raw_value": "453"
+    },
+    {
+      "id": "ast_crespo_2522_fuente",
+      "source_record_id": "sr_crespo_navio_2522",
+      "field": "FUENTE",
+      "raw_value": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 281"
+    },
+    {
+      "id": "ast_crespo_7597_name",
+      "source_record_id": "sr_crespo_navio_7597",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Happy Return"
+    },
+    {
+      "id": "ast_crespo_7597_year",
+      "source_record_id": "sr_crespo_navio_7597",
+      "field": "AÑO",
+      "raw_value": "1687"
+    },
+    {
+      "id": "ast_crespo_7597_dep",
+      "source_record_id": "sr_crespo_navio_7597",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Falmouth"
+    },
+    {
+      "id": "ast_crespo_7597_arr",
+      "source_record_id": "sr_crespo_navio_7597",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "New York"
+    },
+    {
+      "id": "ast_crespo_7597_master",
+      "source_record_id": "sr_crespo_navio_7597",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "William Measure"
+    },
+    {
+      "id": "ast_crespo_7597_charterer",
+      "source_record_id": "sr_crespo_navio_7597",
+      "field": "FLETADOR/PROPIETARIO DE MERCANCIA",
+      "raw_value": "Jacob Leisler"
+    },
+    {
+      "id": "ast_crespo_7597_ident1",
+      "source_record_id": "sr_crespo_navio_7597",
+      "field": "IDENTIFICADOR 1",
+      "raw_value": "453"
+    },
+    {
+      "id": "ast_crespo_7597_fuente",
+      "source_record_id": "sr_crespo_navio_7597",
+      "field": "FUENTE",
+      "raw_value": "Ritche from Atlantic Commerce. Postma, J. ; Enthoven, V. (eds.) p, 281"
+    },
+    {
+      "id": "ast_crespo_merc_3300_fk",
+      "source_record_id": "sr_crespo_merc_3300",
+      "field": "MERCANCIA",
+      "raw_value": "371",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3300_qty",
+      "source_record_id": "sr_crespo_merc_3300",
+      "field": "CANTIDAD",
+      "raw_value": "23000",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3300_meas",
+      "source_record_id": "sr_crespo_merc_3300",
+      "field": "MEDIDAS",
+      "raw_value": "36",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3300_commodity",
+      "source_record_id": "sr_crespo_merc_3300",
+      "field": "recorded_commodity_label",
+      "derived_value": "Tabaco",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_3300_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_3300_measure",
+      "source_record_id": "sr_crespo_merc_3300",
+      "field": "recorded_measure_label",
+      "derived_value": "Libra",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_3300_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_3301_fk",
+      "source_record_id": "sr_crespo_merc_3301",
+      "field": "MERCANCIA",
+      "raw_value": "312",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3301_qty",
+      "source_record_id": "sr_crespo_merc_3301",
+      "field": "CANTIDAD",
+      "raw_value": "45",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3301_meas",
+      "source_record_id": "sr_crespo_merc_3301",
+      "field": "MEDIDAS",
+      "raw_value": "96",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_3301_commodity",
+      "source_record_id": "sr_crespo_merc_3301",
+      "field": "recorded_commodity_label",
+      "derived_value": "Pieles",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_3301_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_3301_measure",
+      "source_record_id": "sr_crespo_merc_3301",
+      "field": "recorded_measure_label",
+      "derived_value": "Unidades",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_3301_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_2505_name",
+      "source_record_id": "sr_crespo_navio_2505",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Sara"
+    },
+    {
+      "id": "ast_crespo_2505_year",
+      "source_record_id": "sr_crespo_navio_2505",
+      "field": "AÑO",
+      "raw_value": "1714"
+    },
+    {
+      "id": "ast_crespo_2505_dep",
+      "source_record_id": "sr_crespo_navio_2505",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Curaçao"
+    },
+    {
+      "id": "ast_crespo_2505_arr",
+      "source_record_id": "sr_crespo_navio_2505",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "?"
+    },
+    {
+      "id": "ast_crespo_2505_incidencias",
+      "source_record_id": "sr_crespo_navio_2505",
+      "field": "INCIDENCIAS",
+      "raw_value": "Este viaje se debe al comercio dentro del Caribe"
+    },
+    {
+      "id": "ast_crespo_2505_goods_summary",
+      "source_record_id": "sr_crespo_navio_2505",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "50 piezas de platillas, 50 piezas de bretañas, 28 piecas de coletas, 12 piezas de roanes, 4 piecas de listados, 1 barracón, 1/3 de ``black anascote´´, 1 libra de seda y 24 sombreros"
+    },
+    {
+      "id": "ast_crespo_2505_fuente",
+      "source_record_id": "sr_crespo_navio_2505",
+      "field": "FUENTE",
+      "raw_value": "Riches from Atlantic Commerce./Postma, J.  ; Enthoven, V. (eds.) p. 212"
+    },
+    {
+      "id": "ast_crespo_merc_1945_fk",
+      "source_record_id": "sr_crespo_merc_1945",
+      "field": "MERCANCIA",
+      "raw_value": "492",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1945_qty",
+      "source_record_id": "sr_crespo_merc_1945",
+      "field": "CANTIDAD",
+      "raw_value": "50",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1945_meas",
+      "source_record_id": "sr_crespo_merc_1945",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1945_commodity",
+      "source_record_id": "sr_crespo_merc_1945",
+      "field": "recorded_commodity_label",
+      "derived_value": "Platilla",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1945_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1945_measure",
+      "source_record_id": "sr_crespo_merc_1945",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1945_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1946_fk",
+      "source_record_id": "sr_crespo_merc_1946",
+      "field": "MERCANCIA",
+      "raw_value": "321",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1946_qty",
+      "source_record_id": "sr_crespo_merc_1946",
+      "field": "CANTIDAD",
+      "raw_value": "50",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1946_meas",
+      "source_record_id": "sr_crespo_merc_1946",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1946_commodity",
+      "source_record_id": "sr_crespo_merc_1946",
+      "field": "recorded_commodity_label",
+      "derived_value": "Bretañas",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1946_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1946_measure",
+      "source_record_id": "sr_crespo_merc_1946",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1946_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1947_fk",
+      "source_record_id": "sr_crespo_merc_1947",
+      "field": "MERCANCIA",
+      "raw_value": "115",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1947_qty",
+      "source_record_id": "sr_crespo_merc_1947",
+      "field": "CANTIDAD",
+      "raw_value": "28",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1947_meas",
+      "source_record_id": "sr_crespo_merc_1947",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1947_commodity",
+      "source_record_id": "sr_crespo_merc_1947",
+      "field": "recorded_commodity_label",
+      "derived_value": "Coleta",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1947_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1947_measure",
+      "source_record_id": "sr_crespo_merc_1947",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1947_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1948_fk",
+      "source_record_id": "sr_crespo_merc_1948",
+      "field": "MERCANCIA",
+      "raw_value": "348",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1948_qty",
+      "source_record_id": "sr_crespo_merc_1948",
+      "field": "CANTIDAD",
+      "raw_value": "12",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1948_meas",
+      "source_record_id": "sr_crespo_merc_1948",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1948_commodity",
+      "source_record_id": "sr_crespo_merc_1948",
+      "field": "recorded_commodity_label",
+      "derived_value": "Roanes",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1948_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1948_measure",
+      "source_record_id": "sr_crespo_merc_1948",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1948_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1949_fk",
+      "source_record_id": "sr_crespo_merc_1949",
+      "field": "MERCANCIA",
+      "raw_value": "229",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1949_qty",
+      "source_record_id": "sr_crespo_merc_1949",
+      "field": "CANTIDAD",
+      "raw_value": "4",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1949_meas",
+      "source_record_id": "sr_crespo_merc_1949",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1949_commodity",
+      "source_record_id": "sr_crespo_merc_1949",
+      "field": "recorded_commodity_label",
+      "derived_value": "Listado",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1949_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1949_measure",
+      "source_record_id": "sr_crespo_merc_1949",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1949_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1950_fk",
+      "source_record_id": "sr_crespo_merc_1950",
+      "field": "MERCANCIA",
+      "raw_value": "52",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1950_qty",
+      "source_record_id": "sr_crespo_merc_1950",
+      "field": "CANTIDAD",
+      "raw_value": "1",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1950_meas",
+      "source_record_id": "sr_crespo_merc_1950",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1950_commodity",
+      "source_record_id": "sr_crespo_merc_1950",
+      "field": "recorded_commodity_label",
+      "derived_value": "Barracones",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1950_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1950_measure",
+      "source_record_id": "sr_crespo_merc_1950",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1950_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1951_fk",
+      "source_record_id": "sr_crespo_merc_1951",
+      "field": "MERCANCIA",
+      "raw_value": "1",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1951_qty",
+      "source_record_id": "sr_crespo_merc_1951",
+      "field": "CANTIDAD",
+      "raw_value": "1",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1951_meas",
+      "source_record_id": "sr_crespo_merc_1951",
+      "field": "MEDIDAS",
+      "raw_value": "65",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1951_commodity",
+      "source_record_id": "sr_crespo_merc_1951",
+      "field": "recorded_commodity_label",
+      "derived_value": "``Black anascote´´",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1951_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1951_measure",
+      "source_record_id": "sr_crespo_merc_1951",
+      "field": "recorded_measure_label",
+      "derived_value": "Tercio",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1951_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1952_fk",
+      "source_record_id": "sr_crespo_merc_1952",
+      "field": "MERCANCIA",
+      "raw_value": "358",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1952_qty",
+      "source_record_id": "sr_crespo_merc_1952",
+      "field": "CANTIDAD",
+      "raw_value": "1",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1952_meas",
+      "source_record_id": "sr_crespo_merc_1952",
+      "field": "MEDIDAS",
+      "raw_value": "36",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1952_commodity",
+      "source_record_id": "sr_crespo_merc_1952",
+      "field": "recorded_commodity_label",
+      "derived_value": "Seda",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1952_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1952_measure",
+      "source_record_id": "sr_crespo_merc_1952",
+      "field": "recorded_measure_label",
+      "derived_value": "Libra",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1952_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1953_fk",
+      "source_record_id": "sr_crespo_merc_1953",
+      "field": "MERCANCIA",
+      "raw_value": "364",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1953_qty",
+      "source_record_id": "sr_crespo_merc_1953",
+      "field": "CANTIDAD",
+      "raw_value": "24",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1953_meas",
+      "source_record_id": "sr_crespo_merc_1953",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1953_commodity",
+      "source_record_id": "sr_crespo_merc_1953",
+      "field": "recorded_commodity_label",
+      "derived_value": "Sombrero",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1953_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1953_measure",
+      "source_record_id": "sr_crespo_merc_1953",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1953_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_4597_name",
+      "source_record_id": "sr_crespo_navio_4597",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "La Catalina"
+    },
+    {
+      "id": "ast_crespo_4597_year",
+      "source_record_id": "sr_crespo_navio_4597",
+      "field": "AÑO",
+      "raw_value": "1725 (9 de marzo)"
+    },
+    {
+      "id": "ast_crespo_4597_dep",
+      "source_record_id": "sr_crespo_navio_4597",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "?"
+    },
+    {
+      "id": "ast_crespo_4597_arr",
+      "source_record_id": "sr_crespo_navio_4597",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Curaçao"
+    },
+    {
+      "id": "ast_crespo_4597_master",
+      "source_record_id": "sr_crespo_navio_4597",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "George Cunnighan"
+    },
+    {
+      "id": "ast_crespo_4597_ruta",
+      "source_record_id": "sr_crespo_navio_4597",
+      "field": "RUTA",
+      "raw_value": "?-La Guaira-Curaçao"
+    },
+    {
+      "id": "ast_crespo_4597_goods_summary",
+      "source_record_id": "sr_crespo_navio_4597",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "500 quintales de Palo de Campeche ; 150 cueros al pelo (70 de novillo y 80 de vaca) fueron descargados en La Guaira. No hay mas datos"
+    },
+    {
+      "id": "ast_crespo_4597_fuente",
+      "source_record_id": "sr_crespo_navio_4597",
+      "field": "FUENTE",
+      "raw_value": "El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I, p. 234"
+    },
+    {
+      "id": "ast_crespo_merc_1910_fk",
+      "source_record_id": "sr_crespo_merc_1910",
+      "field": "MERCANCIA",
+      "raw_value": "279",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1910_qty",
+      "source_record_id": "sr_crespo_merc_1910",
+      "field": "CANTIDAD",
+      "raw_value": "500",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1910_meas",
+      "source_record_id": "sr_crespo_merc_1910",
+      "field": "MEDIDAS",
+      "raw_value": "59",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1910_commodity",
+      "source_record_id": "sr_crespo_merc_1910",
+      "field": "recorded_commodity_label",
+      "derived_value": "Palo de Campeche",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1910_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1910_measure",
+      "source_record_id": "sr_crespo_merc_1910",
+      "field": "recorded_measure_label",
+      "derived_value": "Quintal",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1910_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1911_fk",
+      "source_record_id": "sr_crespo_merc_1911",
+      "field": "MERCANCIA",
+      "raw_value": "136",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1911_qty",
+      "source_record_id": "sr_crespo_merc_1911",
+      "field": "CANTIDAD",
+      "raw_value": "150",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1911_meas",
+      "source_record_id": "sr_crespo_merc_1911",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1911_commodity",
+      "source_record_id": "sr_crespo_merc_1911",
+      "field": "recorded_commodity_label",
+      "derived_value": "Cueros al pelo",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1911_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1911_measure",
+      "source_record_id": "sr_crespo_merc_1911",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1911_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_4585_name",
+      "source_record_id": "sr_crespo_navio_4585",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "La Flor de Mayo"
+    },
+    {
+      "id": "ast_crespo_4585_year",
+      "source_record_id": "sr_crespo_navio_4585",
+      "field": "AÑO",
+      "raw_value": "1724 (12 de abril)"
+    },
+    {
+      "id": "ast_crespo_4585_dep",
+      "source_record_id": "sr_crespo_navio_4585",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "?"
+    },
+    {
+      "id": "ast_crespo_4585_arr",
+      "source_record_id": "sr_crespo_navio_4585",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Curaçao"
+    },
+    {
+      "id": "ast_crespo_4585_master",
+      "source_record_id": "sr_crespo_navio_4585",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Thomas Porter"
+    },
+    {
+      "id": "ast_crespo_4585_ruta",
+      "source_record_id": "sr_crespo_navio_4585",
+      "field": "RUTA",
+      "raw_value": "?-La Guaira-Curaçao"
+    },
+    {
+      "id": "ast_crespo_4585_goods_summary",
+      "source_record_id": "sr_crespo_navio_4585",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "66 fanegas y 200 cueros de vaca al pelo fueron descargados en La Guaira. No hay más datos."
+    },
+    {
+      "id": "ast_crespo_4585_fuente",
+      "source_record_id": "sr_crespo_navio_4585",
+      "field": "FUENTE",
+      "raw_value": "El contrabando holandés en el Caribe…/Aruz Monfante, C.A. vol.I, p. 233"
+    },
+    {
+      "id": "ast_crespo_merc_1417_fk",
+      "source_record_id": "sr_crespo_merc_1417",
+      "field": "MERCANCIA",
+      "raw_value": "483",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1417_qty",
+      "source_record_id": "sr_crespo_merc_1417",
+      "field": "CANTIDAD",
+      "raw_value": "66",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1417_meas",
+      "source_record_id": "sr_crespo_merc_1417",
+      "field": "MEDIDAS",
+      "raw_value": "30",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1417_commodity",
+      "source_record_id": "sr_crespo_merc_1417",
+      "field": "recorded_commodity_label",
+      "derived_value": "Cueros de vaca al pelo",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1417_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1417_measure",
+      "source_record_id": "sr_crespo_merc_1417",
+      "field": "recorded_measure_label",
+      "derived_value": "Fanega",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1417_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1418_fk",
+      "source_record_id": "sr_crespo_merc_1418",
+      "field": "MERCANCIA",
+      "raw_value": "483",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1418_qty",
+      "source_record_id": "sr_crespo_merc_1418",
+      "field": "CANTIDAD",
+      "raw_value": "200",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1418_meas",
+      "source_record_id": "sr_crespo_merc_1418",
+      "field": "MEDIDAS",
+      "raw_value": "54",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1418_commodity",
+      "source_record_id": "sr_crespo_merc_1418",
+      "field": "recorded_commodity_label",
+      "derived_value": "Cueros de vaca al pelo",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1418_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1418_measure",
+      "source_record_id": "sr_crespo_merc_1418",
+      "field": "recorded_measure_label",
+      "derived_value": "Pieza",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1418_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_1981_name",
+      "source_record_id": "sr_imlm_ship_1981",
+      "field": "ship_name",
+      "raw_value": "Providence of Dartmouth"
+    },
+    {
+      "id": "ast_1981_tonnage",
+      "source_record_id": "sr_imlm_ship_1981",
+      "field": "tonnage",
+      "raw_value": "60"
+    },
+    {
+      "id": "ast_1981_construction",
+      "source_record_id": "sr_imlm_ship_1981",
+      "field": "construction_place",
+      "raw_value": "French built"
+    },
+    {
+      "id": "ast_1981_owner",
+      "source_record_id": "sr_imlm_ship_1981",
+      "field": "owner_residence",
+      "raw_value": "Dartmouth"
+    },
+    {
+      "id": "ast_1981_voyage",
+      "source_record_id": "sr_imlm_ship_1981",
+      "field": "voyage",
+      "origin_raw": "Nausammen river in Virginia",
+      "destination_raw": "Dartmouth"
+    },
+    {
+      "id": "ast_1981_capture",
+      "source_record_id": "sr_imlm_ship_1981",
+      "field": "capture",
+      "location_raw": "Portsmouth",
+      "year_as_recorded": 1707,
+      "month_as_recorded": 3,
+      "precision": "month",
+      "display": "March 1707"
+    },
+    {
+      "id": "ast_1981_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1981",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/78"
+    },
+    {
+      "id": "ast_crew_4880",
+      "source_record_id": "sr_imlm_crew_4880",
+      "field": "crew_member",
+      "raw_value": "John Efford (marriner, b. Dartmouth, res. Dartmouth)",
+      "signature_recorded": "Mark"
+    },
+    {
+      "id": "ast_crew_4881",
+      "source_record_id": "sr_imlm_crew_4881",
+      "field": "crew_member",
+      "raw_value": "John Russel (marriner, b. St Souscous, res. Dartmouth)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_1589_name",
+      "source_record_id": "sr_imlm_ship_1589",
+      "field": "ship_name",
+      "raw_value": "Increase of Bristoll"
+    },
+    {
+      "id": "ast_1589_tonnage",
+      "source_record_id": "sr_imlm_ship_1589",
+      "field": "tonnage",
+      "raw_value": "150"
+    },
+    {
+      "id": "ast_1589_construction",
+      "source_record_id": "sr_imlm_ship_1589",
+      "field": "construction_place",
+      "raw_value": "Ireland",
+      "reported_age_years": 30
+    },
+    {
+      "id": "ast_1589_owner",
+      "source_record_id": "sr_imlm_ship_1589",
+      "field": "owner_residence",
+      "raw_value": "Bristoll"
+    },
+    {
+      "id": "ast_1589_voyage",
+      "source_record_id": "sr_imlm_ship_1589",
+      "field": "voyage",
+      "origin_raw": "Virginia",
+      "destination_raw": "Bristoll"
+    },
+    {
+      "id": "ast_1589_capture",
+      "source_record_id": "sr_imlm_ship_1589",
+      "field": "capture",
+      "location_raw": "Plymouth, Devon",
+      "year_as_recorded": 1709,
+      "month_as_recorded": 12,
+      "precision": "month",
+      "display": "December 1709"
+    },
+    {
+      "id": "ast_1589_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1589",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/67"
+    },
+    {
+      "id": "ast_crew_4009",
+      "source_record_id": "sr_imlm_crew_4009",
+      "field": "crew_member",
+      "raw_value": "Edward Sutton (first mate, b. Parish of Lower Litrhut in the County of Dorset, res. London)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_4010",
+      "source_record_id": "sr_imlm_crew_4010",
+      "field": "crew_member",
+      "raw_value": "George Davison (boatswaine, b. Scotland, res. London)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_1586_name",
+      "source_record_id": "sr_imlm_ship_1586",
+      "field": "ship_name",
+      "raw_value": "John"
+    },
+    {
+      "id": "ast_1586_tonnage",
+      "source_record_id": "sr_imlm_ship_1586",
+      "field": "tonnage",
+      "raw_value": "80"
+    },
+    {
+      "id": "ast_1586_construction",
+      "source_record_id": "sr_imlm_ship_1586",
+      "field": "construction_place",
+      "raw_value": "English built"
+    },
+    {
+      "id": "ast_1586_owner",
+      "source_record_id": "sr_imlm_ship_1586",
+      "field": "owner_residence",
+      "raw_value": "Plymouth"
+    },
+    {
+      "id": "ast_1586_voyage",
+      "source_record_id": "sr_imlm_ship_1586",
+      "field": "voyage",
+      "origin_raw": "Proteplicoe in Maryland",
+      "destination_raw": "Plymouth"
+    },
+    {
+      "id": "ast_1586_capture",
+      "source_record_id": "sr_imlm_ship_1586",
+      "field": "capture",
+      "location_raw": "Plymouth, Devon",
+      "year_as_recorded": 1710,
+      "month_as_recorded": 4,
+      "precision": "month",
+      "display": "April 1710"
+    },
+    {
+      "id": "ast_1586_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1586",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/67"
+    },
+    {
+      "id": "ast_crew_4004",
+      "source_record_id": "sr_imlm_crew_4004",
+      "field": "crew_member",
+      "raw_value": "Jonni Stevens (master, b. parish of Wenbury in the county of Devon, res. Plymouth)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_956_name",
+      "source_record_id": "sr_imlm_ship_956",
+      "field": "ship_name",
+      "raw_value": "Amazon"
+    },
+    {
+      "id": "ast_956_tonnage",
+      "source_record_id": "sr_imlm_ship_956",
+      "field": "tonnage",
+      "raw_value": "100"
+    },
+    {
+      "id": "ast_956_construction",
+      "source_record_id": "sr_imlm_ship_956",
+      "field": "construction_place",
+      "raw_value": "french built",
+      "reported_age_years": 10
+    },
+    {
+      "id": "ast_956_owner",
+      "source_record_id": "sr_imlm_ship_956",
+      "field": "owner_residence",
+      "raw_value": "Havre de Gras"
+    },
+    {
+      "id": "ast_956_voyage",
+      "source_record_id": "sr_imlm_ship_956",
+      "field": "voyage",
+      "origin_raw": "Havre de Gras",
+      "destination_raw": "Martinique"
+    },
+    {
+      "id": "ast_956_capture",
+      "source_record_id": "sr_imlm_ship_956",
+      "field": "capture",
+      "location_raw": "unrecorded",
+      "year_as_recorded": 1709,
+      "month_as_recorded": 6,
+      "precision": "month",
+      "display": "June 1709"
+    },
+    {
+      "id": "ast_956_upstream_hca",
+      "source_record_id": "sr_imlm_ship_956",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/50"
+    },
+    {
+      "id": "ast_crew_2441",
+      "source_record_id": "sr_imlm_crew_2441",
+      "field": "crew_member",
+      "raw_value": "Claude de Prevot (Captainus de Navis, b. Havre de Gras, res. Havre de Gras)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_2442",
+      "source_record_id": "sr_imlm_crew_2442",
+      "field": "crew_member",
+      "raw_value": "Slephaund Douglas (Secunda Captainus Navis, b. Havre de Gras, res. Havre de Gras)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_949_name",
+      "source_record_id": "sr_imlm_ship_949",
+      "field": "ship_name",
+      "raw_value": "St Anthony of St Malo"
+    },
+    {
+      "id": "ast_949_tonnage",
+      "source_record_id": "sr_imlm_ship_949",
+      "field": "tonnage",
+      "raw_value": "240"
+    },
+    {
+      "id": "ast_949_construction",
+      "source_record_id": "sr_imlm_ship_949",
+      "field": "construction_place",
+      "raw_value": "french built",
+      "reported_age_years": 11
+    },
+    {
+      "id": "ast_949_owner",
+      "source_record_id": "sr_imlm_ship_949",
+      "field": "owner_residence",
+      "raw_value": "St Malo"
+    },
+    {
+      "id": "ast_949_voyage",
+      "source_record_id": "sr_imlm_ship_949",
+      "field": "voyage",
+      "origin_raw": "Island of Martinique",
+      "destination_raw": "St Malo"
+    },
+    {
+      "id": "ast_949_capture",
+      "source_record_id": "sr_imlm_ship_949",
+      "field": "capture",
+      "location_raw": "unrecorded",
+      "year_as_recorded": 1709,
+      "month_as_recorded": 2,
+      "precision": "month",
+      "display": "February 1709"
+    },
+    {
+      "id": "ast_949_upstream_hca",
+      "source_record_id": "sr_imlm_ship_949",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/50"
+    },
+    {
+      "id": "ast_crew_2429",
+      "source_record_id": "sr_imlm_crew_2429",
+      "field": "crew_member",
+      "raw_value": "Charles Debaunde (master, b. st Malo, res. St Malo)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_2430",
+      "source_record_id": "sr_imlm_crew_2430",
+      "field": "crew_member",
+      "raw_value": "Johan Floc (rank blank, b. Rolikow France, res. Rolikow)",
       "signature_recorded": "Signed"
     }
   ]

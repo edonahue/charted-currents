@@ -95,14 +95,22 @@ def main():
             facets.update(occ_to_facets.get(occ_id, set()))
         ship_to_facets[ship["id"]] = sorted(facets)
 
-    # Source record to source ID mapping
+    # Source record to source ID and ship occurrence mappings
     sr_to_source = {sr["id"]: sr["source_id"] for sr in source_records}
-    # Assertion to source ID mapping
+    sr_to_ship_occ_ids = {}
+    for occ in ship_occurrences:
+        sr_id = occ.get("source_record_id")
+        if sr_id:
+            sr_to_ship_occ_ids.setdefault(sr_id, []).append(occ["id"])
+    # Assertion to source ID and source record ID mappings
     ast_to_source = {}
+    ast_to_sr = {}
     for ast in assertions:
         sr_id = ast.get("source_record_id")
-        if sr_id in sr_to_source:
-            ast_to_source[ast["id"]] = sr_to_source[sr_id]
+        if sr_id:
+            ast_to_sr[ast["id"]] = sr_id
+            if sr_id in sr_to_source:
+                ast_to_source[ast["id"]] = sr_to_source[sr_id]
 
     # Map ship_id -> sorted unique convoy_ids (historical_convoy only)
     ship_to_convoy_ids = {}
@@ -174,7 +182,19 @@ def main():
 
         year_end = r.get("year_end")
         date_precision = "year_range" if year_end else ("year_month" if month else "year")
-        route_facets = ship_to_facets.get(r["vessel_id"], [])
+        if r.get("ship_occurrence_id"):
+            route_occ_ids = [r["ship_occurrence_id"]]
+        else:
+            route_occ_ids = sorted({
+                occ_id
+                for aid in r.get("source_assertion_ids", [])
+                for occ_id in sr_to_ship_occ_ids.get(ast_to_sr.get(aid, ""), [])
+            })
+        route_facets = sorted({
+            fct
+            for occ_id in route_occ_ids
+            for fct in occ_to_facets.get(occ_id, set())
+        })
         archival_routes.append({
             "id": r["id"],
             "vessel_id": r["vessel_id"],

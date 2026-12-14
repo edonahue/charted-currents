@@ -710,5 +710,18 @@ function createTempDataCopy() {
   fs.rmSync(tmpDir, { recursive: true, force: true });
 }
 
+// Test 48: Cross-occurrence cargo attribution on multi-leg vessel route (tobacco on Happy Return Falmouth -> New York) fails validator
+{
+  const tmpDir = createTempDataCopy();
+  const routes = JSON.parse(fs.readFileSync(path.join(tmpDir, "routes.geojson"), "utf8"));
+  const falNy = routes.features.find((f) => f.id === "display_edge_place_falmouth_place_new_york");
+  falNy.properties.commodity_facets = ["tobacco"];
+  falNy.properties.commodity_year_tokens = ["tobacco:1687"];
+  fs.writeFileSync(path.join(tmpDir, "routes.geojson"), JSON.stringify(routes));
+  const result = validatePublishedData(tmpDir, true);
+  assert(result.valid === false && result.errorCount > 0, "Validator fails when route borrows commodity facet from a sibling voyage occurrence");
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
 console.log(`\nNegative Test Summary: ${passedTests} passed, ${failedTests} failed.`);
 process.exit(failedTests > 0 ? 1 : 0);
