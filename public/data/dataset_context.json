@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "407bb4fc9eca463363f8a08805f9e803d75b524de329f2ad790edaf031b3c002",
+    "mapping_file_sha256": "52f53324bbcd863095f819e8d13c6254c1e8fd65c9eb261c394f876b15653863",
     "generator_version": "1.1.0",
     "generator_sha256": "2af5f3cd1cc2a4921dc7d3fa60392646556e9aa2fa1ca13cc03046f686123dec",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -2614,6 +2614,36 @@
     "place_guernsey": {
       "canonical_place_id": "place_guernsey",
       "canonical_name": "Guernsey",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "source_native_label": null,
+      "geographic_precision": "colony_or_island",
+      "coverage_caveat": "No reviewed Crespo place mapping is currently established for this place. Dataset context is unavailable.",
+      "periods": null
+    },
+    "place_guadeloupe": {
+      "canonical_place_id": "place_guadeloupe",
+      "canonical_name": "Guadeloupe",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "source_native_label": null,
+      "geographic_precision": "colony_or_island",
+      "coverage_caveat": "No reviewed Crespo place mapping is currently established for this place. Dataset context is unavailable.",
+      "periods": null
+    },
+    "place_suriname": {
+      "canonical_place_id": "place_suriname",
+      "canonical_name": "Suriname",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "source_native_label": null,
+      "geographic_precision": "colony_or_island",
+      "coverage_caveat": "No reviewed Crespo place mapping is currently established for this place. Dataset context is unavailable.",
+      "periods": null
+    },
+    "place_st_thomas": {
+      "canonical_place_id": "place_st_thomas",
+      "canonical_name": "St Thomas (Danish West Indies)",
       "status": "unmapped",
       "crespo_lugar_id": null,
       "source_native_label": null,

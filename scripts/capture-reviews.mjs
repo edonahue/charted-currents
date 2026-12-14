@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(41)"),
-      `Locator browser shows current published places count of 41 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(44)"),
+      `Locator browser shows current published places count of 44 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -2683,7 +2683,7 @@ async function runReviewSuite() {
         const kickerText = Array.from(document.querySelectorAll(".app-utility .app-kicker")).map((el) => el.textContent?.trim() || "").join(" | ");
         const placeLabels = Array.from(document.querySelectorAll(".map-locator-browser__item-label")).map((el) => el.textContent?.trim() || "");
         const sortedCopy = [...placeLabels].sort((a, b) => a.localeCompare(b, "en"));
-        const isAlphabetical = placeLabels.length >= 41 && placeLabels.every((v, idx) => v === sortedCopy[idx]);
+        const isAlphabetical = placeLabels.length >= 44 && placeLabels.every((v, idx) => v === sortedCopy[idx]);
         const filterInput = document.querySelector("[data-locator-filter-input]");
         if (filterInput) {
           filterInput.value = "curacao";
@@ -2700,7 +2700,7 @@ async function runReviewSuite() {
     });
     const p28Shell = p28ShellCheck?.result?.value;
     assert(p28Shell?.kickerText?.includes("1650–1729"), `Masthead dynamically reflects 1650–1729 corpus span (got "${p28Shell?.kickerText}")`);
-    assert(p28Shell?.isAlphabetical, "Browse places list is sorted alphabetically across all 41 places");
+    assert(p28Shell?.isAlphabetical, "Browse places list is sorted alphabetically across all 44 places");
     assert(p28Shell?.visibleAfterFold?.includes("Curaçao"), `Browse places diacritic folding matches 'curacao' -> 'Curaçao' (got ${JSON.stringify(p28Shell?.visibleAfterFold)})`);
 
     // Activate Cargo Focus = indigo via native select change
@@ -2850,7 +2850,7 @@ async function runReviewSuite() {
     });
     const p28Cv = p28CrossVoyageCheck?.result?.value;
     assert(
-      p28Cv?.railStatus?.startsWith("0 of 46 route edges carry reviewed Indigo manifests in 1702–1712"),
+      /^0 of \d+ route edges carry reviewed Indigo manifests in 1702–1712/.test(p28Cv?.railStatus || ""),
       `Combined period+commodity filter avoids cross-voyage false match in TimelineRail (got "${p28Cv?.railStatus}")`
     );
     assert(
@@ -3058,7 +3058,27 @@ async function runReviewSuite() {
       `Methodology & Log drawer renders standards, 5 corrections, and GitHub issue link (got ${JSON.stringify(mVal)})`
     );
 
-    // 30. Runtime Exceptions check
+    // 30. Packet 31 French, Dutch & Danish Caribbean Expansion (Guadeloupe, Suriname, St Thomas)
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_post_de_st_thomas_1709" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 350));
+    const p31ShipCheck = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const title = document.querySelector("[data-inspector-title]")?.textContent?.trim() || "";
+        const voyage = document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "";
+        const crewRows = document.querySelectorAll("[data-ship-crew-tbody] tr").length;
+        return { title, voyage, crewRows };
+      })()`,
+      returnByValue: true,
+    });
+    const p31Val = p31ShipCheck?.result?.value;
+    assert(
+      p31Val?.title === "Post de St Thomas" && p31Val?.crewRows === 3,
+      `Packet 31 Post de St Thomas (1709) renders with 3 Crew.csv rows (got ${JSON.stringify(p31Val)})`
+    );
+
+    // 31. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

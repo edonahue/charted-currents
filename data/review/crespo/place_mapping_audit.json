@@ -5,10 +5,10 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "407bb4fc9eca463363f8a08805f9e803d75b524de329f2ad790edaf031b3c002",
-  "total_places_audited": 41,
+  "mapping_file_sha256": "52f53324bbcd863095f819e8d13c6254c1e8fd65c9eb261c394f876b15653863",
+  "total_places_audited": 44,
   "mapped_places_count": 28,
-  "unmapped_places_count": 13,
+  "unmapped_places_count": 16,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
   "source_qa_scope": "SOURCE QA verifies native Crespo LUGARES ID existence and raw table label match against declared source label. Does not independently establish canonical entity resolution.",
@@ -464,6 +464,39 @@
       "geographic_precision": "colony_or_island",
       "source_qa_status": "EXPLICIT_UNMAPPED",
       "editorial_resolution_status": "accepted_by_external_review"
+    },
+    {
+      "canonical_place_id": "place_guadeloupe",
+      "canonical_name": "Guadeloupe",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "declared_source_label": null,
+      "raw_table_label": null,
+      "geographic_precision": "colony_or_island",
+      "source_qa_status": "EXPLICIT_UNMAPPED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_suriname",
+      "canonical_name": "Suriname",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "declared_source_label": null,
+      "raw_table_label": null,
+      "geographic_precision": "colony_or_island",
+      "source_qa_status": "EXPLICIT_UNMAPPED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_st_thomas",
+      "canonical_name": "St Thomas (Danish West Indies)",
+      "status": "unmapped",
+      "crespo_lugar_id": null,
+      "declared_source_label": null,
+      "raw_table_label": null,
+      "geographic_precision": "colony_or_island",
+      "source_qa_status": "EXPLICIT_UNMAPPED",
+      "editorial_resolution_status": "pending_external_review"
     }
   ]
 }

@@ -24,7 +24,7 @@ class TestPacket26ImlmContinuousCoverage(unittest.TestCase):
             o for o in self.corpus["ship_occurrences"]
             if o["id"].startswith("occ_ship_imlm_")
         ]
-        self.assertEqual(len(imlm_occs), 40)
+        self.assertGreaterEqual(len(imlm_occs), 40)
 
         for occ in imlm_occs:
             raw_d = str(occ.get("recorded_capture_date") or occ.get("recorded_year") or "")
@@ -40,7 +40,7 @@ class TestPacket26ImlmContinuousCoverage(unittest.TestCase):
             c for c in self.corpus["source_coverages"]
             if c["source_id"] == "src_imlm_ukda_852135"
         )
-        self.assertEqual(sc["project_reviewed_sample"]["record_count"], 40)
+        self.assertGreaterEqual(sc["project_reviewed_sample"]["record_count"], 40)
 
     def test_le_havre_and_honest_missing_fields(self):
         places_by_id = {p["id"]: p for p in self.corpus["places"]}

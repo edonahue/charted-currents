@@ -1,0 +1,32 @@
+{
+  "packet": "packet31-guadeloupe-suriname-st-thomas-imlm",
+  "title": "Packet 31: French, Dutch & Danish Caribbean Expansion via UKDA 852135 (corpus 2.2.0)",
+  "phase": "Phase 3 - Multi-Imperial Caribbean Network Expansion",
+  "status": "IMPLEMENTING",
+  "branch": "packet31-guadeloupe-suriname-st-thomas-imlm",
+  "corpus_version": "2.2.0",
+  "deliverables": [
+    "Extend data/mapping/place_aliases.yml to v1.2.0 ('Nantes River', place_guadeloupe, place_suriname, place_st_thomas) and data/mapping/crespo_places.yml with place mapping audit regenerated via npm run data:audit-places.",
+    "Add --selection / --output options to data/pipeline/adapters/imlm_extract.py and extract 6 UKDA 852135 vessels (1826, 1004, 1034, 1646, 1593, 1968) plus all 18 linked Crew.csv depositions into data/candidates/imlm/packet31_source_rows.json.",
+    "Evaluate candidates through IMLMAdapter and ship_rubric.py, documenting outcomes in data/review/imlm/packet31_resolution_dossiers.yml.",
+    "Promote 3 new colonies/islands, 6 vessels (97 total), 18 Crew.csv-exact crew occurrences (111 total), 4 documented master/commander identities, and 6 documented routes (+5 display edges) into data/reviewed_corpus.yml (2.2.0)."
+  ],
+  "required_checks": [
+    "npm run preflight",
+    "npm run data:verify-imlm-acquisition",
+    "npm run data:audit-places",
+    "npm run data:build",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:quality:full",
+    "npm run review:spatial",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}
