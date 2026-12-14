@@ -428,3 +428,21 @@ mappings:
     geographic_precision: "port_city"
     rationale: "No reviewed Crespo LUGARES resolution established for French Atlantic port Brest (candidate LUGARES ID 171 'Brest' deferred for future Crespo audit)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_boston"
+    canonical_name: "Boston"
+    status: "mapped"
+    crespo_lugar_id: 161
+    crespo_source_label: "Boston"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Boston' ↔ Crespo 'Boston' LUGARES 161, verified in TODOSNAVIOS 2519 (Dove of Boston, 1675)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_liverpool"
+    canonical_name: "Liverpool"
+    status: "mapped"
+    crespo_lugar_id: 551
+    crespo_source_label: "Liverpool"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Liverpool' ↔ Crespo 'Liverpool' LUGARES 551 (0 direct 1650–1730 TODOSNAVIOS rows; mapped-zero baseline parity alongside London)."
+    editorial_review: "pending_external_review"

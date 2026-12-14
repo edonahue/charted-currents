@@ -7,7 +7,7 @@
 # - Records explicit homonym exclusions so ambiguous or foreign-empire toponyms are never silently merged.
 # - Source-native IDs (e.g. Crespo LUGARES IDs) take precedence over string aliases when present.
 
-version: "1.3.0"
+version: "1.4.0"
 review_status: "reviewed_for_publication"
 
 places:
@@ -297,6 +297,7 @@ places:
       - "Martinique"
       - "Martinica"
       - "Martinicoe"
+      - "Martinicoe in the West Indies"
       - "Martinico"
       - "Fort Royal in Martinico"
     explicit_exclusions: []
@@ -385,6 +386,7 @@ places:
     aliases:
       - "Antigua"
       - "Antego"
+      - "St John on the island of Antigua"
     explicit_exclusions: []
 
   - canonical_place_id: "place_nevis"
@@ -393,6 +395,7 @@ places:
     crespo_lugar_id: null
     aliases:
       - "Nevis"
+      - "Island of Nevis in the West Indies"
     explicit_exclusions: []
 
   - canonical_place_id: "place_st_christopher"
@@ -402,6 +405,7 @@ places:
     aliases:
       - "St Christopher"
       - "St Christopher (St Kitts)"
+      - "St Christopher in the West Indies"
       - "St Kitts"
       - "Saint-Christophe"
     explicit_exclusions: []
@@ -412,6 +416,7 @@ places:
     crespo_lugar_id: null
     aliases:
       - "Montserrat"
+      - "Monteserrat"
     explicit_exclusions: []
 
   - canonical_place_id: "place_south_carolina"
@@ -450,6 +455,7 @@ places:
       - "Guadeloupe"
       - "Guadaloupe"
       - "Isle of Guadeloupe"
+      - "Guadeloupes a french island in the west indies"
     explicit_exclusions: []
 
   - canonical_place_id: "place_suriname"
@@ -500,4 +506,22 @@ places:
     crespo_lugar_id: null
     aliases:
       - "Brest"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_boston"
+    canonical_name: "Boston"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 161
+    aliases:
+      - "Boston"
+      - "Boston New England"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_liverpool"
+    canonical_name: "Liverpool"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 551
+    aliases:
+      - "Liverpool"
+      - "Leverpool"
     explicit_exclusions: []

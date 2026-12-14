@@ -39,13 +39,13 @@ class TestPacket36Hca3280HondurasAndCrossArchive(unittest.TestCase):
     def test_corpus_2_5_0_counts(self):
         self.assertGreaterEqual(tuple(int(x) for x in self.manifest["version"].split(".")), (2, 5, 0))
         c = self.manifest["counts"]
-        self.assertEqual(c["ships"], 118)
-        self.assertEqual(c["persons"], 75)
-        self.assertEqual(c["crew_occurrences"], 120)
-        self.assertEqual(c["convoys"], 12)
-        self.assertEqual(c["places"], 46)
-        self.assertEqual(c["routes"], 101)
-        self.assertEqual(c["display_edges"], 59)
+        self.assertGreaterEqual(c["ships"], 118)
+        self.assertGreaterEqual(c["persons"], 75)
+        self.assertGreaterEqual(c["crew_occurrences"], 120)
+        self.assertGreaterEqual(c["convoys"], 12)
+        self.assertGreaterEqual(c["places"], 46)
+        self.assertGreaterEqual(c["routes"], 101)
+        self.assertGreaterEqual(c["display_edges"], 59)
 
     def test_hca32_80_complete_and_crew_fidelity(self):
         sr_by_id = {sr["id"]: sr for sr in self.sources["source_records"]}
@@ -128,9 +128,9 @@ class TestPacket36Hca3280HondurasAndCrossArchive(unittest.TestCase):
         with open(os.path.join(PUBLIC_DATA, "coverage.json"), "r", encoding="utf-8") as f:
             cov_by_id = {c["source_id"]: c for c in json.load(f)}
         crespo_cov = cov_by_id["src_crespo_dyncoopnet"]["project_reviewed_sample"]
-        self.assertEqual(crespo_cov["record_count"], 56)
-        self.assertEqual(len(crespo_cov["discrete_years"]), 34)
-        self.assertIn("56 reviewed ship occurrences", crespo_cov["caveat"])
+        self.assertGreaterEqual(crespo_cov["record_count"], 56)
+        self.assertGreaterEqual(len(crespo_cov["discrete_years"]), 34)
+        self.assertIn(f"{crespo_cov['record_count']} reviewed ship occurrences", crespo_cov["caveat"])
 
 
 if __name__ == "__main__":

@@ -1639,6 +1639,78 @@
         ],
         "notes": "French naval and Atlantic port recorded as departure port for Ruby de Havre de Grace (1712, IMLM IdShip 2076, TNA HCA 32/80)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_boston",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0589,
+          42.3601
+        ]
+      },
+      "properties": {
+        "id": "place_boston",
+        "canonical_name": "Boston",
+        "raw_source_name": "Boston",
+        "endonym": "Boston",
+        "attestations": [
+          {
+            "raw_name": "Boston",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_2519",
+            "normalized_search_key": "boston"
+          }
+        ],
+        "region": "North America",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_2519_dep"
+        ],
+        "notes": "Massachusetts Bay colonial port mapped to Crespo LUGARES ID 161 ('Boston'); origin of Dove of Boston (1675, Crespo ID 2519) and owner residence for Success of Boston (1704, IMLM 2098)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_liverpool",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9916,
+          53.4084
+        ]
+      },
+      "properties": {
+        "id": "place_liverpool",
+        "canonical_name": "Liverpool",
+        "raw_source_name": "Leverpool",
+        "endonym": "Liverpool",
+        "attestations": [
+          {
+            "raw_name": "Leverpool",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_1271",
+            "normalized_search_key": "leverpool"
+          }
+        ],
+        "region": "Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_1271_voyage"
+        ],
+        "notes": "English Irish Sea port mapped to Crespo LUGARES ID 551 ('Liverpool'; 0 direct 1650–1730 Crespo rows); destination ('Leverpool') of Fleece of Liverpool (1707, IMLM 1271, HCA 32/59)."
+      }
     }
   ]
 }

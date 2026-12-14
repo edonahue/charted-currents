@@ -5,9 +5,9 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "f7338e3104d5ab82f08c82c02ec9dc92bce9d062dfb36b0c5df1e88edd20104a",
-  "total_places_audited": 46,
-  "mapped_places_count": 29,
+  "mapping_file_sha256": "e6befd323ad04d1e21aa036ad0661f8369d7812602ec1f72a64a0980f42c322a",
+  "total_places_audited": 48,
+  "mapped_places_count": 31,
   "unmapped_places_count": 17,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
@@ -518,6 +518,28 @@
       "raw_table_label": null,
       "geographic_precision": "port_city",
       "source_qa_status": "EXPLICIT_UNMAPPED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_boston",
+      "canonical_name": "Boston",
+      "status": "mapped",
+      "crespo_lugar_id": 161,
+      "declared_source_label": "Boston",
+      "raw_table_label": "Boston",
+      "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_liverpool",
+      "canonical_name": "Liverpool",
+      "status": "mapped",
+      "crespo_lugar_id": 551,
+      "declared_source_label": "Liverpool",
+      "raw_table_label": "Liverpool",
+      "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
       "editorial_resolution_status": "pending_external_review"
     }
   ]
