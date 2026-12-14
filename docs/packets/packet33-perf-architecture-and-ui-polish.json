@@ -1,0 +1,31 @@
+{
+  "packet": "packet33-perf-architecture-and-ui-polish",
+  "title": "Packet 33: Measured Performance, Modular Inspector/Map Architecture, Visual Polish & 10x Scaling Benchmark",
+  "phase": "Interstitial - Architecture, Performance & UI Polish",
+  "status": "REVIEW_PENDING",
+  "branch": "packet33-perf-architecture-and-ui-polish",
+  "corpus_version": "2.3.0",
+  "deliverables": [
+    "Replace ~290 SSR hidden <li> nodes in AtlasSearch.astro with a compact inline JSON tuple index and lazy client-side DOM rendering (<= 12 matches; dist/index.html -40.2% raw / -13.1% gzip).",
+    "Restrict @fontsource imports in BaseLayout.astro to latin subsets after confirming zero Latin-Extended codepoints in UI and published corpus (32 -> 7 .woff2 files, -64.1% font payload).",
+    "Defer dataset_context.json loading strictly to port selection and isolate maplibre-gl into a cacheable maplibre-vendor Rolldown chunk.",
+    "Refactor src/lib/inspector/controller.ts (1,972 -> 292 lines) into focused view/formatter modules (types, formatters, renderPlace, renderShip, renderConvoy, renderPerson, renderVoyage, renderEvent) and extract pure MapLibre paint builders into src/lib/map/routeStyle.ts with tests/test_route_style.mjs.",
+    "Fix dynamic :global(.inspector-goods-card*) styling gaps in EntityInspector.astro and increase discrete timeline year label stagger clearance in TimelineRail.astro across 4 viewports.",
+    "Document before/after 2.3.0 metrics and a synthetic 10x scaling benchmark (~1,030 ships / ~440 places / ~540 display edges) with Phase 4 sharding thresholds in docs/PERFORMANCE_BENCHMARK.md."
+  ],
+  "required_checks": [
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:quality:full",
+    "npm run review:spatial",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

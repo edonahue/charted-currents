@@ -67,9 +67,12 @@ class TestPacket30MethodologyAndMapSync(unittest.TestCase):
     def test_ui_components_wired(self):
         with open(os.path.join(REPO_ROOT, "src/components/map/MapViewport.astro"), "r", encoding="utf-8") as f:
             mv = f.read()
+        with open(os.path.join(REPO_ROOT, "src/lib/map/routeStyle.ts"), "r", encoding="utf-8") as f:
+            rs = f.read()
         self.assertIn('data-locator-tab="convoys"', mv)
         self.assertIn('data-convoy-item-wrap', mv)
-        self.assertIn('selection.kind === "person"', mv)
+        self.assertIn('buildRoutePaintStyle', mv)
+        self.assertIn('selection?.kind === "person"', rs)
 
         with open(os.path.join(REPO_ROOT, "src/components/timeline/TimelineRail.astro"), "r", encoding="utf-8") as f:
             tr = f.read()

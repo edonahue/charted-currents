@@ -285,6 +285,7 @@ const hasMollLayer = Boolean(
   import { readGeographicView, startViewNavigation } from "../../lib/map/viewNavigation";
   import { recordSelectionTrigger } from "../../lib/map/interactionState";
   import { BASEMAP_WATER_LABEL_LAYER_ID, PROJECT_MARKER_VISUAL_POLICY } from "../../lib/map/visualPolicy";
+  import { buildRouteFocusConditions, buildRoutePaintStyle } from "../../lib/map/routeStyle";
   import { commodityFilterStore, type CommodityFilterState } from "../../lib/state/commodityFilter";
   import { selectionStore } from "../../lib/state/selection";
   import { timeFilterStore, type TimeFilterState } from "../../lib/state/timeFilter";
@@ -880,243 +881,19 @@ const hasMollLayer = Boolean(
   ): void {
     if (!map || !map.getLayer("historical-routes-line")) return;
 
-    const filterActive = timeFilter.id !== "all";
-    const commodityActive = commodityFilter.id !== "all";
-    const startY = timeFilter.startYear;
-    const endY = timeFilter.endYear;
-
-    // Helper condition: is route or any constituent member inside active temporal filter?
-    const inTimeCondition: any = filterActive
-      ? [
-          "any",
-          ...Array.from({ length: endY - startY + 1 }, (_, i) => [
-            "in",
-            startY + i,
-            ["get", "member_years"],
-          ]),
-          [
-            "all",
-            [">=", ["get", "associated_record_year"], startY],
-            ["<=", ["get", "associated_record_year"], endY],
-          ],
-        ]
-      : true;
-
-    const inCommodityCondition: any = commodityActive
-      ? ["in", commodityFilter.id, ["get", "commodity_facets"]]
-      : true;
-
-    // Require a SINGLE constituent voyage to satisfy BOTH period and commodity when both filters are active.
-    const inCombinedConstituentCondition: any =
-      filterActive && commodityActive
-        ? [
-            "any",
-            ...Array.from({ length: endY - startY + 1 }, (_, i) => [
-              "in",
-              `${commodityFilter.id}:${startY + i}`,
-              ["get", "commodity_year_tokens"],
-            ]),
-          ]
-        : true;
-
-    const inFocusCondition: any =
-      filterActive && commodityActive
-        ? inCombinedConstituentCondition
-        : filterActive
-          ? inTimeCondition
-          : commodityActive
-            ? inCommodityCondition
-            : true;
-
-    const selectedEventPlaceId = selection?.kind === "event"
+    const { commodityActive, inFocusCondition } = buildRouteFocusConditions(timeFilter, commodityFilter);
+    const eventPlaceId = selection?.kind === "event"
       ? eventsData?.events.find((ev) => ev.id === selection.id)?.place_id
       : undefined;
-    const focusedPortId = selection?.kind === "port" ? selection.id : selectedEventPlaceId;
-
-    if (focusedPortId) {
-      const isConnectedToPort: any = [
-        "any",
-        ["==", ["get", "origin_place_id"], focusedPortId],
-        ["==", ["get", "destination_place_id"], focusedPortId],
-      ];
-
-      map.setPaintProperty("historical-routes-line", "line-opacity", [
-        "case",
-        ["all", isConnectedToPort, inFocusCondition],
-        0.95,
-        isConnectedToPort,
-        0.16,
-        inFocusCondition,
-        commodityActive ? 0.32 : 0.12,
-        0.02,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-width", [
-        "case",
-        ["all", isConnectedToPort, inFocusCondition],
-        2.4,
-        isConnectedToPort,
-        1.6,
-        1.4,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-color", commodityActive ? [
-        "case",
-        inFocusCondition,
-        "#9e472a",
-        "#694d38",
-      ] : "#694d38");
-    } else if (selection && selection.kind === "ship") {
-      const isSelectedShip: any = [
-        "in",
-        selection.id,
-        ["get", "constituent_vessel_ids"],
-      ];
-
-      map.setPaintProperty("historical-routes-line", "line-opacity", [
-        "case",
-        ["all", isSelectedShip, inFocusCondition],
-        1.0,
-        isSelectedShip,
-        0.25,
-        inFocusCondition,
-        commodityActive ? 0.28 : 0.12,
-        0.02,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-width", [
-        "case",
-        isSelectedShip,
-        2.8,
-        1.4,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-color", [
-        "case",
-        isSelectedShip,
-        "#c85a32",
-        "#694d38",
-      ]);
-    } else if (selection && selection.kind === "person") {
-      const isSelectedPerson: any = [
-        "in",
-        selection.id,
-        ["coalesce", ["get", "constituent_person_ids"], ["literal", []]],
-      ];
-
-      map.setPaintProperty("historical-routes-line", "line-opacity", [
-        "case",
-        ["all", isSelectedPerson, inFocusCondition],
-        1.0,
-        isSelectedPerson,
-        0.28,
-        inFocusCondition,
-        commodityActive ? 0.28 : 0.12,
-        0.02,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-width", [
-        "case",
-        isSelectedPerson,
-        2.8,
-        1.4,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-color", [
-        "case",
-        isSelectedPerson,
-        "#c85a32",
-        "#694d38",
-      ]);
-    } else if (selection && selection.kind === "convoy") {
-      const isSelectedConvoy: any = [
-        "in",
-        selection.id,
-        ["coalesce", ["get", "constituent_convoy_ids"], ["literal", []]],
-      ];
-
-      map.setPaintProperty("historical-routes-line", "line-opacity", [
-        "case",
-        ["all", isSelectedConvoy, inFocusCondition],
-        1.0,
-        isSelectedConvoy,
-        0.28,
-        inFocusCondition,
-        commodityActive ? 0.28 : 0.12,
-        0.02,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-width", [
-        "case",
-        isSelectedConvoy,
-        2.8,
-        1.4,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-color", [
-        "case",
-        isSelectedConvoy,
-        "#c85a32",
-        "#694d38",
-      ]);
-    } else if (selection && selection.kind === "voyage") {
-      const isSelectedGroup: any = [
-        "any",
-        ["==", ["get", "route_group_id"], selection.id],
-        ["==", ["get", "id"], selection.id],
-      ];
-
-      map.setPaintProperty("historical-routes-line", "line-opacity", [
-        "case",
-        ["all", isSelectedGroup, inFocusCondition],
-        1.0,
-        isSelectedGroup,
-        0.25,
-        inFocusCondition,
-        commodityActive ? 0.28 : 0.12,
-        0.02,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-width", [
-        "case",
-        isSelectedGroup,
-        2.8,
-        1.4,
-      ]);
-      map.setPaintProperty("historical-routes-line", "line-color", [
-        "case",
-        isSelectedGroup,
-        "#c85a32",
-        "#694d38",
-      ]);
-    } else {
-      // Default: no selection
-      if (commodityActive) {
-        map.setPaintProperty("historical-routes-line", "line-opacity", [
-          "case",
-          inFocusCondition,
-          0.82,
-          0.04,
-        ]);
-        map.setPaintProperty("historical-routes-line", "line-width", [
-          "case",
-          inFocusCondition,
-          2.0,
-          1.2,
-        ]);
-        map.setPaintProperty("historical-routes-line", "line-color", [
-          "case",
-          inFocusCondition,
-          "#9e472a",
-          "#694d38",
-        ]);
-      } else {
-        map.setPaintProperty("historical-routes-line", "line-opacity", [
-          "case",
-          inFocusCondition,
-          0.34,
-          0.04,
-        ]);
-        map.setPaintProperty("historical-routes-line", "line-width", [
-          "case",
-          inFocusCondition,
-          1.3,
-          1.2,
-        ]);
-        map.setPaintProperty("historical-routes-line", "line-color", "#694d38");
-      }
-    }
+    const paint = buildRoutePaintStyle({
+      selection,
+      eventPlaceId,
+      inFocusCondition,
+      commodityActive,
+    });
+    map.setPaintProperty("historical-routes-line", "line-opacity", paint.lineOpacity);
+    map.setPaintProperty("historical-routes-line", "line-width", paint.lineWidth);
+    map.setPaintProperty("historical-routes-line", "line-color", paint.lineColor);
   }
 
   function syncLocatorActiveState(selection: Selection): void {

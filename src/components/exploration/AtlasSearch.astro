@@ -97,6 +97,17 @@ const entries: SearchEntry[] = [
   ...events.map(({ id, title, date }) => ({ kind: "event" as const, kindLabel: "Event", id, name: title, detail: date, terms: fold(`${title} ${date}`) })),
   ...routeEntries,
 ].sort((left, right) => left.name.localeCompare(right.name, "en"));
+
+const searchTuples = entries.map((entry) => [
+  entry.kind,
+  entry.kindLabel,
+  entry.id,
+  entry.name,
+  entry.detail,
+  fold(entry.name),
+  entry.terms,
+]);
+const serializedSearchIndex = JSON.stringify(searchTuples).replace(/</g, "\\u003c");
 ---
 
 <form class="atlas-search" role="search" aria-label="Published atlas records" data-atlas-search>
@@ -108,18 +119,10 @@ const entries: SearchEntry[] = [
   <span id="atlas-search-help" class="sr-only">Type a name to search published records. Tab or use the down arrow to reach results. Press Escape to dismiss.</span>
   <div id="atlas-search-results" class="atlas-search__results" hidden>
     <p class="atlas-search__count" role="status" aria-live="polite" data-search-count></p>
-    <ul aria-label="Matching published records">
-      {entries.map((entry) => (
-        <li data-search-entry data-search-terms={entry.terms} data-search-name={fold(entry.name)} hidden>
-          <a href={`?select=${encodeURIComponent(`${entry.kind}:${entry.id}`)}`} data-search-kind={entry.kind} data-search-id={entry.id}>
-            <span class="atlas-search__kind">{entry.kindLabel}</span>
-            <span class="atlas-search__record"><span class="atlas-search__name">{entry.name}</span>{entry.detail && <span class="atlas-search__detail">{entry.detail}</span>}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
+    <ul aria-label="Matching published records" data-search-list></ul>
     <p class="atlas-search__scope">Search covers the published corpus across all periods. A match does not imply complete historical coverage.</p>
   </div>
+  <script is:inline type="application/json" data-atlas-search-index set:html={serializedSearchIndex} />
 </form>
 
 <script>
@@ -131,39 +134,80 @@ const entries: SearchEntry[] = [
   import { timeFilterStore } from "../../lib/state/timeFilter";
   import { writeNavigationState } from "../../lib/state/navigation";
 
+  type SearchTuple = [EntityKind, string, string, string, string, string, string];
+
   const form = document.querySelector<HTMLFormElement>("[data-atlas-search]");
   const input = form?.querySelector<HTMLInputElement>("input");
   const results = form?.querySelector<HTMLElement>("#atlas-search-results");
   const count = form?.querySelector<HTMLElement>("[data-search-count]");
-  const entries = Array.from(form?.querySelectorAll<HTMLLIElement>("[data-search-entry]") || []);
+  const list = form?.querySelector<HTMLUListElement>("[data-search-list]");
+  const indexEl = form?.querySelector<HTMLScriptElement>("[data-atlas-search-index]");
+  const index: SearchTuple[] = indexEl?.textContent ? JSON.parse(indexEl.textContent) : [];
   const fold = (value: string) => value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
   const controller = new AbortController();
   const { signal } = controller;
   // Follow the ranked DOM order for both native Tab and arrow navigation.
   const visibleLinks = () => Array.from(form?.querySelectorAll<HTMLAnchorElement>("[data-search-entry]:not([hidden]) a") || []);
   const dismiss = () => { if (results) results.hidden = true; };
+  const buildResultItem = (tuple: SearchTuple, periodId: string, commodityId: string): HTMLLIElement => {
+    const [kind, kindLabel, id, name, detail] = tuple;
+    const li = document.createElement("li");
+    li.setAttribute("data-search-entry", "");
+
+    const a = document.createElement("a");
+    a.href = writeNavigationState(new URL(location.href), {
+      selection: { kind, id },
+      period: periodId as any,
+      commodity: commodityId as any,
+    }).href;
+    a.setAttribute("data-search-kind", kind);
+    a.setAttribute("data-search-id", id);
+
+    const kindSpan = document.createElement("span");
+    kindSpan.className = "atlas-search__kind";
+    kindSpan.textContent = kindLabel;
+
+    const recordSpan = document.createElement("span");
+    recordSpan.className = "atlas-search__record";
+
+    const nameSpan = document.createElement("span");
+    nameSpan.className = "atlas-search__name";
+    nameSpan.textContent = name;
+    recordSpan.appendChild(nameSpan);
+
+    if (detail) {
+      const detailSpan = document.createElement("span");
+      detailSpan.className = "atlas-search__detail";
+      detailSpan.textContent = detail;
+      recordSpan.appendChild(detailSpan);
+    }
+
+    a.append(kindSpan, recordSpan);
+    li.appendChild(a);
+    return li;
+  };
+
   const search = () => {
-    if (!input || !results || !count) return;
+    if (!input || !results || !count || !list) return;
     const query = fold(input.value.trim());
     const terms = query.split(/\s+/).filter(Boolean);
-    let matches = 0;
-    const ranked = [...entries].sort((a, b) => Number(b.dataset.searchName?.startsWith(query)) - Number(a.dataset.searchName?.startsWith(query)));
-    for (const entry of ranked) {
-      const match = terms.length > 0 && terms.every((term) => entry.dataset.searchTerms?.includes(term));
-      entry.hidden = !match || ++matches > 12;
-      if (!entry.hidden) {
-        // Keep native new-tab/open-link behavior useful alongside store selection.
-        const link = entry.querySelector<HTMLAnchorElement>("a")!;
-        link.href = writeNavigationState(new URL(location.href), {
-          selection: { kind: link.dataset.searchKind as EntityKind, id: link.dataset.searchId! },
-          period: timeFilterStore.get().id,
-          commodity: commodityFilterStore.get().id,
-        }).href;
-        entry.parentElement?.append(entry);
-      }
+    if (terms.length === 0) {
+      list.replaceChildren();
+      count.textContent = "";
+      results.hidden = true;
+      return;
     }
+
+    const matching = index
+      .filter((tuple) => terms.every((term) => tuple[6].includes(term)))
+      .sort((a, b) => Number(b[5].startsWith(query)) - Number(a[5].startsWith(query)));
+    const matches = matching.length;
+    const periodId = timeFilterStore.get().id;
+    const commodityId = commodityFilterStore.get().id;
+    list.replaceChildren(...matching.slice(0, 12).map((tuple) => buildResultItem(tuple, periodId, commodityId)));
+
     count.textContent = matches === 0 ? "No published records match. Try another name." : matches > 12 ? `First 12 of ${matches} results. Refine your search for more.` : `${matches} matching ${matches === 1 ? "record" : "records"}`;
-    results.hidden = !terms.length;
+    results.hidden = false;
   };
   input?.addEventListener("input", search, { signal });
   input?.addEventListener("focus", search, { signal });
@@ -204,7 +248,7 @@ const entries: SearchEntry[] = [
   document.addEventListener("astro:before-swap", () => controller.abort(), { once: true });
 </script>
 
-<style>
+<style is:global>
   .atlas-search { position: relative; flex: 0 1 24rem; width: min(100%, 24rem); align-self: center; font-family: var(--cc-font-sans); z-index: 40; }
   .atlas-search label { display: block; margin-bottom: 0.2rem; color: var(--cc-ink-muted); font-size: 0.6875rem; }
   .atlas-search__field { display: flex; align-items: center; gap: 0.5rem; border-bottom: 1px solid var(--cc-line-strong); color: var(--cc-atlantic); }

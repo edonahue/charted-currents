@@ -156,8 +156,8 @@ const discreteCoverages = rawDiscreteCoverages.map((item) => {
   let staggerTier = 0;
   if (showLabel) {
     lastLabeledYear = item.year;
-    // Choose the highest tier with >= 3 years (~3.75% width) of horizontal clearance
-    const availableTier = [0, 1, 2].find((t) => item.year - lastYearInTier[t] >= 3);
+    // Choose the highest tier with >= 4 years of horizontal clearance to avoid label collision on desktop with open inspector
+    const availableTier = [0, 1, 2].find((t) => item.year - lastYearInTier[t] >= 4);
     staggerTier = availableTier !== undefined ? availableTier : (item.year % 3);
     lastYearInTier[staggerTier] = item.year;
   }
@@ -703,7 +703,7 @@ const naSpanLabel = naSpan ? `${naSpan.start_year}–${naSpan.end_year}` : "1655
 
   .timeline-shell__rail {
     position: relative;
-    height: 4.85rem;
+    height: 5.15rem;
     margin: 0.25rem 0;
   }
 
@@ -720,7 +720,7 @@ const naSpanLabel = naSpan ? `${naSpan.start_year}–${naSpan.end_year}` : "1655
     top: 3.4rem;
     left: 0;
     right: 0;
-    height: 1.45rem;
+    height: 1.75rem;
     pointer-events: none;
   }
 
@@ -772,11 +772,11 @@ const naSpanLabel = naSpan ? `${naSpan.start_year}–${naSpan.end_year}` : "1655
   }
 
   .timeline-coverage-label--tier-1 {
-    top: 0.44rem;
+    top: 0.56rem;
   }
 
   .timeline-coverage-label--tier-2 {
-    top: 0.88rem;
+    top: 1.12rem;
   }
 
   .timeline-shell__rule {
