@@ -1,0 +1,113 @@
+# Packet 31 — Guadeloupe, Suriname & St Thomas (UKDA 852135 / IMLM) Resolution Dossiers
+# Evidence-backed Class D ship & person review against data/candidates/imlm/packet31_source_rows.json
+
+packet: packet31-guadeloupe-suriname-st-thomas-imlm
+rubric: docs/SHIP_RESOLUTION_RUBRIC.md
+authority_table: data/mapping/place_aliases.yml (v1.2.0)
+
+places_promoted:
+  - id: place_guadeloupe
+    canonical_name: Guadeloupe
+    region: Leeward Islands
+    geographic_precision: colony_or_island
+    coordinates: [-61.7064, 15.9985]
+    geometry_provenance: modern_generalized_navigation_reference
+    crespo_lugar_id: null
+    rationale: Basse-Terre / Guadeloupe colonial shipping reference for IMLM 1826 (1710), 1004 (1710), and 1034 (1707).
+
+  - id: place_suriname
+    canonical_name: Suriname
+    region: Dutch Guiana / South America
+    geographic_precision: colony_or_island
+    coordinates: [-55.1668, 5.8520]
+    geometry_provenance: modern_generalized_navigation_reference
+    crespo_lugar_id: null
+    rationale: Paramaribo / Suriname River colonial shipping reference for IMLM 1646 (1707) and 1593 (1709).
+
+  - id: place_st_thomas
+    canonical_name: St Thomas (Danish West Indies)
+    region: Danish West Indies
+    geographic_precision: colony_or_island
+    coordinates: [-64.9307, 18.3419]
+    geometry_provenance: modern_generalized_navigation_reference
+    crespo_lugar_id: null
+    rationale: Charlotte Amalie / St Thomas Danish West Indies colony reference for IMLM 1968 (1709).
+
+ship_rubric_summary:
+  pairwise_matches_against_existing_94_occurrences: 0
+  resolution_policy: All 6 IdShip records represent distinct single-occurrence vessels with 0 exact-name matches in reviewed_corpus.yml.
+
+candidates:
+  - candidate_id: occ_ship_imlm_1826
+    raw_name: St Martin de Nantes
+    source_record_id: sr_imlm_ship_1826
+    upstream_archive_reference: TNA HCA 32/72
+    voyage: Nantes River (place_nantes) -> Guadeloupe (place_guadeloupe), 1710-11
+    crew_count: 4
+    promoted_persons:
+      - id: person_giles_thomas_1710
+        raw_name: Giles Thomas
+        crew_id: 4534
+        rank_as_recorded: captain and commander
+        role: commander
+      - id: person_jean_pellerin_1710
+        raw_name: Jean Pellerin
+        crew_id: 4537
+        rank_as_recorded: master
+        role: master
+
+  - candidate_id: occ_ship_imlm_1004
+    raw_name: L'amiable Mary de Rochelle
+    source_record_id: sr_imlm_ship_1004
+    upstream_archive_reference: TNA HCA 32/50
+    voyage: Guadeloupe (place_guadeloupe) -> Rochelle (place_rochelle), 1710-10
+    crew_count: 3
+    promoted_persons: []
+    notes: Crew.csv records pilot, mate, and sailor only; no master/captain entity synthesized.
+
+  - candidate_id: occ_ship_imlm_1034
+    raw_name: Bien Aimee de Rochelle
+    source_record_id: sr_imlm_ship_1034
+    upstream_archive_reference: TNA HCA 32/52
+    voyage: Rochelle (place_rochelle) -> Guadeloupe (place_guadeloupe), 1707-11
+    crew_count: 2
+    promoted_persons:
+      - id: person_francois_gravenoit_1707
+        raw_name: Francois Gravenoit
+        crew_id: 2622
+        rank_as_recorded: master
+        role: master
+
+  - candidate_id: occ_ship_imlm_1646
+    raw_name: Lands Welfare d'Amsterdam
+    source_record_id: sr_imlm_ship_1646
+    upstream_archive_reference: TNA HCA 32/69
+    voyage: Suriname (place_suriname) -> Amsterdam (place_amsterdam), 1707-07
+    crew_count: 3
+    promoted_persons: []
+    notes: >-
+      Crew.csv rows 4138–4140 record rank 'boatswaine' (Andris Mulder, although CrewRelSkip notes
+      'Is Master') and 'crew'; per conservative Class D rank fidelity, kept as crew_occurrences
+      without promoting an inferred master entity.
+
+  - candidate_id: occ_ship_imlm_1593
+    raw_name: Jonathan d'Amsterdam
+    source_record_id: sr_imlm_ship_1593
+    upstream_archive_reference: TNA HCA 32/67
+    voyage: Surinam (place_suriname) -> Amsterdam (place_amsterdam), 1709-07
+    crew_count: 3
+    promoted_persons: []
+    notes: Crew.csv records first mate, boatsman, and boatswaine only; no master/captain entity synthesized.
+
+  - candidate_id: occ_ship_imlm_1968
+    raw_name: Post de St Thomas
+    source_record_id: sr_imlm_ship_1968
+    upstream_archive_reference: TNA HCA 32/78
+    voyage: St Thomas in the West Indies (place_st_thomas) -> Amsterdam (place_amsterdam), 1709-05
+    crew_count: 3
+    promoted_persons:
+      - id: person_nathanial_dupuy_1709
+        raw_name: Nathanial Dupuy
+        crew_id: 4852
+        rank_as_recorded: magister navis
+        role: master

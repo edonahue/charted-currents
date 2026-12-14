@@ -1528,6 +1528,63 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_guadeloupe_place_rochelle",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -61.7064,
+            15.9985
+          ],
+          [
+            -1.1511,
+            46.1603
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_guadeloupe_place_rochelle",
+        "origin_place_id": "place_guadeloupe",
+        "destination_place_id": "place_rochelle",
+        "origin_name": "Guadeloupe",
+        "destination_name": "La Rochelle",
+        "route_group_id": "route_group_place_guadeloupe_place_rochelle",
+        "constituent_vessel_ids": [
+          "ship_lamiable_mary_de_rochelle_1710"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_1004_1710"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1004_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1710
+        ],
+        "associated_record_year": 1710,
+        "temporal_extent": {
+          "start_year": 1710,
+          "end_year": 1710,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Guadeloupe and La Rochelle."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_havana_place_puerto_rico",
       "geometry": {
         "type": "LineString",
@@ -2294,6 +2351,66 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_nantes_place_guadeloupe",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.5536,
+            47.2184
+          ],
+          [
+            -61.7064,
+            15.9985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_nantes_place_guadeloupe",
+        "origin_place_id": "place_nantes",
+        "destination_place_id": "place_guadeloupe",
+        "origin_name": "Nantes",
+        "destination_name": "Guadeloupe",
+        "route_group_id": "route_group_place_nantes_place_guadeloupe",
+        "constituent_vessel_ids": [
+          "ship_st_martin_de_nantes_1710"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_giles_thomas_1710",
+          "person_jean_pellerin_1710"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1826_1710"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1826_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1710
+        ],
+        "associated_record_year": 1710,
+        "temporal_extent": {
+          "start_year": 1710,
+          "end_year": 1710,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Nantes and Guadeloupe."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_nantes_place_martinique",
       "geometry": {
         "type": "LineString",
@@ -2543,6 +2660,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Puerto Rico and Havana."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_rochelle_place_guadeloupe",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.1511,
+            46.1603
+          ],
+          [
+            -61.7064,
+            15.9985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_rochelle_place_guadeloupe",
+        "origin_place_id": "place_rochelle",
+        "destination_place_id": "place_guadeloupe",
+        "origin_name": "La Rochelle",
+        "destination_name": "Guadeloupe",
+        "route_group_id": "route_group_place_rochelle_place_guadeloupe",
+        "constituent_vessel_ids": [
+          "ship_bien_aimee_de_rochelle_1707"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_francois_gravenoit_1707"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1034_1707"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1034_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1707
+        ],
+        "associated_record_year": 1707,
+        "temporal_extent": {
+          "start_year": 1707,
+          "end_year": 1707,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between La Rochelle and Guadeloupe."
       }
     },
     {
@@ -2852,6 +3028,126 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Saint-Domingue (Hispaniola) and La Rochelle."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_st_thomas_place_amsterdam",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -64.9307,
+            18.3419
+          ],
+          [
+            4.9041,
+            52.3676
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_st_thomas_place_amsterdam",
+        "origin_place_id": "place_st_thomas",
+        "destination_place_id": "place_amsterdam",
+        "origin_name": "St Thomas (Danish West Indies)",
+        "destination_name": "Amsterdam",
+        "route_group_id": "route_group_place_st_thomas_place_amsterdam",
+        "constituent_vessel_ids": [
+          "ship_post_de_st_thomas_1709"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_nathanial_dupuy_1709"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1968_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1968_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1709
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between St Thomas (Danish West Indies) and Amsterdam."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_suriname_place_amsterdam",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -55.1668,
+            5.852
+          ],
+          [
+            4.9041,
+            52.3676
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_suriname_place_amsterdam",
+        "origin_place_id": "place_suriname",
+        "destination_place_id": "place_amsterdam",
+        "origin_name": "Suriname",
+        "destination_name": "Amsterdam",
+        "route_group_id": "route_group_place_suriname_place_amsterdam",
+        "constituent_vessel_ids": [
+          "ship_lands_welfare_damsterdam_1707",
+          "ship_jonathan_damsterdam_1709"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_1646_1707",
+          "route_imlm_1593_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1646_voyage",
+          "ast_1593_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 2,
+        "member_years": [
+          1707,
+          1709
+        ],
+        "associated_record_year": 1707,
+        "temporal_extent": {
+          "start_year": 1707,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Suriname and Amsterdam."
       }
     },
     {
@@ -4981,6 +5277,150 @@
         "src_crespo_dyncoopnet"
       ],
       "notes": "Documented Cádiz → Campeche voyage register in Flota a Nueva España de 1706 from AGI CONTRATACION, 1266, N.7 in Crespo 6629."
+    },
+    {
+      "id": "route_imlm_1826_1710",
+      "vessel_id": "ship_st_martin_de_nantes_1710",
+      "origin_place_id": "place_nantes",
+      "destination_place_id": "place_guadeloupe",
+      "date_display": "Associated with November 1710 capture record",
+      "associated_record_year": 1710,
+      "associated_record_year_end": null,
+      "associated_record_month": 11,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1826_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Nantes → Guadeloupe voyage relationship from IMLM 1826; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1004_1710",
+      "vessel_id": "ship_lamiable_mary_de_rochelle_1710",
+      "origin_place_id": "place_guadeloupe",
+      "destination_place_id": "place_rochelle",
+      "date_display": "Associated with October 1710 capture record",
+      "associated_record_year": 1710,
+      "associated_record_year_end": null,
+      "associated_record_month": 10,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1004_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Guadeloupe → La Rochelle voyage relationship from IMLM 1004; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1034_1707",
+      "vessel_id": "ship_bien_aimee_de_rochelle_1707",
+      "origin_place_id": "place_rochelle",
+      "destination_place_id": "place_guadeloupe",
+      "date_display": "Associated with November 1707 capture record",
+      "associated_record_year": 1707,
+      "associated_record_year_end": null,
+      "associated_record_month": 11,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1034_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented La Rochelle → Guadeloupe voyage relationship from IMLM 1034; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1646_1707",
+      "vessel_id": "ship_lands_welfare_damsterdam_1707",
+      "origin_place_id": "place_suriname",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "Associated with July 1707 capture record",
+      "associated_record_year": 1707,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1646_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Suriname → Amsterdam voyage relationship from IMLM 1646; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1593_1709",
+      "vessel_id": "ship_jonathan_damsterdam_1709",
+      "origin_place_id": "place_suriname",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "Associated with July 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1593_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Suriname → Amsterdam voyage relationship from IMLM 1593; rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1968_1709",
+      "vessel_id": "ship_post_de_st_thomas_1709",
+      "origin_place_id": "place_st_thomas",
+      "destination_place_id": "place_amsterdam",
+      "date_display": "Associated with May 1709 capture record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 5,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1968_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented St Thomas → Amsterdam voyage relationship from IMLM 1968; rendered line is schematic."
     }
   ]
 }

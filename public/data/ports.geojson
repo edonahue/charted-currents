@@ -1447,6 +1447,117 @@
         ],
         "notes": "Norman Atlantic port of Le Havre (recorded as Havre de Grace), departure port and owner residence for Parfait (August 1708, Havre de Grace → Martinicoe) in UKDA 852135 (IdShip 1970, TNA HCA 32/78)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_guadeloupe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.7064,
+          15.9985
+        ]
+      },
+      "properties": {
+        "id": "place_guadeloupe",
+        "canonical_name": "Guadeloupe",
+        "raw_source_name": "Guadeloupe",
+        "endonym": "Guadeloupe",
+        "attestations": [
+          {
+            "raw_name": "Guadeloupe",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_1826",
+            "normalized_search_key": "guadeloupe"
+          }
+        ],
+        "region": "Leeward Islands",
+        "geographic_precision": "colony_or_island",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_1826_voyage",
+          "ast_1004_voyage",
+          "ast_1034_voyage"
+        ],
+        "notes": "French Antilles island of Guadeloupe (Basse-Terre navigation reference), documented across St Martin de Nantes (1710, IdShip 1826), L'amiable Mary de Rochelle (1710, IdShip 1004), and Bien Aimee de Rochelle (1707, IdShip 1034) in UKDA 852135."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_suriname",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.1668,
+          5.852
+        ]
+      },
+      "properties": {
+        "id": "place_suriname",
+        "canonical_name": "Suriname",
+        "raw_source_name": "Suriname",
+        "endonym": "Suriname",
+        "attestations": [
+          {
+            "raw_name": "Suriname",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_1646",
+            "normalized_search_key": "suriname"
+          }
+        ],
+        "region": "Dutch Guiana / South America",
+        "geographic_precision": "colony_or_island",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_1646_voyage",
+          "ast_1593_voyage"
+        ],
+        "notes": "Dutch plantation colony of Suriname (Paramaribo navigation reference), documented departure colony for Lands Welfare d'Amsterdam (1707, IdShip 1646) and Jonathan d'Amsterdam (1709, IdShip 1593) in UKDA 852135."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_st_thomas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9307,
+          18.3419
+        ]
+      },
+      "properties": {
+        "id": "place_st_thomas",
+        "canonical_name": "St Thomas (Danish West Indies)",
+        "raw_source_name": "St Thomas in the West Indies",
+        "endonym": "Sankt Thomas",
+        "attestations": [
+          {
+            "raw_name": "St Thomas in the West Indies",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_imlm_ship_1968",
+            "normalized_search_key": "st thomas in the west indies"
+          }
+        ],
+        "region": "Danish West Indies",
+        "geographic_precision": "colony_or_island",
+        "geometry_provenance": "modern_generalized_navigation_reference",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_1968_voyage"
+        ],
+        "notes": "Danish West Indies port and colony of St Thomas (Charlotte Amalie navigation reference), departure and owner residence for Post de St Thomas (May 1709, IdShip 1968, TNA HCA 32/78) in UKDA 852135."
+      }
     }
   ]
 }

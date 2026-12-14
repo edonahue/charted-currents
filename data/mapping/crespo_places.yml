@@ -383,3 +383,30 @@ mappings:
     geographic_precision: "colony_or_island"
     rationale: "No reviewed Crespo LUGARES resolution established for Channel Island Guernsey."
     editorial_review: "accepted_by_external_review"
+
+  - canonical_place_id: "place_guadeloupe"
+    canonical_name: "Guadeloupe"
+    status: "unmapped"
+    crespo_lugar_id: null
+    crespo_source_label: null
+    geographic_precision: "colony_or_island"
+    rationale: "No reviewed Crespo LUGARES resolution established for French Antilles colony Guadeloupe (candidate LUGARES ID 414 'Guadalupe' deferred for future Crespo audit)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_suriname"
+    canonical_name: "Suriname"
+    status: "unmapped"
+    crespo_lugar_id: null
+    crespo_source_label: null
+    geographic_precision: "colony_or_island"
+    rationale: "No reviewed Crespo LUGARES resolution established for Dutch Guiana colony Suriname (candidate LUGARES ID 910 'Surinam' deferred for future Crespo audit)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_st_thomas"
+    canonical_name: "St Thomas (Danish West Indies)"
+    status: "unmapped"
+    crespo_lugar_id: null
+    crespo_source_label: null
+    geographic_precision: "colony_or_island"
+    rationale: "No reviewed Crespo LUGARES resolution established for Danish West Indies colony St Thomas (candidate LUGARES IDs 820 'Saint Thomas', 901 'St. Thomas', and 1754 'Puerto de St. Thomas (Islas Virgenes)' deferred for future Crespo audit)."
+    editorial_review: "pending_external_review"

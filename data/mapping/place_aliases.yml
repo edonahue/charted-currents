@@ -7,7 +7,7 @@
 # - Records explicit homonym exclusions so ambiguous or foreign-empire toponyms are never silently merged.
 # - Source-native IDs (e.g. Crespo LUGARES IDs) take precedence over string aliases when present.
 
-version: "1.1.0"
+version: "1.2.0"
 review_status: "reviewed_for_publication"
 
 places:
@@ -348,6 +348,7 @@ places:
     crespo_lugar_id: 654
     aliases:
       - "Nantes"
+      - "Nantes River"
     explicit_exclusions: []
 
   - canonical_place_id: "place_port_mahon"
@@ -438,4 +439,37 @@ places:
     crespo_lugar_id: null
     aliases:
       - "Guernsey"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_guadeloupe"
+    canonical_name: "Guadeloupe"
+    geographic_precision: "colony_or_island"
+    polity_context: "french_atlantic"
+    crespo_lugar_id: null
+    aliases:
+      - "Guadeloupe"
+      - "Guadaloupe"
+      - "Isle of Guadeloupe"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_suriname"
+    canonical_name: "Suriname"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "Suriname"
+      - "Surinam"
+      - "Suriname River"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_st_thomas"
+    canonical_name: "St Thomas (Danish West Indies)"
+    geographic_precision: "colony_or_island"
+    crespo_lugar_id: null
+    aliases:
+      - "St Thomas"
+      - "St Thomas in the West Indies"
+      - "St. Thomas"
+      - "Saint Thomas"
+      - "St Thomas in America"
     explicit_exclusions: []

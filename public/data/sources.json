@@ -4630,6 +4630,204 @@
       "upstream_archive_source_id": "src_pares_agi",
       "upstream_archive_reference": "AGI CONTRATACION, 1266, N.7",
       "source_citation": "A.G.I.: CONTRATACION, 1266, N.7"
+    },
+    {
+      "id": "sr_imlm_ship_1826",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1826",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/72"
+    },
+    {
+      "id": "sr_imlm_crew_4534",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4534",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1826"
+    },
+    {
+      "id": "sr_imlm_crew_4535",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4535",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1826"
+    },
+    {
+      "id": "sr_imlm_crew_4536",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4536",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1826"
+    },
+    {
+      "id": "sr_imlm_crew_4537",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4537",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1826"
+    },
+    {
+      "id": "sr_imlm_ship_1004",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1004",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/50"
+    },
+    {
+      "id": "sr_imlm_crew_2549",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2549",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1004"
+    },
+    {
+      "id": "sr_imlm_crew_2550",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2550",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1004"
+    },
+    {
+      "id": "sr_imlm_crew_2551",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2551",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1004"
+    },
+    {
+      "id": "sr_imlm_ship_1034",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1034",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/52"
+    },
+    {
+      "id": "sr_imlm_crew_2622",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2622",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1034"
+    },
+    {
+      "id": "sr_imlm_crew_2623",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2623",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1034"
+    },
+    {
+      "id": "sr_imlm_ship_1646",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1646",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/69"
+    },
+    {
+      "id": "sr_imlm_crew_4138",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4138",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1646"
+    },
+    {
+      "id": "sr_imlm_crew_4139",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4139",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1646"
+    },
+    {
+      "id": "sr_imlm_crew_4140",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4140",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1646"
+    },
+    {
+      "id": "sr_imlm_ship_1593",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1593",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/67"
+    },
+    {
+      "id": "sr_imlm_crew_4019",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4019",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1593"
+    },
+    {
+      "id": "sr_imlm_crew_4020",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4020",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1593"
+    },
+    {
+      "id": "sr_imlm_crew_4021",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4021",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1593"
+    },
+    {
+      "id": "sr_imlm_ship_1968",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1968",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_4852",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4852",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1968"
+    },
+    {
+      "id": "sr_imlm_crew_4853",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4853",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1968"
+    },
+    {
+      "id": "sr_imlm_crew_4854",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4854",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1968"
     }
   ],
   "assertions": [
@@ -22679,6 +22877,341 @@
       "source_record_id": "sr_crespo_navio_6629",
       "field": "fuente_citation",
       "raw_value": "A.G.I.: CONTRATACION, 1266, N.7",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1826_name",
+      "source_record_id": "sr_imlm_ship_1826",
+      "field": "ship_name",
+      "raw_value": "St Martin de Nantes",
+      "normalized_search_key": "st martin de nantes",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1826_voyage",
+      "source_record_id": "sr_imlm_ship_1826",
+      "field": "voyage_endpoints",
+      "raw_value": "Nantes River to Guadeloupe",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_1826_capture",
+      "source_record_id": "sr_imlm_ship_1826",
+      "field": "capture_date_and_location",
+      "raw_value": "Guernsey (1710-11)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1826_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1826",
+      "field": "upstream_archive_reference",
+      "raw_value": "TNA HCA 32/72",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1826_owner",
+      "source_record_id": "sr_imlm_ship_1826",
+      "field": "owner_residence",
+      "raw_value": "Nantes",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4534",
+      "source_record_id": "sr_imlm_crew_4534",
+      "field": "crew_deposition",
+      "raw_value": "Giles Thomas (captain and commander)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4535",
+      "source_record_id": "sr_imlm_crew_4535",
+      "field": "crew_deposition",
+      "raw_value": "Elie Sallomon (chiurgueon)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4536",
+      "source_record_id": "sr_imlm_crew_4536",
+      "field": "crew_deposition",
+      "raw_value": "Rene Joubert (second captain)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4537",
+      "source_record_id": "sr_imlm_crew_4537",
+      "field": "crew_deposition",
+      "raw_value": "Jean Pellerin (master)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1004_name",
+      "source_record_id": "sr_imlm_ship_1004",
+      "field": "ship_name",
+      "raw_value": "L'amiable Mary de Rochelle",
+      "normalized_search_key": "l amiable mary de rochelle",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1004_voyage",
+      "source_record_id": "sr_imlm_ship_1004",
+      "field": "voyage_endpoints",
+      "raw_value": "Guadeloupe to Rochelle",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_1004_capture",
+      "source_record_id": "sr_imlm_ship_1004",
+      "field": "capture_date_and_location",
+      "raw_value": "Guernsey (1710-10)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1004_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1004",
+      "field": "upstream_archive_reference",
+      "raw_value": "TNA HCA 32/50",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1004_owner",
+      "source_record_id": "sr_imlm_ship_1004",
+      "field": "owner_residence",
+      "raw_value": "Rochelle",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_2549",
+      "source_record_id": "sr_imlm_crew_2549",
+      "field": "crew_deposition",
+      "raw_value": "Pierre Bouroux (pilot)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_2550",
+      "source_record_id": "sr_imlm_crew_2550",
+      "field": "crew_deposition",
+      "raw_value": "Jacques Guillar (mate)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_2551",
+      "source_record_id": "sr_imlm_crew_2551",
+      "field": "crew_deposition",
+      "raw_value": "Jean Pinandeau (sailor)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1034_name",
+      "source_record_id": "sr_imlm_ship_1034",
+      "field": "ship_name",
+      "raw_value": "Bien Aimee de Rochelle",
+      "normalized_search_key": "bien aimee de rochelle",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1034_voyage",
+      "source_record_id": "sr_imlm_ship_1034",
+      "field": "voyage_endpoints",
+      "raw_value": "Rochelle to Guadeloupe",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_1034_capture",
+      "source_record_id": "sr_imlm_ship_1034",
+      "field": "capture_date_and_location",
+      "raw_value": "1707-11",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1034_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1034",
+      "field": "upstream_archive_reference",
+      "raw_value": "TNA HCA 32/52",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1034_owner",
+      "source_record_id": "sr_imlm_ship_1034",
+      "field": "owner_residence",
+      "raw_value": "Rochelle",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_2622",
+      "source_record_id": "sr_imlm_crew_2622",
+      "field": "crew_deposition",
+      "raw_value": "Francois Gravenoit (master)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_2623",
+      "source_record_id": "sr_imlm_crew_2623",
+      "field": "crew_deposition",
+      "raw_value": "Peter Elie Montlion (second captain)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1646_name",
+      "source_record_id": "sr_imlm_ship_1646",
+      "field": "ship_name",
+      "raw_value": "Lands Welfare d'Amsterdam",
+      "normalized_search_key": "lands welfare d amsterdam",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1646_voyage",
+      "source_record_id": "sr_imlm_ship_1646",
+      "field": "voyage_endpoints",
+      "raw_value": "Suriname to Amsterdam",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_1646_capture",
+      "source_record_id": "sr_imlm_ship_1646",
+      "field": "capture_date_and_location",
+      "raw_value": "Harwich, Essex (1707-07)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1646_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1646",
+      "field": "upstream_archive_reference",
+      "raw_value": "TNA HCA 32/69",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1646_owner",
+      "source_record_id": "sr_imlm_ship_1646",
+      "field": "owner_residence",
+      "raw_value": "Amsterdam",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4138",
+      "source_record_id": "sr_imlm_crew_4138",
+      "field": "crew_deposition",
+      "raw_value": "Andris Mulder (boatswaine)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4139",
+      "source_record_id": "sr_imlm_crew_4139",
+      "field": "crew_deposition",
+      "raw_value": "Isaak Isaaks (crew)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4140",
+      "source_record_id": "sr_imlm_crew_4140",
+      "field": "crew_deposition",
+      "raw_value": "Hendirch Jans (crew)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1593_name",
+      "source_record_id": "sr_imlm_ship_1593",
+      "field": "ship_name",
+      "raw_value": "Jonathan d'Amsterdam",
+      "normalized_search_key": "jonathan d amsterdam",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1593_voyage",
+      "source_record_id": "sr_imlm_ship_1593",
+      "field": "voyage_endpoints",
+      "raw_value": "Surinam to Amsterdam",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_1593_capture",
+      "source_record_id": "sr_imlm_ship_1593",
+      "field": "capture_date_and_location",
+      "raw_value": "Harwich, Essex (1709-07)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1593_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1593",
+      "field": "upstream_archive_reference",
+      "raw_value": "TNA HCA 32/67",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4019",
+      "source_record_id": "sr_imlm_crew_4019",
+      "field": "crew_deposition",
+      "raw_value": "Stephan van Feut (first mate)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4020",
+      "source_record_id": "sr_imlm_crew_4020",
+      "field": "crew_deposition",
+      "raw_value": "Willem de Wilde (boatsman)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4021",
+      "source_record_id": "sr_imlm_crew_4021",
+      "field": "crew_deposition",
+      "raw_value": "Andrew Lowersen (boatswaine)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1968_name",
+      "source_record_id": "sr_imlm_ship_1968",
+      "field": "ship_name",
+      "raw_value": "Post de St Thomas",
+      "normalized_search_key": "post de st thomas",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1968_voyage",
+      "source_record_id": "sr_imlm_ship_1968",
+      "field": "voyage_endpoints",
+      "raw_value": "St Thomas in the West Indies to Amsterdam",
+      "risk_class": "B"
+    },
+    {
+      "id": "ast_1968_capture",
+      "source_record_id": "sr_imlm_ship_1968",
+      "field": "capture_date_and_location",
+      "raw_value": "Plymouth, Devon (1709-05)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1968_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1968",
+      "field": "upstream_archive_reference",
+      "raw_value": "TNA HCA 32/78",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_1968_owner",
+      "source_record_id": "sr_imlm_ship_1968",
+      "field": "owner_residence",
+      "raw_value": "St Thomas",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4852",
+      "source_record_id": "sr_imlm_crew_4852",
+      "field": "crew_deposition",
+      "raw_value": "Nathanial Dupuy (magister navis)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4853",
+      "source_record_id": "sr_imlm_crew_4853",
+      "field": "crew_deposition",
+      "raw_value": "Albert Miller (nauta)",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crew_4854",
+      "source_record_id": "sr_imlm_crew_4854",
+      "field": "crew_deposition",
+      "raw_value": "Thomas Landdey (boatswain)",
       "risk_class": "A"
     }
   ]

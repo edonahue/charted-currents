@@ -11,6 +11,7 @@ and emits a deterministic, workstation-path-free derived fixture at
 data/candidates/imlm/source_rows.json.
 """
 
+import argparse
 import collections
 import csv
 import json
@@ -107,8 +108,12 @@ def extract_rows(
 
 
 def main() -> int:
-    rows = extract_rows()
-    print(f"Extracted {len(rows)} IMLM UKDA 852135 ship rows to {DEFAULT_OUTPUT_PATH}")
+    parser = argparse.ArgumentParser(description="Extract pinned IMLM UKDA 852135 Ship & Crew rows.")
+    parser.add_argument("--selection", default=DEFAULT_SELECTION_PATH, help="Path to extraction selection JSON")
+    parser.add_argument("--output", default=DEFAULT_OUTPUT_PATH, help="Output source_rows JSON path")
+    args = parser.parse_args()
+    rows = extract_rows(selection_path=args.selection, output_path=args.output)
+    print(f"Extracted {len(rows)} IMLM UKDA 852135 ship rows to {args.output}")
     return 0
 
 
