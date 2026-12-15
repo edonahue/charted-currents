@@ -617,3 +617,30 @@ mappings:
     geographic_precision: "port_city"
     rationale: "Direct reviewed toponym resolution: canonical 'Rotterdam' ↔ Crespo 'Rotterdam' LUGARES 809 (5 integer-year 1650–1730 TODOSNAVIOS baseline records: 3 origin, 2 destination; 0 both, 0 enslaved), connecting Happy Return (1687/1688) Channel/Atlantic circuits (7596, 7599, 2523) and UKDA 852135 North Sea prize examinations."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_hamburg"
+    canonical_name: "Hamburg"
+    status: "mapped"
+    crespo_lugar_id: 431
+    crespo_source_label: "Hamburgo"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Hamburg' ↔ Crespo 'Hamburgo' LUGARES 431 (6 integer-year 1650–1730 TODOSNAVIOS baseline records: 3 origin, 3 destination; 0 both, 0 enslaved), linking Elbe-Cádiz-Amsterdam circuits (7, 7172, 11, 7583, 44, 62) and UKDA 852135 North Sea/Atlantic prize cases (1192, 1662)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_jersey"
+    canonical_name: "Jersey"
+    status: "mapped"
+    crespo_lugar_id: 489
+    crespo_source_label: "Jersey"
+    geographic_precision: "island_port"
+    rationale: "Direct reviewed toponym resolution: canonical 'Jersey' ↔ Crespo 'Jersey' LUGARES 489 (6 integer-year 1650–1730 TODOSNAVIOS baseline records: 6 origin, 0 destination; 0 both, 0 enslaved), anchoring Channel Islands trade to Southampton (2002, 2004, 2007)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_santiago_de_cuba"
+    canonical_name: "Santiago de Cuba"
+    status: "mapped"
+    crespo_lugar_id: 855
+    crespo_source_label: "Santiago de Cuba"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Santiago de Cuba' ↔ Crespo 'Santiago de Cuba' LUGARES 855 (4 integer-year 1650–1730 TODOSNAVIOS baseline records: 1 origin, 3 destination; 0 both, 0 enslaved), connecting Flota de 1662 (6311) and Canarias–Cuba contraband circuits (7617, 7618)."
+    editorial_review: "pending_external_review"

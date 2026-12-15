@@ -605,6 +605,80 @@ for (const rotEdgeId of [
   }
 }
 
+// 7q. Packet 47 Hamburg (Elbe), Jersey & Santiago de Cuba open-water coastal clearances
+for (const edgeId of [
+  "display_edge_place_amsterdam_place_hamburg",
+  "display_edge_place_hamburg_place_malaga",
+  "display_edge_place_cadiz_place_hamburg",
+  "display_edge_place_hamburg_place_amsterdam",
+  "display_edge_place_boston_place_hamburg",
+  "display_edge_place_bordeaux_place_hamburg",
+  "display_edge_place_jersey_place_southampton",
+  "display_edge_place_canarias_place_santiago_de_cuba",
+  "display_edge_place_santiago_de_cuba_place_canarias",
+  "display_edge_place_cadiz_place_santiago_de_cuba",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 47 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+for (const hamEdgeId of [
+  "display_edge_place_amsterdam_place_hamburg",
+  "display_edge_place_hamburg_place_malaga",
+  "display_edge_place_cadiz_place_hamburg",
+  "display_edge_place_hamburg_place_amsterdam",
+  "display_edge_place_boston_place_hamburg",
+  "display_edge_place_bordeaux_place_hamburg",
+]) {
+  const coords = byId.get(hamEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [8.60, 53.30, 9.85, 53.54]),
+      `${hamEdgeId} segment ${i} crosses Altes Land / Niedersachsen mainland south of Elbe`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [8.60, 53.54, 9.25, 53.78]),
+      `${hamEdgeId} segment ${i} crosses Hadeln / Kehdingen south bank of Lower Elbe`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [6.80, 53.30, 8.55, 53.68]),
+      `${hamEdgeId} segment ${i} crosses East Frisian coast`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [8.95, 53.92, 10.20, 54.40]),
+      `${hamEdgeId} segment ${i} crosses Dithmarschen / Schleswig-Holstein north of Elbe`,
+    );
+  }
+}
+const jerSo = byId.get("display_edge_place_jersey_place_southampton").geometry.coordinates;
+for (let i = 0; i < jerSo.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(jerSo[i], jerSo[i + 1], [-2.23, 49.19, -2.02, 49.26]),
+    `display_edge_place_jersey_place_southampton segment ${i} crosses Jersey interior`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(jerSo[i], jerSo[i + 1], [-1.95, 49.15, -1.20, 49.72]),
+    `display_edge_place_jersey_place_southampton segment ${i} crosses Cotentin Peninsula`,
+  );
+}
+for (const scEdgeId of [
+  "display_edge_place_canarias_place_santiago_de_cuba",
+  "display_edge_place_santiago_de_cuba_place_canarias",
+  "display_edge_place_cadiz_place_santiago_de_cuba",
+]) {
+  const coords = byId.get(scEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-76.80, 20.08, -74.25, 21.10]),
+      `${scEdgeId} segment ${i} crosses Eastern Cuba interior north of Santiago bay`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-75.55, 19.95, -74.25, 21.10]),
+      `${scEdgeId} segment ${i} crosses Guantánamo / Cabo Maisí peninsula`,
+    );
+  }
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

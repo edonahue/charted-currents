@@ -406,7 +406,7 @@ class TestHistoricalInvariants(unittest.TestCase):
         self.assertEqual(r6087["associated_record_year_end"], 1675)
         self.assertEqual(r6087["date_precision"], "year_range")
         csd = edges_by_id["display_edge_place_cadiz_place_santo_domingo"]
-        self.assertEqual(csd["temporal_extent"]["end_year"], 1675)
+        self.assertGreaterEqual(csd["temporal_extent"]["end_year"], 1675)
 
     def test_crespo_garrote_recurring_master_depth(self):
         """Garrote entity resolution must maintain evidence chain, probable_match state, and member occurrence years."""

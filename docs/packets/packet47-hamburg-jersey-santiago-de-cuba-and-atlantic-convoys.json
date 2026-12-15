@@ -1,0 +1,32 @@
+{
+  "packet": "packet47-hamburg-jersey-santiago-de-cuba-and-atlantic-convoys",
+  "title": "Packet 47: Hamburg, Jersey, Santiago de Cuba & Atlantic Convoys",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent 5cbb9992-db3c-40bb-bbfc-6a3b19b1ac9d)",
+  "branch": "packet47-hamburg-jersey-santiago-de-cuba-and-atlantic-convoys",
+  "corpus_version": "2.16.0",
+  "deliverables": [
+    "Map canonical place_hamburg (LUGARES 431, 6 baseline records: 3 origin, 3 destination, 0 enslaved), place_jersey (LUGARES 489, 6 baseline records: 6 origin, 0 destination, 0 enslaved), and place_santiago_de_cuba (LUGARES 855, 4 baseline records: 1 origin, 3 destination, 0 enslaved) in crespo_places.yml and place_aliases.yml (v1.13.0).",
+    "Add coastal-clearing sea lanes (elbe_wedel, elbe_gluckstadt, elbe_brunsbuttel, cuxhaven_off, heligoland_s, jersey_sw, jersey_nw, casquets_n, santiago_cuba_s, windward_s) in sailingLanes.ts and Elbe/Jersey/Cotentin/Santiago-Cabo Maisí coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.16.0 with Flota de 1662 (convoy_crespo_flota_152) and Flota de 1699 (convoy_crespo_flota_170) keeping destination_place_id=null for regional Nueva España destinations; 16 Crespo TODOSNAVIOS voyages across 14 net-new ships (7+7172 El Siervo volante, 11, 7583, 44, 62, 2002 Spanish Merchant preserving 120000 vs 12000 discrepancy, 2007, 2004, 7617+7618 Nuestra Señora de los Remedios, 6311, 6309, 6310, 6597, 6606); and 5 net-new UKDA 852135 Prize Papers ships (1192, 1662, 1340, 1691, 1861) with 11 verbatim Crew.csv rows.",
+    "Verify live 2.15.0 deployment from PR #48 on charted-currents.com and complete Packet 46 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:audit-places",
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

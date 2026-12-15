@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(67)"),
-      `Locator browser shows current published places count of 67 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(70)"),
+      `Locator browser shows current published places count of 70 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 9, `Timeline renders 9 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 51, `Timeline renders 51 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 57, `Timeline renders 57 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape
@@ -3023,7 +3023,7 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 350));
     const ctVal = convoyTabCheck?.result?.value;
-    assert(ctVal?.countText === "26 convoys" && ctVal?.visibleConvoys === 26 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 26 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+    assert(ctVal?.countText === "28 convoys" && ctVal?.visibleConvoys === 28 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 28 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
 
     const convoySelectedFromLocator = await send("Runtime.evaluate", {
       expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
@@ -4047,7 +4047,64 @@ async function runReviewSuite() {
       `Packet 46 St Francis (1705) renders Rotterdam -> St Maloe, Job Vanderwarter & 2 Crew.csv rows (got ${JSON.stringify(stfv)})`
     );
 
-    // 45. Runtime Exceptions check
+    // 45. Packet 47 Hamburg, Jersey, Santiago de Cuba & Atlantic Convoys Checks
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_152" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p47Fl152 = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", cmd: document.querySelector("[data-convoy-commander]")?.textContent?.trim() || "", vessels: document.querySelectorAll("[data-convoy-vessels-list] .inspector-rel-row").length })`,
+      returnByValue: true,
+    });
+    const fl152v = p47Fl152?.result?.value;
+    assert(
+      fl152v?.title === "Flota de 1662" && fl152v?.cmd?.includes("Nicolás Fernández de Córdoba") && fl152v?.vessels === 3,
+      `Packet 47 Flota de 1662 renders Nicolás Fernández de Córdoba & 3 vessels (got ${JSON.stringify(fl152v)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_el_siervo_volante_1713" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p47Sv = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", badge: document.querySelector("[data-inspector-badge]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "" })`,
+      returnByValue: true,
+    });
+    const svv = p47Sv?.result?.value;
+    assert(
+      svv?.title?.includes("El Siervo volante (1713)") && svv?.badge === "Probable Match" && svv?.voyage?.includes("Hamburg") && svv?.voyage?.includes("Málaga"),
+      `Packet 47 El Siervo volante (1713) renders Probable Match Amsterdam -> Hamburg -> Málaga (got ${JSON.stringify(svv)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_crespo_2002" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p47Sm = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", goodsText: document.querySelector("[data-ship-goods-badges]")?.textContent?.trim() || "" })`,
+      returnByValue: true,
+    });
+    const smv = p47Sm?.result?.value;
+    assert(
+      smv?.title?.includes("Spanish Merchant (1702)") && smv?.voyage?.includes("Jersey") && smv?.voyage?.includes("Southampton") && smv?.goodsText?.includes("12,000 Unidad"),
+      `Packet 47 Spanish Merchant (1702) renders Jersey -> Southampton & itemized Castañas (got ${JSON.stringify(smv)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_1192" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p47Fr = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", master: document.querySelector("[data-ship-master]")?.textContent?.trim() || "", crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length })`,
+      returnByValue: true,
+    });
+    const frv = p47Fr?.result?.value;
+    assert(
+      frv?.title?.includes("Freindship of Boston (1702)") && frv?.voyage?.includes("Boston") && frv?.voyage?.includes("Hamburgh") && frv?.master?.includes("Jacob Barry") && frv?.crewRows === 2,
+      `Packet 47 Freindship of Boston (1702) renders Boston -> Hamburgh, Jacob Barry & 2 Crew.csv rows (got ${JSON.stringify(frv)})`
+    );
+
+    // 46. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();
