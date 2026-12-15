@@ -360,6 +360,40 @@ for (let i = 0; i < ssCadiz.length - 1; i++) {
   );
 }
 
+// 7m. Packet 43 Canarias, Cumaná, Trinidad & Boston-London open-water clearances
+for (const edgeId of [
+  "display_edge_place_canarias_place_bristol",
+  "display_edge_place_san_sebastian_place_canarias",
+  "display_edge_place_cadiz_place_cumana",
+  "display_edge_place_cadiz_place_trinidad",
+  "display_edge_place_boston_place_london",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 43 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+const canBristol = byId.get("display_edge_place_canarias_place_bristol").geometry.coordinates;
+for (let i = 0; i < canBristol.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(canBristol[i], canBristol[i + 1], [-8.80, 38.00, -1.80, 43.00]),
+    `display_edge_place_canarias_place_bristol segment ${i} crosses Iberian Peninsula interior`,
+  );
+}
+const cadCumana = byId.get("display_edge_place_cadiz_place_cumana").geometry.coordinates;
+for (let i = 0; i < cadCumana.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(cadCumana[i], cadCumana[i + 1], [-70.50, 7.50, -64.50, 10.10]),
+    `display_edge_place_cadiz_place_cumana segment ${i} crosses Venezuelan interior`,
+  );
+}
+const cadTrinidad = byId.get("display_edge_place_cadiz_place_trinidad").geometry.coordinates;
+for (let i = 0; i < cadTrinidad.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(cadTrinidad[i], cadTrinidad[i + 1], [-61.60, 10.68, -60.95, 10.81]),
+    `display_edge_place_cadiz_place_trinidad segment ${i} crosses Northern Range of Trinidad`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

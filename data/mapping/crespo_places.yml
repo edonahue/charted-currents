@@ -509,3 +509,30 @@ mappings:
     geographic_precision: "port_city"
     rationale: "Direct reviewed toponym resolution: canonical 'San Sebastián' ↔ Crespo 'San Sebastián' LUGARES 841 (20 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 11 origin, 9 destination) and Guipúzcoan Basque port for Dilligence (1540) and UKDA 852135 flagship/warship Nostra Senora de Porta Celi (1909)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_canarias"
+    canonical_name: "Canary Islands"
+    status: "mapped"
+    crespo_lugar_id: 204
+    crespo_source_label: "Canarias"
+    geographic_precision: "colony_or_island"
+    rationale: "Direct reviewed toponym resolution: canonical 'Canary Islands' ↔ Crespo 'Canarias' LUGARES 204 (48 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 25 origin, 23 destination), linking San Sebastián–Canarias (5882) and Canarias–Bristol (2008, 2012) registers."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_cumana"
+    canonical_name: "Cumaná"
+    status: "mapped"
+    crespo_lugar_id: 280
+    crespo_source_label: "Cumaná"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Cumaná' ↔ Crespo 'Cumaná' LUGARES 280 (12 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 3 origin, 9 destination) on the eastern Tierra Firme / Venezuelan coast."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_trinidad"
+    canonical_name: "Trinidad"
+    status: "mapped"
+    crespo_lugar_id: 951
+    crespo_source_label: "Trinidad"
+    geographic_precision: "colony_or_island"
+    rationale: "Direct reviewed toponym resolution: canonical 'Trinidad' ↔ Crespo 'Trinidad' LUGARES 951 (10 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 2 origin, 8 destination), anchoring eastern Caribbean convoy dispatches from Cádiz (6344, 6113, 6545)."
+    editorial_review: "pending_external_review"

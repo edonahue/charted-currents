@@ -109,8 +109,12 @@
         "region": "England",
         "geographic_precision": "port_city",
         "geometry_provenance": "modern_navigation_reference_coordinate",
-        "commodity_facets": [],
-        "commodity_year_tokens": [],
+        "commodity_facets": [
+          "copper"
+        ],
+        "commodity_year_tokens": [
+          "copper:1716"
+        ],
         "source_assertion_ids": [
           "ast_2155_voyage",
           "ast_2144_voyage",
@@ -1970,6 +1974,121 @@
           "ast_1909_voyage"
         ],
         "notes": "Guipúzcoan Basque port mapped to Crespo LUGARES ID 841 ('San Sebastián'; 20 integer-year 1650–1730 Crespo baseline records, 11 origin and 9 destination); endpoint of Walvish Vanger (4372, 1658), Dilligence (1540, 1730), and Nostra Senora de Porta Celi (IMLM 1909, 1704)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_canarias",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.43,
+          28.12
+        ]
+      },
+      "properties": {
+        "id": "place_canarias",
+        "canonical_name": "Canary Islands",
+        "raw_source_name": "Canarias",
+        "endonym": "Canarias",
+        "attestations": [
+          {
+            "raw_name": "Canarias",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_2012",
+            "normalized_search_key": "canarias"
+          }
+        ],
+        "region": "Eastern Atlantic",
+        "geographic_precision": "colony_or_island",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [
+          "copper"
+        ],
+        "commodity_year_tokens": [
+          "copper:1716"
+        ],
+        "source_assertion_ids": [
+          "ast_crespo_2012_dep",
+          "ast_crespo_5882_arr"
+        ],
+        "notes": "Canary Islands archipelago mapped to Crespo LUGARES ID 204 ('Canarias'; 48 integer-year 1650–1730 Crespo baseline records, 25 origin and 23 destination); staging hub between Europe/Basque ports (5882, 1660) and Bristol (2008, 2012)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_cumana",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.1833,
+          10.45
+        ]
+      },
+      "properties": {
+        "id": "place_cumana",
+        "canonical_name": "Cumaná",
+        "raw_source_name": "Cumaná",
+        "endonym": "Cumaná",
+        "attestations": [
+          {
+            "raw_name": "Cumaná",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_6328",
+            "normalized_search_key": "cumana"
+          }
+        ],
+        "region": "Tierra Firme",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_6328_arr",
+          "ast_crespo_6125_arr"
+        ],
+        "notes": "Eastern Venezuelan port mapped to Crespo LUGARES ID 280 ('Cumaná'; 12 integer-year 1650–1730 Crespo baseline records, 3 origin and 9 destination); endpoint of Cádiz convoy registers San Nicolás (6328, 1665) and Samto Cristo de Lezo (6125, 1678)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_trinidad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.5167,
+          10.65
+        ]
+      },
+      "properties": {
+        "id": "place_trinidad",
+        "canonical_name": "Trinidad",
+        "raw_source_name": "Trinidad",
+        "endonym": "Trinidad",
+        "attestations": [
+          {
+            "raw_name": "Trinidad",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_6545",
+            "normalized_search_key": "trinidad"
+          }
+        ],
+        "region": "Eastern Caribbean",
+        "geographic_precision": "colony_or_island",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_6344_arr",
+          "ast_crespo_6545_arr"
+        ],
+        "notes": "Eastern Caribbean island/port mapped to Crespo LUGARES ID 951 ('Trinidad'; 10 integer-year 1650–1730 Crespo baseline records, 2 origin and 8 destination); endpoint of Cádiz registers 6344 (1665), 6113 (1678), and 6545 (1692)."
       }
     }
   ]

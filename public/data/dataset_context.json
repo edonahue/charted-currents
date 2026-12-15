@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "4c922ddc4344cb7d1de43fff3a9bc466e56d00d05b571a0cffde40ebe3ae83bd",
+    "mapping_file_sha256": "62234296d816a4b9408385d291d2a17f06f0c97969d69750970e1e3b26c0d92f",
     "generator_version": "1.1.0",
     "generator_sha256": "8efa8a5eff7bc5da34aa2da78bcf867c444cb8039643b907072639e59641760c",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -3380,6 +3380,309 @@
           "departure_records": 0,
           "arrival_records": 0,
           "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_canarias": {
+      "canonical_place_id": "place_canarias",
+      "canonical_name": "Canary Islands",
+      "status": "mapped",
+      "crespo_lugar_id": 204,
+      "source_native_label": "Canarias",
+      "geographic_precision": "colony_or_island",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 48,
+          "records_with_origin": 25,
+          "records_with_destination": 23,
+          "both_endpoint_records": 0,
+          "departure_records": 25,
+          "arrival_records": 23,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 41,
+              "source_label": "Amsterdam",
+              "total_records": 12,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 10
+            },
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 7,
+              "recorded_as_destination": 7,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 214,
+              "source_label": "Caribe",
+              "total_records": 4,
+              "recorded_as_destination": 3,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": null,
+              "source_label": "Unspecified Endpoint",
+              "total_records": 4,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 4
+            },
+            {
+              "crespo_lugar_id": 498,
+              "source_label": "La Habana",
+              "total_records": 3,
+              "recorded_as_destination": 3,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 7,
+          "records_with_origin": 2,
+          "records_with_destination": 5,
+          "both_endpoint_records": 0,
+          "departure_records": 2,
+          "arrival_records": 5,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": null,
+              "source_label": "Unspecified Endpoint",
+              "total_records": 4,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 4
+            },
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 2,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 736,
+              "source_label": "Plymouth",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        }
+      }
+    },
+    "place_cumana": {
+      "canonical_place_id": "place_cumana",
+      "canonical_name": "Cumaná",
+      "status": "mapped",
+      "crespo_lugar_id": 280,
+      "source_native_label": "Cumaná",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 12,
+          "records_with_origin": 3,
+          "records_with_destination": 9,
+          "both_endpoint_records": 0,
+          "departure_records": 3,
+          "arrival_records": 9,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 6,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 6
+            },
+            {
+              "crespo_lugar_id": 63,
+              "source_label": "Ardra",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 210,
+              "source_label": "Caracas",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 1334,
+              "source_label": "Entrepalos",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 497,
+              "source_label": "La Guaira",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 3,
+          "records_with_origin": 1,
+          "records_with_destination": 2,
+          "both_endpoint_records": 0,
+          "departure_records": 1,
+          "arrival_records": 2,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 2,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 1334,
+              "source_label": "Entrepalos",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_trinidad": {
+      "canonical_place_id": "place_trinidad",
+      "canonical_name": "Trinidad",
+      "status": "mapped",
+      "crespo_lugar_id": 951,
+      "source_native_label": "Trinidad",
+      "geographic_precision": "colony_or_island",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 10,
+          "records_with_origin": 2,
+          "records_with_destination": 8,
+          "both_endpoint_records": 0,
+          "departure_records": 2,
+          "arrival_records": 8,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 6,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 6
+            },
+            {
+              "crespo_lugar_id": 417,
+              "source_label": "Guayana",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 592,
+              "source_label": "Margarita",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 678,
+              "source_label": "Nueva España",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 847,
+              "source_label": "Santa Cruz de Tenerife",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 1,
+          "records_with_origin": 0,
+          "records_with_destination": 1,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 1,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
         },
         "1702-1712": {
           "period_id": "1702-1712",

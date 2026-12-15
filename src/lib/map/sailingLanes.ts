@@ -53,6 +53,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "bermuda_nw", coord: [-64.5, 34.8] },
   { id: "azores_s", coord: [-23.5, 34.2] },
   { id: "madeira_w", coord: [-16.6, 32.3] },
+  { id: "canary_nw", coord: [-16.6, 29.2] },
   { id: "canary_w", coord: [-21.0, 26.8] },
   { id: "trade_e", coord: [-34.5, 22.0] },
   { id: "trade_w", coord: [-48.5, 18.4] },
@@ -89,7 +90,11 @@ const SEA_NODES: WaypointNode[] = [
   { id: "carib_central", coord: [-71.5, 14.8] },
   { id: "carib_e", coord: [-65.2, 14.6] },
   { id: "barbados_se", coord: [-58.8, 12.9] },
+  { id: "trinidad_n", coord: [-61.45, 11.25] },
+  { id: "bocas_nw", coord: [-61.82, 10.88] },
+  { id: "paria_w", coord: [-61.72, 10.66] },
   { id: "guianas_shelf", coord: [-55.0, 7.6] },
+  { id: "cumana_off", coord: [-64.25, 11.15] },
   { id: "la_guaira_off", coord: [-66.93, 11.05] },
   { id: "curacao_off", coord: [-68.93, 12.65] },
   { id: "aruba_off", coord: [-70.4, 12.65] },
@@ -146,8 +151,11 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_guadeloupe: ["antilles_e", "carib_e"],
   place_martinique: ["antilles_e", "carib_e"],
   place_barbados: ["barbados_se", "antilles_e"],
+  place_trinidad: ["paria_w"],
   place_suriname: ["guianas_shelf"],
+  place_cumana: ["cumana_off"],
   place_la_guaira: ["la_guaira_off"],
+  place_canarias: ["canary_nw", "canary_w"],
   place_venezuela: ["la_guaira_off"],
   place_caracas: ["la_guaira_off"],
   place_curacao: ["curacao_off"],
@@ -217,6 +225,10 @@ linkDirected("azores_s", "madeira_w", 0.95);
 linkDirected("azores_s", "bermuda_nw", 1.05);
 linkDirected("azores_s", "trade_e", 0.92);
 linkDirected("madeira_w", "canary_w", 0.88);
+linkBidirectional("canary_nw", "madeira_w", 0.92);
+linkBidirectional("canary_nw", "canary_w", 0.92);
+linkBidirectional("madeira_w", "lisbon_off", 0.92);
+linkDirected("madeira_w", "azores_n", 0.95);
 linkDirected("canary_w", "trade_e", 0.86);
 linkDirected("trade_e", "trade_w", 0.84);
 linkDirected("trade_w", "antilles_e", 0.84);
@@ -297,6 +309,15 @@ linkBidirectional("carib_e", "antilles_e", 0.95);
 linkBidirectional("antilles_e", "barbados_se", 0.95);
 linkBidirectional("barbados_se", "guianas_shelf", 0.95);
 linkBidirectional("barbados_se", "carib_e", 0.96);
+linkBidirectional("trinidad_n", "barbados_se", 0.94);
+linkBidirectional("trinidad_n", "antilles_e", 0.96);
+linkBidirectional("trinidad_n", "bocas_nw", 0.94);
+linkBidirectional("bocas_nw", "paria_w", 0.92);
+linkBidirectional("bocas_nw", "cumana_off", 0.94);
+linkBidirectional("trinidad_n", "cumana_off", 0.94);
+linkBidirectional("cumana_off", "la_guaira_off", 0.94);
+linkBidirectional("cumana_off", "barbados_se", 0.96);
+linkBidirectional("cumana_off", "carib_e", 0.95);
 
 // Southern Caribbean & Tierra Firme
 linkBidirectional("carib_e", "la_guaira_off", 0.95);
