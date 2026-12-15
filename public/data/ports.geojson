@@ -2422,6 +2422,117 @@
         ],
         "notes": "Meuse/Maas estuary port mapped to Crespo LUGARES ID 809 ('Rotterdam'; 5 integer-year 1650–1730 Crespo baseline records: 3 origin and 2 destination; 0 both, 0 enslaved), connecting Happy Return (1687/1688: 7596, 7599, 2523) and UKDA 852135 Prize Papers vessels."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_hamburg",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.99,
+          53.55
+        ]
+      },
+      "properties": {
+        "id": "place_hamburg",
+        "canonical_name": "Hamburg",
+        "raw_source_name": "Hamburgo",
+        "endonym": "Hamburg",
+        "attestations": [
+          {
+            "raw_name": "Hamburgo",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_7",
+            "normalized_search_key": "hamburgo"
+          }
+        ],
+        "region": "Atlantic Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_7_arr",
+          "ast_crespo_7172_dep"
+        ],
+        "notes": "Elbe estuary Hanseatic port mapped to Crespo LUGARES ID 431 ('Hamburgo'; 6 integer-year 1650–1730 Crespo baseline records: 3 origin and 3 destination; 0 both, 0 enslaved), connecting Amsterdam–Cádiz–Málaga registers (7, 7172, 11, 7583, 44, 62) and UKDA 852135 prize vessels (1192, 1662)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_jersey",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.11,
+          49.18
+        ]
+      },
+      "properties": {
+        "id": "place_jersey",
+        "canonical_name": "Jersey",
+        "raw_source_name": "Jersey",
+        "endonym": "Jersey",
+        "attestations": [
+          {
+            "raw_name": "Jersey",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_2002",
+            "normalized_search_key": "jersey"
+          }
+        ],
+        "region": "Atlantic Europe",
+        "geographic_precision": "island_port",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_2002_dep",
+          "ast_crespo_2007_dep"
+        ],
+        "notes": "Channel Islands port (St. Helier) mapped to Crespo LUGARES ID 489 ('Jersey'; 6 integer-year 1650–1730 Crespo baseline records: 6 origin and 0 destination; 0 both, 0 enslaved), dispatching Channel shipments to Southampton (2002, 2007, 2004)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_santiago_de_cuba",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.83,
+          20.02
+        ]
+      },
+      "properties": {
+        "id": "place_santiago_de_cuba",
+        "canonical_name": "Santiago de Cuba",
+        "raw_source_name": "Santiago de Cuba",
+        "endonym": "Santiago de Cuba",
+        "attestations": [
+          {
+            "raw_name": "Santiago de Cuba",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_6311",
+            "normalized_search_key": "santiago de cuba"
+          }
+        ],
+        "region": "Greater Antilles",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_6311_arr",
+          "ast_crespo_7617_arr"
+        ],
+        "notes": "Southeastern Cuban port mapped to Crespo LUGARES ID 855 ('Santiago de Cuba'; 4 integer-year 1650–1730 Crespo baseline records: 1 origin and 3 destination; 0 both, 0 enslaved), anchoring Flota de 1662 (6311) and 1660 Canarias–Cuba confiscation circuit (7617, 7618)."
+      }
     }
   ]
 }

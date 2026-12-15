@@ -16,6 +16,11 @@ interface WaypointEdge {
 
 const SEA_NODES: WaypointNode[] = [
   // North Sea & English Channel
+  { id: "heligoland_s", coord: [7.85, 54.0] },
+  { id: "cuxhaven_off", coord: [8.65, 53.92] },
+  { id: "elbe_brunsbuttel", coord: [9.14, 53.88] },
+  { id: "elbe_gluckstadt", coord: [9.4, 53.76] },
+  { id: "elbe_wedel", coord: [9.68, 53.57] },
   { id: "north_sea_ne", coord: [4.6, 53.35] },
   { id: "north_sea_dutch", coord: [3.7, 52.35] },
   { id: "maas_off", coord: [3.65, 52.05] },
@@ -34,6 +39,9 @@ const SEA_NODES: WaypointNode[] = [
   { id: "liverpool_off", coord: [-3.65, 53.52] },
   { id: "lands_end_w", coord: [-6.05, 50.05] },
   { id: "ushant_nw", coord: [-5.65, 48.55] },
+  { id: "casquets_n", coord: [-2.35, 49.92] },
+  { id: "jersey_nw", coord: [-2.35, 49.36] },
+  { id: "jersey_sw", coord: [-2.28, 49.14] },
   { id: "st_malo_off", coord: [-2.65, 48.95] },
 
   // Bay of Biscay, Iberia & Western Mediterranean
@@ -90,6 +98,8 @@ const SEA_NODES: WaypointNode[] = [
   // Caribbean Basins & Passages
   { id: "caicos_pass", coord: [-72.3, 21.75] },
   { id: "windward_pass", coord: [-73.75, 19.95] },
+  { id: "windward_s", coord: [-74.35, 19.55] },
+  { id: "santiago_cuba_s", coord: [-75.85, 19.72] },
   { id: "puerto_rico_n", coord: [-66.15, 19.2] },
   { id: "anegada_pass", coord: [-63.75, 18.95] },
   { id: "mona_pass", coord: [-67.85, 18.35] },
@@ -122,6 +132,7 @@ const SEA_NODES: WaypointNode[] = [
 ];
 
 const PLACE_GATEWAYS: Record<string, string[]> = {
+  place_hamburg: ["elbe_wedel"],
   place_ameland: ["north_sea_ne"],
   place_texel: ["north_sea_ne", "north_sea_dutch"],
   place_amsterdam: ["north_sea_dutch", "north_sea_ne"],
@@ -131,6 +142,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_le_havre: ["chan_east", "dover_strait"],
   place_southampton: ["calshot_spit"],
   place_guernsey: ["chan_mid", "st_malo_off"],
+  place_jersey: ["jersey_sw"],
   place_dartmouth: ["chan_mid", "chan_east"],
   place_exeter: ["exeter_off"],
   place_plymouth: ["chan_mid", "falmouth_s"],
@@ -163,6 +175,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_veracruz: ["gulf_center"],
   place_jamaica: ["jamaica_w", "jamaica_se"],
   place_port_royal: ["jamaica_se"],
+  place_santiago_de_cuba: ["santiago_cuba_s"],
   place_st_domingo: ["windward_pass", "jamaica_se"],
   place_santo_domingo: ["carib_n_hisp"],
   place_puerto_rico: ["puerto_rico_n", "mona_pass"],
@@ -204,6 +217,11 @@ function linkDirected(a: string, b: string, costFactor = 1): void {
 }
 
 // Build maritime topology (zero land intersections between linked sea nodes)
+linkBidirectional("elbe_wedel", "elbe_gluckstadt", 0.92);
+linkBidirectional("elbe_gluckstadt", "elbe_brunsbuttel", 0.92);
+linkBidirectional("elbe_brunsbuttel", "cuxhaven_off", 0.92);
+linkBidirectional("cuxhaven_off", "heligoland_s", 0.92);
+linkBidirectional("heligoland_s", "north_sea_ne", 0.94);
 linkBidirectional("north_sea_ne", "north_sea_dutch");
 linkBidirectional("north_sea_dutch", "maas_off", 0.92);
 linkBidirectional("maas_off", "hook_of_holland", 0.92);
@@ -219,6 +237,10 @@ linkBidirectional("chan_mid", "falmouth_s");
 linkBidirectional("falmouth_s", "lands_end_w");
 linkBidirectional("falmouth_s", "ushant_nw");
 linkBidirectional("chan_mid", "st_malo_off");
+linkBidirectional("jersey_sw", "jersey_nw", 0.92);
+linkBidirectional("jersey_nw", "casquets_n", 0.92);
+linkBidirectional("casquets_n", "chan_east", 0.92);
+linkBidirectional("casquets_n", "chan_mid", 0.92);
 linkBidirectional("chan_mid", "ushant_nw");
 linkBidirectional("st_malo_off", "ushant_nw");
 linkBidirectional("bristol_chan", "lands_end_w");
@@ -332,6 +354,10 @@ linkBidirectional("honduras_off", "jamaica_w", 0.95);
 linkBidirectional("honduras_off", "yucatan_chan", 0.95);
 linkBidirectional("jamaica_w", "jamaica_se", 0.95);
 linkBidirectional("jamaica_se", "windward_pass", 0.95);
+linkBidirectional("santiago_cuba_s", "windward_s", 0.92);
+linkBidirectional("windward_s", "windward_pass", 0.92);
+linkBidirectional("windward_s", "carib_central", 0.95);
+linkBidirectional("santiago_cuba_s", "jamaica_se", 0.94);
 linkBidirectional("windward_pass", "caicos_pass", 0.95);
 linkBidirectional("caicos_pass", "puerto_rico_n", 0.95);
 linkBidirectional("puerto_rico_n", "anegada_pass", 0.95);
@@ -479,7 +505,8 @@ const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
   [-9.15, 41.80, -6.00, 43.55], // Galicia / NW Spain
   [-81.70, 25.30, -80.15, 29.80], // South & East Florida peninsula
   [-83.80, 20.45, -75.20, 22.35], // Cuba interior
-  [-76.80, 19.95, -74.25, 21.10], // Eastern Cuba (Oriente)
+  [-76.80, 20.08, -74.25, 21.10], // Eastern Cuba (Oriente north of Santiago bay)
+  [-75.55, 19.95, -74.25, 21.10], // Eastern Cuba (Guantánamo / Cabo Maisí peninsula)
   [-72.80, 18.25, -68.45, 19.75], // Hispaniola interior
   [-78.15, 17.85, -76.35, 18.42], // Jamaica interior
   [-67.15, 18.05, -65.65, 18.42], // Puerto Rico interior
@@ -494,6 +521,12 @@ const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
   [3.50, 51.40, 4.35, 51.85],     // Zeeland / Goeree-Overflakkee islands
   [4.20, 51.945, 4.46, 52.10],    // Midden-Delfland mainland north of Nieuwe Maas
   [4.05, 51.78, 4.45, 51.88],     // Voorne-Putten mainland south of Nieuwe Maas
+  [8.60, 53.30, 9.85, 53.54],     // Altes Land / Niedersachsen mainland south of Elbe
+  [8.60, 53.54, 9.25, 53.78],     // Hadeln / Kehdingen bank south of Lower Elbe
+  [6.80, 53.30, 8.55, 53.68],     // East Frisian coast / islands
+  [8.95, 53.92, 10.20, 54.40],    // Dithmarschen / Schleswig-Holstein mainland north of Elbe
+  [-2.23, 49.19, -2.02, 49.26],   // Jersey island interior
+  [-1.95, 49.15, -1.20, 49.72],   // Cotentin / Cherbourg Peninsula
 ];
 
 function isInCoastalExclusionZone([lon, lat]: LonLat): boolean {

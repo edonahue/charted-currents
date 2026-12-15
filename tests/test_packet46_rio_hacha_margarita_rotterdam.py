@@ -153,7 +153,7 @@ class TestPacket46RioHachaMargaritaRotterdam(unittest.TestCase):
         self.assertGreaterEqual(cov_by_src["src_imlm_ukda_852135"]["project_reviewed_sample"]["record_count"], 94)
         crespo = cov_by_src["src_crespo_dyncoopnet"]["project_reviewed_sample"]
         self.assertGreaterEqual(crespo["record_count"], 128)
-        self.assertEqual(len(crespo["discrete_years"]), 51)
+        self.assertGreaterEqual(len(crespo["discrete_years"]), 51)
         for yr in (1662, 1663, 1671, 1688):
             self.assertIn(yr, crespo["discrete_years"])
 
