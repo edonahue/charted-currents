@@ -2090,6 +2090,117 @@
         ],
         "notes": "Eastern Caribbean island/port mapped to Crespo LUGARES ID 951 ('Trinidad'; 10 integer-year 1650–1730 Crespo baseline records, 2 origin and 8 destination); endpoint of Cádiz registers 6344 (1665), 6113 (1678), and 6545 (1692)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_gibraltar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.35,
+          36.14
+        ]
+      },
+      "properties": {
+        "id": "place_gibraltar",
+        "canonical_name": "Gibraltar",
+        "raw_source_name": "Gibraltar",
+        "endonym": "Gibraltar",
+        "attestations": [
+          {
+            "raw_name": "Gibraltar",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_1528",
+            "normalized_search_key": "gibraltar"
+          }
+        ],
+        "region": "Iberia",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_1528_arr",
+          "ast_crespo_1912_dep"
+        ],
+        "notes": "Bay of Gibraltar gateway mapped to Crespo LUGARES ID 397 ('Gibraltar'; 17 integer-year 1650–1730 Crespo baseline records: 3 origin and 14 destination; 0 both, 0 enslaved), connecting British provisioning and return trades (1528, 1567, 1912, 2018)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_exeter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.53,
+          50.72
+        ]
+      },
+      "properties": {
+        "id": "place_exeter",
+        "canonical_name": "Exeter",
+        "raw_source_name": "Exeter",
+        "endonym": "Exeter",
+        "attestations": [
+          {
+            "raw_name": "Exeter",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_1535",
+            "normalized_search_key": "exeter"
+          }
+        ],
+        "region": "Atlantic Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_1535_dep",
+          "ast_crespo_1915_dep"
+        ],
+        "notes": "Devon River Exe port mapped to Crespo LUGARES ID 352 ('Exeter'; 12 integer-year 1650–1730 Crespo baseline records: 3 origin and 9 destination; 0 both, 0 enslaved), linking herring and cane exports to Cádiz and San Sebastián (1535, 1915) while keeping outport Topsham distinct."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_santa_marta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.21,
+          11.24
+        ]
+      },
+      "properties": {
+        "id": "place_santa_marta",
+        "canonical_name": "Santa Marta",
+        "raw_source_name": "Santa Marta",
+        "endonym": "Santa Marta",
+        "attestations": [
+          {
+            "raw_name": "Santa Marta",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_6203",
+            "normalized_search_key": "santa marta"
+          }
+        ],
+        "region": "South American Coast / Tierra Firme",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_6203_arr",
+          "ast_crespo_7127_arr"
+        ],
+        "notes": "Tierra Firme port mapped to Crespo LUGARES ID 851 ('Santa Marta'; 5 integer-year 1650–1730 Crespo baseline records: 1 origin and 4 destination; 0 both, 0 enslaved), anchoring Galeones de 1695 dispatches (6203) and the 1660 San Antonio de Padua Canarias–Santa Marta–San Sebastián triangle (7127, 7128)."
+      }
     }
   ]
 }

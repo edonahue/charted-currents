@@ -536,3 +536,30 @@ mappings:
     geographic_precision: "colony_or_island"
     rationale: "Direct reviewed toponym resolution: canonical 'Trinidad' ↔ Crespo 'Trinidad' LUGARES 951 (10 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 2 origin, 8 destination), anchoring eastern Caribbean convoy dispatches from Cádiz (6344, 6113, 6545)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_gibraltar"
+    canonical_name: "Gibraltar"
+    status: "mapped"
+    crespo_lugar_id: 397
+    crespo_source_label: "Gibraltar"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Gibraltar' ↔ Crespo 'Gibraltar' LUGARES 397 (17 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 3 origin, 14 destination; 0 both, 0 enslaved), connecting Bristol and Plymouth Atlantic-Mediterranean provisioning and return cargoes (1528, 1567, 1912, 2018)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_exeter"
+    canonical_name: "Exeter"
+    status: "mapped"
+    crespo_lugar_id: 352
+    crespo_source_label: "Exeter"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Exeter' ↔ Crespo 'Exeter' LUGARES 352 (12 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 3 origin, 9 destination; 0 both, 0 enslaved), anchoring Devon-to-Iberia shipping (1535, 1915) while keeping outport Topsham distinct."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_santa_marta"
+    canonical_name: "Santa Marta"
+    status: "mapped"
+    crespo_lugar_id: 851
+    crespo_source_label: "Santa Marta"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Santa Marta' ↔ Crespo 'Santa Marta' LUGARES 851 (5 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 1 origin, 4 destination; 0 both, 0 enslaved), connecting Galeones de 1695 (6203) and the 1660 San Antonio de Padua Atlantic triangle (7127, 7128)."
+    editorial_review: "pending_external_review"

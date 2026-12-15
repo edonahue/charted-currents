@@ -1,0 +1,31 @@
+{
+  "packet": "packet44-gibraltar-exeter-santa-marta-and-atlantic-convoys",
+  "title": "Packet 44: Gibraltar, Exeter, Santa Marta & Atlantic Convoys",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent ce5c2b1d-4823-4e13-b610-718bfeec6fee)",
+  "branch": "packet44-gibraltar-exeter-santa-marta-and-atlantic-convoys",
+  "corpus_version": "2.13.0",
+  "deliverables": [
+    "Map canonical place_gibraltar (LUGARES 397, 17 baseline records: 3 origin, 14 destination), place_exeter (LUGARES 352, 12 baseline records: 3 origin, 9 destination), and place_santa_marta (LUGARES 851, 5 baseline records: 1 origin, 4 destination) with aliases and Topsham exclusion in place_aliases.yml (v1.10.0).",
+    "Add open-water coastal-clearing sea lanes (gibraltar_bay_s, exeter_off, santa_marta_off) in sailingLanes.ts and coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.13.0 with Galeones de 1695 (convoy_crespo_flota_143), Flota de 1668 (convoy_crespo_flota_156), 10 net-new Crespo ships plus 2 probable_match occurrences (7127, 7128) on San Antonio de Padua (1660) carrying 9 itemized MERCANCIAS rows, and 5 net-new UKDA 852135 ships (1700 St Magareta of Marseille, 2049 St Anthony of Cadiz, 1150 Dorothy Brigatine of Boston, 1834 Mary Anne Ester of Bordeaux, 2113 Serieux of Nantes) with 12 verbatim Crew.csv rows.",
+    "Verify live 2.12.0 deployment from PR #45 on charted-currents.com and complete Packet 43 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

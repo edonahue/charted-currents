@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "62234296d816a4b9408385d291d2a17f06f0c97969d69750970e1e3b26c0d92f",
+    "mapping_file_sha256": "c55cf20bc633ccedfd68162563726dba04573fccdd711167295ae6896f073fd1",
     "generator_version": "1.1.0",
     "generator_sha256": "8efa8a5eff7bc5da34aa2da78bcf867c444cb8039643b907072639e59641760c",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -3660,6 +3660,274 @@
               "total_records": 1,
               "recorded_as_destination": 0,
               "recorded_as_origin": 1
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 1,
+          "records_with_origin": 0,
+          "records_with_destination": 1,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 1,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_gibraltar": {
+      "canonical_place_id": "place_gibraltar",
+      "canonical_name": "Gibraltar",
+      "status": "mapped",
+      "crespo_lugar_id": 397,
+      "source_native_label": "Gibraltar",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 17,
+          "records_with_origin": 3,
+          "records_with_destination": 14,
+          "both_endpoint_records": 0,
+          "departure_records": 3,
+          "arrival_records": 14,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 12,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 10
+            },
+            {
+              "crespo_lugar_id": 149,
+              "source_label": "Bilbao",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 462,
+              "source_label": "Indias",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 577,
+              "source_label": "Mahón",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 8,
+          "records_with_origin": 1,
+          "records_with_destination": 7,
+          "both_endpoint_records": 0,
+          "departure_records": 1,
+          "arrival_records": 7,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 6,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 6
+            },
+            {
+              "crespo_lugar_id": 149,
+              "source_label": "Bilbao",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 577,
+              "source_label": "Mahón",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        }
+      }
+    },
+    "place_exeter": {
+      "canonical_place_id": "place_exeter",
+      "canonical_name": "Exeter",
+      "status": "mapped",
+      "crespo_lugar_id": 352,
+      "source_native_label": "Exeter",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 12,
+          "records_with_origin": 3,
+          "records_with_destination": 9,
+          "both_endpoint_records": 0,
+          "departure_records": 3,
+          "arrival_records": 9,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 841,
+              "source_label": "San Sebastián",
+              "total_records": 8,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 6
+            },
+            {
+              "crespo_lugar_id": 860,
+              "source_label": "Santoña (Cantabria)",
+              "total_records": 3,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 3
+            },
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 3,
+          "records_with_origin": 0,
+          "records_with_destination": 3,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 3,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 860,
+              "source_label": "Santoña (Cantabria)",
+              "total_records": 3,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 3
+            }
+          ]
+        }
+      }
+    },
+    "place_santa_marta": {
+      "canonical_place_id": "place_santa_marta",
+      "canonical_name": "Santa Marta",
+      "status": "mapped",
+      "crespo_lugar_id": 851,
+      "source_native_label": "Santa Marta",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 5,
+          "records_with_origin": 1,
+          "records_with_destination": 4,
+          "both_endpoint_records": 0,
+          "departure_records": 1,
+          "arrival_records": 4,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 3,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 3
+            },
+            {
+              "crespo_lugar_id": 204,
+              "source_label": "Canarias",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 841,
+              "source_label": "San Sebastián",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
             }
           ]
         },

@@ -21,6 +21,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "dover_strait", coord: [1.55, 51.05] },
   { id: "chan_east", coord: [-0.85, 50.32] },
   { id: "chan_mid", coord: [-3.25, 49.95] },
+  { id: "exeter_off", coord: [-3.40, 50.56] },
   { id: "falmouth_s", coord: [-5.02, 49.85] },
   { id: "bristol_chan", coord: [-5.05, 51.25] },
   { id: "st_georges_chan", coord: [-5.55, 52.2] },
@@ -41,6 +42,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "lisbon_off", coord: [-10.25, 38.65] },
   { id: "st_vincent_off", coord: [-9.75, 36.65] },
   { id: "cadiz_off", coord: [-6.85, 36.32] },
+  { id: "gibraltar_bay_s", coord: [-5.39, 36.03] },
   { id: "gibraltar_strait", coord: [-5.55, 35.95] },
   { id: "alboran_sea", coord: [-2.1, 36.45] },
   { id: "cabrera_s", coord: [3.15, 38.65] },
@@ -99,6 +101,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "curacao_off", coord: [-68.93, 12.65] },
   { id: "aruba_off", coord: [-70.4, 12.65] },
   { id: "maracaibo_mouth", coord: [-71.35, 11.7] },
+  { id: "santa_marta_off", coord: [-74.35, 11.42] },
   { id: "cartagena_off", coord: [-75.75, 11.15] },
   { id: "panama_off", coord: [-79.1, 10.35] },
 ];
@@ -112,6 +115,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_le_havre: ["chan_east", "dover_strait"],
   place_guernsey: ["chan_mid", "st_malo_off"],
   place_dartmouth: ["chan_mid", "chan_east"],
+  place_exeter: ["exeter_off"],
   place_plymouth: ["chan_mid", "falmouth_s"],
   place_falmouth: ["falmouth_s"],
   place_biddeford: ["bristol_chan"],
@@ -126,6 +130,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_san_sebastian: ["biscay_se"],
   place_seville: ["cadiz_off"],
   place_cadiz: ["cadiz_off"],
+  place_gibraltar: ["gibraltar_bay_s"],
   place_port_mahon: ["menorca_e"],
   place_marseille: ["lion_gulf"],
   place_boston: ["boston_off"],
@@ -160,6 +165,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_caracas: ["la_guaira_off"],
   place_curacao: ["curacao_off"],
   place_maracaibo: ["maracaibo_mouth"],
+  place_santa_marta: ["santa_marta_off"],
   place_cartagena: ["cartagena_off"],
   place_portobelo: ["panama_off"],
 };
@@ -181,6 +187,7 @@ linkBidirectional("north_sea_ne", "north_sea_dutch");
 linkBidirectional("north_sea_dutch", "dover_strait");
 linkBidirectional("dover_strait", "chan_east");
 linkBidirectional("chan_east", "chan_mid");
+linkBidirectional("exeter_off", "chan_mid", 0.92);
 linkBidirectional("chan_mid", "falmouth_s");
 linkBidirectional("falmouth_s", "lands_end_w");
 linkBidirectional("falmouth_s", "ushant_nw");
@@ -208,6 +215,7 @@ linkBidirectional("finisterre_off", "lisbon_off");
 linkBidirectional("lisbon_off", "st_vincent_off");
 linkBidirectional("st_vincent_off", "cadiz_off");
 linkBidirectional("cadiz_off", "gibraltar_strait");
+linkBidirectional("gibraltar_bay_s", "gibraltar_strait", 0.92);
 linkBidirectional("gibraltar_strait", "alboran_sea");
 linkBidirectional("alboran_sea", "cabrera_s");
 linkBidirectional("cabrera_s", "menorca_e");
@@ -330,6 +338,9 @@ linkBidirectional("curacao_off", "aruba_off", 0.92);
 linkBidirectional("aruba_off", "maracaibo_mouth", 0.92);
 linkBidirectional("aruba_off", "carib_central", 0.95);
 linkBidirectional("aruba_off", "cartagena_off", 0.95);
+linkBidirectional("santa_marta_off", "cartagena_off", 0.94);
+linkBidirectional("santa_marta_off", "carib_central", 0.94);
+linkBidirectional("santa_marta_off", "jamaica_se", 0.96);
 linkBidirectional("cartagena_off", "carib_central", 0.96);
 linkBidirectional("cartagena_off", "jamaica_se", 0.98);
 linkBidirectional("cartagena_off", "jamaica_w", 0.98);

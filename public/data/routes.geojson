@@ -568,10 +568,12 @@
         "constituent_vessel_ids": [
           "ship_providence_de_bordeuax_1711",
           "ship_ameriquain_1706",
-          "ship_imlm_1319"
+          "ship_imlm_1319",
+          "ship_imlm_1834"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
+          "person_gabriell_button_1712",
           "person_guillame_bertorcg_1712",
           "person_jean_planeau_1711",
           "person_symon_breton_1706"
@@ -579,12 +581,14 @@
         "constituent_route_ids": [
           "route_providence_de_bordeuax_1711",
           "route_ameriquain_1706",
-          "route_imlm_1319_1712"
+          "route_imlm_1319_1712",
+          "route_imlm_1834_1712"
         ],
         "constituent_assertion_ids": [
           "ast_1997_voyage",
           "ast_929_voyage",
-          "ast_1319_voyage"
+          "ast_1319_voyage",
+          "ast_1834_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -592,7 +596,7 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 3,
+        "record_count": 4,
         "member_years": [
           1706,
           1711,
@@ -608,7 +612,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Bordeaux and Martinique."
+        "notes": "Aggregated display edge for 4 documented maritime vessel voyages between Bordeaux and Martinique."
       }
     },
     {
@@ -760,15 +764,18 @@
         "destination_name": "London",
         "route_group_id": "route_group_place_boston_place_london",
         "constituent_vessel_ids": [
-          "ship_imlm_998"
+          "ship_imlm_998",
+          "ship_imlm_1150"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [],
         "constituent_route_ids": [
-          "route_imlm_998_1712"
+          "route_imlm_998_1712",
+          "route_imlm_1150_1706"
         ],
         "constituent_assertion_ids": [
-          "ast_998_voyage"
+          "ast_998_voyage",
+          "ast_1150_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -776,13 +783,14 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
+          1706,
           1712
         ],
-        "associated_record_year": 1712,
+        "associated_record_year": 1706,
         "temporal_extent": {
-          "start_year": 1712,
+          "start_year": 1706,
           "end_year": 1712,
           "temporal_basis": "historical_record"
         },
@@ -790,7 +798,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Boston and London."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Boston and London."
       }
     },
     {
@@ -1039,6 +1047,74 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_bristol_place_gibraltar",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.5879,
+            51.4545
+          ],
+          [
+            -5.35,
+            36.14
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_bristol_place_gibraltar",
+        "origin_place_id": "place_bristol",
+        "destination_place_id": "place_gibraltar",
+        "origin_name": "Bristol",
+        "destination_name": "Gibraltar",
+        "route_group_id": "route_group_place_bristol_place_gibraltar",
+        "constituent_vessel_ids": [
+          "ship_crespo_1567",
+          "ship_crespo_2018"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_abraham_cornish_1726",
+          "person_william_scott_1709"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_1567",
+          "route_crespo_2018"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_1567_dep",
+          "ast_crespo_1567_arr",
+          "ast_crespo_1567_year",
+          "ast_crespo_2018_dep",
+          "ast_crespo_2018_arr",
+          "ast_crespo_2018_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 2,
+        "member_years": [
+          1709,
+          1726
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1726,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Bristol and Gibraltar."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_bristol_place_san_sebastian",
       "geometry": {
         "type": "LineString",
@@ -1124,19 +1200,23 @@
         "constituent_vessel_ids": [
           "ship_crespo_3010",
           "ship_crespo_6629",
-          "ship_el_leon_rojo_1660"
+          "ship_el_leon_rojo_1660",
+          "ship_crespo_6365"
         ],
         "constituent_convoy_ids": [
+          "convoy_crespo_flota_156",
           "convoy_crespo_flota_4"
         ],
         "constituent_person_ids": [
           "person_juan_de_gante_1701",
-          "person_martin_antonio_fernandez_1706"
+          "person_martin_antonio_fernandez_1706",
+          "person_sancho_ordonez_1668"
         ],
         "constituent_route_ids": [
           "route_crespo_3010",
           "route_crespo_6629_cadiz_campeche",
-          "route_crespo_7791"
+          "route_crespo_7791",
+          "route_crespo_6365"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_3010_dep",
@@ -1146,7 +1226,10 @@
           "ast_crespo_6629_fuente",
           "ast_crespo_7791_dep",
           "ast_crespo_7791_arr",
-          "ast_crespo_7791_year"
+          "ast_crespo_7791_year",
+          "ast_crespo_6365_dep",
+          "ast_crespo_6365_arr",
+          "ast_crespo_6365_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -1154,10 +1237,11 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 3,
+        "record_count": 4,
         "member_years": [
           1660,
           1661,
+          1668,
           1701,
           1706
         ],
@@ -1171,7 +1255,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Cádiz and Campeche."
+        "notes": "Aggregated display edge for 4 documented maritime vessel voyages between Cádiz and Campeche."
       }
     },
     {
@@ -1597,6 +1681,63 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_cadiz_place_le_havre",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            0.1079,
+            49.4944
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_le_havre",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_le_havre",
+        "origin_name": "Cádiz",
+        "destination_name": "Le Havre",
+        "route_group_id": "route_group_place_cadiz_place_le_havre",
+        "constituent_vessel_ids": [
+          "ship_imlm_2049"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_2049_1710"
+        ],
+        "constituent_assertion_ids": [
+          "ast_2049_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1710
+        ],
+        "associated_record_year": 1710,
+        "temporal_extent": {
+          "start_year": 1710,
+          "end_year": 1710,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Le Havre."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_cadiz_place_maracaibo",
       "geometry": {
         "type": "LineString",
@@ -1620,19 +1761,23 @@
         "route_group_id": "route_group_place_cadiz_place_maracaibo",
         "constituent_vessel_ids": [
           "ship_crespo_6098",
-          "ship_crespo_6158"
+          "ship_crespo_6158",
+          "ship_crespo_6206"
         ],
         "constituent_convoy_ids": [
           "convoy_crespo_flota_139",
-          "convoy_crespo_flota_141"
+          "convoy_crespo_flota_141",
+          "convoy_crespo_flota_143"
         ],
         "constituent_person_ids": [
           "person_francisco_franco_1684",
+          "person_juan_garcia_de_villalobos_1695",
           "person_martin_de_goicoechea_1678"
         ],
         "constituent_route_ids": [
           "route_crespo_6098_cadiz_maracaibo",
-          "route_crespo_6158_cadiz_maracaibo"
+          "route_crespo_6158_cadiz_maracaibo",
+          "route_crespo_6206"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_6098_dep",
@@ -1640,7 +1785,10 @@
           "ast_crespo_6098_fuente",
           "ast_crespo_6158_dep",
           "ast_crespo_6158_arr",
-          "ast_crespo_6158_fuente"
+          "ast_crespo_6158_fuente",
+          "ast_crespo_6206_dep",
+          "ast_crespo_6206_arr",
+          "ast_crespo_6206_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -1648,22 +1796,23 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 2,
+        "record_count": 3,
         "member_years": [
           1678,
-          1684
+          1684,
+          1695
         ],
         "associated_record_year": 1678,
         "temporal_extent": {
           "start_year": 1678,
-          "end_year": 1684,
+          "end_year": 1695,
           "temporal_basis": "historical_record"
         },
         "geometry_kind": "endpoints_only",
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Cádiz and Maracaibo."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Cádiz and Maracaibo."
       }
     },
     {
@@ -1800,6 +1949,69 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_cadiz_place_santa_marta",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2886,
+            36.5298
+          ],
+          [
+            -74.21,
+            11.24
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_cadiz_place_santa_marta",
+        "origin_place_id": "place_cadiz",
+        "destination_place_id": "place_santa_marta",
+        "origin_name": "Cádiz",
+        "destination_name": "Santa Marta",
+        "route_group_id": "route_group_place_cadiz_place_santa_marta",
+        "constituent_vessel_ids": [
+          "ship_crespo_6203"
+        ],
+        "constituent_convoy_ids": [
+          "convoy_crespo_flota_143"
+        ],
+        "constituent_person_ids": [
+          "person_juan_romero_de_acuna_1695"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_6203"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_6203_dep",
+          "ast_crespo_6203_arr",
+          "ast_crespo_6203_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1695
+        ],
+        "associated_record_year": 1695,
+        "temporal_extent": {
+          "start_year": 1695,
+          "end_year": 1695,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Cádiz and Santa Marta."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_cadiz_place_santo_domingo",
       "geometry": {
         "type": "LineString",
@@ -1823,18 +2035,22 @@
         "route_group_id": "route_group_place_cadiz_place_santo_domingo",
         "constituent_vessel_ids": [
           "ship_san_juan_bautista_1650",
-          "ship_santo_cristo_de_zalamea_1674"
+          "ship_santo_cristo_de_zalamea_1674",
+          "ship_crespo_6362"
         ],
         "constituent_convoy_ids": [
           "convoy_crespo_flota_127",
-          "convoy_crespo_flota_138"
+          "convoy_crespo_flota_138",
+          "convoy_crespo_flota_156"
         ],
         "constituent_person_ids": [
+          "person_antonio_hurtado_de_heredia_1668",
           "person_martin_de_echevarria_zornoza_1674"
         ],
         "constituent_route_ids": [
           "route_crespo_5921_cadiz_santo_domingo",
-          "route_crespo_6087_cadiz_santo_domingo"
+          "route_crespo_6087_cadiz_santo_domingo",
+          "route_crespo_6362"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_5921_dep",
@@ -1842,7 +2058,10 @@
           "ast_crespo_5921_fuente",
           "ast_crespo_6087_dep",
           "ast_crespo_6087_arr",
-          "ast_crespo_6087_fuente"
+          "ast_crespo_6087_fuente",
+          "ast_crespo_6362_dep",
+          "ast_crespo_6362_arr",
+          "ast_crespo_6362_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -1850,9 +2069,10 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 2,
+        "record_count": 3,
         "member_years": [
           1650,
+          1668,
           1674,
           1675
         ],
@@ -1866,7 +2086,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Cádiz and Santo Domingo."
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Cádiz and Santo Domingo."
       }
     },
     {
@@ -2157,6 +2377,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Canary Islands and Bristol."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_canarias_place_santa_marta",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -15.43,
+            28.12
+          ],
+          [
+            -74.21,
+            11.24
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_canarias_place_santa_marta",
+        "origin_place_id": "place_canarias",
+        "destination_place_id": "place_santa_marta",
+        "origin_name": "Canary Islands",
+        "destination_name": "Santa Marta",
+        "route_group_id": "route_group_place_canarias_place_santa_marta",
+        "constituent_vessel_ids": [
+          "ship_san_antonio_de_padua_1660"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_7127"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7127_dep",
+          "ast_crespo_7127_arr",
+          "ast_crespo_7127_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1660
+        ],
+        "associated_record_year": 1660,
+        "temporal_extent": {
+          "start_year": 1660,
+          "end_year": 1660,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Canary Islands and Santa Marta."
       }
     },
     {
@@ -2726,6 +3005,126 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_exeter_place_cadiz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.53,
+            50.72
+          ],
+          [
+            -6.2886,
+            36.5298
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_exeter_place_cadiz",
+        "origin_place_id": "place_exeter",
+        "destination_place_id": "place_cadiz",
+        "origin_name": "Exeter",
+        "destination_name": "Cádiz",
+        "route_group_id": "route_group_place_exeter_place_cadiz",
+        "constituent_vessel_ids": [
+          "ship_crespo_1535"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_thomas_necks_1730"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_1535"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_1535_dep",
+          "ast_crespo_1535_arr",
+          "ast_crespo_1535_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1730
+        ],
+        "associated_record_year": 1730,
+        "temporal_extent": {
+          "start_year": 1730,
+          "end_year": 1730,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Exeter and Cádiz."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_exeter_place_san_sebastian",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.53,
+            50.72
+          ],
+          [
+            -1.9812,
+            43.3183
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_exeter_place_san_sebastian",
+        "origin_place_id": "place_exeter",
+        "destination_place_id": "place_san_sebastian",
+        "origin_name": "Exeter",
+        "destination_name": "San Sebastián",
+        "route_group_id": "route_group_place_exeter_place_san_sebastian",
+        "constituent_vessel_ids": [
+          "ship_crespo_1915"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_1915"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_1915_dep",
+          "ast_crespo_1915_arr",
+          "ast_crespo_1915_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1715
+        ],
+        "associated_record_year": 1715,
+        "temporal_extent": {
+          "start_year": 1715,
+          "end_year": 1715,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Exeter and San Sebastián."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_falmouth_place_new_york",
       "geometry": {
         "type": "LineString",
@@ -2789,6 +3188,67 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Falmouth, Cornwall and New York."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_gibraltar_place_bristol",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.35,
+            36.14
+          ],
+          [
+            -2.5879,
+            51.4545
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_gibraltar_place_bristol",
+        "origin_place_id": "place_gibraltar",
+        "destination_place_id": "place_bristol",
+        "origin_name": "Gibraltar",
+        "destination_name": "Bristol",
+        "route_group_id": "route_group_place_gibraltar_place_bristol",
+        "constituent_vessel_ids": [
+          "ship_crespo_1912"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_john_bayly_1718"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_1912"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_1912_dep",
+          "ast_crespo_1912_arr",
+          "ast_crespo_1912_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1718
+        ],
+        "associated_record_year": 1718,
+        "temporal_extent": {
+          "start_year": 1718,
+          "end_year": 1718,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Gibraltar and Bristol."
       }
     },
     {
@@ -3602,6 +4062,63 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_martinique_place_marseille",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -61.0242,
+            14.6415
+          ],
+          [
+            5.3698,
+            43.2965
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_martinique_place_marseille",
+        "origin_place_id": "place_martinique",
+        "destination_place_id": "place_marseille",
+        "origin_name": "Martinique",
+        "destination_name": "Marseille",
+        "route_group_id": "route_group_place_martinique_place_marseille",
+        "constituent_vessel_ids": [
+          "ship_imlm_1700"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_imlm_1700_1704"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1700_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1704
+        ],
+        "associated_record_year": 1704,
+        "temporal_extent": {
+          "start_year": 1704,
+          "end_year": 1704,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Martinique and Marseille."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_martinique_place_nantes",
       "geometry": {
         "type": "LineString",
@@ -3629,11 +4146,13 @@
           "ship_st_germain_de_nantes_1712",
           "ship_welcome_1702",
           "ship_marquis_de_nantes_1708",
-          "ship_imlm_994"
+          "ship_imlm_994",
+          "ship_imlm_2113"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
           "person_jacques_laurnies_1703",
+          "person_joseph_perdurand_1709",
           "person_marvin_chantreau_1705",
           "person_pierre_pere_1702",
           "person_toussaint_guibond_1710"
@@ -3644,7 +4163,8 @@
           "route_st_germain_de_nantes_1712",
           "route_welcome_1702",
           "route_marquis_de_nantes_1708",
-          "route_imlm_994_1710"
+          "route_imlm_994_1710",
+          "route_imlm_2113_1709"
         ],
         "constituent_assertion_ids": [
           "ast_1043_voyage",
@@ -3652,7 +4172,8 @@
           "ast_1332_voyage",
           "ast_2215_voyage",
           "ast_1734_voyage",
-          "ast_994_voyage"
+          "ast_994_voyage",
+          "ast_2113_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -3660,12 +4181,13 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 6,
+        "record_count": 7,
         "member_years": [
           1702,
           1703,
           1705,
           1708,
+          1709,
           1710,
           1712
         ],
@@ -3679,7 +4201,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 6 documented maritime vessel voyages between Martinique and Nantes."
+        "notes": "Aggregated display edge for 7 documented maritime vessel voyages between Martinique and Nantes."
       }
     },
     {
@@ -4327,6 +4849,67 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_plymouth_place_gibraltar",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.1427,
+            50.3755
+          ],
+          [
+            -5.35,
+            36.14
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_plymouth_place_gibraltar",
+        "origin_place_id": "place_plymouth",
+        "destination_place_id": "place_gibraltar",
+        "origin_name": "Plymouth, Devon",
+        "destination_name": "Gibraltar",
+        "route_group_id": "route_group_place_plymouth_place_gibraltar",
+        "constituent_vessel_ids": [
+          "ship_crespo_1528"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_john_harrison_1716"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_1528"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_1528_dep",
+          "ast_crespo_1528_arr",
+          "ast_crespo_1528_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1716
+        ],
+        "associated_record_year": 1716,
+        "temporal_extent": {
+          "start_year": 1716,
+          "end_year": 1716,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Plymouth, Devon and Gibraltar."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_portobelo_place_cadiz",
       "geometry": {
         "type": "LineString",
@@ -4677,6 +5260,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented maritime vessel voyage between San Sebastián and Canary Islands."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_santa_marta_place_san_sebastian",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -74.21,
+            11.24
+          ],
+          [
+            -1.9812,
+            43.3183
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_santa_marta_place_san_sebastian",
+        "origin_place_id": "place_santa_marta",
+        "destination_place_id": "place_san_sebastian",
+        "origin_name": "Santa Marta",
+        "destination_name": "San Sebastián",
+        "route_group_id": "route_group_place_santa_marta_place_san_sebastian",
+        "constituent_vessel_ids": [
+          "ship_san_antonio_de_padua_1660"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_7128"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7128_dep",
+          "ast_crespo_7128_arr",
+          "ast_crespo_7128_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1660
+        ],
+        "associated_record_year": 1660,
+        "temporal_extent": {
+          "start_year": 1660,
+          "end_year": 1660,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Santa Marta and San Sebastián."
       }
     },
     {
@@ -9392,6 +10034,438 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Boston New England -> London voyage relationship from IMLM 998 (HCA 32/50); rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1528",
+      "vessel_id": "ship_crespo_1528",
+      "origin_place_id": "place_plymouth",
+      "destination_place_id": "place_gibraltar",
+      "date_display": "1716 voyage register (Plymouth, Devon → Gibraltar)",
+      "associated_record_year": 1716,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1528_dep",
+        "ast_crespo_1528_arr",
+        "ast_crespo_1528_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Plymouth, Devon -> Gibraltar voyage in Crespo 1528. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1567",
+      "vessel_id": "ship_crespo_1567",
+      "origin_place_id": "place_bristol",
+      "destination_place_id": "place_gibraltar",
+      "date_display": "1726 voyage register (Bristol → Gibraltar)",
+      "associated_record_year": 1726,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1567_dep",
+        "ast_crespo_1567_arr",
+        "ast_crespo_1567_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Bristol -> Gibraltar voyage in Crespo 1567. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1912",
+      "vessel_id": "ship_crespo_1912",
+      "origin_place_id": "place_gibraltar",
+      "destination_place_id": "place_bristol",
+      "date_display": "1718 voyage register (Gibraltar → Bristol)",
+      "associated_record_year": 1718,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1912_dep",
+        "ast_crespo_1912_arr",
+        "ast_crespo_1912_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Gibraltar -> Bristol voyage in Crespo 1912. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_2018",
+      "vessel_id": "ship_crespo_2018",
+      "origin_place_id": "place_bristol",
+      "destination_place_id": "place_gibraltar",
+      "date_display": "1709 voyage register (Bristol → Gibraltar)",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_2018_dep",
+        "ast_crespo_2018_arr",
+        "ast_crespo_2018_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Bristol -> Gibraltar voyage in Crespo 2018. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1535",
+      "vessel_id": "ship_crespo_1535",
+      "origin_place_id": "place_exeter",
+      "destination_place_id": "place_cadiz",
+      "date_display": "1730 voyage register (Exeter → Cádiz)",
+      "associated_record_year": 1730,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1535_dep",
+        "ast_crespo_1535_arr",
+        "ast_crespo_1535_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Exeter -> Cádiz voyage in Crespo 1535. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1915",
+      "vessel_id": "ship_crespo_1915",
+      "origin_place_id": "place_exeter",
+      "destination_place_id": "place_san_sebastian",
+      "date_display": "1715 voyage register (Exeter → San Sebastián)",
+      "associated_record_year": 1715,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1915_dep",
+        "ast_crespo_1915_arr",
+        "ast_crespo_1915_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Exeter -> San Sebastián voyage in Crespo 1915. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7127",
+      "vessel_id": "ship_san_antonio_de_padua_1660",
+      "origin_place_id": "place_canarias",
+      "destination_place_id": "place_santa_marta",
+      "date_display": "1660 voyage register (Canarias → Santa Marta)",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7127_dep",
+        "ast_crespo_7127_arr",
+        "ast_crespo_7127_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Canarias → Santa Marta leg of San Antonio de Padua in Crespo 7127 (probable_match with 5882); rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7128",
+      "vessel_id": "ship_san_antonio_de_padua_1660",
+      "origin_place_id": "place_santa_marta",
+      "destination_place_id": "place_san_sebastian",
+      "date_display": "1660 voyage register (Santa Marta → San Sebastián)",
+      "associated_record_year": 1660,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7128_dep",
+        "ast_crespo_7128_arr",
+        "ast_crespo_7128_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Santa Marta → San Sebastián leg of San Antonio de Padua in Crespo 7128 (probable_match with 5882); rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6203",
+      "vessel_id": "ship_crespo_6203",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_santa_marta",
+      "date_display": "1695 voyage register (Cádiz → Santa Marta)",
+      "associated_record_year": 1695,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6203_dep",
+        "ast_crespo_6203_arr",
+        "ast_crespo_6203_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Santa Marta voyage in Crespo 6203. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6206",
+      "vessel_id": "ship_crespo_6206",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1695 voyage register (Cádiz → Maracaibo)",
+      "associated_record_year": 1695,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6206_dep",
+        "ast_crespo_6206_arr",
+        "ast_crespo_6206_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Maracaibo voyage in Crespo 6206. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6362",
+      "vessel_id": "ship_crespo_6362",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_santo_domingo",
+      "date_display": "1668 voyage register (Cádiz → Santo Domingo)",
+      "associated_record_year": 1668,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6362_dep",
+        "ast_crespo_6362_arr",
+        "ast_crespo_6362_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Santo Domingo voyage in Crespo 6362. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6365",
+      "vessel_id": "ship_crespo_6365",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_campeche",
+      "date_display": "1668 voyage register (Cádiz → Campeche)",
+      "associated_record_year": 1668,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6365_dep",
+        "ast_crespo_6365_arr",
+        "ast_crespo_6365_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Campeche voyage in Crespo 6365. Rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1700_1704",
+      "vessel_id": "ship_imlm_1700",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_marseille",
+      "date_display": "Associated with February 1704 examination record",
+      "associated_record_year": 1704,
+      "associated_record_year_end": null,
+      "associated_record_month": 2,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1700_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinicoe -> Marseille voyage relationship from IMLM 1700 (HCA 32/71); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_2049_1710",
+      "vessel_id": "ship_imlm_2049",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_le_havre",
+      "date_display": "Associated with June 1710 examination record",
+      "associated_record_year": 1710,
+      "associated_record_year_end": null,
+      "associated_record_month": 6,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2049_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Cadiz -> Havre de Grace voyage relationship from IMLM 2049 (HCA 32/84); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1150_1706",
+      "vessel_id": "ship_imlm_1150",
+      "origin_place_id": "place_boston",
+      "destination_place_id": "place_london",
+      "date_display": "Associated with December 1706 examination record",
+      "associated_record_year": 1706,
+      "associated_record_year_end": null,
+      "associated_record_month": 12,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1150_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Boston -> London voyage relationship from IMLM 1150 (HCA 32/56); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1834_1712",
+      "vessel_id": "ship_imlm_1834",
+      "origin_place_id": "place_bordeaux",
+      "destination_place_id": "place_martinique",
+      "date_display": "Associated with May 1712 examination record",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": 5,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1834_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Bordeaux -> Martinicoe voyage relationship from IMLM 1834 (HCA 32/72); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_2113_1709",
+      "vessel_id": "ship_imlm_2113",
+      "origin_place_id": "place_martinique",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with January 1709 examination record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 1,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_2113_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Martinicoe -> Nantes voyage relationship from IMLM 2113 (HCA 32/82); rendered line is schematic."
     }
   ]
 }

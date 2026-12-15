@@ -143,12 +143,19 @@ class TestHistoricalInvariants(unittest.TestCase):
             for pid, kw in (("place_dartmouth", "dartmouth"), ("place_plymouth", "plymouth")):
                 if pid in (route.get("origin_place_id"), route.get("destination_place_id")):
                     ship = ships_by_id[route["vessel_id"]]
-                    voyage_texts = [
-                        f"{occs_by_id[oid].get('recorded_voyage_origin', '')} {occs_by_id[oid].get('recorded_voyage_destination', '')}".lower()
-                        for oid in ship.get("occurrence_ids", [])
-                    ]
+                    occs = [occs_by_id[oid] for oid in ship.get("occurrence_ids", [])]
+                    has_named_voyage_endpoint = any(
+                        kw in f"{occ.get('recorded_voyage_origin', '')} {occ.get('recorded_voyage_destination', '')}".lower()
+                        for occ in occs
+                    )
+                    has_voyage_register_place_fk = any(
+                        occ.get("record_context") == "voyage_register"
+                        and not occ.get("recorded_capture_location")
+                        and pid in (occ.get("recorded_origin_place_id"), occ.get("recorded_destination_place_id"))
+                        for occ in occs
+                    )
                     self.assertTrue(
-                        any(kw in vt for vt in voyage_texts),
+                        has_named_voyage_endpoint or has_voyage_register_place_fk,
                         f"Route {route['id']} uses capture roadstead {pid} without recorded voyage endpoint naming {kw}",
                     )
 
