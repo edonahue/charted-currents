@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(55)"),
-      `Locator browser shows current published places count of 55 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(58)"),
+      `Locator browser shows current published places count of 58 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 9, `Timeline renders 9 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 40, `Timeline renders 40 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 42, `Timeline renders 42 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape
@@ -3023,7 +3023,7 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 350));
     const ctVal = convoyTabCheck?.result?.value;
-    assert(ctVal?.countText === "18 convoys" && ctVal?.visibleConvoys === 18 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 18 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+    assert(ctVal?.countText === "20 convoys" && ctVal?.visibleConvoys === 20 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 20 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
 
     const convoySelectedFromLocator = await send("Runtime.evaluate", {
       expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
@@ -3791,7 +3791,92 @@ async function runReviewSuite() {
       `Packet 42 St Antonio renders Bilboa -> Amsterdam & 7 Crew.csv rows (got ${JSON.stringify(antv)})`
     );
 
-    // 41. Runtime Exceptions check
+    // 41. Packet 43 Canary Islands, Cumaná, Trinidad & Atlantic Convoys Checks
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_154" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p43Fl154 = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", cmd: document.querySelector("[data-convoy-commander]")?.textContent?.trim() || "", vessels: document.querySelectorAll("[data-convoy-vessels-list] .inspector-rel-row").length })`,
+      returnByValue: true,
+    });
+    const fl154v = p43Fl154?.result?.value;
+    assert(
+      fl154v?.title === "Flota de 1665" && fl154v?.cmd?.includes("Jose Centeno y Ordóñez") && fl154v?.vessels === 2,
+      `Packet 43 Flota de 1665 renders Jose Centeno y Ordóñez & 2 vessels (got ${JSON.stringify(fl154v)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_167" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p43Fl167 = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", cmd: document.querySelector("[data-convoy-commander]")?.textContent?.trim() || "", vessels: document.querySelectorAll("[data-convoy-vessels-list] .inspector-rel-row").length })`,
+      returnByValue: true,
+    });
+    const fl167v = p43Fl167?.result?.value;
+    assert(
+      fl167v?.title === "Flota de 1692" && fl167v?.cmd?.includes("Luis de Eguez") && fl167v?.vessels === 1,
+      `Packet 43 Flota de 1692 renders Luis de Eguez & 1 vessel (got ${JSON.stringify(fl167v)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_dove_gally_1716" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p43Dove = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", goodsCards: document.querySelectorAll("[data-ship-goods-badges] .inspector-goods-card").length })`,
+      returnByValue: true,
+    });
+    const dovev = p43Dove?.result?.value;
+    assert(
+      dovev?.title?.includes("Dove Gally?") && dovev?.voyage?.includes("Canarias") && dovev?.voyage?.includes("Bristol") && dovev?.goodsCards === 9,
+      `Packet 43 Dove Gally? renders Canarias -> Bristol & 9 goods cards (got ${JSON.stringify(dovev)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_san_antonio_de_padua_1660" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p43Padua = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", goodsCards: document.querySelectorAll("[data-ship-goods-badges] .inspector-goods-card").length })`,
+      returnByValue: true,
+    });
+    const paduav = p43Padua?.result?.value;
+    assert(
+      paduav?.title?.includes("San Antonio de Padua (1660)") && paduav?.voyage?.includes("San Sebastián") && paduav?.voyage?.includes("Canarias") && paduav?.goodsCards === 2,
+      `Packet 43 San Antonio de Padua (1660) renders San Sebastián -> Canarias & 2 cargo cards (got ${JSON.stringify(paduav)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_998" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p43Anna = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", master: document.querySelector("[data-ship-master]")?.textContent?.trim() || "", crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length })`,
+      returnByValue: true,
+    });
+    const annav = p43Anna?.result?.value;
+    assert(
+      annav?.title?.includes("Anna (1712)") && annav?.voyage?.includes("Boston New England") && annav?.voyage?.includes("London") && annav?.master?.includes("Master unrecorded in Crew.csv") && annav?.crewRows === 2,
+      `Packet 43 Anna (1712) renders Boston New England -> London, unrecorded master & 2 Crew.csv rows (got ${JSON.stringify(annav)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_1676" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p43Matt = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length })`,
+      returnByValue: true,
+    });
+    const mattv = p43Matt?.result?.value;
+    assert(
+      mattv?.title?.includes("St Matthew de Nantes") && mattv?.voyage?.includes("Brest") && mattv?.voyage?.includes("Martinicoe") && mattv?.crewRows === 2,
+      `Packet 43 St Matthew de Nantes renders Brest -> Martinicoe & 2 Crew.csv rows (got ${JSON.stringify(mattv)})`
+    );
+
+    // 42. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

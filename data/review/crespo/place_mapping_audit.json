@@ -5,9 +5,9 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "4c922ddc4344cb7d1de43fff3a9bc466e56d00d05b571a0cffde40ebe3ae83bd",
-  "total_places_audited": 55,
-  "mapped_places_count": 38,
+  "mapping_file_sha256": "62234296d816a4b9408385d291d2a17f06f0c97969d69750970e1e3b26c0d92f",
+  "total_places_audited": 58,
+  "mapped_places_count": 41,
   "unmapped_places_count": 17,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
@@ -616,6 +616,39 @@
       "declared_source_label": "San Sebastián",
       "raw_table_label": "San Sebastián",
       "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_canarias",
+      "canonical_name": "Canary Islands",
+      "status": "mapped",
+      "crespo_lugar_id": 204,
+      "declared_source_label": "Canarias",
+      "raw_table_label": "Canarias",
+      "geographic_precision": "colony_or_island",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_cumana",
+      "canonical_name": "Cumaná",
+      "status": "mapped",
+      "crespo_lugar_id": 280,
+      "declared_source_label": "Cumaná",
+      "raw_table_label": "Cumaná",
+      "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_trinidad",
+      "canonical_name": "Trinidad",
+      "status": "mapped",
+      "crespo_lugar_id": 951,
+      "declared_source_label": "Trinidad",
+      "raw_table_label": "Trinidad",
+      "geographic_precision": "colony_or_island",
       "source_qa_status": "SOURCE_LABEL_VERIFIED",
       "editorial_resolution_status": "pending_external_review"
     }

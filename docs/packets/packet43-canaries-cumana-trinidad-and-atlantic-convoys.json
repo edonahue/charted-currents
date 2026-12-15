@@ -1,0 +1,31 @@
+{
+  "packet": "packet43-canaries-cumana-trinidad-and-atlantic-convoys",
+  "title": "Packet 43: Canary Islands, Cumaná, Trinidad & Atlantic Convoys",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent ce0a7f6a-4539-46e3-9836-718199b94224)",
+  "branch": "packet43-canaries-cumana-trinidad-and-atlantic-convoys",
+  "corpus_version": "2.12.0",
+  "deliverables": [
+    "Map canonical place_canarias (LUGARES 204, 48 baseline records: 25 origin, 23 destination), place_cumana (LUGARES 280, 12 baseline records: 3 origin, 9 destination), and place_trinidad (LUGARES 951, 10 baseline records: 2 origin, 8 destination) with aliases in place_aliases.yml (v1.9.0).",
+    "Add Eastern Atlantic & Eastern Caribbean open-water sea lanes (canary_nw, cumana_off, trinidad_n) in sailingLanes.ts and coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.12.0 with Flota de 1665 (convoy_crespo_flota_154), Flota de 1692 (convoy_crespo_flota_167), 8 net-new Crespo ships (2012 Dove Gally? with copper facet, 2008 Crow Brigatt, 5882 San Antonio de Padua 1660, 6328 San Nicolás, 6344 Nuestra Señora del Rosario y San Laureano, 6125 Samto Cristo de Lezo, 6113 Nuestra Señora de Regla, 6545 Nuestra Señora del Buen Viaje) carrying 16 itemized MERCANCIAS rows, and 5 net-new UKDA 852135 ships (994 Ameriquain, 1837 St Michael de St Malo, 1676 St Matthew de Nantes, 1447 Joshua, 998 Anna) with 10 verbatim Crew.csv rows.",
+    "Verify live 2.11.0 deployment from PR #44 on charted-currents.com and complete Packet 42 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}
