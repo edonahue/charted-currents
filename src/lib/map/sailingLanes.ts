@@ -19,6 +19,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "north_sea_ne", coord: [4.6, 53.35] },
   { id: "north_sea_dutch", coord: [3.7, 52.35] },
   { id: "maas_off", coord: [3.65, 52.05] },
+  { id: "hook_of_holland", coord: [4.1, 51.98] },
+  { id: "nieuwe_maas", coord: [4.26, 51.905] },
   { id: "dover_strait", coord: [1.55, 51.05] },
   { id: "chan_east", coord: [-0.85, 50.32] },
   { id: "spithead_e", coord: [-1.02, 50.73] },
@@ -102,7 +104,9 @@ const SEA_NODES: WaypointNode[] = [
   { id: "bocas_nw", coord: [-61.82, 10.88] },
   { id: "paria_w", coord: [-61.72, 10.66] },
   { id: "guianas_shelf", coord: [-55.0, 7.6] },
-  { id: "margarita_n", coord: [-63.9, 11.35] },
+  { id: "margarita_e", coord: [-63.7, 11.0] },
+  { id: "margarita_ne", coord: [-63.74, 11.24] },
+  { id: "margarita_n", coord: [-63.95, 11.36] },
   { id: "macanao_nw", coord: [-64.55, 11.25] },
   { id: "cumana_off", coord: [-64.55, 10.95] },
   { id: "la_guaira_off", coord: [-66.93, 11.05] },
@@ -121,7 +125,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_ameland: ["north_sea_ne"],
   place_texel: ["north_sea_ne", "north_sea_dutch"],
   place_amsterdam: ["north_sea_dutch", "north_sea_ne"],
-  place_rotterdam: ["maas_off"],
+  place_rotterdam: ["nieuwe_maas"],
   place_london: ["dover_strait", "north_sea_dutch"],
   place_dunkirk: ["dover_strait"],
   place_le_havre: ["chan_east", "dover_strait"],
@@ -172,7 +176,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_barbados: ["barbados_se", "antilles_e"],
   place_trinidad: ["paria_w"],
   place_suriname: ["guianas_shelf"],
-  place_margarita: ["margarita_n"],
+  place_margarita: ["margarita_e"],
   place_cumana: ["cumana_off"],
   place_la_guaira: ["la_guaira_off"],
   place_canarias: ["canary_nw", "canary_w"],
@@ -202,6 +206,8 @@ function linkDirected(a: string, b: string, costFactor = 1): void {
 // Build maritime topology (zero land intersections between linked sea nodes)
 linkBidirectional("north_sea_ne", "north_sea_dutch");
 linkBidirectional("north_sea_dutch", "maas_off", 0.92);
+linkBidirectional("maas_off", "hook_of_holland", 0.92);
+linkBidirectional("hook_of_holland", "nieuwe_maas", 0.92);
 linkBidirectional("maas_off", "dover_strait", 0.94);
 linkBidirectional("north_sea_dutch", "dover_strait");
 linkBidirectional("dover_strait", "chan_east");
@@ -347,8 +353,10 @@ linkBidirectional("trinidad_n", "barbados_se", 0.94);
 linkBidirectional("trinidad_n", "antilles_e", 0.96);
 linkBidirectional("trinidad_n", "bocas_nw", 0.94);
 linkBidirectional("bocas_nw", "paria_w", 0.92);
-linkBidirectional("bocas_nw", "margarita_n", 0.94);
-linkBidirectional("trinidad_n", "margarita_n", 0.92);
+linkBidirectional("bocas_nw", "margarita_e", 0.94);
+linkBidirectional("trinidad_n", "margarita_ne", 0.92);
+linkBidirectional("margarita_e", "margarita_ne", 0.9);
+linkBidirectional("margarita_ne", "margarita_n", 0.9);
 linkBidirectional("margarita_n", "macanao_nw", 0.92);
 linkBidirectional("macanao_nw", "cumana_off", 0.92);
 linkBidirectional("macanao_nw", "la_guaira_off", 0.94);
@@ -481,9 +489,11 @@ const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
   [3.78, 39.80, 4.24, 40.08],     // Menorca interior
   [-72.90, 11.30, -71.30, 12.46], // Guajira Peninsula
   [-74.15, 10.60, -72.90, 11.34], // Sierra Nevada de Santa Marta / Tayrona
-  [-64.35, 10.92, -63.92, 11.12], // Isla de Margarita interior
+  [-64.35, 10.97, -63.81, 11.17], // Isla de Margarita interior & eastern El Agua peninsula
   [-64.05, 10.52, -62.00, 10.74], // Araya / Paria Peninsulas
   [3.50, 51.40, 4.35, 51.85],     // Zeeland / Goeree-Overflakkee islands
+  [4.20, 51.945, 4.46, 52.10],    // Midden-Delfland mainland north of Nieuwe Maas
+  [4.05, 51.78, 4.45, 51.88],     // Voorne-Putten mainland south of Nieuwe Maas
 ];
 
 function isInCoastalExclusionZone([lon, lat]: LonLat): boolean {

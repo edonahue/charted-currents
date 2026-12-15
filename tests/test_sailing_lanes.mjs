@@ -569,8 +569,8 @@ for (const margEdgeId of [
   const coords = byId.get(margEdgeId).geometry.coordinates;
   for (let i = 0; i < coords.length - 1; i++) {
     assert.ok(
-      !segmentIntersectsBox(coords[i], coords[i + 1], [-64.35, 10.92, -63.92, 11.12]),
-      `${margEdgeId} segment ${i} crosses interior Isla de Margarita`,
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-64.35, 10.97, -63.81, 11.17]),
+      `${margEdgeId} segment ${i} crosses interior Isla de Margarita / eastern El Agua coastline`,
     );
     assert.ok(
       !segmentIntersectsBox(coords[i], coords[i + 1], [-64.05, 10.52, -62.00, 10.74]),
@@ -593,6 +593,14 @@ for (const rotEdgeId of [
     assert.ok(
       !segmentIntersectsBox(coords[i], coords[i + 1], [2.65, 51.08, 3.45, 51.38]),
       `${rotEdgeId} segment ${i} crosses Flanders coast`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [4.20, 51.945, 4.46, 52.10]),
+      `${rotEdgeId} segment ${i} crosses Midden-Delfland mainland north of Nieuwe Maas`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [4.05, 51.78, 4.45, 51.88]),
+      `${rotEdgeId} segment ${i} crosses Voorne-Putten mainland south of Nieuwe Maas`,
     );
   }
 }
