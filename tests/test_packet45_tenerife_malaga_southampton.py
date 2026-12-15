@@ -84,6 +84,8 @@ class TestPacket45TenerifeMalagaSouthampton(unittest.TestCase):
         self.assertIsNone(fl162["destination_place_id"])
 
         ships_by_id = {s["id"]: s for s in self.entities["ships"]}
+        self.assertIsNone(ships_by_id["ship_crespo_2009"]["capture_display"])
+        self.assertIn("Safi", ships_by_id["ship_crespo_2009"]["notes"])
         fortuna = ships_by_id["ship_la_fortuna_1661"]
         self.assertEqual(fortuna["evidence_state"], "probable_match")
         self.assertEqual(fortuna["occurrence_ids"], ["occ_crespo_3330", "occ_crespo_7863"])

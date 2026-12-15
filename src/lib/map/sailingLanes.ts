@@ -20,7 +20,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "north_sea_dutch", coord: [3.7, 52.35] },
   { id: "dover_strait", coord: [1.55, 51.05] },
   { id: "chan_east", coord: [-0.85, 50.32] },
-  { id: "solent_w", coord: [-1.62, 50.62] },
+  { id: "spithead_e", coord: [-1.02, 50.73] },
+  { id: "calshot_spit", coord: [-1.28, 50.79] },
   { id: "chan_mid", coord: [-3.25, 49.95] },
   { id: "exeter_off", coord: [-3.40, 50.56] },
   { id: "falmouth_s", coord: [-5.02, 49.85] },
@@ -117,7 +118,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_london: ["dover_strait", "north_sea_dutch"],
   place_dunkirk: ["dover_strait"],
   place_le_havre: ["chan_east", "dover_strait"],
-  place_southampton: ["solent_w"],
+  place_southampton: ["calshot_spit"],
   place_guernsey: ["chan_mid", "st_malo_off"],
   place_dartmouth: ["chan_mid", "chan_east"],
   place_exeter: ["exeter_off"],
@@ -193,8 +194,8 @@ function linkDirected(a: string, b: string, costFactor = 1): void {
 linkBidirectional("north_sea_ne", "north_sea_dutch");
 linkBidirectional("north_sea_dutch", "dover_strait");
 linkBidirectional("dover_strait", "chan_east");
-linkBidirectional("chan_east", "solent_w", 0.92);
-linkBidirectional("solent_w", "chan_mid", 0.92);
+linkBidirectional("chan_east", "spithead_e", 0.92);
+linkBidirectional("spithead_e", "calshot_spit", 0.92);
 linkBidirectional("chan_east", "chan_mid");
 linkBidirectional("exeter_off", "chan_mid", 0.92);
 linkBidirectional("chan_mid", "falmouth_s");

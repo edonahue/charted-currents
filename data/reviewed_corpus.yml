@@ -31962,6 +31962,11 @@ assertions:
   field: RUTA
   raw_value: Santa Cruz de Tenerife-Bristol
   risk_class: A
+- id: ast_crespo_2009_incidencias
+  source_record_id: sr_crespo_navio_2009
+  field: INCIDENCIAS
+  raw_value: Es muy posible que este barco hiciese escala en Canarias, desde Safi, pero no lo confirma la autora.
+  risk_class: A
 - id: ast_crespo_2009_goods_summary
   source_record_id: sr_crespo_navio_2009
   field: MERCANCIA (VER ANEXO EN TODOS)
@@ -40001,6 +40006,7 @@ ship_occurrences:
   - ast_crespo_2009_arr
   - ast_crespo_2009_fuente
   - ast_crespo_2009_ruta
+  - ast_crespo_2009_incidencias
   - ast_crespo_2009_goods_summary
   recorded_goods_summary: 193 cordobanes turcos, 3639 libras de almendras amargas, 265 pieles de cabra en bruto, 3863 de dátiles africanos y varias partidas de goma.
   goods_occurrence_ids:
@@ -47061,12 +47067,12 @@ ships:
   reported_burden_display: Tonnage unrecorded
   voyage_display: Santa Cruz de Tenerife → Bristol (1712)
   master_display: Master unrecorded in Crespo register
-  capture_display: Es muy posible que este barco hiciese escala en Canarias, desde Safi, pero no lo confirma la autora.
+  capture_display: null
   register_display: Registered in Comerciando con el enemigo…/García Fernández, Mª.N. p. 392
   goods_summary_display: 193 cordobanes turcos, 3639 libras de almendras amargas, 265 pieles de cabra en bruto (summary) · 2650 Unidades (MERCANCIAS 3676), 3863 de dátiles africanos y varias partidas de goma.
   goods_value_display: null
   fleet_display: null
-  notes: 'Crespo TODOSNAVIOS 2009 (''Sapha Gally'', 1712): registered Santa Cruz de Tenerife → Bristol with 5 itemized MERCANCIAS rows (3674–3678). Preserves raw discrepancy verbatim: TODOSNAVIOS summary prose says ''265 pieles de cabra en bruto'' while MERCANCIAS 3676 stores CANTIDAD 2650 Unidades. INCIDENCIAS notes a possible prior stopover from Safi unconfirmed by the author.'
+  notes: 'Crespo TODOSNAVIOS 2009 (''Sapha Gally'', 1712): registered Santa Cruz de Tenerife → Bristol with 5 itemized MERCANCIAS rows (3674–3678). Preserves raw discrepancy verbatim: TODOSNAVIOS summary prose says ''265 pieles de cabra en bruto'' while MERCANCIAS 3676 stores CANTIDAD 2650 Unidades. INCIDENCIAS (not a capture record): ''Es muy posible que este barco hiciese escala en Canarias, desde Safi, pero no lo confirma la autora.'''
 - id: ship_crespo_1989
   canonical_name: Dolibella (1719)
   evidence_state: documented

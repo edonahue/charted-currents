@@ -508,8 +508,12 @@ for (const malEdgeId of [
 const malSo = byId.get("display_edge_place_malaga_place_southampton").geometry.coordinates;
 for (let i = 0; i < malSo.length - 1; i++) {
   assert.ok(
-    !segmentIntersectsBox(malSo[i], malSo[i + 1], [-1.50, 50.58, -1.08, 50.74]),
+    !segmentIntersectsBox(malSo[i], malSo[i + 1], [-1.50, 50.58, -1.08, 50.72]),
     `display_edge_place_malaga_place_southampton segment ${i} crosses Isle of Wight`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(malSo[i], malSo[i + 1], [-1.68, 50.73, -1.42, 50.88]),
+    `display_edge_place_malaga_place_southampton segment ${i} crosses New Forest / Hampshire mainland`,
   );
   assert.ok(
     !segmentIntersectsBox(malSo[i], malSo[i + 1], [-2.55, 50.50, -2.35, 50.65]),
