@@ -7,7 +7,7 @@
 # - Records explicit homonym exclusions so ambiguous or foreign-empire toponyms are never silently merged.
 # - Source-native IDs (e.g. Crespo LUGARES IDs) take precedence over string aliases when present.
 
-version: "1.11.0"
+version: "1.12.0"
 review_status: "reviewed_for_publication"
 
 places:
@@ -704,4 +704,34 @@ places:
     crespo_lugar_id: 890
     aliases:
       - "Southampton"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_rio_hacha"
+    canonical_name: "Río Hacha"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 797
+    aliases:
+      - "Río Hacha"
+      - "Rio Hacha"
+      - "Ríohacha"
+      - "Riohacha"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_margarita"
+    canonical_name: "Margarita"
+    geographic_precision: "island_port"
+    crespo_lugar_id: 592
+    aliases:
+      - "Margarita"
+      - "Isla de Margarita"
+      - "La Margarita"
+    explicit_exclusions: []
+
+  - canonical_place_id: "place_rotterdam"
+    canonical_name: "Rotterdam"
+    geographic_precision: "port_city"
+    crespo_lugar_id: 809
+    aliases:
+      - "Rotterdam"
+      - "Roterdam"
     explicit_exclusions: []

@@ -590,3 +590,30 @@ mappings:
     geographic_precision: "port_city"
     rationale: "Direct reviewed toponym resolution: canonical 'Southampton' ↔ Crespo 'Southampton' LUGARES 890 (11 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 0 origin, 11 destination; 0 both, 0 enslaved), receiving Mediterranean dried-fruit registers including Dolibella (1989)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_rio_hacha"
+    canonical_name: "Río Hacha"
+    status: "mapped"
+    crespo_lugar_id: 797
+    crespo_source_label: "Río Hacha"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Río Hacha' ↔ Crespo 'Río Hacha' LUGARES 797 (6 integer-year 1650–1730 TODOSNAVIOS baseline records across origin/destination: 2 origin, 4 destination; 0 both, 0 enslaved), connecting Galeones convoys (5916, 5959) and Guajira/Dutch-Caribbean contraband circuits (7796, 7930, 7931)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_margarita"
+    canonical_name: "Margarita"
+    status: "mapped"
+    crespo_lugar_id: 592
+    crespo_source_label: "Margarita"
+    geographic_precision: "island_port"
+    rationale: "Direct reviewed toponym resolution: canonical 'Margarita' ↔ Crespo 'Margarita' LUGARES 592 (7 integer-year 1650–1730 TODOSNAVIOS baseline records: 3 origin, 4 destination; 0 both, 0 enslaved), anchoring eastern Tierra Firme island trade and seizures (5883/7126 San Diego, 7798/7799 Santa Catalina, 7930 San Juan)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_rotterdam"
+    canonical_name: "Rotterdam"
+    status: "mapped"
+    crespo_lugar_id: 809
+    crespo_source_label: "Rotterdam"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Rotterdam' ↔ Crespo 'Rotterdam' LUGARES 809 (5 integer-year 1650–1730 TODOSNAVIOS baseline records: 3 origin, 2 destination; 0 both, 0 enslaved), connecting Happy Return (1687/1688) Channel/Atlantic circuits (7596, 7599, 2523) and UKDA 852135 North Sea prize examinations."
+    editorial_review: "pending_external_review"

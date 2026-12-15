@@ -521,6 +521,82 @@ for (let i = 0; i < malSo.length - 1; i++) {
   );
 }
 
+// 7p. Packet 46 Río Hacha, Margarita & Rotterdam open-water coastal clearances
+for (const edgeId of [
+  "display_edge_place_cadiz_place_rio_hacha",
+  "display_edge_place_rio_hacha_place_santo_domingo",
+  "display_edge_place_margarita_place_rio_hacha",
+  "display_edge_place_rio_hacha_place_campeche",
+  "display_edge_place_trinidad_place_margarita",
+  "display_edge_place_margarita_place_cumana",
+  "display_edge_place_san_sebastian_place_margarita",
+  "display_edge_place_margarita_place_cartagena",
+  "display_edge_place_rotterdam_place_falmouth",
+  "display_edge_place_bristol_place_rotterdam",
+  "display_edge_place_rotterdam_place_nantes",
+  "display_edge_place_bordeaux_place_rotterdam",
+  "display_edge_place_rotterdam_place_st_malo",
+  "display_edge_place_dunkirk_place_rotterdam",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 46 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+for (const rhEdgeId of [
+  "display_edge_place_cadiz_place_rio_hacha",
+  "display_edge_place_margarita_place_rio_hacha",
+  "display_edge_place_rio_hacha_place_campeche",
+  "display_edge_place_margarita_place_cartagena",
+]) {
+  const coords = byId.get(rhEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-72.90, 11.30, -71.30, 12.46]),
+      `${rhEdgeId} segment ${i} crosses Guajira Peninsula`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-74.15, 10.60, -72.90, 11.34]),
+      `${rhEdgeId} segment ${i} crosses Sierra Nevada / Tayrona coast`,
+    );
+  }
+}
+for (const margEdgeId of [
+  "display_edge_place_trinidad_place_margarita",
+  "display_edge_place_margarita_place_cumana",
+  "display_edge_place_margarita_place_rio_hacha",
+  "display_edge_place_margarita_place_cartagena",
+]) {
+  const coords = byId.get(margEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-64.35, 10.92, -63.92, 11.12]),
+      `${margEdgeId} segment ${i} crosses interior Isla de Margarita`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-64.05, 10.52, -62.00, 10.74]),
+      `${margEdgeId} segment ${i} crosses Araya / Paria Peninsulas`,
+    );
+  }
+}
+for (const rotEdgeId of [
+  "display_edge_place_rotterdam_place_falmouth",
+  "display_edge_place_bristol_place_rotterdam",
+  "display_edge_place_bordeaux_place_rotterdam",
+  "display_edge_place_dunkirk_place_rotterdam",
+]) {
+  const coords = byId.get(rotEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [3.50, 51.40, 4.35, 51.85]),
+      `${rotEdgeId} segment ${i} crosses Zeeland / Goeree islands`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [2.65, 51.08, 3.45, 51.38]),
+      `${rotEdgeId} segment ${i} crosses Flanders coast`,
+    );
+  }
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

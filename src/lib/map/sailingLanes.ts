@@ -18,6 +18,7 @@ const SEA_NODES: WaypointNode[] = [
   // North Sea & English Channel
   { id: "north_sea_ne", coord: [4.6, 53.35] },
   { id: "north_sea_dutch", coord: [3.7, 52.35] },
+  { id: "maas_off", coord: [3.65, 52.05] },
   { id: "dover_strait", coord: [1.55, 51.05] },
   { id: "chan_east", coord: [-0.85, 50.32] },
   { id: "spithead_e", coord: [-1.02, 50.73] },
@@ -101,11 +102,16 @@ const SEA_NODES: WaypointNode[] = [
   { id: "bocas_nw", coord: [-61.82, 10.88] },
   { id: "paria_w", coord: [-61.72, 10.66] },
   { id: "guianas_shelf", coord: [-55.0, 7.6] },
-  { id: "cumana_off", coord: [-64.25, 11.15] },
+  { id: "margarita_n", coord: [-63.9, 11.35] },
+  { id: "macanao_nw", coord: [-64.55, 11.25] },
+  { id: "cumana_off", coord: [-64.55, 10.95] },
   { id: "la_guaira_off", coord: [-66.93, 11.05] },
   { id: "curacao_off", coord: [-68.93, 12.65] },
   { id: "aruba_off", coord: [-70.4, 12.65] },
   { id: "maracaibo_mouth", coord: [-71.35, 11.7] },
+  { id: "guajira_n", coord: [-71.6, 12.75] },
+  { id: "guajira_nw", coord: [-72.95, 12.58] },
+  { id: "rio_hacha_nw", coord: [-73.05, 12.05] },
   { id: "santa_marta_off", coord: [-74.35, 11.42] },
   { id: "cartagena_off", coord: [-75.75, 11.15] },
   { id: "panama_off", coord: [-79.1, 10.35] },
@@ -115,6 +121,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_ameland: ["north_sea_ne"],
   place_texel: ["north_sea_ne", "north_sea_dutch"],
   place_amsterdam: ["north_sea_dutch", "north_sea_ne"],
+  place_rotterdam: ["maas_off"],
   place_london: ["dover_strait", "north_sea_dutch"],
   place_dunkirk: ["dover_strait"],
   place_le_havre: ["chan_east", "dover_strait"],
@@ -165,6 +172,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_barbados: ["barbados_se", "antilles_e"],
   place_trinidad: ["paria_w"],
   place_suriname: ["guianas_shelf"],
+  place_margarita: ["margarita_n"],
   place_cumana: ["cumana_off"],
   place_la_guaira: ["la_guaira_off"],
   place_canarias: ["canary_nw", "canary_w"],
@@ -173,6 +181,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_caracas: ["la_guaira_off"],
   place_curacao: ["curacao_off"],
   place_maracaibo: ["maracaibo_mouth"],
+  place_rio_hacha: ["rio_hacha_nw"],
   place_santa_marta: ["santa_marta_off"],
   place_cartagena: ["cartagena_off"],
   place_portobelo: ["panama_off"],
@@ -192,6 +201,8 @@ function linkDirected(a: string, b: string, costFactor = 1): void {
 
 // Build maritime topology (zero land intersections between linked sea nodes)
 linkBidirectional("north_sea_ne", "north_sea_dutch");
+linkBidirectional("north_sea_dutch", "maas_off", 0.92);
+linkBidirectional("maas_off", "dover_strait", 0.94);
 linkBidirectional("north_sea_dutch", "dover_strait");
 linkBidirectional("dover_strait", "chan_east");
 linkBidirectional("chan_east", "spithead_e", 0.92);
@@ -336,8 +347,13 @@ linkBidirectional("trinidad_n", "barbados_se", 0.94);
 linkBidirectional("trinidad_n", "antilles_e", 0.96);
 linkBidirectional("trinidad_n", "bocas_nw", 0.94);
 linkBidirectional("bocas_nw", "paria_w", 0.92);
-linkBidirectional("bocas_nw", "cumana_off", 0.94);
-linkBidirectional("trinidad_n", "cumana_off", 0.94);
+linkBidirectional("bocas_nw", "margarita_n", 0.94);
+linkBidirectional("trinidad_n", "margarita_n", 0.92);
+linkBidirectional("margarita_n", "macanao_nw", 0.92);
+linkBidirectional("macanao_nw", "cumana_off", 0.92);
+linkBidirectional("macanao_nw", "la_guaira_off", 0.94);
+linkBidirectional("margarita_n", "curacao_off", 0.95);
+linkBidirectional("margarita_n", "carib_e", 0.95);
 linkBidirectional("cumana_off", "la_guaira_off", 0.94);
 linkBidirectional("cumana_off", "barbados_se", 0.96);
 linkBidirectional("cumana_off", "carib_e", 0.95);
@@ -352,7 +368,12 @@ linkBidirectional("curacao_off", "mona_pass", 0.96);
 linkBidirectional("curacao_off", "aruba_off", 0.92);
 linkBidirectional("aruba_off", "maracaibo_mouth", 0.92);
 linkBidirectional("aruba_off", "carib_central", 0.95);
-linkBidirectional("aruba_off", "cartagena_off", 0.95);
+linkBidirectional("aruba_off", "guajira_n", 0.92);
+linkBidirectional("guajira_n", "carib_central", 0.94);
+linkBidirectional("guajira_n", "guajira_nw", 0.92);
+linkBidirectional("guajira_nw", "rio_hacha_nw", 0.92);
+linkBidirectional("guajira_nw", "carib_central", 0.95);
+linkBidirectional("rio_hacha_nw", "santa_marta_off", 0.92);
 linkBidirectional("santa_marta_off", "cartagena_off", 0.94);
 linkBidirectional("santa_marta_off", "carib_central", 0.94);
 linkBidirectional("santa_marta_off", "jamaica_se", 0.96);
@@ -458,6 +479,11 @@ const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
   [1.15, 38.65, 1.65, 39.15],     // Ibiza & Formentera
   [2.30, 39.20, 3.55, 40.00],     // Mallorca
   [3.78, 39.80, 4.24, 40.08],     // Menorca interior
+  [-72.90, 11.30, -71.30, 12.46], // Guajira Peninsula
+  [-74.15, 10.60, -72.90, 11.34], // Sierra Nevada de Santa Marta / Tayrona
+  [-64.35, 10.92, -63.92, 11.12], // Isla de Margarita interior
+  [-64.05, 10.52, -62.00, 10.74], // Araya / Paria Peninsulas
+  [3.50, 51.40, 4.35, 51.85],     // Zeeland / Goeree-Overflakkee islands
 ];
 
 function isInCoastalExclusionZone([lon, lat]: LonLat): boolean {

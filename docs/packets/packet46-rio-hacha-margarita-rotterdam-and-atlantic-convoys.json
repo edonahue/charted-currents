@@ -1,0 +1,32 @@
+{
+  "packet": "packet46-rio-hacha-margarita-rotterdam-and-atlantic-convoys",
+  "title": "Packet 46: Río Hacha, Margarita, Rotterdam & Atlantic Convoys",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent 9904d4b2-b9d3-424a-a3ce-768e4cf957c9)",
+  "branch": "packet46-rio-hacha-margarita-rotterdam-and-atlantic-convoys",
+  "corpus_version": "2.15.0",
+  "deliverables": [
+    "Map canonical place_rio_hacha (LUGARES 797, 2 direct baseline records / 6 distinct 1650–1730 records across origin & destination, 0 enslaved), place_margarita (LUGARES 592, 7 baseline records: 3 origin, 4 destination, 0 enslaved), and place_rotterdam (LUGARES 809, 5 baseline records: 3 origin, 2 destination, 0 enslaved) in crespo_places.yml and place_aliases.yml (v1.12.0).",
+    "Add open-water coastal-clearing sea lanes (rio_hacha_nw, guajira_nw, guajira_n, margarita_n, macanao_nw, maas_off) in sailingLanes.ts and Guajira/Araya/Margarita/Holland coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.15.0 with Galeones 1658 (convoy_crespo_flota_131) and Flota de 1671 (convoy_crespo_flota_158) keeping destination_place_id=null for regional destinations; 16 Crespo TODOSNAVIOS voyages across 11 net-new ships plus 3rd leg 7596 on existing ship_happy_return_1687 (5916, 5959, 7796, 7930+7931 San Juan 1662, 7798+7799 Santa Catalina 1661, 5883+7126 San Diego 1663, 7599+2523 Happy Return 1688 with 4 itemized MERCANCIAS rows, 5960, 6397, 6404, 6408); and 5 net-new UKDA 852135 Prize Papers ships (973, 1122, 1186, 1265, 1417) with 12 verbatim Crew.csv rows.",
+    "Verify live 2.14.0 deployment from PR #47 on charted-currents.com and complete Packet 45 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:audit-places",
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}
