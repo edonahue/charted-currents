@@ -20,6 +20,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "north_sea_dutch", coord: [3.7, 52.35] },
   { id: "dover_strait", coord: [1.55, 51.05] },
   { id: "chan_east", coord: [-0.85, 50.32] },
+  { id: "spithead_e", coord: [-1.02, 50.73] },
+  { id: "calshot_spit", coord: [-1.28, 50.79] },
   { id: "chan_mid", coord: [-3.25, 49.95] },
   { id: "exeter_off", coord: [-3.40, 50.56] },
   { id: "falmouth_s", coord: [-5.02, 49.85] },
@@ -44,6 +46,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "cadiz_off", coord: [-6.85, 36.32] },
   { id: "gibraltar_bay_s", coord: [-5.39, 36.03] },
   { id: "gibraltar_strait", coord: [-5.55, 35.95] },
+  { id: "malaga_s", coord: [-4.40, 36.45] },
   { id: "alboran_sea", coord: [-2.1, 36.45] },
   { id: "cabrera_s", coord: [3.15, 38.65] },
   { id: "menorca_e", coord: [5.15, 39.95] },
@@ -55,6 +58,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "bermuda_nw", coord: [-64.5, 34.8] },
   { id: "azores_s", coord: [-23.5, 34.2] },
   { id: "madeira_w", coord: [-16.6, 32.3] },
+  { id: "tenerife_ne", coord: [-15.98, 28.62] },
+  { id: "tenerife_s", coord: [-16.35, 27.85] },
   { id: "canary_nw", coord: [-16.6, 29.2] },
   { id: "canary_w", coord: [-21.0, 26.8] },
   { id: "trade_e", coord: [-34.5, 22.0] },
@@ -113,6 +118,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_london: ["dover_strait", "north_sea_dutch"],
   place_dunkirk: ["dover_strait"],
   place_le_havre: ["chan_east", "dover_strait"],
+  place_southampton: ["calshot_spit"],
   place_guernsey: ["chan_mid", "st_malo_off"],
   place_dartmouth: ["chan_mid", "chan_east"],
   place_exeter: ["exeter_off"],
@@ -131,6 +137,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_seville: ["cadiz_off"],
   place_cadiz: ["cadiz_off"],
   place_gibraltar: ["gibraltar_bay_s"],
+  place_malaga: ["malaga_s"],
   place_port_mahon: ["menorca_e"],
   place_marseille: ["lion_gulf"],
   place_boston: ["boston_off"],
@@ -161,6 +168,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_cumana: ["cumana_off"],
   place_la_guaira: ["la_guaira_off"],
   place_canarias: ["canary_nw", "canary_w"],
+  place_santa_cruz_de_tenerife: ["tenerife_ne"],
   place_venezuela: ["la_guaira_off"],
   place_caracas: ["la_guaira_off"],
   place_curacao: ["curacao_off"],
@@ -186,6 +194,8 @@ function linkDirected(a: string, b: string, costFactor = 1): void {
 linkBidirectional("north_sea_ne", "north_sea_dutch");
 linkBidirectional("north_sea_dutch", "dover_strait");
 linkBidirectional("dover_strait", "chan_east");
+linkBidirectional("chan_east", "spithead_e", 0.92);
+linkBidirectional("spithead_e", "calshot_spit", 0.92);
 linkBidirectional("chan_east", "chan_mid");
 linkBidirectional("exeter_off", "chan_mid", 0.92);
 linkBidirectional("chan_mid", "falmouth_s");
@@ -216,6 +226,8 @@ linkBidirectional("lisbon_off", "st_vincent_off");
 linkBidirectional("st_vincent_off", "cadiz_off");
 linkBidirectional("cadiz_off", "gibraltar_strait");
 linkBidirectional("gibraltar_bay_s", "gibraltar_strait", 0.92);
+linkBidirectional("gibraltar_strait", "malaga_s", 0.94);
+linkBidirectional("malaga_s", "alboran_sea", 0.94);
 linkBidirectional("gibraltar_strait", "alboran_sea");
 linkBidirectional("alboran_sea", "cabrera_s");
 linkBidirectional("cabrera_s", "menorca_e");
@@ -234,6 +246,9 @@ linkDirected("azores_s", "bermuda_nw", 1.05);
 linkDirected("azores_s", "trade_e", 0.92);
 linkDirected("madeira_w", "canary_w", 0.88);
 linkBidirectional("canary_nw", "madeira_w", 0.92);
+linkBidirectional("tenerife_ne", "canary_nw", 0.92);
+linkBidirectional("tenerife_ne", "tenerife_s", 0.92);
+linkBidirectional("tenerife_s", "canary_w", 0.92);
 linkBidirectional("canary_nw", "canary_w", 0.92);
 linkBidirectional("madeira_w", "lisbon_off", 0.92);
 linkDirected("madeira_w", "azores_n", 0.95);

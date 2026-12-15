@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "c55cf20bc633ccedfd68162563726dba04573fccdd711167295ae6896f073fd1",
+    "mapping_file_sha256": "26703b3a59b023923cc4048c01084f910635f61afcf7d3885214d5a3bf0fc951",
     "generator_version": "1.1.0",
     "generator_sha256": "8efa8a5eff7bc5da34aa2da78bcf867c444cb8039643b907072639e59641760c",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -3964,6 +3964,302 @@
           "departure_records": 0,
           "arrival_records": 0,
           "top_counterparts": []
+        }
+      }
+    },
+    "place_santa_cruz_de_tenerife": {
+      "canonical_place_id": "place_santa_cruz_de_tenerife",
+      "canonical_name": "Santa Cruz de Tenerife",
+      "status": "mapped",
+      "crespo_lugar_id": 847,
+      "source_native_label": "Santa Cruz de Tenerife",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 6,
+          "records_with_origin": 4,
+          "records_with_destination": 2,
+          "both_endpoint_records": 0,
+          "departure_records": 4,
+          "arrival_records": 2,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 9,
+              "source_label": "Africa West Coast",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 41,
+              "source_label": "Amsterdam",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 446,
+              "source_label": "Holanda",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 497,
+              "source_label": "La Guaira",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 1,
+          "records_with_origin": 1,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 1,
+          "arrival_records": 0,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        }
+      }
+    },
+    "place_malaga": {
+      "canonical_place_id": "place_malaga",
+      "canonical_name": "Málaga",
+      "status": "mapped",
+      "crespo_lugar_id": 579,
+      "source_native_label": "Málaga",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 5,
+          "records_with_origin": 1,
+          "records_with_destination": 4,
+          "both_endpoint_records": 0,
+          "departure_records": 1,
+          "arrival_records": 4,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 431,
+              "source_label": "Hamburgo",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 890,
+              "source_label": "Southampton",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 924,
+              "source_label": "Texel",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 1,
+          "records_with_origin": 0,
+          "records_with_destination": 1,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 1,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        }
+      }
+    },
+    "place_southampton": {
+      "canonical_place_id": "place_southampton",
+      "canonical_name": "Southampton",
+      "status": "mapped",
+      "crespo_lugar_id": 890,
+      "source_native_label": "Southampton",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 11,
+          "records_with_origin": 0,
+          "records_with_destination": 11,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 11,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 489,
+              "source_label": "Jersey",
+              "total_records": 6,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 6
+            },
+            {
+              "crespo_lugar_id": 473,
+              "source_label": "Isla de Mayo",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 579,
+              "source_label": "Málaga",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 764,
+              "source_label": "Puerto de Santa María (Cádiz)",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 922,
+              "source_label": "Terranova",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 8,
+          "records_with_origin": 0,
+          "records_with_destination": 8,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 8,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 489,
+              "source_label": "Jersey",
+              "total_records": 6,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 6
+            },
+            {
+              "crespo_lugar_id": 764,
+              "source_label": "Puerto de Santa María (Cádiz)",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": null,
+              "source_label": "Unspecified Endpoint",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
         }
       }
     }

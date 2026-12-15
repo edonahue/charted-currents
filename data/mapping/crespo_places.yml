@@ -563,3 +563,30 @@ mappings:
     geographic_precision: "port_city"
     rationale: "Direct reviewed toponym resolution: canonical 'Santa Marta' ↔ Crespo 'Santa Marta' LUGARES 851 (5 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 1 origin, 4 destination; 0 both, 0 enslaved), connecting Galeones de 1695 (6203) and the 1660 San Antonio de Padua Atlantic triangle (7127, 7128)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_santa_cruz_de_tenerife"
+    canonical_name: "Santa Cruz de Tenerife"
+    status: "mapped"
+    crespo_lugar_id: 847
+    crespo_source_label: "Santa Cruz de Tenerife"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Santa Cruz de Tenerife' ↔ Crespo 'Santa Cruz de Tenerife' LUGARES 847 (6 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 4 origin, 2 destination; 0 both, 0 enslaved), kept distinct from island-level Canarias (204) and LUGARES 921 'Tenerife'."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_malaga"
+    canonical_name: "Málaga"
+    status: "mapped"
+    crespo_lugar_id: 579
+    crespo_source_label: "Málaga"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Málaga' ↔ Crespo 'Málaga' LUGARES 579 (5 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 1 origin, 4 destination; 0 both, 0 enslaved), connecting Mediterranean-Atlantic fig, flour, and Spanish-Dutch circuits (1989, 2016, 7280, 58)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_southampton"
+    canonical_name: "Southampton"
+    status: "mapped"
+    crespo_lugar_id: 890
+    crespo_source_label: "Southampton"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Southampton' ↔ Crespo 'Southampton' LUGARES 890 (11 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 0 origin, 11 destination; 0 both, 0 enslaved), receiving Mediterranean dried-fruit registers including Dolibella (1989)."
+    editorial_review: "pending_external_review"

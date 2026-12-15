@@ -461,6 +461,66 @@ for (const smEdgeId of [
   }
 }
 
+// 7o. Packet 45 Santa Cruz de Tenerife, Málaga & Southampton open-water coastal clearances
+for (const edgeId of [
+  "display_edge_place_santa_cruz_de_tenerife_place_bristol",
+  "display_edge_place_amsterdam_place_santa_cruz_de_tenerife",
+  "display_edge_place_santa_cruz_de_tenerife_place_la_guaira",
+  "display_edge_place_santa_cruz_de_tenerife_place_marseille",
+  "display_edge_place_bristol_place_malaga",
+  "display_edge_place_cadiz_place_malaga",
+  "display_edge_place_texel_place_malaga",
+  "display_edge_place_st_malo_place_malaga",
+  "display_edge_place_malaga_place_southampton",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 45 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+for (const tenEdgeId of [
+  "display_edge_place_santa_cruz_de_tenerife_place_bristol",
+  "display_edge_place_amsterdam_place_santa_cruz_de_tenerife",
+  "display_edge_place_santa_cruz_de_tenerife_place_la_guaira",
+  "display_edge_place_santa_cruz_de_tenerife_place_marseille",
+]) {
+  const coords = byId.get(tenEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-16.82, 28.10, -16.32, 28.45]),
+      `${tenEdgeId} segment ${i} crosses interior Tenerife`,
+    );
+  }
+}
+for (const malEdgeId of [
+  "display_edge_place_bristol_place_malaga",
+  "display_edge_place_cadiz_place_malaga",
+  "display_edge_place_texel_place_malaga",
+  "display_edge_place_st_malo_place_malaga",
+]) {
+  const coords = byId.get(malEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-5.30, 36.55, -4.55, 36.85]),
+      `${malEdgeId} segment ${i} crosses Andalusia coast`,
+    );
+  }
+}
+const malSo = byId.get("display_edge_place_malaga_place_southampton").geometry.coordinates;
+for (let i = 0; i < malSo.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(malSo[i], malSo[i + 1], [-1.50, 50.58, -1.08, 50.72]),
+    `display_edge_place_malaga_place_southampton segment ${i} crosses Isle of Wight`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(malSo[i], malSo[i + 1], [-1.68, 50.73, -1.42, 50.88]),
+    `display_edge_place_malaga_place_southampton segment ${i} crosses New Forest / Hampshire mainland`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(malSo[i], malSo[i + 1], [-2.55, 50.50, -2.35, 50.65]),
+    `display_edge_place_malaga_place_southampton segment ${i} crosses Portland Bill`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

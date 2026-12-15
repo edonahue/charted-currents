@@ -2201,6 +2201,116 @@
         ],
         "notes": "Tierra Firme port mapped to Crespo LUGARES ID 851 ('Santa Marta'; 5 integer-year 1650–1730 Crespo baseline records: 1 origin and 4 destination; 0 both, 0 enslaved), anchoring Galeones de 1695 dispatches (6203) and the 1660 San Antonio de Padua Canarias–Santa Marta–San Sebastián triangle (7127, 7128)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_santa_cruz_de_tenerife",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.25,
+          28.47
+        ]
+      },
+      "properties": {
+        "id": "place_santa_cruz_de_tenerife",
+        "canonical_name": "Santa Cruz de Tenerife",
+        "raw_source_name": "Santa Cruz de Tenerife",
+        "endonym": "Santa Cruz de Tenerife",
+        "attestations": [
+          {
+            "raw_name": "Santa Cruz de Tenerife",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_2009",
+            "normalized_search_key": "santa cruz de tenerife"
+          }
+        ],
+        "region": "Eastern Atlantic",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_2009_dep",
+          "ast_crespo_3330_arr"
+        ],
+        "notes": "Tenerife port mapped to Crespo LUGARES ID 847 ('Santa Cruz de Tenerife'; 6 integer-year 1650–1730 Crespo baseline records: 4 origin and 2 destination; 0 both, 0 enslaved), kept distinct from archipelago Canarias (204) and island-level Tenerife (921)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_malaga",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.42,
+          36.72
+        ]
+      },
+      "properties": {
+        "id": "place_malaga",
+        "canonical_name": "Málaga",
+        "raw_source_name": "Málaga",
+        "endonym": "Málaga",
+        "attestations": [
+          {
+            "raw_name": "Málaga",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_1989",
+            "normalized_search_key": "malaga"
+          }
+        ],
+        "region": "Iberia",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_1989_dep",
+          "ast_crespo_2016_arr"
+        ],
+        "notes": "Alborán Mediterranean port mapped to Crespo LUGARES ID 579 ('Málaga'; 5 integer-year 1650–1730 Crespo baseline records: 1 origin and 4 destination; 0 both, 0 enslaved), connecting British, Dutch, French, and Genoese circuits (1989, 2016, 7280, 58, UKDA 1599)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_southampton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4,
+          50.9
+        ]
+      },
+      "properties": {
+        "id": "place_southampton",
+        "canonical_name": "Southampton",
+        "raw_source_name": "Southampton",
+        "endonym": "Southampton",
+        "attestations": [
+          {
+            "raw_name": "Southampton",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "en",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_1989",
+            "normalized_search_key": "southampton"
+          }
+        ],
+        "region": "Atlantic Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_1989_arr"
+        ],
+        "notes": "English Channel port mapped to Crespo LUGARES ID 890 ('Southampton'; 11 integer-year 1650–1730 Crespo baseline records: 0 origin and 11 destination; 0 both, 0 enslaved), receiving Mediterranean fig shipments including Dolibella (1989)."
+      }
     }
   ]
 }
