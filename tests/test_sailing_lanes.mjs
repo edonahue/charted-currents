@@ -394,6 +394,73 @@ for (let i = 0; i < cadTrinidad.length - 1; i++) {
   );
 }
 
+// 7n. Packet 44 Gibraltar, Exeter & Santa Marta open-water coastal clearances
+for (const edgeId of [
+  "display_edge_place_bristol_place_gibraltar",
+  "display_edge_place_gibraltar_place_bristol",
+  "display_edge_place_plymouth_place_gibraltar",
+  "display_edge_place_exeter_place_cadiz",
+  "display_edge_place_exeter_place_san_sebastian",
+  "display_edge_place_canarias_place_santa_marta",
+  "display_edge_place_santa_marta_place_san_sebastian",
+  "display_edge_place_cadiz_place_santa_marta",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 44 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+for (const gibEdgeId of [
+  "display_edge_place_bristol_place_gibraltar",
+  "display_edge_place_gibraltar_place_bristol",
+  "display_edge_place_plymouth_place_gibraltar",
+]) {
+  const coords = byId.get(gibEdgeId).geometry.coordinates;
+  assert.ok(
+    coords.some((p) => pointInBox(p, [-5.68, 35.85, -5.32, 36.10])),
+    `${gibEdgeId} must pass through Gibraltar Bay / Strait offshore`,
+  );
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-5.70, 36.02, -5.48, 36.22]),
+      `${gibEdgeId} segment ${i} crosses Tarifa headland`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-5.34, 36.11, -5.20, 36.30]),
+      `${gibEdgeId} segment ${i} crosses Rock of Gibraltar east coast`,
+    );
+  }
+}
+for (const exEdgeId of ["display_edge_place_exeter_place_cadiz", "display_edge_place_exeter_place_san_sebastian"]) {
+  const coords = byId.get(exEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-4.10, 50.22, -3.50, 50.48]),
+      `${exEdgeId} segment ${i} crosses Torbay / South Hams`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-2.55, 50.50, -2.35, 50.65]),
+      `${exEdgeId} segment ${i} crosses Portland Bill`,
+    );
+  }
+}
+for (const smEdgeId of [
+  "display_edge_place_canarias_place_santa_marta",
+  "display_edge_place_santa_marta_place_san_sebastian",
+  "display_edge_place_cadiz_place_santa_marta",
+]) {
+  const coords = byId.get(smEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-74.15, 10.60, -72.90, 11.34]),
+      `${smEdgeId} segment ${i} crosses Sierra Nevada de Santa Marta / Tayrona`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-72.90, 11.30, -71.30, 12.46]),
+      `${smEdgeId} segment ${i} crosses Guajira Peninsula`,
+    );
+  }
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

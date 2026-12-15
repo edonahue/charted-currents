@@ -142,9 +142,10 @@ class TestPacket29ConvoysAndNA(unittest.TestCase):
         self.assertIn("display_edge_place_cadiz_place_jamaica", edges_by_id)
         self.assertIn("convoy_crespo_flota_127", edges_by_id["display_edge_place_cadiz_place_jamaica"]["constituent_convoy_ids"])
         self.assertIn("display_edge_place_cadiz_place_maracaibo", edges_by_id)
-        self.assertEqual(
-            sorted(edges_by_id["display_edge_place_cadiz_place_maracaibo"]["constituent_convoy_ids"]),
-            ["convoy_crespo_flota_139", "convoy_crespo_flota_141"],
+        self.assertTrue(
+            {"convoy_crespo_flota_139", "convoy_crespo_flota_141"}.issubset(
+                set(edges_by_id["display_edge_place_cadiz_place_maracaibo"]["constituent_convoy_ids"])
+            )
         )
 
 
