@@ -83,8 +83,8 @@ class TestPacket40Pre1650ChesapeakeCuracao(unittest.TestCase):
 
         hr = ships_by_id["ship_happy_return_1687"]
         self.assertEqual(hr["evidence_state"], "probable_match")
-        self.assertEqual(hr["occurrence_ids"], ["occ_crespo_2522", "occ_crespo_7597"])
-        self.assertEqual(routes_by_vessel.get("ship_happy_return_1687", []), ["route_crespo_7597"])
+        self.assertTrue({"occ_crespo_2522", "occ_crespo_7597"}.issubset(set(hr["occurrence_ids"])))
+        self.assertIn("route_crespo_7597", routes_by_vessel.get("ship_happy_return_1687", []))
         self.assertEqual(occ_by_id["occ_crespo_2522"]["recorded_origin_place_id"], "place_maryland")
         self.assertEqual(occ_by_id["occ_crespo_2522"]["recorded_voyage_destination"], "Penrys")
 

@@ -2311,6 +2311,117 @@
         ],
         "notes": "English Channel port mapped to Crespo LUGARES ID 890 ('Southampton'; 11 integer-year 1650–1730 Crespo baseline records: 0 origin and 11 destination; 0 both, 0 enslaved), receiving Mediterranean fig shipments including Dolibella (1989)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_rio_hacha",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.91,
+          11.55
+        ]
+      },
+      "properties": {
+        "id": "place_rio_hacha",
+        "canonical_name": "Río Hacha",
+        "raw_source_name": "Río Hacha",
+        "endonym": "Riohacha",
+        "attestations": [
+          {
+            "raw_name": "Río Hacha",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_5916",
+            "normalized_search_key": "rio hacha"
+          }
+        ],
+        "region": "Tierra Firme",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_5916_arr",
+          "ast_crespo_7796_dep"
+        ],
+        "notes": "Guajira Tierra Firme coast port mapped to Crespo LUGARES ID 797 ('Río Hacha'; 6 integer-year 1650–1730 Crespo baseline records across origin & destination: 2 origin and 4 destination; 0 both, 0 enslaved), connecting Galeones convoys (5916, 5959) and Caribbean circuits (7796, 7930, 7931)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_margarita",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.85,
+          10.95
+        ]
+      },
+      "properties": {
+        "id": "place_margarita",
+        "canonical_name": "Margarita",
+        "raw_source_name": "Margarita",
+        "endonym": "Margarita",
+        "attestations": [
+          {
+            "raw_name": "Margarita",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_7798",
+            "normalized_search_key": "margarita"
+          }
+        ],
+        "region": "Eastern Caribbean",
+        "geographic_precision": "island_port",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_7798_arr",
+          "ast_crespo_7126_dep"
+        ],
+        "notes": "Isla de Margarita off eastern Tierra Firme mapped to Crespo LUGARES ID 592 ('Margarita'; 7 integer-year 1650–1730 Crespo baseline records: 3 origin and 4 destination; 0 both, 0 enslaved), connecting San Diego (5883/7126), Santa Catalina (7798/7799), and San Juan (7930)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_rotterdam",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.48,
+          51.92
+        ]
+      },
+      "properties": {
+        "id": "place_rotterdam",
+        "canonical_name": "Rotterdam",
+        "raw_source_name": "Rotterdam",
+        "endonym": "Rotterdam",
+        "attestations": [
+          {
+            "raw_name": "Rotterdam",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "nl",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_7596",
+            "normalized_search_key": "rotterdam"
+          }
+        ],
+        "region": "Atlantic Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_7596_dep",
+          "ast_973_voyage"
+        ],
+        "notes": "Meuse/Maas estuary port mapped to Crespo LUGARES ID 809 ('Rotterdam'; 5 integer-year 1650–1730 Crespo baseline records: 3 origin and 2 destination; 0 both, 0 enslaved), connecting Happy Return (1687/1688: 7596, 7599, 2523) and UKDA 852135 Prize Papers vessels."
+      }
     }
   ]
 }

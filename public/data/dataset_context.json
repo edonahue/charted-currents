@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "26703b3a59b023923cc4048c01084f910635f61afcf7d3885214d5a3bf0fc951",
+    "mapping_file_sha256": "81148af34b6404d7ccbdbb734c5ffe3ab18b2d585cfcb990fa8f5c7ee6023d78",
     "generator_version": "1.1.0",
     "generator_sha256": "8efa8a5eff7bc5da34aa2da78bcf867c444cb8039643b907072639e59641760c",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -4260,6 +4260,258 @@
               "recorded_as_origin": 1
             }
           ]
+        }
+      }
+    },
+    "place_rio_hacha": {
+      "canonical_place_id": "place_rio_hacha",
+      "canonical_name": "Río Hacha",
+      "status": "mapped",
+      "crespo_lugar_id": 797,
+      "source_native_label": "Río Hacha",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 6,
+          "records_with_origin": 2,
+          "records_with_destination": 4,
+          "both_endpoint_records": 0,
+          "departure_records": 2,
+          "arrival_records": 4,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 195,
+              "source_label": "Cádiz",
+              "total_records": 2,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 202,
+              "source_label": "Campeche",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 446,
+              "source_label": "Holanda",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 592,
+              "source_label": "Margarita",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 858,
+              "source_label": "Santo Domingo",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_margarita": {
+      "canonical_place_id": "place_margarita",
+      "canonical_name": "Margarita",
+      "status": "mapped",
+      "crespo_lugar_id": 592,
+      "source_native_label": "Margarita",
+      "geographic_precision": "island_port",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 7,
+          "records_with_origin": 3,
+          "records_with_destination": 4,
+          "both_endpoint_records": 0,
+          "departure_records": 3,
+          "arrival_records": 4,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 219,
+              "source_label": "Cartagena de Indias",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 280,
+              "source_label": "Cumaná",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 698,
+              "source_label": "Orinoco",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 1326,
+              "source_label": "Río de Janeiro",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 797,
+              "source_label": "Río Hacha",
+              "total_records": 1,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_rotterdam": {
+      "canonical_place_id": "place_rotterdam",
+      "canonical_name": "Rotterdam",
+      "status": "mapped",
+      "crespo_lugar_id": 809,
+      "source_native_label": "Rotterdam",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 5,
+          "records_with_origin": 3,
+          "records_with_destination": 2,
+          "both_endpoint_records": 0,
+          "departure_records": 3,
+          "arrival_records": 2,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 1056,
+              "source_label": "Penrys (Inglaterra)",
+              "total_records": 3,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 1057,
+              "source_label": "Falmouth (Inglaterra)",
+              "total_records": 2,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 5,
+          "records_with_origin": 3,
+          "records_with_destination": 2,
+          "both_endpoint_records": 0,
+          "departure_records": 3,
+          "arrival_records": 2,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 1056,
+              "source_label": "Penrys (Inglaterra)",
+              "total_records": 3,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 1057,
+              "source_label": "Falmouth (Inglaterra)",
+              "total_records": 2,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
         }
       }
     }
