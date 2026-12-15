@@ -91,6 +91,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "carib_e", coord: [-65.2, 14.6] },
   { id: "barbados_se", coord: [-58.8, 12.9] },
   { id: "trinidad_n", coord: [-61.45, 11.25] },
+  { id: "bocas_nw", coord: [-61.82, 10.88] },
+  { id: "paria_w", coord: [-61.72, 10.66] },
   { id: "guianas_shelf", coord: [-55.0, 7.6] },
   { id: "cumana_off", coord: [-64.25, 11.15] },
   { id: "la_guaira_off", coord: [-66.93, 11.05] },
@@ -149,7 +151,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_guadeloupe: ["antilles_e", "carib_e"],
   place_martinique: ["antilles_e", "carib_e"],
   place_barbados: ["barbados_se", "antilles_e"],
-  place_trinidad: ["trinidad_n"],
+  place_trinidad: ["paria_w"],
   place_suriname: ["guianas_shelf"],
   place_cumana: ["cumana_off"],
   place_la_guaira: ["la_guaira_off"],
@@ -309,6 +311,9 @@ linkBidirectional("barbados_se", "guianas_shelf", 0.95);
 linkBidirectional("barbados_se", "carib_e", 0.96);
 linkBidirectional("trinidad_n", "barbados_se", 0.94);
 linkBidirectional("trinidad_n", "antilles_e", 0.96);
+linkBidirectional("trinidad_n", "bocas_nw", 0.94);
+linkBidirectional("bocas_nw", "paria_w", 0.92);
+linkBidirectional("bocas_nw", "cumana_off", 0.94);
 linkBidirectional("trinidad_n", "cumana_off", 0.94);
 linkBidirectional("cumana_off", "la_guaira_off", 0.94);
 linkBidirectional("cumana_off", "barbados_se", 0.96);

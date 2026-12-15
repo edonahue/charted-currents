@@ -386,6 +386,13 @@ for (let i = 0; i < cadCumana.length - 1; i++) {
     `display_edge_place_cadiz_place_cumana segment ${i} crosses Venezuelan interior`,
   );
 }
+const cadTrinidad = byId.get("display_edge_place_cadiz_place_trinidad").geometry.coordinates;
+for (let i = 0; i < cadTrinidad.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(cadTrinidad[i], cadTrinidad[i + 1], [-61.60, 10.68, -60.95, 10.81]),
+    `display_edge_place_cadiz_place_trinidad segment ${i} crosses Northern Range of Trinidad`,
+  );
+}
 
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
