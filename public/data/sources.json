@@ -8134,6 +8134,406 @@
       "parent_ship_record_id": "sr_imlm_ship_1388",
       "upstream_archive_source_id": "src_tna_hca_32",
       "upstream_archive_reference": "TNA HCA 32/63"
+    },
+    {
+      "id": "sr_crespo_flota_14",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_fleet_record",
+      "native_identifier": "14",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Política Española y Comercio Colonial. / Walker, G. p. 281 ; A.G.I.: Contratación, 1281 ; 1282 ; 1283 , 1284 ; Memorias históricas…/ Antúnez y Acevedo, R. Apendice VII ; A.G.I.: CONTRATACION, 2902B, 400r"
+    },
+    {
+      "id": "sr_crespo_navio_6686",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "6686",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1281, N.3, R.1",
+      "source_citation": "A.G.I.: CONTRATACION, 1281, N.3, R.1"
+    },
+    {
+      "id": "sr_crespo_navio_6687",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "6687",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 1281, N.3, R.2",
+      "source_citation": "A.G.I.: CONTRATACION, 1281, N.3, R.2"
+    },
+    {
+      "id": "sr_crespo_flota_22",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_fleet_record",
+      "native_identifier": "22",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Política Española y Comercio Colonial. / Walker, G. p. 282 ; A.G.I.: Contratación, 2902B, 325r ; Incroyables gazettes et fabuleux…/Morineau, M. p. 360"
+    },
+    {
+      "id": "sr_crespo_navio_6701",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "6701",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 2902B, 325r",
+      "source_citation": "A.G.I.: CONTRATACION, 2902B, 325r"
+    },
+    {
+      "id": "sr_crespo_navio_6706",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "6706",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_pares_agi",
+      "upstream_archive_reference": "CONTRATACION, 2902B, 325v",
+      "source_citation": "A.G.I.: CONTRATACION, 2902B, 325v"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_474",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "474",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_5323",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "5323",
+      "parent_ship_record_id": "sr_crespo_navio_6706",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_1549",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "1549",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Comerciando con el enemigo…/García Fernández, Mª.N. p. 219"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_413",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "413",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1993",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1993",
+      "parent_ship_record_id": "sr_crespo_navio_1549",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_412",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "412",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_1994",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "1994",
+      "parent_ship_record_id": "sr_crespo_navio_1549",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_1539",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "1539",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Comerciando con el enemigo…/García Fernández, Mª.N. p. 210"
+    },
+    {
+      "id": "sr_crespo_tipomercancia_35",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_reference_record",
+      "source_table": "TIPOMERCANCIA",
+      "native_identifier": "35",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_merc_678",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "678",
+      "parent_ship_record_id": "sr_crespo_navio_1539",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_1540",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "1540",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Comerciando con el enemigo…/García Fernández, Mª.N. p. 210"
+    },
+    {
+      "id": "sr_crespo_merc_679",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_merchandise_record",
+      "source_table": "MERCANCIAS",
+      "native_identifier": "679",
+      "parent_ship_record_id": "sr_crespo_navio_1540",
+      "inspection_state": "dataset_record_inspected"
+    },
+    {
+      "id": "sr_crespo_navio_4372",
+      "source_id": "src_crespo_dyncoopnet",
+      "record_type": "dataset_voyage_record",
+      "native_identifier": "4372",
+      "inspection_state": "dataset_record_inspected",
+      "source_citation": "Contrabando y control…/Moutoukias, Z. p. 131"
+    },
+    {
+      "id": "sr_imlm_ship_928",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 928",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/49"
+    },
+    {
+      "id": "sr_imlm_crew_2352",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2352",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_928",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/49"
+    },
+    {
+      "id": "sr_imlm_crew_2353",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2353",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_928",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/49"
+    },
+    {
+      "id": "sr_imlm_crew_2354",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2354",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_928",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/49"
+    },
+    {
+      "id": "sr_imlm_crew_2355",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2355",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_928",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/49"
+    },
+    {
+      "id": "sr_imlm_crew_2356",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2356",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_928",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/49"
+    },
+    {
+      "id": "sr_imlm_crew_2357",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2357",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_928",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/49"
+    },
+    {
+      "id": "sr_imlm_crew_2358",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2358",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_928",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/49"
+    },
+    {
+      "id": "sr_imlm_ship_2972",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 2972",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_7341",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 7341",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2972",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_7346",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 7346",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2972",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_7387",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 7387",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2972",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_7388",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 7388",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_2972",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_ship_1909",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1909",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/75"
+    },
+    {
+      "id": "sr_imlm_crew_4700",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4700",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1909",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/75"
+    },
+    {
+      "id": "sr_imlm_crew_4701",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4701",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1909",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/75"
+    },
+    {
+      "id": "sr_imlm_crew_4702",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4702",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1909",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/75"
+    },
+    {
+      "id": "sr_imlm_ship_910",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 910",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/48"
+    },
+    {
+      "id": "sr_imlm_crew_2304",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2304",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_910",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/48"
+    },
+    {
+      "id": "sr_imlm_crew_2305",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2305",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_910",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/48"
+    },
+    {
+      "id": "sr_imlm_crew_2306",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 2306",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_910",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/48"
+    },
+    {
+      "id": "sr_imlm_ship_1967",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdShip 1967",
+      "inspection_state": "dataset_record_inspected",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_4850",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4850",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1967",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
+    },
+    {
+      "id": "sr_imlm_crew_4851",
+      "source_id": "src_imlm_ukda_852135",
+      "record_type": "dataset_row",
+      "native_identifier": "IdCrew 4851",
+      "inspection_state": "dataset_record_inspected",
+      "parent_ship_record_id": "sr_imlm_ship_1967",
+      "upstream_archive_source_id": "src_tna_hca_32",
+      "upstream_archive_reference": "TNA HCA 32/78"
     }
   ],
   "assertions": [
@@ -37562,6 +37962,1093 @@
       "source_record_id": "sr_imlm_crew_3503",
       "field": "crew_member",
       "raw_value": "Gabriell Roguet (nauta, b. St Giles in France, res. St Giles)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crespo_flota_14_title",
+      "source_record_id": "sr_crespo_flota_14",
+      "field": "fleet_title",
+      "raw_value": "Flota de 1717"
+    },
+    {
+      "id": "ast_crespo_flota_14_compound",
+      "source_record_id": "sr_crespo_flota_14",
+      "field": "fleet_compound_description",
+      "raw_value": "Flota a Nueva España (Antonio Serrano)"
+    },
+    {
+      "id": "ast_crespo_flota_14_commander",
+      "source_record_id": "sr_crespo_flota_14",
+      "field": "fleet_commander",
+      "derived_value": "Antonio Serrano",
+      "derivation_method": "regex_parenthetical_extraction",
+      "source_assertion_id": "ast_crespo_flota_14_compound"
+    },
+    {
+      "id": "ast_crespo_flota_14_origin",
+      "source_record_id": "sr_crespo_flota_14",
+      "field": "fleet_origin",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_flota_14_destination",
+      "source_record_id": "sr_crespo_flota_14",
+      "field": "fleet_destination",
+      "raw_value": "Veracruz"
+    },
+    {
+      "id": "ast_crespo_flota_14_year",
+      "source_record_id": "sr_crespo_flota_14",
+      "field": "fleet_year",
+      "raw_value": "1717"
+    },
+    {
+      "id": "ast_crespo_flota_14_tonnage",
+      "source_record_id": "sr_crespo_flota_14",
+      "field": "fleet_tonnage",
+      "raw_value": "2840,08"
+    },
+    {
+      "id": "ast_crespo_flota_14_merchants",
+      "source_record_id": "sr_crespo_flota_14",
+      "field": "fleet_merchants_recorded",
+      "raw_value": "3 Navíos del Rey y 11 de particulares"
+    },
+    {
+      "id": "ast_crespo_6686_name",
+      "source_record_id": "sr_crespo_navio_6686",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Nuestra Señora de Begoña",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6686_year",
+      "source_record_id": "sr_crespo_navio_6686",
+      "field": "AÑO",
+      "raw_value": "1717",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6686_dep",
+      "source_record_id": "sr_crespo_navio_6686",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6686_arr",
+      "source_record_id": "sr_crespo_navio_6686",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Nueva España",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6686_master",
+      "source_record_id": "sr_crespo_navio_6686",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Andrés Guisado",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6686_fuente",
+      "source_record_id": "sr_crespo_navio_6686",
+      "field": "FUENTE",
+      "raw_value": "A.G.I.: CONTRATACION, 1281, N.3, R.1",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6686_ruta",
+      "source_record_id": "sr_crespo_navio_6686",
+      "field": "RUTA",
+      "raw_value": "Cádiz-Nueva España",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6686_incidencias",
+      "source_record_id": "sr_crespo_navio_6686",
+      "field": "INCIDENCIAS",
+      "raw_value": "Capitana de la Flota a Nueva España de 1717",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6687_name",
+      "source_record_id": "sr_crespo_navio_6687",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Nuestra Señora de Guadalupe",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6687_year",
+      "source_record_id": "sr_crespo_navio_6687",
+      "field": "AÑO",
+      "raw_value": "1717",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6687_dep",
+      "source_record_id": "sr_crespo_navio_6687",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6687_arr",
+      "source_record_id": "sr_crespo_navio_6687",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Nueva España",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6687_master",
+      "source_record_id": "sr_crespo_navio_6687",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "José Luis de Sandoval",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6687_fuente",
+      "source_record_id": "sr_crespo_navio_6687",
+      "field": "FUENTE",
+      "raw_value": "A.G.I.: CONTRATACION, 1281, N.3, R.2",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6687_ruta",
+      "source_record_id": "sr_crespo_navio_6687",
+      "field": "RUTA",
+      "raw_value": "Cádiz-Nueva España",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6687_incidencias",
+      "source_record_id": "sr_crespo_navio_6687",
+      "field": "INCIDENCIAS",
+      "raw_value": "Almiranta de la Flota a Nueva España de 1717",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_flota_22_title",
+      "source_record_id": "sr_crespo_flota_22",
+      "field": "fleet_title",
+      "raw_value": "Azogues de 1728"
+    },
+    {
+      "id": "ast_crespo_flota_22_compound",
+      "source_record_id": "sr_crespo_flota_22",
+      "field": "fleet_compound_description",
+      "raw_value": "Azogues a Nueva España (Rodrigo de Torres)"
+    },
+    {
+      "id": "ast_crespo_flota_22_commander",
+      "source_record_id": "sr_crespo_flota_22",
+      "field": "fleet_commander",
+      "derived_value": "Rodrigo de Torres",
+      "derivation_method": "regex_parenthetical_extraction",
+      "source_assertion_id": "ast_crespo_flota_22_compound"
+    },
+    {
+      "id": "ast_crespo_flota_22_origin",
+      "source_record_id": "sr_crespo_flota_22",
+      "field": "fleet_origin",
+      "raw_value": "Cádiz"
+    },
+    {
+      "id": "ast_crespo_flota_22_destination",
+      "source_record_id": "sr_crespo_flota_22",
+      "field": "fleet_destination",
+      "raw_value": "Veracruz"
+    },
+    {
+      "id": "ast_crespo_flota_22_year",
+      "source_record_id": "sr_crespo_flota_22",
+      "field": "fleet_year",
+      "raw_value": "1728"
+    },
+    {
+      "id": "ast_crespo_flota_22_tonnage",
+      "source_record_id": "sr_crespo_flota_22",
+      "field": "fleet_tonnage",
+      "raw_value": "No especificado."
+    },
+    {
+      "id": "ast_crespo_flota_22_merchants",
+      "source_record_id": "sr_crespo_flota_22",
+      "field": "fleet_merchants_recorded",
+      "raw_value": "4"
+    },
+    {
+      "id": "ast_crespo_6701_name",
+      "source_record_id": "sr_crespo_navio_6701",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Nuestro Señor San Gerónimo",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6701_year",
+      "source_record_id": "sr_crespo_navio_6701",
+      "field": "AÑO",
+      "raw_value": "1728",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6701_dep",
+      "source_record_id": "sr_crespo_navio_6701",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6701_arr",
+      "source_record_id": "sr_crespo_navio_6701",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Veracruz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6701_master",
+      "source_record_id": "sr_crespo_navio_6701",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Gabriel Sandoval ?",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6701_fuente",
+      "source_record_id": "sr_crespo_navio_6701",
+      "field": "FUENTE",
+      "raw_value": "A.G.I.: CONTRATACION, 2902B, 325r",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6701_ruta",
+      "source_record_id": "sr_crespo_navio_6701",
+      "field": "RUTA",
+      "raw_value": "Cádiz-Nueva España",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6701_incidencias",
+      "source_record_id": "sr_crespo_navio_6701",
+      "field": "INCIDENCIAS",
+      "raw_value": "Capitana de los Azogues a Nueva España de 1728",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6706_name",
+      "source_record_id": "sr_crespo_navio_6706",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Nuestra Señora del Rosario, San Rafael y San Juan",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6706_year",
+      "source_record_id": "sr_crespo_navio_6706",
+      "field": "AÑO",
+      "raw_value": "1728",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6706_dep",
+      "source_record_id": "sr_crespo_navio_6706",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Cádiz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6706_arr",
+      "source_record_id": "sr_crespo_navio_6706",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Veracruz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6706_master",
+      "source_record_id": "sr_crespo_navio_6706",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "José Gonzáles de Quintana",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6706_fuente",
+      "source_record_id": "sr_crespo_navio_6706",
+      "field": "FUENTE",
+      "raw_value": "A.G.I.: CONTRATACION, 2902B, 325v",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6706_ruta",
+      "source_record_id": "sr_crespo_navio_6706",
+      "field": "RUTA",
+      "raw_value": "Cádiz-Nueva España",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_6706_goods_summary",
+      "source_record_id": "sr_crespo_navio_6706",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "Frutos",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_5323_fk",
+      "source_record_id": "sr_crespo_merc_5323",
+      "field": "MERCANCIA",
+      "raw_value": "474",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_5323_qty",
+      "source_record_id": "sr_crespo_merc_5323",
+      "field": "CANTIDAD",
+      "raw_value": "0",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_5323_meas",
+      "source_record_id": "sr_crespo_merc_5323",
+      "field": "MEDIDAS",
+      "raw_value": "0",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_5323_commodity",
+      "source_record_id": "sr_crespo_merc_5323",
+      "field": "recorded_commodity_label",
+      "derived_value": "Frutos",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_5323_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_1549_name",
+      "source_record_id": "sr_crespo_navio_1549",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Margarett",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1549_year",
+      "source_record_id": "sr_crespo_navio_1549",
+      "field": "AÑO",
+      "raw_value": "1725",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1549_dep",
+      "source_record_id": "sr_crespo_navio_1549",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Bilbao",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1549_arr",
+      "source_record_id": "sr_crespo_navio_1549",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Bristol",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1549_master",
+      "source_record_id": "sr_crespo_navio_1549",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "William Palmer",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1549_fuente",
+      "source_record_id": "sr_crespo_navio_1549",
+      "field": "FUENTE",
+      "raw_value": "Comerciando con el enemigo…/García Fernández, Mª.N. p. 219",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1549_ruta",
+      "source_record_id": "sr_crespo_navio_1549",
+      "field": "RUTA",
+      "raw_value": "Bilbao-Bristol",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1549_goods_summary",
+      "source_record_id": "sr_crespo_navio_1549",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "4837 libras de hierro colado español y 35840 libras de hierro colado viejo",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1993_fk",
+      "source_record_id": "sr_crespo_merc_1993",
+      "field": "MERCANCIA",
+      "raw_value": "413",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1993_qty",
+      "source_record_id": "sr_crespo_merc_1993",
+      "field": "CANTIDAD",
+      "raw_value": "4837",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1993_meas",
+      "source_record_id": "sr_crespo_merc_1993",
+      "field": "MEDIDAS",
+      "raw_value": "36",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1993_commodity",
+      "source_record_id": "sr_crespo_merc_1993",
+      "field": "recorded_commodity_label",
+      "derived_value": "Hierro Colado Español",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1993_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1993_measure",
+      "source_record_id": "sr_crespo_merc_1993",
+      "field": "recorded_measure_label",
+      "derived_value": "Libra",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1993_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1994_fk",
+      "source_record_id": "sr_crespo_merc_1994",
+      "field": "MERCANCIA",
+      "raw_value": "412",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1994_qty",
+      "source_record_id": "sr_crespo_merc_1994",
+      "field": "CANTIDAD",
+      "raw_value": "35840",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1994_meas",
+      "source_record_id": "sr_crespo_merc_1994",
+      "field": "MEDIDAS",
+      "raw_value": "36",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_1994_commodity",
+      "source_record_id": "sr_crespo_merc_1994",
+      "field": "recorded_commodity_label",
+      "derived_value": "Hierro Colado Viejo",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_1994_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_merc_1994_measure",
+      "source_record_id": "sr_crespo_merc_1994",
+      "field": "recorded_measure_label",
+      "derived_value": "Libra",
+      "derivation_method": "relational_join_via_TIPOMEDIDA",
+      "source_assertion_id": "ast_crespo_merc_1994_meas",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_1539_name",
+      "source_record_id": "sr_crespo_navio_1539",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Mayflower",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1539_year",
+      "source_record_id": "sr_crespo_navio_1539",
+      "field": "AÑO",
+      "raw_value": "1723",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1539_dep",
+      "source_record_id": "sr_crespo_navio_1539",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Bristol",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1539_arr",
+      "source_record_id": "sr_crespo_navio_1539",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "Bilbao",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1539_master",
+      "source_record_id": "sr_crespo_navio_1539",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "William Showers",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1539_fuente",
+      "source_record_id": "sr_crespo_navio_1539",
+      "field": "FUENTE",
+      "raw_value": "Comerciando con el enemigo…/García Fernández, Mª.N. p. 210",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1539_ruta",
+      "source_record_id": "sr_crespo_navio_1539",
+      "field": "RUTA",
+      "raw_value": "Bristol-Bilbao",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1539_goods_summary",
+      "source_record_id": "sr_crespo_navio_1539",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "Arroz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_678_fk",
+      "source_record_id": "sr_crespo_merc_678",
+      "field": "MERCANCIA",
+      "raw_value": "35",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_678_qty",
+      "source_record_id": "sr_crespo_merc_678",
+      "field": "CANTIDAD",
+      "raw_value": "0",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_678_meas",
+      "source_record_id": "sr_crespo_merc_678",
+      "field": "MEDIDAS",
+      "raw_value": "0",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_678_commodity",
+      "source_record_id": "sr_crespo_merc_678",
+      "field": "recorded_commodity_label",
+      "derived_value": "Arroz",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_678_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_1540_name",
+      "source_record_id": "sr_crespo_navio_1540",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Dilligence",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1540_year",
+      "source_record_id": "sr_crespo_navio_1540",
+      "field": "AÑO",
+      "raw_value": "1730",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1540_dep",
+      "source_record_id": "sr_crespo_navio_1540",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Bristol",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1540_arr",
+      "source_record_id": "sr_crespo_navio_1540",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "San Sebastián",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1540_master",
+      "source_record_id": "sr_crespo_navio_1540",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "William Smith",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1540_fuente",
+      "source_record_id": "sr_crespo_navio_1540",
+      "field": "FUENTE",
+      "raw_value": "Comerciando con el enemigo…/García Fernández, Mª.N. p. 210",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1540_ruta",
+      "source_record_id": "sr_crespo_navio_1540",
+      "field": "RUTA",
+      "raw_value": "Bristol-San Sebastián",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_1540_goods_summary",
+      "source_record_id": "sr_crespo_navio_1540",
+      "field": "MERCANCIA (VER ANEXO EN TODOS)",
+      "raw_value": "Arroz",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_679_fk",
+      "source_record_id": "sr_crespo_merc_679",
+      "field": "MERCANCIA",
+      "raw_value": "35",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_679_qty",
+      "source_record_id": "sr_crespo_merc_679",
+      "field": "CANTIDAD",
+      "raw_value": "0",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_679_meas",
+      "source_record_id": "sr_crespo_merc_679",
+      "field": "MEDIDAS",
+      "raw_value": "0",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_merc_679_commodity",
+      "source_record_id": "sr_crespo_merc_679",
+      "field": "recorded_commodity_label",
+      "derived_value": "Arroz",
+      "derivation_method": "relational_join_via_TIPOMERCANCIA",
+      "source_assertion_id": "ast_crespo_merc_679_fk",
+      "risk_class": "C"
+    },
+    {
+      "id": "ast_crespo_4372_name",
+      "source_record_id": "sr_crespo_navio_4372",
+      "field": "ESPECTRO DEL NAVIO",
+      "raw_value": "Walvish Vanger",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4372_year",
+      "source_record_id": "sr_crespo_navio_4372",
+      "field": "AÑO",
+      "raw_value": "1658",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4372_dep",
+      "source_record_id": "sr_crespo_navio_4372",
+      "field": "PUERTO DE SALIDA",
+      "raw_value": "Amsterdam",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4372_arr",
+      "source_record_id": "sr_crespo_navio_4372",
+      "field": "PUERTO DE LLEGADA",
+      "raw_value": "San Sebastián",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4372_master",
+      "source_record_id": "sr_crespo_navio_4372",
+      "field": "CAPITAN / MAESTRE",
+      "raw_value": "Luckbert Volckert",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4372_fuente",
+      "source_record_id": "sr_crespo_navio_4372",
+      "field": "FUENTE",
+      "raw_value": "Contrabando y control…/Moutoukias, Z. p. 131",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4372_ruta",
+      "source_record_id": "sr_crespo_navio_4372",
+      "field": "RUTA",
+      "raw_value": "Amsterdam-San Sebastian-Rio de la Plata",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_crespo_4372_incidencias",
+      "source_record_id": "sr_crespo_navio_4372",
+      "field": "INCIDENCIAS",
+      "raw_value": "Problemas con corsarios franceses",
+      "risk_class": "A"
+    },
+    {
+      "id": "ast_928_name",
+      "source_record_id": "sr_imlm_ship_928",
+      "field": "ship_name",
+      "raw_value": "St Antonio"
+    },
+    {
+      "id": "ast_928_tonnage",
+      "source_record_id": "sr_imlm_ship_928",
+      "field": "tonnage",
+      "raw_value": "80"
+    },
+    {
+      "id": "ast_928_construction",
+      "source_record_id": "sr_imlm_ship_928",
+      "field": "construction_place",
+      "raw_value": "Spain"
+    },
+    {
+      "id": "ast_928_owner",
+      "source_record_id": "sr_imlm_ship_928",
+      "field": "owner_residence",
+      "raw_value": "Bilboa"
+    },
+    {
+      "id": "ast_928_voyage",
+      "source_record_id": "sr_imlm_ship_928",
+      "field": "voyage",
+      "origin_raw": "Bilboa",
+      "destination_raw": "Amsterdam"
+    },
+    {
+      "id": "ast_928_capture",
+      "source_record_id": "sr_imlm_ship_928",
+      "field": "capture",
+      "location_raw": "unrecorded",
+      "year_as_recorded": 1706,
+      "month_as_recorded": 4,
+      "precision": "month",
+      "display": "April 1706"
+    },
+    {
+      "id": "ast_928_upstream_hca",
+      "source_record_id": "sr_imlm_ship_928",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/49"
+    },
+    {
+      "id": "ast_crew_2352",
+      "source_record_id": "sr_imlm_crew_2352",
+      "field": "crew_member",
+      "raw_value": "Antoni Abelard (master, b. Porto Galletto, res. Porto Galletto)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_2353",
+      "source_record_id": "sr_imlm_crew_2353",
+      "field": "crew_member",
+      "raw_value": "Juan de Montaine (mariner, b. Porto Galletto, res. Porto Galletto)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_2354",
+      "source_record_id": "sr_imlm_crew_2354",
+      "field": "crew_member",
+      "raw_value": "Sebastian de Supena (mariner, b. a day from Porto Galletto, res. a day from Porto Galletto)",
+      "signature_recorded": "Cross"
+    },
+    {
+      "id": "ast_crew_2355",
+      "source_record_id": "sr_imlm_crew_2355",
+      "field": "crew_member",
+      "raw_value": "Nicolas Podduag (mariner, b. Porto Galletto, res. Porto Galletto)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_2356",
+      "source_record_id": "sr_imlm_crew_2356",
+      "field": "crew_member",
+      "raw_value": "Augustinus Monieto (mariner, b. Porto Galletto, res. Porto Galletto)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_2357",
+      "source_record_id": "sr_imlm_crew_2357",
+      "field": "crew_member",
+      "raw_value": "Audries Adras (mariner, b. Pleuse about three leagues from Bilbao, res. Pleuse about three leagues from Bilbao)",
+      "signature_recorded": "Cross"
+    },
+    {
+      "id": "ast_crew_2358",
+      "source_record_id": "sr_imlm_crew_2358",
+      "field": "crew_member",
+      "raw_value": "John Mussel (steersman, b. Middlesborough, res. Porto Galletto)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_2972_name",
+      "source_record_id": "sr_imlm_ship_2972",
+      "field": "ship_name",
+      "raw_value": "St Peter"
+    },
+    {
+      "id": "ast_2972_tonnage",
+      "source_record_id": "sr_imlm_ship_2972",
+      "field": "tonnage",
+      "raw_value": "100"
+    },
+    {
+      "id": "ast_2972_construction",
+      "source_record_id": "sr_imlm_ship_2972",
+      "field": "construction_place",
+      "raw_value": "English built",
+      "reported_age_years": 10
+    },
+    {
+      "id": "ast_2972_owner",
+      "source_record_id": "sr_imlm_ship_2972",
+      "field": "owner_residence",
+      "raw_value": "Bilbao"
+    },
+    {
+      "id": "ast_2972_voyage",
+      "source_record_id": "sr_imlm_ship_2972",
+      "field": "voyage",
+      "origin_raw": "Bilboa",
+      "destination_raw": "London"
+    },
+    {
+      "id": "ast_2972_capture",
+      "source_record_id": "sr_imlm_ship_2972",
+      "field": "capture",
+      "location_raw": "Portsmouth",
+      "year_as_recorded": 1706,
+      "month_as_recorded": 10,
+      "precision": "month",
+      "display": "October 1706"
+    },
+    {
+      "id": "ast_2972_upstream_hca",
+      "source_record_id": "sr_imlm_ship_2972",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/78"
+    },
+    {
+      "id": "ast_crew_7341",
+      "source_record_id": "sr_imlm_crew_7341",
+      "field": "crew_member",
+      "raw_value": "Fernando Deygarda (master, b. Santuza [St Suza?], res. Santuza [St Suza?])",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_7346",
+      "source_record_id": "sr_imlm_crew_7346",
+      "field": "crew_member",
+      "raw_value": "Christobal Dervalillia (marriner, b. St Suze, res. St Suze)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_7387",
+      "source_record_id": "sr_imlm_crew_7387",
+      "field": "crew_member",
+      "raw_value": "John Deygarda (mate, b. Santuza, res. Santuza)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_7388",
+      "source_record_id": "sr_imlm_crew_7388",
+      "field": "crew_member",
+      "raw_value": "John de Vibe (passenger, b. Oloivar, res. Oloivar)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_1909_name",
+      "source_record_id": "sr_imlm_ship_1909",
+      "field": "ship_name",
+      "raw_value": "Nostra Senora de Porta Celi"
+    },
+    {
+      "id": "ast_1909_tonnage",
+      "source_record_id": "sr_imlm_ship_1909",
+      "field": "tonnage",
+      "raw_value": "900"
+    },
+    {
+      "id": "ast_1909_construction",
+      "source_record_id": "sr_imlm_ship_1909",
+      "field": "construction_place",
+      "raw_value": "Orio 2 leagues from St Sebastian",
+      "reported_age_years": 2
+    },
+    {
+      "id": "ast_1909_owner",
+      "source_record_id": "sr_imlm_ship_1909",
+      "field": "owner_residence",
+      "raw_value": "King of Spain"
+    },
+    {
+      "id": "ast_1909_voyage",
+      "source_record_id": "sr_imlm_ship_1909",
+      "field": "voyage",
+      "origin_raw": "St Sebastian",
+      "destination_raw": "Cadiz"
+    },
+    {
+      "id": "ast_1909_capture",
+      "source_record_id": "sr_imlm_ship_1909",
+      "field": "capture",
+      "location_raw": "Lisbon",
+      "year_as_recorded": 1704,
+      "month_as_recorded": 4,
+      "precision": "month",
+      "display": "April 1704"
+    },
+    {
+      "id": "ast_1909_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1909",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/75"
+    },
+    {
+      "id": "ast_crew_4700",
+      "source_record_id": "sr_imlm_crew_4700",
+      "field": "crew_member",
+      "raw_value": "Don Martin de Zanzineze (captain, b. St Sebastian, res. St Sebastian)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_4701",
+      "source_record_id": "sr_imlm_crew_4701",
+      "field": "crew_member",
+      "raw_value": "Joseph de Bararranette (pillot, b. Passage near St Sebastian, res. Passage near St Sebastian)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_4702",
+      "source_record_id": "sr_imlm_crew_4702",
+      "field": "crew_member",
+      "raw_value": "Carlos de Eslembarry (second pillot, b. assage near St Sebastian, res. assage near St Sebastian)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_910_name",
+      "source_record_id": "sr_imlm_ship_910",
+      "field": "ship_name",
+      "raw_value": "Asumption de Maria"
+    },
+    {
+      "id": "ast_910_tonnage",
+      "source_record_id": "sr_imlm_ship_910",
+      "field": "tonnage",
+      "raw_value": "200"
+    },
+    {
+      "id": "ast_910_construction",
+      "source_record_id": "sr_imlm_ship_910",
+      "field": "construction_place",
+      "raw_value": "Naples"
+    },
+    {
+      "id": "ast_910_owner",
+      "source_record_id": "sr_imlm_ship_910",
+      "field": "owner_residence",
+      "raw_value": "Najorra"
+    },
+    {
+      "id": "ast_910_voyage",
+      "source_record_id": "sr_imlm_ship_910",
+      "field": "voyage",
+      "origin_raw": "Cadiz",
+      "destination_raw": "Dunkirke"
+    },
+    {
+      "id": "ast_910_capture",
+      "source_record_id": "sr_imlm_ship_910",
+      "field": "capture",
+      "location_raw": "unrecorded",
+      "year_as_recorded": 1704,
+      "month_as_recorded": 4,
+      "precision": "month",
+      "display": "April 1704"
+    },
+    {
+      "id": "ast_910_upstream_hca",
+      "source_record_id": "sr_imlm_ship_910",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/48"
+    },
+    {
+      "id": "ast_crew_2304",
+      "source_record_id": "sr_imlm_crew_2304",
+      "field": "crew_member",
+      "raw_value": "Miguel Vaguero (magistra navis, b. Najarra, res. Najarra)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_2305",
+      "source_record_id": "sr_imlm_crew_2305",
+      "field": "crew_member",
+      "raw_value": "Bernardo Campos de dunser (rank blank, b. Najarra, res. Najarra)",
+      "signature_recorded": "Signed by clerk"
+    },
+    {
+      "id": "ast_crew_2306",
+      "source_record_id": "sr_imlm_crew_2306",
+      "field": "crew_member",
+      "raw_value": "Franscois Lemaitre (Pilot navis, b. Breste, res. Breste)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_1967_name",
+      "source_record_id": "sr_imlm_ship_1967",
+      "field": "ship_name",
+      "raw_value": "Prince d'Asturias"
+    },
+    {
+      "id": "ast_1967_tonnage",
+      "source_record_id": "sr_imlm_ship_1967",
+      "field": "tonnage",
+      "raw_value": "130"
+    },
+    {
+      "id": "ast_1967_construction",
+      "source_record_id": "sr_imlm_ship_1967",
+      "field": "construction_place",
+      "raw_value": "Dutch built",
+      "reported_age_years": 8
+    },
+    {
+      "id": "ast_1967_owner",
+      "source_record_id": "sr_imlm_ship_1967",
+      "field": "owner_residence",
+      "raw_value": "Nantes"
+    },
+    {
+      "id": "ast_1967_voyage",
+      "source_record_id": "sr_imlm_ship_1967",
+      "field": "voyage",
+      "origin_raw": "Nantes",
+      "destination_raw": "Martinicoe in the West Indies"
+    },
+    {
+      "id": "ast_1967_capture",
+      "source_record_id": "sr_imlm_ship_1967",
+      "field": "capture",
+      "location_raw": "Plymouth, Devon",
+      "year_as_recorded": 1709,
+      "month_as_recorded": 3,
+      "precision": "month",
+      "display": "March 1709"
+    },
+    {
+      "id": "ast_1967_upstream_hca",
+      "source_record_id": "sr_imlm_ship_1967",
+      "field": "upstream_archive_reference",
+      "raw_value": "HCA 32/78"
+    },
+    {
+      "id": "ast_crew_4850",
+      "source_record_id": "sr_imlm_crew_4850",
+      "field": "crew_member",
+      "raw_value": "Jan Perier (magister navis, b. Nantes, res. Nantes)",
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "ast_crew_4851",
+      "source_record_id": "sr_imlm_crew_4851",
+      "field": "crew_member",
+      "raw_value": "Matthew Du Borhet (First mate, b. St Martin, res. St Martin)",
       "signature_recorded": "Signed"
     }
   ]

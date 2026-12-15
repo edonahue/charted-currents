@@ -8,7 +8,7 @@
     ],
     "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
     "mapping_version": "1.0.0",
-    "mapping_file_sha256": "7ba67166a64e85a19402232d1fdca62cf69fc95dbc9628a4bd71c93099019fa7",
+    "mapping_file_sha256": "4c922ddc4344cb7d1de43fff3a9bc466e56d00d05b571a0cffde40ebe3ae83bd",
     "generator_version": "1.1.0",
     "generator_sha256": "8efa8a5eff7bc5da34aa2da78bcf867c444cb8039643b907072639e59641760c",
     "counting_unit": "one Crespo TODOSNAVIOS row / Crespo vessel record",
@@ -3164,6 +3164,207 @@
               "total_records": 1,
               "recorded_as_destination": 1,
               "recorded_as_origin": 0
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        }
+      }
+    },
+    "place_bilbao": {
+      "canonical_place_id": "place_bilbao",
+      "canonical_name": "Bilbao",
+      "status": "mapped",
+      "crespo_lugar_id": 149,
+      "source_native_label": "Bilbao",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 17,
+          "records_with_origin": 7,
+          "records_with_destination": 10,
+          "both_endpoint_records": 0,
+          "departure_records": 7,
+          "arrival_records": 10,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 8,
+              "recorded_as_destination": 4,
+              "recorded_as_origin": 4
+            },
+            {
+              "crespo_lugar_id": 736,
+              "source_label": "Plymouth",
+              "total_records": 6,
+              "recorded_as_destination": 3,
+              "recorded_as_origin": 3
+            },
+            {
+              "crespo_lugar_id": 122,
+              "source_label": "Bayonna (Francia)",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 397,
+              "source_label": "Gibraltar",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": null,
+              "source_label": "Unspecified Endpoint",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        },
+        "1684-1695": {
+          "period_id": "1684-1695",
+          "period_label": "1684–1695",
+          "start_year": 1684,
+          "end_year": 1695,
+          "total_records": 0,
+          "records_with_origin": 0,
+          "records_with_destination": 0,
+          "both_endpoint_records": 0,
+          "departure_records": 0,
+          "arrival_records": 0,
+          "top_counterparts": []
+        },
+        "1702-1712": {
+          "period_id": "1702-1712",
+          "period_label": "1702–1712",
+          "start_year": 1702,
+          "end_year": 1712,
+          "total_records": 7,
+          "records_with_origin": 4,
+          "records_with_destination": 3,
+          "both_endpoint_records": 0,
+          "departure_records": 4,
+          "arrival_records": 3,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 736,
+              "source_label": "Plymouth",
+              "total_records": 3,
+              "recorded_as_destination": 3,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 2,
+              "recorded_as_destination": 1,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": 397,
+              "source_label": "Gibraltar",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            },
+            {
+              "crespo_lugar_id": null,
+              "source_label": "Unspecified Endpoint",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
+            }
+          ]
+        }
+      }
+    },
+    "place_san_sebastian": {
+      "canonical_place_id": "place_san_sebastian",
+      "canonical_name": "San Sebastián",
+      "status": "mapped",
+      "crespo_lugar_id": 841,
+      "source_native_label": "San Sebastián",
+      "geographic_precision": "port_city",
+      "coverage_caveat": "Dataset context summarizes records in the CrespoDynCoopNet scholarly dataset; counts describe source records, not complete historical traffic.",
+      "periods": {
+        "all": {
+          "period_id": "all",
+          "period_label": "1650–1730",
+          "start_year": 1650,
+          "end_year": 1730,
+          "total_records": 20,
+          "records_with_origin": 11,
+          "records_with_destination": 9,
+          "both_endpoint_records": 0,
+          "departure_records": 11,
+          "arrival_records": 9,
+          "top_counterparts": [
+            {
+              "crespo_lugar_id": 352,
+              "source_label": "Exeter",
+              "total_records": 8,
+              "recorded_as_destination": 6,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 41,
+              "source_label": "Amsterdam",
+              "total_records": 3,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 3
+            },
+            {
+              "crespo_lugar_id": 736,
+              "source_label": "Plymouth",
+              "total_records": 2,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 2
+            },
+            {
+              "crespo_lugar_id": 796,
+              "source_label": "Río de la Plata",
+              "total_records": 2,
+              "recorded_as_destination": 2,
+              "recorded_as_origin": 0
+            },
+            {
+              "crespo_lugar_id": 177,
+              "source_label": "Bristol",
+              "total_records": 1,
+              "recorded_as_destination": 0,
+              "recorded_as_origin": 1
             }
           ]
         },

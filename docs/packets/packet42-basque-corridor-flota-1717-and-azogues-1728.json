@@ -1,0 +1,31 @@
+{
+  "packet": "packet42-basque-corridor-flota-1717-and-azogues-1728",
+  "title": "Packet 42: Basque Corridor (Bilbao & San Sebastián), Flota de 1717 & Azogues de 1728",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent f9888e8a-e636-4a07-a580-2a4ae3a8cbe8)",
+  "branch": "packet42-basque-corridor-flota-1717-and-azogues-1728",
+  "corpus_version": "2.11.0",
+  "deliverables": [
+    "Map canonical place_bilbao (LUGARES 149, 17 integer-year 1650–1730 baseline records) and place_san_sebastian (LUGARES 841, 20 integer-year 1650–1730 baseline records) with Bilbao/San Sebastián/Havanna aliases in place_aliases.yml (v1.8.0).",
+    "Add Bay of Biscay / Cantabrian open-water sea lanes (biscay_se, cantabrian_nw) in sailingLanes.ts and coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.11.0 (1650–1730 full span: 163 ships, 171 ship_occurrences, 112 persons, 183 crew_occurrences, 452 goods_occurrences, 18 convoys, 55 places, 136 routes) with Flota de 1717 (convoy_crespo_flota_14), Azogues de 1728 (convoy_crespo_flota_22), 8 net-new Crespo ships (6686, 6687, 6701, 6706, 1549 Margarett, 1539 Mayflower, 1540 Dilligence reaching 1730, 4372 Walvish Vanger 1658), 5 itemized MERCANCIAS rows, zero fabricated Veracruz routes on Nueva España ships, zero enslaved-person keys, and 5 net-new UKDA 852135 ships (928 St Antonio, 2972 St Peter, 1909 Nostra Senora de Porta Celi, 910 Asumption de Maria, 1967 Prince d'Asturias) with 19 verbatim Crew.csv rows.",
+    "Verify live 2.10.0 deployment from PR #43 on charted-currents.com and complete Packet 41 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}

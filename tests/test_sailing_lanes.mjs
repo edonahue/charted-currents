@@ -331,6 +331,35 @@ for (let i = 0; i < dunkMart.length - 1; i++) {
   );
 }
 
+// 7l. Packet 42 Basque Biscay / Cantabrian clearances (Bilbao & San Sebastián)
+for (const edgeId of [
+  "display_edge_place_bilbao_place_bristol",
+  "display_edge_place_bilbao_place_amsterdam",
+  "display_edge_place_bilbao_place_london",
+  "display_edge_place_san_sebastian_place_cadiz",
+  "display_edge_place_bristol_place_san_sebastian",
+  "display_edge_place_amsterdam_place_san_sebastian",
+  "display_edge_place_cadiz_place_dunkirk",
+]) {
+  const feat = byId.get(edgeId);
+  assert.ok(feat, `Packet 42 display edge ${edgeId} must be compiled and projected`);
+  assert.ok(feat.geometry.coordinates.length >= 3, `${edgeId} must project >= 3 coordinates`);
+}
+const bilBristol = byId.get("display_edge_place_bilbao_place_bristol").geometry.coordinates;
+for (let i = 0; i < bilBristol.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(bilBristol[i], bilBristol[i + 1], [-4.60, 47.65, -1.60, 48.65]),
+    `display_edge_place_bilbao_place_bristol segment ${i} crosses Brittany interior`,
+  );
+}
+const ssCadiz = byId.get("display_edge_place_san_sebastian_place_cadiz").geometry.coordinates;
+for (let i = 0; i < ssCadiz.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(ssCadiz[i], ssCadiz[i + 1], [-8.80, 38.00, -1.80, 43.00]),
+    `display_edge_place_san_sebastian_place_cadiz segment ${i} crosses Iberian Peninsula interior`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

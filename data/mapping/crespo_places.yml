@@ -491,3 +491,21 @@ mappings:
     geographic_precision: "port_city"
     rationale: "Direct reviewed toponym resolution: canonical 'Dunkirk' ↔ Crespo 'Dunkerque' LUGARES 312 (3 direct integer-year 1650–1730 TODOSNAVIOS rows) and Flemish Channel port of TNA HCA 32 prize vessels St Anne di Dunkirke (988) and Liberty of Dunkirke (1655)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_bilbao"
+    canonical_name: "Bilbao"
+    status: "mapped"
+    crespo_lugar_id: 149
+    crespo_source_label: "Bilbao"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Bilbao' ↔ Crespo 'Bilbao' LUGARES 149 (17 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 7 origin, 10 destination) and Basque Cantabrian port for Bristol–Bilbao trade (1539, 1549) and UKDA 852135 prize vessels St Antonio (928) and St Peter (2972)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_san_sebastian"
+    canonical_name: "San Sebastián"
+    status: "mapped"
+    crespo_lugar_id: 841
+    crespo_source_label: "San Sebastián"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'San Sebastián' ↔ Crespo 'San Sebastián' LUGARES 841 (20 direct integer-year 1650–1730 TODOSNAVIOS baseline records: 11 origin, 9 destination) and Guipúzcoan Basque port for Dilligence (1540) and UKDA 852135 flagship/warship Nostra Senora de Porta Celi (1909)."
+    editorial_review: "pending_external_review"

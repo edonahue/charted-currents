@@ -34,6 +34,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "nantes_off", coord: [-2.55, 47.05] },
   { id: "rochelle_off", coord: [-2.05, 46.05] },
   { id: "bordeaux_off", coord: [-1.85, 45.2] },
+  { id: "biscay_se", coord: [-2.85, 44.15] },
+  { id: "cantabrian_nw", coord: [-7.4, 44.45] },
   { id: "biscay_w", coord: [-5.85, 46.6] },
   { id: "finisterre_off", coord: [-9.95, 43.15] },
   { id: "lisbon_off", coord: [-10.25, 38.65] },
@@ -115,6 +117,8 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_nantes: ["nantes_off"],
   place_rochelle: ["rochelle_off"],
   place_bordeaux: ["bordeaux_off"],
+  place_bilbao: ["biscay_se"],
+  place_san_sebastian: ["biscay_se"],
   place_seville: ["cadiz_off"],
   place_cadiz: ["cadiz_off"],
   place_port_mahon: ["menorca_e"],
@@ -185,6 +189,10 @@ linkBidirectional("ushant_nw", "biscay_w");
 linkBidirectional("nantes_off", "biscay_w");
 linkBidirectional("rochelle_off", "biscay_w");
 linkBidirectional("bordeaux_off", "biscay_w");
+linkBidirectional("biscay_se", "biscay_w");
+linkBidirectional("biscay_se", "bordeaux_off");
+linkBidirectional("biscay_se", "cantabrian_nw");
+linkBidirectional("cantabrian_nw", "finisterre_off");
 linkBidirectional("nantes_off", "rochelle_off");
 linkBidirectional("rochelle_off", "bordeaux_off");
 linkBidirectional("biscay_w", "finisterre_off");
