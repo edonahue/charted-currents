@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(61)"),
-      `Locator browser shows current published places count of 61 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(64)"),
+      `Locator browser shows current published places count of 64 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -2548,7 +2548,7 @@ async function runReviewSuite() {
     });
     const tlCovVal = timelineCovCheck?.result?.value;
     assert(tlCovVal?.naCount === 9, `Timeline renders 9 discrete NA 2.22.24 coverage years (got ${tlCovVal?.naCount})`);
-    assert(tlCovVal?.crespoCount === 44, `Timeline renders 44 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
+    assert(tlCovVal?.crespoCount === 47, `Timeline renders 47 discrete Crespo coverage years (got ${tlCovVal?.crespoCount})`);
     assert(tlCovVal?.hasTrigger, "Timeline displays Corpus Coverage trigger button");
 
     // B. Open Corpus Coverage drawer via trigger, verify all 3 coverage cards, and close via native Escape
@@ -3023,7 +3023,7 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 350));
     const ctVal = convoyTabCheck?.result?.value;
-    assert(ctVal?.countText === "22 convoys" && ctVal?.visibleConvoys === 22 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 22 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+    assert(ctVal?.countText === "24 convoys" && ctVal?.visibleConvoys === 24 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 24 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
 
     const convoySelectedFromLocator = await send("Runtime.evaluate", {
       expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
@@ -3933,7 +3933,64 @@ async function runReviewSuite() {
       `Packet 44 St Anthony of Cadiz renders Cadiz -> Havre de Grace & 4 Crew.csv rows (got ${JSON.stringify(anthv)})`
     );
 
-    // 43. Runtime Exceptions check
+    // 43. Packet 45 Santa Cruz de Tenerife, Málaga, Southampton & Atlantic Convoys Checks
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_162" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p45Fl162 = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", cmd: document.querySelector("[data-convoy-commander]")?.textContent?.trim() || "", vessels: document.querySelectorAll("[data-convoy-vessels-list] .inspector-rel-row").length })`,
+      returnByValue: true,
+    });
+    const fl162v = p45Fl162?.result?.value;
+    assert(
+      fl162v?.title === "Flota de 1680" && fl162v?.cmd?.includes("Gaspar Manuel de Velasco") && fl162v?.vessels === 2,
+      `Packet 45 Flota de 1680 renders Gaspar Manuel de Velasco & 2 vessels (got ${JSON.stringify(fl162v)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_crespo_2009" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p45Sapha = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", goodsCards: document.querySelectorAll("[data-ship-goods-badges] .inspector-goods-card").length })`,
+      returnByValue: true,
+    });
+    const saphav = p45Sapha?.result?.value;
+    assert(
+      saphav?.title?.includes("Sapha Gally (1712)") && saphav?.voyage?.includes("Santa Cruz de Tenerife") && saphav?.voyage?.includes("Bristol") && saphav?.goodsCards === 5,
+      `Packet 45 Sapha Gally (1712) renders Santa Cruz de Tenerife -> Bristol & 5 goods cards (got ${JSON.stringify(saphav)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_la_fortuna_1661" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p45Fortuna = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", badge: document.querySelector("[data-inspector-badge]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "" })`,
+      returnByValue: true,
+    });
+    const fortunav = p45Fortuna?.result?.value;
+    assert(
+      fortunav?.title?.includes("La Fortuna (1661)") && fortunav?.badge === "Probable Match" && fortunav?.voyage?.includes("Santa Cruz de Tenerife") && fortunav?.voyage?.includes("La Guaira"),
+      `Packet 45 La Fortuna (1661) renders Probable Match Amsterdam -> Santa Cruz de Tenerife -> La Guaira (got ${JSON.stringify(fortunav)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_1599" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p45Lady = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", master: document.querySelector("[data-ship-master]")?.textContent?.trim() || "", crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length })`,
+      returnByValue: true,
+    });
+    const ladyv = p45Lady?.result?.value;
+    assert(
+      ladyv?.title?.includes("Lady of Rosary (1703)") && ladyv?.voyage?.includes("St Malo") && ladyv?.voyage?.includes("Malaga") && ladyv?.master?.includes("Angelo Brugo") && ladyv?.crewRows === 2,
+      `Packet 45 Lady of Rosary (1703) renders St Malo -> Malaga, Angelo Brugo & 2 Crew.csv rows (got ${JSON.stringify(ladyv)})`
+    );
+
+    // 44. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

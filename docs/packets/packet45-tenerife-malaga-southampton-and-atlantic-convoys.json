@@ -1,0 +1,31 @@
+{
+  "packet": "packet45-tenerife-malaga-southampton-and-atlantic-convoys",
+  "title": "Packet 45: Santa Cruz de Tenerife, Málaga, Southampton & Atlantic Convoys",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent db3e5109-3da3-4bc9-948f-76e5c2381a76)",
+  "branch": "packet45-tenerife-malaga-southampton-and-atlantic-convoys",
+  "corpus_version": "2.14.0",
+  "deliverables": [
+    "Map canonical place_santa_cruz_de_tenerife (LUGARES 847, 6 baseline records: 4 origin, 2 destination), place_malaga (LUGARES 579, 5 baseline records: 1 origin, 4 destination), and place_southampton (LUGARES 890, 11 baseline records: 0 origin, 11 destination) with aliases and LUGARES 921 exclusion in place_aliases.yml (v1.11.0).",
+    "Add open-water coastal-clearing sea lanes (tenerife_ne, tenerife_s, malaga_s, solent_w) in sailingLanes.ts and coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.14.0 with Flota de 1670 (convoy_crespo_flota_157), Flota de 1680 (convoy_crespo_flota_162), 11 Crespo TODOSNAVIOS voyages across 10 net-new ships (including 2-leg probable_match La Fortuna 3330+7863, Sapha Gally 2009 preserving 265 vs 2650 discrepancy, Dolibella 1989, Becher 2016, St. Anthonij 7280, La María Magdalena 58, and 4 convoy ships) carrying 7 itemized MERCANCIAS rows, and 5 net-new UKDA 852135 ships (1353 L'Hirondelle, 1599 Lady of Rosary, 2022 Two Brothers of Bordeaux, 1832 Maryanne, 1658 Mary Anne of Nants) with 10 verbatim Crew.csv rows.",
+    "Verify live 2.13.0 deployment from PR #46 on charted-currents.com and complete Packet 44 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}
