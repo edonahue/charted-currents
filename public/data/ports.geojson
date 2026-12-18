@@ -2533,6 +2533,117 @@
         ],
         "notes": "Southeastern Cuban port mapped to Crespo LUGARES ID 855 ('Santiago de Cuba'; 4 integer-year 1650–1730 Crespo baseline records: 1 origin and 3 destination; 0 both, 0 enslaved), anchoring Flota de 1662 (6311) and 1660 Canarias–Cuba confiscation circuit (7617, 7618)."
       }
+    },
+    {
+      "type": "Feature",
+      "id": "place_sanlucar_de_barrameda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.354,
+          36.778
+        ]
+      },
+      "properties": {
+        "id": "place_sanlucar_de_barrameda",
+        "canonical_name": "Sanlúcar de Barrameda",
+        "raw_source_name": "Sanlucar de Barrameda (Cádiz)",
+        "endonym": "Sanlúcar de Barrameda",
+        "attestations": [
+          {
+            "raw_name": "Sanlucar de Barrameda (Cádiz)",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_5989",
+            "normalized_search_key": "sanlucar de barrameda cadiz"
+          }
+        ],
+        "region": "Atlantic Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_5989_dep",
+          "ast_crespo_2149_dep"
+        ],
+        "notes": "Guadalquivir mouth anteport mapped to Crespo LUGARES ID 845 ('Sanlucar de Barrameda (Cádiz)'; 8 integer-year 1650–1730 Crespo baseline records: 8 origin, 0 destination; 0 both, 0 enslaved), anchoring Galeones de 1662 (FLOTA 133: 5989, 5991, 5995, 5997, 5998, 6000) and 1712 (Febrero) Bristol trade (2149)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_lisbon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.139,
+          38.711
+        ]
+      },
+      "properties": {
+        "id": "place_lisbon",
+        "canonical_name": "Lisbon",
+        "raw_source_name": "Lisboa",
+        "endonym": "Lisboa",
+        "attestations": [
+          {
+            "raw_name": "Lisboa",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_32",
+            "normalized_search_key": "lisboa"
+          }
+        ],
+        "region": "Atlantic Europe",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_32_arr",
+          "ast_crespo_7259_dep"
+        ],
+        "notes": "Tagus estuary Atlantic port mapped to Crespo LUGARES ID 550 ('Lisboa'; 3 integer-year 1650–1730 Crespo baseline records: 1 origin, 2 destination; 0 both, 0 enslaved), connecting Amsterdam–Lisbon–Cádiz and French escorts (32, 7259, 5895) with UKDA 852135 prize vessels (1373, 1446, 1540, 1668, 1137)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_tolu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.581,
+          9.524
+        ]
+      },
+      "properties": {
+        "id": "place_tolu",
+        "canonical_name": "Tolú",
+        "raw_source_name": "Tolú",
+        "endonym": "Tolú",
+        "attestations": [
+          {
+            "raw_name": "Tolú",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_4999",
+            "normalized_search_key": "tolu"
+          }
+        ],
+        "region": "Tierra Firme",
+        "geographic_precision": "port_city",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_4999_arr",
+          "ast_crespo_7414_dep"
+        ],
+        "notes": "Gulf of Morrosquillo coastal port south of Cartagena mapped to Crespo LUGARES ID 1327 ('Tolú'; 4 integer-year 1650–1730 Crespo baseline records: 2 origin, 2 destination; 0 both, 0 enslaved), recording 1721 Portobelo–Tolú contraband circuits (4999, 5000, 7414, 7415)."
+      }
     }
   ]
 }

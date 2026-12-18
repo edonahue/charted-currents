@@ -280,8 +280,8 @@ async function runReviewSuite() {
       returnByValue: true,
     });
     assert(
-      placesCountRes?.result?.value?.includes("(70)"),
-      `Locator browser shows current published places count of 70 (got: "${placesCountRes?.result?.value}")`
+      placesCountRes?.result?.value?.includes("(73)"),
+      `Locator browser shows current published places count of 73 (got: "${placesCountRes?.result?.value}")`
     );
 
     const staleCopyRes = await send("Runtime.evaluate", {
@@ -3023,7 +3023,7 @@ async function runReviewSuite() {
     });
     await new Promise((r) => setTimeout(r, 350));
     const ctVal = convoyTabCheck?.result?.value;
-    assert(ctVal?.countText === "28 convoys" && ctVal?.visibleConvoys === 28 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 28 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
+    assert(ctVal?.countText === "30 convoys" && ctVal?.visibleConvoys === 30 && ctVal?.filteredConvoys >= 1, `In-locator Convoys tab lists 30 convoys and filters cleanly (got ${JSON.stringify(ctVal)})`);
 
     const convoySelectedFromLocator = await send("Runtime.evaluate", {
       expression: `document.querySelector("[data-inspector-title]")?.textContent?.trim() || ""`,
@@ -4104,7 +4104,78 @@ async function runReviewSuite() {
       `Packet 47 Freindship of Boston (1702) renders Boston -> Hamburgh, Jacob Barry & 2 Crew.csv rows (got ${JSON.stringify(frv)})`
     );
 
-    // 46. Runtime Exceptions check
+    // 46. Packet 48 Sanlúcar de Barrameda, Lisbon, Tolú & Atlantic Convoys Checks
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "convoy", id: "convoy_crespo_flota_25" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p48Fl25 = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", cmd: document.querySelector("[data-convoy-commander]")?.textContent?.trim() || "", vessels: document.querySelectorAll("[data-convoy-vessels-list] .inspector-rel-row").length })`,
+      returnByValue: true,
+    });
+    const fl25v = p48Fl25?.result?.value;
+    assert(
+      fl25v?.title === "Galeones de 1730" && fl25v?.cmd?.includes("Manuel López Pintado") && fl25v?.vessels === 2,
+      `Packet 48 Galeones de 1730 renders Manuel López Pintado & 2 vessels (got ${JSON.stringify(fl25v)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_juan_y_francisco_1719" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p48Jf = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", badge: document.querySelector("[data-inspector-badge]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "" })`,
+      returnByValue: true,
+    });
+    const jfv = p48Jf?.result?.value;
+    assert(
+      jfv?.title?.includes("Juan y Francisco (1719)") && jfv?.badge === "Probable Match" && jfv?.voyage?.includes("Lisbon") && jfv?.voyage?.includes("Cádiz"),
+      `Packet 48 Juan y Francisco (1719) renders Probable Match Amsterdam -> Lisbon -> Cádiz (got ${JSON.stringify(jfv)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_victoria_1721" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p48Vic = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", badge: document.querySelector("[data-inspector-badge]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", master: document.querySelector("[data-ship-master]")?.textContent?.trim() || "" })`,
+      returnByValue: true,
+    });
+    const vicv = p48Vic?.result?.value;
+    assert(
+      vicv?.title?.includes("Victoria* (1721)") && vicv?.badge === "Probable Match" && vicv?.voyage?.includes("Tolú") && vicv?.master?.includes("Juan Cornelio"),
+      `Packet 48 Victoria* (1721) renders Portobelo -> Tolú & Juan Cornelio (got ${JSON.stringify(vicv)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_crespo_2149" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p48Rey = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", master: document.querySelector("[data-ship-master]")?.textContent?.trim() || "" })`,
+      returnByValue: true,
+    });
+    const reyv = p48Rey?.result?.value;
+    assert(
+      reyv?.title?.includes("Reyna del Cielo (1712)") && reyv?.voyage?.includes("Sanlúcar") && reyv?.voyage?.includes("Bristol") && reyv?.master?.includes("Rafael Francisco Brindi ?"),
+      `Packet 48 Reyna del Cielo (1712) renders Sanlúcar -> Bristol & uncertain master (got ${JSON.stringify(reyv)})`
+    );
+
+    await send("Runtime.evaluate", {
+      expression: `window.dispatchEvent(new CustomEvent("cc:test-select", { detail: { kind: "ship", id: "ship_imlm_1668" } }))`,
+    });
+    await new Promise((r) => setTimeout(r, 400));
+    const p48StM = await send("Runtime.evaluate", {
+      expression: `({ title: document.querySelector("[data-inspector-title]")?.textContent?.trim() || "", voyage: document.querySelector("[data-ship-voyage]")?.textContent?.trim() || "", master: document.querySelector("[data-ship-master]")?.textContent?.trim() || "", crewRows: document.querySelectorAll("[data-ship-crew-tbody] tr").length })`,
+      returnByValue: true,
+    });
+    const stmv = p48StM?.result?.value;
+    assert(
+      stmv?.title?.includes("St Maria de Portugal (1702)") && stmv?.voyage?.includes("Lisbon") && stmv?.voyage?.includes("Amsterdam") && stmv?.master?.includes("Francisco Roderio Matte") && stmv?.crewRows === 3,
+      `Packet 48 St Maria de Portugal (1702) renders Lisbon -> Amsterdam, Francisco Roderio Matte & 3 Crew.csv rows (got ${JSON.stringify(stmv)})`
+    );
+
+    // 47. Runtime Exceptions check
     assert(uncaughtExceptions.length === 0, `No uncaught runtime exceptions observed (count: ${uncaughtExceptions.length})`);
 
     ws.close();

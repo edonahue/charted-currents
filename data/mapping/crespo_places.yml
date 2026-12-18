@@ -644,3 +644,30 @@ mappings:
     geographic_precision: "port_city"
     rationale: "Direct reviewed toponym resolution: canonical 'Santiago de Cuba' ↔ Crespo 'Santiago de Cuba' LUGARES 855 (4 integer-year 1650–1730 TODOSNAVIOS baseline records: 1 origin, 3 destination; 0 both, 0 enslaved), connecting Flota de 1662 (6311) and Canarias–Cuba contraband circuits (7617, 7618)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_sanlucar_de_barrameda"
+    canonical_name: "Sanlúcar de Barrameda"
+    status: "mapped"
+    crespo_lugar_id: 845
+    crespo_source_label: "Sanlucar de Barrameda (Cádiz)"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Sanlúcar de Barrameda' ↔ Crespo 'Sanlucar de Barrameda (Cádiz)' LUGARES 845 (8 integer-year 1650–1730 TODOSNAVIOS baseline records: 8 origin, 0 destination; 0 both, 0 enslaved), capturing Guadalquivir departures of Galeones de 1662 (FLOTA 133) and non-integer-year '1712 (Febrero)' Sanlúcar–Bristol trade (2149)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_lisbon"
+    canonical_name: "Lisbon"
+    status: "mapped"
+    crespo_lugar_id: 550
+    crespo_source_label: "Lisboa"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Lisbon' ↔ Crespo 'Lisboa' LUGARES 550 (3 integer-year 1650–1730 TODOSNAVIOS baseline records: 1 origin, 2 destination; 0 both, 0 enslaved), linking Amsterdam–Lisbon–Cádiz and French Atlantic circuits (32, 7259, 5895) with UKDA 852135 Tagus/Channel prize cases (1373, 1446, 1540, 1668, 1137)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_tolu"
+    canonical_name: "Tolú"
+    status: "mapped"
+    crespo_lugar_id: 1327
+    crespo_source_label: "Tolú"
+    geographic_precision: "port_city"
+    rationale: "Direct reviewed toponym resolution: canonical 'Tolú' ↔ Crespo 'Tolú' LUGARES 1327 (4 integer-year 1650–1730 TODOSNAVIOS baseline records: 2 origin, 2 destination; 0 both, 0 enslaved), connecting 1721 Portobelo–Tolú–Spain contraband circuits (4999, 5000, 7414, 7415)."
+    editorial_review: "pending_external_review"

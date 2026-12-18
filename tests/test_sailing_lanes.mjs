@@ -679,6 +679,51 @@ for (const scEdgeId of [
   }
 }
 
+// Packet 48: Sanlúcar de Barrameda (Guadalquivir), Lisbon (Tagus), Tolú (Morrosquillo) coastal clearances
+const sanBr = byId.get("display_edge_place_sanlucar_de_barrameda_place_bristol").geometry.coordinates;
+for (let i = 0; i < sanBr.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(sanBr[i], sanBr[i + 1], [-6.55, 36.82, -6.32, 37.10]),
+    `display_edge_place_sanlucar_de_barrameda_place_bristol segment ${i} crosses Doñana north of Guadalquivir`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(sanBr[i], sanBr[i + 1], [-6.42, 36.60, -6.28, 36.74]),
+    `display_edge_place_sanlucar_de_barrameda_place_bristol segment ${i} crosses Chipiona/Rota south of Guadalquivir`,
+  );
+}
+for (const lisEdgeId of [
+  "display_edge_place_amsterdam_place_lisbon",
+  "display_edge_place_lisbon_place_amsterdam",
+  "display_edge_place_lisbon_place_cadiz",
+  "display_edge_place_bordeaux_place_lisbon",
+  "display_edge_place_lisbon_place_san_sebastian",
+  "display_edge_place_lisbon_place_rochelle",
+  "display_edge_place_lisbon_place_london",
+]) {
+  const coords = byId.get(lisEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-9.46, 38.74, -9.12, 38.98]),
+      `${lisEdgeId} segment ${i} crosses Lisbon/Sintra peninsula north of Tagus`,
+    );
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-9.24, 38.45, -8.90, 38.62]),
+      `${lisEdgeId} segment ${i} crosses Almada/Setúbal peninsula south of Tagus`,
+    );
+  }
+}
+const portTolu = byId.get("display_edge_place_portobelo_place_tolu").geometry.coordinates;
+for (let i = 0; i < portTolu.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(portTolu[i], portTolu[i + 1], [-76.10, 9.10, -75.62, 9.48]),
+    `display_edge_place_portobelo_place_tolu segment ${i} crosses Sinú delta`,
+  );
+  assert.ok(
+    !segmentIntersectsBox(portTolu[i], portTolu[i + 1], [-75.60, 9.80, -75.40, 10.30]),
+    `display_edge_place_portobelo_place_tolu segment ${i} crosses Isla Barú / Cartagena coast`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],
