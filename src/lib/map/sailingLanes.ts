@@ -49,6 +49,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "rochelle_off", coord: [-2.05, 46.05] },
   { id: "bordeaux_off", coord: [-1.85, 45.2] },
   { id: "biscay_se", coord: [-2.85, 44.15] },
+  { id: "santona_n", coord: [-3.45, 43.75] },
   { id: "cantabrian_nw", coord: [-7.4, 44.45] },
   { id: "biscay_w", coord: [-5.85, 46.6] },
   { id: "finisterre_off", coord: [-9.95, 43.15] },
@@ -103,6 +104,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "windward_pass", coord: [-73.75, 19.95] },
   { id: "windward_s", coord: [-74.35, 19.55] },
   { id: "santiago_cuba_s", coord: [-75.85, 19.72] },
+  { id: "guacanayabo_w", coord: [-77.85, 20.32] },
+  { id: "cabo_cruz_sw", coord: [-77.95, 19.65] },
   { id: "puerto_rico_n", coord: [-66.15, 19.2] },
   { id: "anegada_pass", coord: [-63.75, 18.95] },
   { id: "mona_pass", coord: [-67.85, 18.35] },
@@ -114,6 +117,8 @@ const SEA_NODES: WaypointNode[] = [
   { id: "carib_e", coord: [-65.2, 14.6] },
   { id: "barbados_se", coord: [-58.8, 12.9] },
   { id: "trinidad_n", coord: [-61.45, 11.25] },
+  { id: "trinidad_e", coord: [-60.35, 10.65] },
+  { id: "orinoco_off", coord: [-60.15, 9.45] },
   { id: "bocas_nw", coord: [-61.82, 10.88] },
   { id: "paria_w", coord: [-61.72, 10.66] },
   { id: "guianas_shelf", coord: [-55.0, 7.6] },
@@ -160,6 +165,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_rochelle: ["rochelle_off"],
   place_bordeaux: ["bordeaux_off"],
   place_bilbao: ["biscay_se"],
+  place_santona: ["santona_n"],
   place_san_sebastian: ["biscay_se"],
   place_seville: ["cadiz_off"],
   place_sanlucar_de_barrameda: ["guadalquivir_off"],
@@ -182,6 +188,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_jamaica: ["jamaica_w", "jamaica_se"],
   place_port_royal: ["jamaica_se"],
   place_santiago_de_cuba: ["santiago_cuba_s"],
+  place_bayamo: ["guacanayabo_w"],
   place_st_domingo: ["windward_pass", "jamaica_se"],
   place_santo_domingo: ["carib_n_hisp"],
   place_puerto_rico: ["puerto_rico_n", "mona_pass"],
@@ -194,6 +201,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_martinique: ["antilles_e", "carib_e"],
   place_barbados: ["barbados_se", "antilles_e"],
   place_trinidad: ["paria_w"],
+  place_orinoco: ["orinoco_off"],
   place_suriname: ["guianas_shelf"],
   place_margarita: ["margarita_e"],
   place_cumana: ["cumana_off"],
@@ -263,6 +271,8 @@ linkBidirectional("bordeaux_off", "biscay_w");
 linkBidirectional("biscay_se", "biscay_w");
 linkBidirectional("biscay_se", "bordeaux_off");
 linkBidirectional("biscay_se", "cantabrian_nw");
+linkBidirectional("santona_n", "biscay_se", 0.92);
+linkBidirectional("santona_n", "cantabrian_nw", 0.94);
 linkBidirectional("cantabrian_nw", "finisterre_off");
 linkBidirectional("nantes_off", "rochelle_off");
 linkBidirectional("rochelle_off", "bordeaux_off");
@@ -368,6 +378,9 @@ linkBidirectional("santiago_cuba_s", "windward_s", 0.92);
 linkBidirectional("windward_s", "windward_pass", 0.92);
 linkBidirectional("windward_s", "carib_central", 0.95);
 linkBidirectional("santiago_cuba_s", "jamaica_se", 0.94);
+linkBidirectional("guacanayabo_w", "cabo_cruz_sw", 0.92);
+linkBidirectional("cabo_cruz_sw", "jamaica_w", 0.94);
+linkBidirectional("cabo_cruz_sw", "santiago_cuba_s", 0.94);
 linkBidirectional("windward_pass", "caicos_pass", 0.95);
 linkBidirectional("caicos_pass", "puerto_rico_n", 0.95);
 linkBidirectional("puerto_rico_n", "anegada_pass", 0.95);
@@ -384,6 +397,10 @@ linkBidirectional("carib_central", "carib_e", 0.95);
 linkBidirectional("carib_e", "antilles_e", 0.95);
 linkBidirectional("antilles_e", "barbados_se", 0.95);
 linkBidirectional("barbados_se", "guianas_shelf", 0.95);
+linkBidirectional("orinoco_off", "guianas_shelf", 0.94);
+linkBidirectional("orinoco_off", "trinidad_e", 0.92);
+linkBidirectional("trinidad_e", "trinidad_n", 0.92);
+linkBidirectional("trinidad_e", "barbados_se", 0.95);
 linkBidirectional("barbados_se", "carib_e", 0.96);
 linkBidirectional("trinidad_n", "barbados_se", 0.94);
 linkBidirectional("trinidad_n", "antilles_e", 0.96);
@@ -545,6 +562,9 @@ const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
   [-9.24, 38.45, -8.90, 38.62],   // Almada / Setúbal peninsula south of Tagus mouth
   [-76.10, 9.10, -75.62, 9.48],   // Sinú delta south of Gulf of Morrosquillo
   [-75.60, 9.80, -75.40, 10.30],  // Isla Barú / Cartagena coast north of Morrosquillo
+  [-61.55, 10.05, -60.95, 10.80], // Trinidad island interior
+  [-77.72, 19.82, -77.18, 20.18], // Cabo Cruz / Granma peninsula south of Guacanayabo
+  [-4.30, 43.10, -3.55, 43.42],   // Cantabrian coast west of Santoña
 ];
 
 function isInCoastalExclusionZone([lon, lat]: LonLat): boolean {

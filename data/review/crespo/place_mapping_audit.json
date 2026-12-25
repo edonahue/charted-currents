@@ -5,9 +5,9 @@
   "source_table": "raw_lugares",
   "source_mdb_sha256": "4418df290114fd9131f2b5b22e99c33e1f9ac0665046ac8616e44bf8ea5fa9e5",
   "mapping_version": "1.0.0",
-  "mapping_file_sha256": "6c1750d211164ae21e6cc82be46970784987a8a610313500c4fa443745d11168",
-  "total_places_audited": 73,
-  "mapped_places_count": 56,
+  "mapping_file_sha256": "3c8cfd675add493ee4771712057959e611bcb0b8588b2dc94f69190cc9f135e7",
+  "total_places_audited": 76,
+  "mapped_places_count": 59,
   "unmapped_places_count": 17,
   "all_mapped_ids_verified": true,
   "all_labels_verified": true,
@@ -814,6 +814,39 @@
       "declared_source_label": "Tolú",
       "raw_table_label": "Tolú",
       "geographic_precision": "port_city",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_orinoco",
+      "canonical_name": "Orinoco",
+      "status": "mapped",
+      "crespo_lugar_id": 698,
+      "declared_source_label": "Orinoco",
+      "raw_table_label": "Orinoco",
+      "geographic_precision": "province_or_region",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_bayamo",
+      "canonical_name": "Bayamo",
+      "status": "mapped",
+      "crespo_lugar_id": 121,
+      "declared_source_label": "Bayamo",
+      "raw_table_label": "Bayamo",
+      "geographic_precision": "populated_place",
+      "source_qa_status": "SOURCE_LABEL_VERIFIED",
+      "editorial_resolution_status": "pending_external_review"
+    },
+    {
+      "canonical_place_id": "place_santona",
+      "canonical_name": "Santoña",
+      "status": "mapped",
+      "crespo_lugar_id": 860,
+      "declared_source_label": "Santoña (Cantabria)",
+      "raw_table_label": "Santoña (Cantabria)",
+      "geographic_precision": "port_town",
       "source_qa_status": "SOURCE_LABEL_VERIFIED",
       "editorial_resolution_status": "pending_external_review"
     }

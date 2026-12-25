@@ -395,10 +395,10 @@ class TestHistoricalInvariants(unittest.TestCase):
 
         self.assertIn("display_edge_place_cadiz_place_havana", edges_by_id)
         ch = edges_by_id["display_edge_place_cadiz_place_havana"]
-        self.assertEqual(ch["record_count"], 5)
-        self.assertEqual(len(ch["constituent_vessel_ids"]), 5)
-        self.assertEqual(len(ch["constituent_route_ids"]), 5)
-        self.assertEqual(ch["member_years"], [1673, 1678, 1684, 1695, 1706])
+        self.assertEqual(ch["record_count"], 6)
+        self.assertEqual(len(ch["constituent_vessel_ids"]), 6)
+        self.assertEqual(len(ch["constituent_route_ids"]), 6)
+        self.assertEqual(ch["member_years"], [1673, 1678, 1684, 1689, 1695, 1706])
 
         # Crespo 6087 (1674-1675) must preserve year_range in machine-readable route metadata
         r6087 = next(r for r in self.entities["routes"] if r["id"] == "route_crespo_6087_cadiz_santo_domingo")

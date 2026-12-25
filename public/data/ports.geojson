@@ -864,6 +864,7 @@
           "indigo:1727",
           "specie:1659",
           "specie:1660",
+          "specie:1664",
           "specie:1665",
           "specie:1700",
           "sugar:1706",
@@ -2643,6 +2644,121 @@
           "ast_crespo_7414_dep"
         ],
         "notes": "Gulf of Morrosquillo coastal port south of Cartagena mapped to Crespo LUGARES ID 1327 ('Tolú'; 4 integer-year 1650–1730 Crespo baseline records: 2 origin, 2 destination; 0 both, 0 enslaved), recording 1721 Portobelo–Tolú contraband circuits (4999, 5000, 7414, 7415)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_orinoco",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.65,
+          8.65
+        ]
+      },
+      "properties": {
+        "id": "place_orinoco",
+        "canonical_name": "Orinoco",
+        "raw_source_name": "Orinoco",
+        "endonym": "Orinoco",
+        "attestations": [
+          {
+            "raw_name": "Orinoco",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_3370",
+            "normalized_search_key": "orinoco"
+          }
+        ],
+        "region": "South American Coast / Tierra Firme",
+        "geographic_precision": "province_or_region",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_3370_arr",
+          "ast_crespo_7074_dep"
+        ],
+        "notes": "Orinoco River delta / Boca Grande regional reference coordinate mapped to Crespo LUGARES ID 698 ('Orinoco'; 4 integer-year 1650–1730 Crespo baseline records: 2 origin, 2 destination; 0 both, 0 enslaved), anchoring 1664 Dutch–Caribbean circuits (3370, 7074, 3371, 7914)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_bayamo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.12,
+          20.34
+        ]
+      },
+      "properties": {
+        "id": "place_bayamo",
+        "canonical_name": "Bayamo",
+        "raw_source_name": "Bayamo",
+        "endonym": "Bayamo",
+        "attestations": [
+          {
+            "raw_name": "Bayamo",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_3369",
+            "normalized_search_key": "bayamo"
+          }
+        ],
+        "region": "Cuba",
+        "geographic_precision": "populated_place",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [
+          "specie"
+        ],
+        "commodity_year_tokens": [
+          "specie:1664"
+        ],
+        "source_assertion_ids": [
+          "ast_crespo_3369_arr",
+          "ast_crespo_7533_dep"
+        ],
+        "notes": "Gulf of Guacanayabo / Cauto River maritime outlet serving inland Bayamo, mapped to Crespo LUGARES ID 121 ('Bayamo'; 3 integer-year 1650–1730 Crespo baseline records: 1 origin, 2 destination; 0 both, 0 enslaved), anchoring 1664 Dutch–Cuban circuits (3369, 7533, 7914)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "place_santona",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.457,
+          43.444
+        ]
+      },
+      "properties": {
+        "id": "place_santona",
+        "canonical_name": "Santoña",
+        "raw_source_name": "Santoña (Cantabria)",
+        "endonym": "Santoña",
+        "attestations": [
+          {
+            "raw_name": "Santoña (Cantabria)",
+            "evidence_layer": "scholarly_dataset_value",
+            "language": "es",
+            "attestation_relationship": "source_transcription",
+            "source_record_id": "sr_crespo_navio_1568",
+            "normalized_search_key": "santona cantabria"
+          }
+        ],
+        "region": "Spain",
+        "geographic_precision": "port_town",
+        "geometry_provenance": "modern_navigation_reference_coordinate",
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "source_assertion_ids": [
+          "ast_crespo_1568_dep",
+          "ast_crespo_1569_dep"
+        ],
+        "notes": "Cantabrian coast port mapped to Crespo LUGARES ID 860 ('Santoña (Cantabria)'; 3 integer-year 1650–1730 Crespo baseline records: 3 origin, 0 destination; 0 both, 0 enslaved), capturing 1712 citrus shipments to Exeter (1568, 1569, 1570)."
       }
     }
   ]

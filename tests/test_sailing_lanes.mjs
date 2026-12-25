@@ -724,6 +724,41 @@ for (let i = 0; i < portTolu.length - 1; i++) {
   );
 }
 
+// Packet 49: Orinoco/Trinidad, Bayamo/Cabo Cruz, Santoña/Cantabria coastal clearances
+for (const oriEdgeId of [
+  "display_edge_place_texel_place_orinoco",
+  "display_edge_place_amsterdam_place_orinoco",
+  "display_edge_place_orinoco_place_margarita",
+  "display_edge_place_orinoco_place_bayamo",
+]) {
+  const coords = byId.get(oriEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-61.55, 10.05, -60.95, 10.80]),
+      `${oriEdgeId} segment ${i} crosses Trinidad interior`,
+    );
+  }
+}
+for (const bayEdgeId of [
+  "display_edge_place_amsterdam_place_bayamo",
+  "display_edge_place_orinoco_place_bayamo",
+]) {
+  const coords = byId.get(bayEdgeId).geometry.coordinates;
+  for (let i = 0; i < coords.length - 1; i++) {
+    assert.ok(
+      !segmentIntersectsBox(coords[i], coords[i + 1], [-77.72, 19.82, -77.18, 20.18]),
+      `${bayEdgeId} segment ${i} crosses Cabo Cruz / Granma peninsula`,
+    );
+  }
+}
+const sanEx = byId.get("display_edge_place_santona_place_exeter").geometry.coordinates;
+for (let i = 0; i < sanEx.length - 1; i++) {
+  assert.ok(
+    !segmentIntersectsBox(sanEx[i], sanEx[i + 1], [-4.30, 43.10, -3.55, 43.42]),
+    `display_edge_place_santona_place_exeter segment ${i} crosses Cantabrian coast west of Santoña`,
+  );
+}
+
 // 8. Bidirectional separation across paired corridors
 const pairedCorridors = [
   ["display_edge_place_nantes_place_martinique", "display_edge_place_martinique_place_nantes"],

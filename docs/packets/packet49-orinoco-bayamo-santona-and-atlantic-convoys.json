@@ -1,0 +1,32 @@
+{
+  "packet": "packet49-orinoco-bayamo-santona-and-atlantic-convoys",
+  "title": "Packet 49: Orinoco, Bayamo, Santoña & Atlantic Convoys",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent 4be6cafd-66fb-4d81-be42-036efb3768e4)",
+  "branch": "packet49-orinoco-bayamo-santona-and-atlantic-convoys",
+  "corpus_version": "2.18.0",
+  "deliverables": [
+    "Map canonical place_orinoco (LUGARES 698, 4 baseline records: 2 origin, 2 destination, 0 enslaved), place_bayamo (LUGARES 121, 3 baseline records: 1 origin, 2 destination, 0 enslaved), and place_santona (LUGARES 860, 3 baseline records: 3 origin, 0 destination, 0 enslaved) in crespo_places.yml and place_aliases.yml (v1.15.0).",
+    "Add coastal-clearing sea lanes (orinoco_off, trinidad_e, guacanayabo_w, cabo_cruz_sw, santona_n) in sailingLanes.ts and Trinidad/Cabo Cruz/Cantabrian coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.18.0 with Galeones de 1690 (convoy_crespo_flota_142) and Flota de 1683 (convoy_crespo_flota_163); 14 Crespo TODOSNAVIOS voyages across 11 net-new ships (3370+7074 El Pabo, 3371+7914 El Rey David ?, 3369+7533 El Pavon with 1665 capture and 3 MERCANCIAS rows, 1568/1569/1570 Santoña citrus trades with 3 MERCANCIAS rows, 6180, 6197, 6493, 6497, 6498); and 5 net-new UKDA 852135 Prize Papers ships (907, 1050, 1040, 1126, 1121) with 17 verbatim Crew.csv rows.",
+    "Verify live 2.17.0 deployment from PR #50 on charted-currents.com and complete Packet 48 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:audit-places",
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}
