@@ -3,6 +3,69 @@
   "features": [
     {
       "type": "Feature",
+      "id": "display_edge_place_amsterdam_place_bayamo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.9041,
+            52.3676
+          ],
+          [
+            -77.12,
+            20.34
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_amsterdam_place_bayamo",
+        "origin_place_id": "place_amsterdam",
+        "destination_place_id": "place_bayamo",
+        "origin_name": "Amsterdam",
+        "destination_name": "Bayamo",
+        "route_group_id": "route_group_place_amsterdam_place_bayamo",
+        "constituent_vessel_ids": [
+          "ship_el_pavon_1664"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_3369"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_3369_dep",
+          "ast_crespo_3369_arr",
+          "ast_crespo_3369_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [
+          "specie"
+        ],
+        "commodity_year_tokens": [
+          "specie:1664"
+        ],
+        "commodity_vessel_count": 1,
+        "record_count": 1,
+        "member_years": [
+          1664
+        ],
+        "associated_record_year": 1664,
+        "temporal_extent": {
+          "start_year": 1664,
+          "end_year": 1664,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Amsterdam and Bayamo."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_amsterdam_place_cadiz",
       "geometry": {
         "type": "LineString",
@@ -181,6 +244,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Amsterdam and Lisbon."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_amsterdam_place_orinoco",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.9041,
+            52.3676
+          ],
+          [
+            -60.65,
+            8.65
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_amsterdam_place_orinoco",
+        "origin_place_id": "place_amsterdam",
+        "destination_place_id": "place_orinoco",
+        "origin_name": "Amsterdam",
+        "destination_name": "Orinoco",
+        "route_group_id": "route_group_place_amsterdam_place_orinoco",
+        "constituent_vessel_ids": [
+          "ship_el_rey_david_1664"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_3371"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_3371_dep",
+          "ast_crespo_3371_arr",
+          "ast_crespo_3371_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1664
+        ],
+        "associated_record_year": 1664,
+        "temporal_extent": {
+          "start_year": 1664,
+          "end_year": 1664,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Amsterdam and Orinoco."
       }
     },
     {
@@ -2170,16 +2292,19 @@
           "ship_remedios_y_animas_1695",
           "ship_jesus_nazareno_guadalupe_1706",
           "ship_nuestra_senora_del_rosario_y_san_antonio_1673",
-          "ship_crespo_6108"
+          "ship_crespo_6108",
+          "ship_crespo_6180"
         ],
         "constituent_convoy_ids": [
           "convoy_crespo_flota_141",
+          "convoy_crespo_flota_142",
           "convoy_crespo_flota_159",
           "convoy_crespo_flota_168",
           "convoy_crespo_flota_4"
         ],
         "constituent_person_ids": [
           "person_bartolome_antonio_garrote",
+          "person_manuel_jose_de_leon_1689",
           "person_mateo_nunez_de_loarca_1678"
         ],
         "constituent_route_ids": [
@@ -2187,7 +2312,8 @@
           "route_crespo_6587_cadiz_havana",
           "route_crespo_6627_cadiz_havana",
           "route_crespo_6431_cadiz_havana",
-          "route_crespo_6108"
+          "route_crespo_6108",
+          "route_crespo_6180"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_6156_dep",
@@ -2203,7 +2329,10 @@
           "ast_crespo_6431_arr",
           "ast_crespo_6431_fuente",
           "ast_crespo_6108_dep",
-          "ast_crespo_6108_arr"
+          "ast_crespo_6108_arr",
+          "ast_crespo_6180_dep",
+          "ast_crespo_6180_arr",
+          "ast_crespo_6180_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -2211,11 +2340,12 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 5,
+        "record_count": 6,
         "member_years": [
           1673,
           1678,
           1684,
+          1689,
           1695,
           1706
         ],
@@ -2229,7 +2359,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Cádiz and Havana."
+        "notes": "Aggregated display edge for 6 documented maritime vessel voyages between Cádiz and Havana."
       }
     },
     {
@@ -2535,21 +2665,29 @@
           "ship_crespo_6206",
           "ship_crespo_6488",
           "ship_crespo_6309",
-          "ship_crespo_6606"
+          "ship_crespo_6606",
+          "ship_crespo_6197",
+          "ship_crespo_6493",
+          "ship_crespo_6497"
         ],
         "constituent_convoy_ids": [
           "convoy_crespo_flota_139",
           "convoy_crespo_flota_141",
+          "convoy_crespo_flota_142",
           "convoy_crespo_flota_143",
           "convoy_crespo_flota_152",
           "convoy_crespo_flota_162",
+          "convoy_crespo_flota_163",
           "convoy_crespo_flota_170"
         ],
         "constituent_person_ids": [
+          "person_antonio_de_barrenechea_1682",
           "person_francisco_franco_1684",
           "person_francisco_navarro_1680",
+          "person_jose_gonzalez_de_godoy_1682",
           "person_juan_de_la_barrera_1662",
           "person_juan_garcia_de_villalobos_1695",
+          "person_juan_luis_garcia_de_villalobos_1690",
           "person_luis_antonio_de_zabala_1699",
           "person_martin_de_goicoechea_1678"
         ],
@@ -2559,7 +2697,10 @@
           "route_crespo_6206",
           "route_crespo_6488",
           "route_crespo_6309",
-          "route_crespo_6606"
+          "route_crespo_6606",
+          "route_crespo_6197",
+          "route_crespo_6493",
+          "route_crespo_6497"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_6098_dep",
@@ -2579,7 +2720,16 @@
           "ast_crespo_6309_year",
           "ast_crespo_6606_dep",
           "ast_crespo_6606_arr",
-          "ast_crespo_6606_year"
+          "ast_crespo_6606_year",
+          "ast_crespo_6197_dep",
+          "ast_crespo_6197_arr",
+          "ast_crespo_6197_year",
+          "ast_crespo_6493_dep",
+          "ast_crespo_6493_arr",
+          "ast_crespo_6493_year",
+          "ast_crespo_6497_dep",
+          "ast_crespo_6497_arr",
+          "ast_crespo_6497_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -2587,12 +2737,14 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 6,
+        "record_count": 9,
         "member_years": [
           1662,
           1678,
           1680,
+          1682,
           1684,
+          1690,
           1695,
           1699
         ],
@@ -2606,7 +2758,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 6 documented maritime vessel voyages between Cádiz and Maracaibo."
+        "notes": "Aggregated display edge for 9 documented maritime vessel voyages between Cádiz and Maracaibo."
       }
     },
     {
@@ -3033,27 +3185,31 @@
           "ship_santo_cristo_de_zalamea_1674",
           "ship_crespo_6362",
           "ship_crespo_6597",
-          "ship_crespo_6006"
+          "ship_crespo_6006",
+          "ship_crespo_6498"
         ],
         "constituent_convoy_ids": [
           "convoy_crespo_flota_127",
           "convoy_crespo_flota_133",
           "convoy_crespo_flota_138",
           "convoy_crespo_flota_156",
+          "convoy_crespo_flota_163",
           "convoy_crespo_flota_170"
         ],
         "constituent_person_ids": [
           "person_antonio_de_ocampo_1699",
           "person_antonio_hurtado_de_heredia_1668",
           "person_diego_lopez_de_medina_1662",
-          "person_martin_de_echevarria_zornoza_1674"
+          "person_martin_de_echevarria_zornoza_1674",
+          "person_salvador_varela_1682"
         ],
         "constituent_route_ids": [
           "route_crespo_5921_cadiz_santo_domingo",
           "route_crespo_6087_cadiz_santo_domingo",
           "route_crespo_6362",
           "route_crespo_6597",
-          "route_crespo_6006"
+          "route_crespo_6006",
+          "route_crespo_6498"
         ],
         "constituent_assertion_ids": [
           "ast_crespo_5921_dep",
@@ -3070,7 +3226,10 @@
           "ast_crespo_6597_year",
           "ast_crespo_6006_dep",
           "ast_crespo_6006_arr",
-          "ast_crespo_6006_year"
+          "ast_crespo_6006_year",
+          "ast_crespo_6498_dep",
+          "ast_crespo_6498_arr",
+          "ast_crespo_6498_year"
         ],
         "constituent_source_ids": [
           "src_crespo_dyncoopnet"
@@ -3078,13 +3237,14 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 5,
+        "record_count": 6,
         "member_years": [
           1650,
           1662,
           1668,
           1674,
           1675,
+          1682,
           1699
         ],
         "associated_record_year": 1650,
@@ -3097,7 +3257,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 5 documented maritime vessel voyages between Cádiz and Santo Domingo."
+        "notes": "Aggregated display edge for 6 documented maritime vessel voyages between Cádiz and Santo Domingo."
       }
     },
     {
@@ -4089,6 +4249,65 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_dunkirk_place_cadiz",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.3768,
+            51.0344
+          ],
+          [
+            -6.2886,
+            36.5298
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_dunkirk_place_cadiz",
+        "origin_place_id": "place_dunkirk",
+        "destination_place_id": "place_cadiz",
+        "origin_name": "Dunkirk",
+        "destination_name": "Cádiz",
+        "route_group_id": "route_group_place_dunkirk_place_cadiz",
+        "constituent_vessel_ids": [
+          "ship_imlm_1040"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_joannye_d_yos_1709"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1040_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1040_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1709
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Dunkirk and Cádiz."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_dunkirk_place_martinique",
       "geometry": {
         "type": "LineString",
@@ -4142,6 +4361,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Dunkirk and Martinique."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_dunkirk_place_nantes",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.3768,
+            51.0344
+          ],
+          [
+            -1.5536,
+            47.2184
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_dunkirk_place_nantes",
+        "origin_place_id": "place_dunkirk",
+        "destination_place_id": "place_nantes",
+        "origin_name": "Dunkirk",
+        "destination_name": "Nantes",
+        "route_group_id": "route_group_place_dunkirk_place_nantes",
+        "constituent_vessel_ids": [
+          "ship_imlm_1121"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_hendrick_ovesen_1709"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1121_1709"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1121_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1709
+        ],
+        "associated_record_year": 1709,
+        "temporal_extent": {
+          "start_year": 1709,
+          "end_year": 1709,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Dunkirk and Nantes."
       }
     },
     {
@@ -5928,6 +6206,65 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_marseille_place_hamburg",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.3698,
+            43.2965
+          ],
+          [
+            9.99,
+            53.55
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_marseille_place_hamburg",
+        "origin_place_id": "place_marseille",
+        "destination_place_id": "place_hamburg",
+        "origin_name": "Marseille",
+        "destination_name": "Hamburg",
+        "route_group_id": "route_group_place_marseille_place_hamburg",
+        "constituent_vessel_ids": [
+          "ship_imlm_907"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_antonio_ferro_1703"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_907_1703"
+        ],
+        "constituent_assertion_ids": [
+          "ast_907_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1703
+        ],
+        "associated_record_year": 1703,
+        "temporal_extent": {
+          "start_year": 1703,
+          "end_year": 1703,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Marseille and Hamburg."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_martinique_place_bordeaux",
       "geometry": {
         "type": "LineString",
@@ -6797,6 +7134,124 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_orinoco_place_bayamo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -60.65,
+            8.65
+          ],
+          [
+            -77.12,
+            20.34
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_orinoco_place_bayamo",
+        "origin_place_id": "place_orinoco",
+        "destination_place_id": "place_bayamo",
+        "origin_name": "Orinoco",
+        "destination_name": "Bayamo",
+        "route_group_id": "route_group_place_orinoco_place_bayamo",
+        "constituent_vessel_ids": [
+          "ship_el_rey_david_1664"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_7914"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7914_dep",
+          "ast_crespo_7914_arr",
+          "ast_crespo_7914_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1664
+        ],
+        "associated_record_year": 1664,
+        "temporal_extent": {
+          "start_year": 1664,
+          "end_year": 1664,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Orinoco and Bayamo."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_orinoco_place_margarita",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -60.65,
+            8.65
+          ],
+          [
+            -63.85,
+            10.95
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_orinoco_place_margarita",
+        "origin_place_id": "place_orinoco",
+        "destination_place_id": "place_margarita",
+        "origin_name": "Orinoco",
+        "destination_name": "Margarita",
+        "route_group_id": "route_group_place_orinoco_place_margarita",
+        "constituent_vessel_ids": [
+          "ship_el_pabo_1664"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_7074"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_7074_dep",
+          "ast_crespo_7074_arr",
+          "ast_crespo_7074_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1664
+        ],
+        "associated_record_year": 1664,
+        "temporal_extent": {
+          "start_year": 1664,
+          "end_year": 1664,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Orinoco and Margarita."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_plymouth_place_gibraltar",
       "geometry": {
         "type": "LineString",
@@ -7369,17 +7824,21 @@
         "destination_name": "Nantes",
         "route_group_id": "route_group_place_rotterdam_place_nantes",
         "constituent_vessel_ids": [
-          "ship_imlm_1122"
+          "ship_imlm_1122",
+          "ship_imlm_1050"
         ],
         "constituent_convoy_ids": [],
         "constituent_person_ids": [
+          "person_flore_marce_1705",
           "person_jop_hooywoominge_1706"
         ],
         "constituent_route_ids": [
-          "route_imlm_1122_1706"
+          "route_imlm_1122_1706",
+          "route_imlm_1050_1705"
         ],
         "constituent_assertion_ids": [
-          "ast_1122_voyage"
+          "ast_1122_voyage",
+          "ast_1050_voyage"
         ],
         "constituent_source_ids": [
           "src_imlm_ukda_852135"
@@ -7387,13 +7846,14 @@
         "commodity_facets": [],
         "commodity_year_tokens": [],
         "commodity_vessel_count": 0,
-        "record_count": 1,
+        "record_count": 2,
         "member_years": [
+          1705,
           1706
         ],
-        "associated_record_year": 1706,
+        "associated_record_year": 1705,
         "temporal_extent": {
-          "start_year": 1706,
+          "start_year": 1705,
           "end_year": 1706,
           "temporal_basis": "historical_record"
         },
@@ -7401,7 +7861,7 @@
         "evidence_state": "documented",
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
-        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Rotterdam and Nantes."
+        "notes": "Aggregated display edge for 2 documented maritime vessel voyages between Rotterdam and Nantes."
       }
     },
     {
@@ -7998,6 +8458,79 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_santona_place_exeter",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.457,
+            43.444
+          ],
+          [
+            -3.53,
+            50.72
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_santona_place_exeter",
+        "origin_place_id": "place_santona",
+        "destination_place_id": "place_exeter",
+        "origin_name": "Santoña",
+        "destination_name": "Exeter",
+        "route_group_id": "route_group_place_santona_place_exeter",
+        "constituent_vessel_ids": [
+          "ship_crespo_1568",
+          "ship_crespo_1569",
+          "ship_crespo_1570"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_antonio_perez_1712",
+          "person_ignacio_fanegra_1712",
+          "person_jose_del_camino_1712"
+        ],
+        "constituent_route_ids": [
+          "route_crespo_1568",
+          "route_crespo_1569",
+          "route_crespo_1570"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_1568_dep",
+          "ast_crespo_1568_arr",
+          "ast_crespo_1568_year",
+          "ast_crespo_1569_dep",
+          "ast_crespo_1569_arr",
+          "ast_crespo_1569_year",
+          "ast_crespo_1570_dep",
+          "ast_crespo_1570_arr",
+          "ast_crespo_1570_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 3,
+        "member_years": [
+          1712
+        ],
+        "associated_record_year": 1712,
+        "temporal_extent": {
+          "start_year": 1712,
+          "end_year": 1712,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 3 documented maritime vessel voyages between Santoña and Exeter."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_seville_place_veracruz",
       "geometry": {
         "type": "LineString",
@@ -8544,6 +9077,65 @@
     },
     {
       "type": "Feature",
+      "id": "display_edge_place_st_malo_place_marseille",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.0257,
+            48.6493
+          ],
+          [
+            5.3698,
+            43.2965
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_st_malo_place_marseille",
+        "origin_place_id": "place_st_malo",
+        "destination_place_id": "place_marseille",
+        "origin_name": "Saint-Malo",
+        "destination_name": "Marseille",
+        "route_group_id": "route_group_place_st_malo_place_marseille",
+        "constituent_vessel_ids": [
+          "ship_imlm_1126"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [
+          "person_henry_de_flair_1710"
+        ],
+        "constituent_route_ids": [
+          "route_imlm_1126_1710"
+        ],
+        "constituent_assertion_ids": [
+          "ast_1126_voyage"
+        ],
+        "constituent_source_ids": [
+          "src_imlm_ukda_852135"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1710
+        ],
+        "associated_record_year": 1710,
+        "temporal_extent": {
+          "start_year": 1710,
+          "end_year": 1710,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Saint-Malo and Marseille."
+      }
+    },
+    {
+      "type": "Feature",
       "id": "display_edge_place_st_malo_place_martinique",
       "geometry": {
         "type": "LineString",
@@ -8839,6 +9431,65 @@
         "is_track_observed": false,
         "geometry_provenance": "project visualization between resolved endpoint references",
         "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Texel and Málaga."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "display_edge_place_texel_place_orinoco",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.7977,
+            53.0544
+          ],
+          [
+            -60.65,
+            8.65
+          ]
+        ]
+      },
+      "properties": {
+        "id": "display_edge_place_texel_place_orinoco",
+        "origin_place_id": "place_texel",
+        "destination_place_id": "place_orinoco",
+        "origin_name": "Texel",
+        "destination_name": "Orinoco",
+        "route_group_id": "route_group_place_texel_place_orinoco",
+        "constituent_vessel_ids": [
+          "ship_el_pabo_1664"
+        ],
+        "constituent_convoy_ids": [],
+        "constituent_person_ids": [],
+        "constituent_route_ids": [
+          "route_crespo_3370"
+        ],
+        "constituent_assertion_ids": [
+          "ast_crespo_3370_dep",
+          "ast_crespo_3370_arr",
+          "ast_crespo_3370_year"
+        ],
+        "constituent_source_ids": [
+          "src_crespo_dyncoopnet"
+        ],
+        "commodity_facets": [],
+        "commodity_year_tokens": [],
+        "commodity_vessel_count": 0,
+        "record_count": 1,
+        "member_years": [
+          1664
+        ],
+        "associated_record_year": 1664,
+        "temporal_extent": {
+          "start_year": 1664,
+          "end_year": 1664,
+          "temporal_basis": "historical_record"
+        },
+        "geometry_kind": "endpoints_only",
+        "evidence_state": "documented",
+        "is_track_observed": false,
+        "geometry_provenance": "project visualization between resolved endpoint references",
+        "notes": "Aggregated display edge for 1 documented maritime vessel voyage between Texel and Orinoco."
       }
     },
     {
@@ -15098,6 +15749,466 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Lisbon -> London voyage relationship from IMLM 1137 (HCA 32/56); rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_3370",
+      "vessel_id": "ship_el_pabo_1664",
+      "origin_place_id": "place_texel",
+      "destination_place_id": "place_orinoco",
+      "date_display": "1664 voyage register (Texel → Orinoco)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3370_dep",
+        "ast_crespo_3370_arr",
+        "ast_crespo_3370_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Texel -> Orinoco voyage in Crespo 3370. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7074",
+      "vessel_id": "ship_el_pabo_1664",
+      "origin_place_id": "place_orinoco",
+      "destination_place_id": "place_margarita",
+      "date_display": "1664 voyage register (Orinoco → Margarita)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7074_dep",
+        "ast_crespo_7074_arr",
+        "ast_crespo_7074_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Orinoco -> Margarita voyage in Crespo 7074. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_3371",
+      "vessel_id": "ship_el_rey_david_1664",
+      "origin_place_id": "place_amsterdam",
+      "destination_place_id": "place_orinoco",
+      "date_display": "1664 voyage register (Amsterdam → Orinoco)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3371_dep",
+        "ast_crespo_3371_arr",
+        "ast_crespo_3371_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Amsterdam -> Orinoco voyage in Crespo 3371. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7914",
+      "vessel_id": "ship_el_rey_david_1664",
+      "origin_place_id": "place_orinoco",
+      "destination_place_id": "place_bayamo",
+      "date_display": "1664 voyage register (Orinoco → Bayamo)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7914_dep",
+        "ast_crespo_7914_arr",
+        "ast_crespo_7914_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Orinoco -> Bayamo voyage in Crespo 7914. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_3369",
+      "vessel_id": "ship_el_pavon_1664",
+      "origin_place_id": "place_amsterdam",
+      "destination_place_id": "place_bayamo",
+      "date_display": "1664 voyage register (Amsterdam → Bayamo)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [
+        "specie"
+      ],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3369_dep",
+        "ast_crespo_3369_arr",
+        "ast_crespo_3369_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Amsterdam -> Bayamo voyage in Crespo 3369. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1568",
+      "vessel_id": "ship_crespo_1568",
+      "origin_place_id": "place_santona",
+      "destination_place_id": "place_exeter",
+      "date_display": "1712 voyage register (Santoña → Exeter)",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1568_dep",
+        "ast_crespo_1568_arr",
+        "ast_crespo_1568_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Santoña -> Exeter voyage in Crespo 1568. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1569",
+      "vessel_id": "ship_crespo_1569",
+      "origin_place_id": "place_santona",
+      "destination_place_id": "place_exeter",
+      "date_display": "1712 voyage register (Santoña → Exeter)",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1569_dep",
+        "ast_crespo_1569_arr",
+        "ast_crespo_1569_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Santoña -> Exeter voyage in Crespo 1569. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1570",
+      "vessel_id": "ship_crespo_1570",
+      "origin_place_id": "place_santona",
+      "destination_place_id": "place_exeter",
+      "date_display": "1712 voyage register (Santoña → Exeter)",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1570_dep",
+        "ast_crespo_1570_arr",
+        "ast_crespo_1570_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Santoña -> Exeter voyage in Crespo 1570. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6180",
+      "vessel_id": "ship_crespo_6180",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_havana",
+      "date_display": "1689 voyage register (Cádiz → Havana)",
+      "associated_record_year": 1689,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6180_dep",
+        "ast_crespo_6180_arr",
+        "ast_crespo_6180_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Havana voyage in Crespo 6180. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6197",
+      "vessel_id": "ship_crespo_6197",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1690 voyage register (Cádiz → Maracaibo)",
+      "associated_record_year": 1690,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6197_dep",
+        "ast_crespo_6197_arr",
+        "ast_crespo_6197_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Maracaibo voyage in Crespo 6197. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6493",
+      "vessel_id": "ship_crespo_6493",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1682 voyage register (Cádiz → Maracaibo)",
+      "associated_record_year": 1682,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6493_dep",
+        "ast_crespo_6493_arr",
+        "ast_crespo_6493_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Maracaibo voyage in Crespo 6493. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6497",
+      "vessel_id": "ship_crespo_6497",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1682 voyage register (Cádiz → Maracaibo)",
+      "associated_record_year": 1682,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6497_dep",
+        "ast_crespo_6497_arr",
+        "ast_crespo_6497_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Maracaibo voyage in Crespo 6497. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6498",
+      "vessel_id": "ship_crespo_6498",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_santo_domingo",
+      "date_display": "1682 voyage register (Cádiz → Santo Domingo)",
+      "associated_record_year": 1682,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6498_dep",
+        "ast_crespo_6498_arr",
+        "ast_crespo_6498_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Santo Domingo voyage in Crespo 6498. Rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_907_1703",
+      "vessel_id": "ship_imlm_907",
+      "origin_place_id": "place_marseille",
+      "destination_place_id": "place_hamburg",
+      "date_display": "Associated with July 1703 examination record",
+      "associated_record_year": 1703,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_907_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Marseilles -> Hamburg voyage relationship from IMLM 907 (HCA 32/48); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1050_1705",
+      "vessel_id": "ship_imlm_1050",
+      "origin_place_id": "place_rotterdam",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with July 1705 examination record",
+      "associated_record_year": 1705,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1050_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Rotterdam -> Nantes voyage relationship from IMLM 1050 (HCA 32/52); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1040_1709",
+      "vessel_id": "ship_imlm_1040",
+      "origin_place_id": "place_dunkirk",
+      "destination_place_id": "place_cadiz",
+      "date_display": "Associated with February 1709 examination record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 2,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1040_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Dunkirk -> Cadiz voyage relationship from IMLM 1040 (HCA 32/52); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1126_1710",
+      "vessel_id": "ship_imlm_1126",
+      "origin_place_id": "place_st_malo",
+      "destination_place_id": "place_marseille",
+      "date_display": "Associated with February 1710 examination record",
+      "associated_record_year": 1710,
+      "associated_record_year_end": null,
+      "associated_record_month": 2,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1126_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented St Malo -> Marseille voyage relationship from IMLM 1126 (HCA 32/55); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1121_1709",
+      "vessel_id": "ship_imlm_1121",
+      "origin_place_id": "place_dunkirk",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with July 1709 examination record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1121_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Dunkirk -> Nantes voyage relationship from IMLM 1121 (HCA 32/55); rendered line is schematic."
     }
   ]
 }

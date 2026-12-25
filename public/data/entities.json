@@ -10515,6 +10515,733 @@
       "raw_construction_place": "New England built",
       "reported_age_years": 6,
       "reported_owner_residence": "London"
+    },
+    {
+      "id": "occ_crespo_3370",
+      "source_record_id": "sr_crespo_navio_3370",
+      "record_context": "voyage_register",
+      "raw_name": "El Pabo",
+      "attestations": [
+        {
+          "raw_name": "El Pabo",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_3370",
+          "normalized_search_key": "el pabo"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1664,
+      "assertion_ids": [
+        "ast_crespo_3370_name",
+        "ast_crespo_3370_year",
+        "ast_crespo_3370_dep",
+        "ast_crespo_3370_arr",
+        "ast_crespo_3370_fuente",
+        "ast_crespo_3370_ident1",
+        "ast_crespo_3370_ruta"
+      ],
+      "recorded_origin_place_id": "place_texel",
+      "recorded_destination_place_id": "place_orinoco"
+    },
+    {
+      "id": "occ_crespo_7074",
+      "source_record_id": "sr_crespo_navio_7074",
+      "record_context": "voyage_register",
+      "raw_name": "El Pabo",
+      "attestations": [
+        {
+          "raw_name": "El Pabo",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7074",
+          "normalized_search_key": "el pabo"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1664,
+      "assertion_ids": [
+        "ast_crespo_7074_name",
+        "ast_crespo_7074_year",
+        "ast_crespo_7074_dep",
+        "ast_crespo_7074_arr",
+        "ast_crespo_7074_fuente",
+        "ast_crespo_7074_ident1",
+        "ast_crespo_7074_ruta"
+      ],
+      "recorded_origin_place_id": "place_orinoco",
+      "recorded_destination_place_id": "place_margarita"
+    },
+    {
+      "id": "occ_crespo_3371",
+      "source_record_id": "sr_crespo_navio_3371",
+      "record_context": "voyage_register",
+      "raw_name": "El Rey David ?",
+      "attestations": [
+        {
+          "raw_name": "El Rey David ?",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_3371",
+          "normalized_search_key": "el rey david"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1664,
+      "assertion_ids": [
+        "ast_crespo_3371_name",
+        "ast_crespo_3371_year",
+        "ast_crespo_3371_dep",
+        "ast_crespo_3371_arr",
+        "ast_crespo_3371_fuente",
+        "ast_crespo_3371_ident1",
+        "ast_crespo_3371_ruta"
+      ],
+      "recorded_origin_place_id": "place_amsterdam",
+      "recorded_destination_place_id": "place_orinoco"
+    },
+    {
+      "id": "occ_crespo_7914",
+      "source_record_id": "sr_crespo_navio_7914",
+      "record_context": "voyage_register",
+      "raw_name": "El Rey David ?",
+      "attestations": [
+        {
+          "raw_name": "El Rey David ?",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7914",
+          "normalized_search_key": "el rey david"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1664,
+      "assertion_ids": [
+        "ast_crespo_7914_name",
+        "ast_crespo_7914_year",
+        "ast_crespo_7914_dep",
+        "ast_crespo_7914_arr",
+        "ast_crespo_7914_fuente",
+        "ast_crespo_7914_ident1",
+        "ast_crespo_7914_ruta"
+      ],
+      "recorded_origin_place_id": "place_orinoco",
+      "recorded_destination_place_id": "place_bayamo"
+    },
+    {
+      "id": "occ_crespo_3369",
+      "source_record_id": "sr_crespo_navio_3369",
+      "record_context": "voyage_register",
+      "raw_name": "El Pavon",
+      "attestations": [
+        {
+          "raw_name": "El Pavon",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_3369",
+          "normalized_search_key": "el pavon"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1664,
+      "assertion_ids": [
+        "ast_crespo_3369_name",
+        "ast_crespo_3369_year",
+        "ast_crespo_3369_dep",
+        "ast_crespo_3369_arr",
+        "ast_crespo_3369_fuente",
+        "ast_crespo_3369_ident1",
+        "ast_crespo_3369_ruta",
+        "ast_crespo_3369_incidencias",
+        "ast_crespo_3369_incidencia_fk",
+        "ast_crespo_3369_incidencia_label",
+        "ast_crespo_3369_goods_summary"
+      ],
+      "recorded_origin_place_id": "place_amsterdam",
+      "recorded_destination_place_id": "place_bayamo",
+      "recorded_goods_summary": "10000 pieles ; Plata ; Palo de Brasil (Viaje de vuelta?)",
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_3764",
+        "occ_goods_crespo_3765",
+        "occ_goods_crespo_3766"
+      ]
+    },
+    {
+      "id": "occ_crespo_7533",
+      "source_record_id": "sr_crespo_navio_7533",
+      "record_context": "voyage_register",
+      "raw_name": "El Pavon",
+      "attestations": [
+        {
+          "raw_name": "El Pavon",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_7533",
+          "normalized_search_key": "el pavon"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1664,
+      "assertion_ids": [
+        "ast_crespo_7533_name",
+        "ast_crespo_7533_year",
+        "ast_crespo_7533_dep",
+        "ast_crespo_7533_arr",
+        "ast_crespo_7533_fuente",
+        "ast_crespo_7533_ident1",
+        "ast_crespo_7533_ruta",
+        "ast_crespo_7533_incidencias",
+        "ast_crespo_7533_incidencia_fk",
+        "ast_crespo_7533_incidencia_label"
+      ],
+      "recorded_origin_place_id": "place_bayamo"
+    },
+    {
+      "id": "occ_crespo_1568",
+      "source_record_id": "sr_crespo_navio_1568",
+      "record_context": "voyage_register",
+      "raw_name": "Nuestra Señora de la Consolación",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora de la Consolación",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1568",
+          "normalized_search_key": "nuestra senora de la consolacion"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1712,
+      "assertion_ids": [
+        "ast_crespo_1568_name",
+        "ast_crespo_1568_year",
+        "ast_crespo_1568_dep",
+        "ast_crespo_1568_arr",
+        "ast_crespo_1568_fuente",
+        "ast_crespo_1568_master",
+        "ast_crespo_1568_ruta",
+        "ast_crespo_1568_goods_summary"
+      ],
+      "recorded_origin_place_id": "place_santona",
+      "recorded_destination_place_id": "place_exeter",
+      "recorded_master": "Antonio Pérez",
+      "recorded_goods_summary": "62000 naranjas y limones.",
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_1457"
+      ]
+    },
+    {
+      "id": "occ_crespo_1569",
+      "source_record_id": "sr_crespo_navio_1569",
+      "record_context": "voyage_register",
+      "raw_name": "N.S. de ?",
+      "attestations": [
+        {
+          "raw_name": "N.S. de ?",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1569",
+          "normalized_search_key": "n s de"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1712,
+      "assertion_ids": [
+        "ast_crespo_1569_name",
+        "ast_crespo_1569_year",
+        "ast_crespo_1569_dep",
+        "ast_crespo_1569_arr",
+        "ast_crespo_1569_fuente",
+        "ast_crespo_1569_master",
+        "ast_crespo_1569_ruta",
+        "ast_crespo_1569_goods_summary"
+      ],
+      "recorded_origin_place_id": "place_santona",
+      "recorded_destination_place_id": "place_exeter",
+      "recorded_master": "José del Camino",
+      "recorded_goods_summary": "103000 naranjas y limones.",
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_3794"
+      ]
+    },
+    {
+      "id": "occ_crespo_1570",
+      "source_record_id": "sr_crespo_navio_1570",
+      "record_context": "voyage_register",
+      "raw_name": "Nuestra Señora del Puerto",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora del Puerto",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1570",
+          "normalized_search_key": "nuestra senora del puerto"
+        }
+      ],
+      "raw_tonnage": null,
+      "recorded_year": 1712,
+      "assertion_ids": [
+        "ast_crespo_1570_name",
+        "ast_crespo_1570_year",
+        "ast_crespo_1570_dep",
+        "ast_crespo_1570_arr",
+        "ast_crespo_1570_fuente",
+        "ast_crespo_1570_master",
+        "ast_crespo_1570_ruta",
+        "ast_crespo_1570_goods_summary"
+      ],
+      "recorded_origin_place_id": "place_santona",
+      "recorded_destination_place_id": "place_exeter",
+      "recorded_master": "Ignacio Fanegra",
+      "recorded_goods_summary": "30000 naranjas.",
+      "goods_occurrence_ids": [
+        "occ_goods_crespo_2715"
+      ]
+    },
+    {
+      "id": "occ_crespo_6180",
+      "source_record_id": "sr_crespo_navio_6180",
+      "record_context": "voyage_register",
+      "raw_name": "Jesús Nazareno",
+      "attestations": [
+        {
+          "raw_name": "Jesús Nazareno",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6180",
+          "normalized_search_key": "jesus nazareno"
+        }
+      ],
+      "raw_tonnage": "391",
+      "recorded_year": 1689,
+      "assertion_ids": [
+        "ast_crespo_6180_name",
+        "ast_crespo_6180_year",
+        "ast_crespo_6180_dep",
+        "ast_crespo_6180_arr",
+        "ast_crespo_6180_fuente",
+        "ast_crespo_6180_tonnage",
+        "ast_crespo_6180_master",
+        "ast_crespo_6180_ruta"
+      ],
+      "recorded_origin_place_id": "place_cadiz",
+      "recorded_destination_place_id": "place_havana",
+      "recorded_master": "Manuel José de León",
+      "fleet_convoy": {
+        "convoy_kind": "historical_convoy",
+        "convoy_id": "convoy_crespo_flota_142",
+        "native_fleet_id": 142,
+        "source_record_id": "sr_crespo_flota_142",
+        "assertion_ids": [
+          "ast_crespo_flota_142_title",
+          "ast_crespo_flota_142_compound",
+          "ast_crespo_flota_142_commander",
+          "ast_crespo_flota_142_origin",
+          "ast_crespo_flota_142_destination",
+          "ast_crespo_flota_142_year"
+        ],
+        "fleet_title": "Galeones de 1690",
+        "raw_compound_description": "Galeones a Tierra Firme (Diego Córdoba Laso de la Vega)",
+        "commander_display": "Diego Córdoba Laso de la Vega",
+        "fleet_origin": "Cádiz",
+        "fleet_destination": "Tierra Firme",
+        "recorded_date_display": "1689",
+        "year": 1689,
+        "project_derived_linked_navio_row_count": 19
+      },
+      "fleet_convoy_display": "Galeones de 1690"
+    },
+    {
+      "id": "occ_crespo_6197",
+      "source_record_id": "sr_crespo_navio_6197",
+      "record_context": "voyage_register",
+      "raw_name": "Santo Cristo de San Agustín",
+      "attestations": [
+        {
+          "raw_name": "Santo Cristo de San Agustín",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6197",
+          "normalized_search_key": "santo cristo de san agustin"
+        }
+      ],
+      "raw_tonnage": "99",
+      "recorded_year": 1690,
+      "assertion_ids": [
+        "ast_crespo_6197_name",
+        "ast_crespo_6197_year",
+        "ast_crespo_6197_dep",
+        "ast_crespo_6197_arr",
+        "ast_crespo_6197_fuente",
+        "ast_crespo_6197_tonnage",
+        "ast_crespo_6197_master",
+        "ast_crespo_6197_ruta"
+      ],
+      "recorded_origin_place_id": "place_cadiz",
+      "recorded_destination_place_id": "place_maracaibo",
+      "recorded_master": "Juan Luis García de Villalobos",
+      "fleet_convoy": {
+        "convoy_kind": "historical_convoy",
+        "convoy_id": "convoy_crespo_flota_142",
+        "native_fleet_id": 142,
+        "source_record_id": "sr_crespo_flota_142",
+        "assertion_ids": [
+          "ast_crespo_flota_142_title",
+          "ast_crespo_flota_142_compound",
+          "ast_crespo_flota_142_commander",
+          "ast_crespo_flota_142_origin",
+          "ast_crespo_flota_142_destination",
+          "ast_crespo_flota_142_year"
+        ],
+        "fleet_title": "Galeones de 1690",
+        "raw_compound_description": "Galeones a Tierra Firme (Diego Córdoba Laso de la Vega)",
+        "commander_display": "Diego Córdoba Laso de la Vega",
+        "fleet_origin": "Cádiz",
+        "fleet_destination": "Tierra Firme",
+        "recorded_date_display": "1689",
+        "year": 1689,
+        "project_derived_linked_navio_row_count": 19
+      },
+      "fleet_convoy_display": "Galeones de 1690"
+    },
+    {
+      "id": "occ_crespo_6493",
+      "source_record_id": "sr_crespo_navio_6493",
+      "record_context": "voyage_register",
+      "raw_name": "Nuestra Señora de los Remedios, San Francisco de Paula y San Antonio",
+      "attestations": [
+        {
+          "raw_name": "Nuestra Señora de los Remedios, San Francisco de Paula y San Antonio",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6493",
+          "normalized_search_key": "nuestra senora de los remedios san francisco de paula y san antonio"
+        }
+      ],
+      "raw_tonnage": "135",
+      "recorded_year": 1682,
+      "assertion_ids": [
+        "ast_crespo_6493_name",
+        "ast_crespo_6493_year",
+        "ast_crespo_6493_dep",
+        "ast_crespo_6493_arr",
+        "ast_crespo_6493_fuente",
+        "ast_crespo_6493_tonnage",
+        "ast_crespo_6493_master",
+        "ast_crespo_6493_ruta"
+      ],
+      "recorded_origin_place_id": "place_cadiz",
+      "recorded_destination_place_id": "place_maracaibo",
+      "recorded_master": "José González de Godoy",
+      "fleet_convoy": {
+        "convoy_kind": "historical_convoy",
+        "convoy_id": "convoy_crespo_flota_163",
+        "native_fleet_id": 163,
+        "source_record_id": "sr_crespo_flota_163",
+        "assertion_ids": [
+          "ast_crespo_flota_163_title",
+          "ast_crespo_flota_163_compound",
+          "ast_crespo_flota_163_commander",
+          "ast_crespo_flota_163_origin",
+          "ast_crespo_flota_163_destination",
+          "ast_crespo_flota_163_year",
+          "ast_crespo_flota_163_destino2"
+        ],
+        "fleet_title": "Flota de 1683",
+        "raw_compound_description": "Flota a Nueva España (Fernández de Zaldivar)",
+        "commander_display": "Fernández de Zaldivar",
+        "fleet_origin": "Cádiz",
+        "fleet_destination": "Nueva España",
+        "recorded_date_display": "1682",
+        "year": 1682,
+        "project_derived_linked_navio_row_count": 14
+      },
+      "fleet_convoy_display": "Flota de 1683"
+    },
+    {
+      "id": "occ_crespo_6497",
+      "source_record_id": "sr_crespo_navio_6497",
+      "record_context": "voyage_register",
+      "raw_name": "San Ignacio de Loyola",
+      "attestations": [
+        {
+          "raw_name": "San Ignacio de Loyola",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6497",
+          "normalized_search_key": "san ignacio de loyola"
+        }
+      ],
+      "raw_tonnage": "113",
+      "recorded_year": 1682,
+      "assertion_ids": [
+        "ast_crespo_6497_name",
+        "ast_crespo_6497_year",
+        "ast_crespo_6497_dep",
+        "ast_crespo_6497_arr",
+        "ast_crespo_6497_fuente",
+        "ast_crespo_6497_tonnage",
+        "ast_crespo_6497_master",
+        "ast_crespo_6497_ruta"
+      ],
+      "recorded_origin_place_id": "place_cadiz",
+      "recorded_destination_place_id": "place_maracaibo",
+      "recorded_master": "Antonio de Barrenechea",
+      "fleet_convoy": {
+        "convoy_kind": "historical_convoy",
+        "convoy_id": "convoy_crespo_flota_163",
+        "native_fleet_id": 163,
+        "source_record_id": "sr_crespo_flota_163",
+        "assertion_ids": [
+          "ast_crespo_flota_163_title",
+          "ast_crespo_flota_163_compound",
+          "ast_crespo_flota_163_commander",
+          "ast_crespo_flota_163_origin",
+          "ast_crespo_flota_163_destination",
+          "ast_crespo_flota_163_year",
+          "ast_crespo_flota_163_destino2"
+        ],
+        "fleet_title": "Flota de 1683",
+        "raw_compound_description": "Flota a Nueva España (Fernández de Zaldivar)",
+        "commander_display": "Fernández de Zaldivar",
+        "fleet_origin": "Cádiz",
+        "fleet_destination": "Nueva España",
+        "recorded_date_display": "1682",
+        "year": 1682,
+        "project_derived_linked_navio_row_count": 14
+      },
+      "fleet_convoy_display": "Flota de 1683"
+    },
+    {
+      "id": "occ_crespo_6498",
+      "source_record_id": "sr_crespo_navio_6498",
+      "record_context": "voyage_register",
+      "raw_name": "San Ignacio y San Francisco Javier",
+      "attestations": [
+        {
+          "raw_name": "San Ignacio y San Francisco Javier",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6498",
+          "normalized_search_key": "san ignacio y san francisco javier"
+        }
+      ],
+      "raw_tonnage": "375",
+      "recorded_year": 1682,
+      "assertion_ids": [
+        "ast_crespo_6498_name",
+        "ast_crespo_6498_year",
+        "ast_crespo_6498_dep",
+        "ast_crespo_6498_arr",
+        "ast_crespo_6498_fuente",
+        "ast_crespo_6498_tonnage",
+        "ast_crespo_6498_master",
+        "ast_crespo_6498_ruta"
+      ],
+      "recorded_origin_place_id": "place_cadiz",
+      "recorded_destination_place_id": "place_santo_domingo",
+      "recorded_master": "Salvador Varela",
+      "fleet_convoy": {
+        "convoy_kind": "historical_convoy",
+        "convoy_id": "convoy_crespo_flota_163",
+        "native_fleet_id": 163,
+        "source_record_id": "sr_crespo_flota_163",
+        "assertion_ids": [
+          "ast_crespo_flota_163_title",
+          "ast_crespo_flota_163_compound",
+          "ast_crespo_flota_163_commander",
+          "ast_crespo_flota_163_origin",
+          "ast_crespo_flota_163_destination",
+          "ast_crespo_flota_163_year",
+          "ast_crespo_flota_163_destino2"
+        ],
+        "fleet_title": "Flota de 1683",
+        "raw_compound_description": "Flota a Nueva España (Fernández de Zaldivar)",
+        "commander_display": "Fernández de Zaldivar",
+        "fleet_origin": "Cádiz",
+        "fleet_destination": "Nueva España",
+        "recorded_date_display": "1682",
+        "year": 1682,
+        "project_derived_linked_navio_row_count": 14
+      },
+      "fleet_convoy_display": "Flota de 1683"
+    },
+    {
+      "id": "occ_ship_imlm_907",
+      "source_record_id": "sr_imlm_ship_907",
+      "record_context": "prize_examination",
+      "raw_name": "St Antonio di Padua",
+      "attestations": [
+        {
+          "raw_name": "St Antonio di Padua",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_907",
+          "normalized_search_key": "st antonio di padua"
+        }
+      ],
+      "raw_tonnage": "150",
+      "recorded_voyage_origin": "Marseilles",
+      "recorded_voyage_destination": "Hamburg",
+      "recorded_capture_location": null,
+      "recorded_capture_date": "1703-07",
+      "assertion_ids": [
+        "ast_907_name",
+        "ast_907_tonnage",
+        "ast_907_construction",
+        "ast_907_owner",
+        "ast_907_voyage",
+        "ast_907_capture",
+        "ast_907_upstream_hca"
+      ],
+      "raw_construction_place": "Marseille",
+      "reported_owner_residence": "Dunkirk"
+    },
+    {
+      "id": "occ_ship_imlm_1050",
+      "source_record_id": "sr_imlm_ship_1050",
+      "record_context": "prize_examination",
+      "raw_name": "Boote of Rotterdam",
+      "attestations": [
+        {
+          "raw_name": "Boote of Rotterdam",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1050",
+          "normalized_search_key": "boote of rotterdam"
+        }
+      ],
+      "raw_tonnage": "40",
+      "recorded_voyage_origin": "Rotterdam",
+      "recorded_voyage_destination": "Nantes",
+      "recorded_capture_location": null,
+      "recorded_capture_date": "1705-07",
+      "assertion_ids": [
+        "ast_1050_name",
+        "ast_1050_tonnage",
+        "ast_1050_construction",
+        "ast_1050_owner",
+        "ast_1050_voyage",
+        "ast_1050_capture",
+        "ast_1050_upstream_hca"
+      ],
+      "raw_construction_place": "Edam in Holland",
+      "reported_age_years": 7,
+      "reported_owner_residence": "Rotterdam"
+    },
+    {
+      "id": "occ_ship_imlm_1040",
+      "source_record_id": "sr_imlm_ship_1040",
+      "record_context": "prize_examination",
+      "raw_name": "Bien Veillant",
+      "attestations": [
+        {
+          "raw_name": "Bien Veillant",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1040",
+          "normalized_search_key": "bien veillant"
+        }
+      ],
+      "raw_tonnage": "120",
+      "recorded_voyage_origin": "Dunkirk",
+      "recorded_voyage_destination": "Cadiz",
+      "recorded_capture_location": null,
+      "recorded_capture_date": "1709-02",
+      "assertion_ids": [
+        "ast_1040_name",
+        "ast_1040_tonnage",
+        "ast_1040_construction",
+        "ast_1040_owner",
+        "ast_1040_voyage",
+        "ast_1040_capture",
+        "ast_1040_upstream_hca"
+      ],
+      "raw_construction_place": "Ostend",
+      "reported_age_years": 6,
+      "reported_owner_residence": "Dunkirk"
+    },
+    {
+      "id": "occ_ship_imlm_1126",
+      "source_record_id": "sr_imlm_ship_1126",
+      "record_context": "prize_examination",
+      "raw_name": "Count de Montaigu",
+      "attestations": [
+        {
+          "raw_name": "Count de Montaigu",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1126",
+          "normalized_search_key": "count de montaigu"
+        }
+      ],
+      "raw_tonnage": "250",
+      "recorded_voyage_origin": "St Malo",
+      "recorded_voyage_destination": "Marseille",
+      "recorded_capture_location": null,
+      "recorded_capture_date": "1710-02",
+      "assertion_ids": [
+        "ast_1126_name",
+        "ast_1126_tonnage",
+        "ast_1126_construction",
+        "ast_1126_owner",
+        "ast_1126_voyage",
+        "ast_1126_capture",
+        "ast_1126_upstream_hca"
+      ],
+      "raw_construction_place": "french built",
+      "reported_age_years": 2,
+      "reported_owner_residence": "France"
+    },
+    {
+      "id": "occ_ship_imlm_1121",
+      "source_record_id": "sr_imlm_ship_1121",
+      "record_context": "prize_examination",
+      "raw_name": "Charity",
+      "attestations": [
+        {
+          "raw_name": "Charity",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_ship_1121",
+          "normalized_search_key": "charity"
+        }
+      ],
+      "raw_tonnage": "45",
+      "recorded_voyage_origin": "Dunkirk",
+      "recorded_voyage_destination": "Nantes",
+      "recorded_capture_location": null,
+      "recorded_capture_date": "1709-07",
+      "assertion_ids": [
+        "ast_1121_name",
+        "ast_1121_tonnage",
+        "ast_1121_construction",
+        "ast_1121_owner",
+        "ast_1121_voyage",
+        "ast_1121_capture",
+        "ast_1121_upstream_hca"
+      ],
+      "raw_construction_place": "English built",
+      "reported_owner_residence": "Frederickshall"
     }
   ],
   "crew_occurrences": [
@@ -14249,6 +14976,270 @@
         "ast_crew_2896"
       ],
       "signature_recorded": "Mark"
+    },
+    {
+      "id": "occ_crew_2294",
+      "source_record_id": "sr_imlm_crew_2294",
+      "ship_occurrence_id": "occ_ship_imlm_907",
+      "first_name": "Antonio",
+      "last_name": "Ferro",
+      "rank_as_recorded": "commander",
+      "birthplace_as_recorded": "Republic of Genoa",
+      "residence_as_recorded": "Republic of Genoa",
+      "subject_of_as_recorded": "Republic of Genoa",
+      "assertion_ids": [
+        "ast_crew_2294"
+      ],
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2295",
+      "source_record_id": "sr_imlm_crew_2295",
+      "ship_occurrence_id": "occ_ship_imlm_907",
+      "first_name": "Alberto",
+      "last_name": "Rosso",
+      "rank_as_recorded": null,
+      "birthplace_as_recorded": "Republic of Genoa",
+      "residence_as_recorded": "Republic of Genoa",
+      "subject_of_as_recorded": "Republic of Genoa",
+      "assertion_ids": [
+        "ast_crew_2295"
+      ],
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2296",
+      "source_record_id": "sr_imlm_crew_2296",
+      "ship_occurrence_id": "occ_ship_imlm_907",
+      "first_name": "John",
+      "last_name": "Barpliles",
+      "rank_as_recorded": "Pilot",
+      "birthplace_as_recorded": "Roth(hole)",
+      "residence_as_recorded": null,
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2296"
+      ],
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2297",
+      "source_record_id": "sr_imlm_crew_2297",
+      "ship_occurrence_id": "occ_ship_imlm_907",
+      "first_name": "James",
+      "last_name": "Deloforte",
+      "rank_as_recorded": "Surgeon",
+      "birthplace_as_recorded": "Tonins Gascogne France",
+      "residence_as_recorded": "Tonins Gascogne France",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2297"
+      ],
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2665",
+      "source_record_id": "sr_imlm_crew_2665",
+      "ship_occurrence_id": "occ_ship_imlm_1050",
+      "first_name": "Flore",
+      "last_name": "Marce",
+      "rank_as_recorded": "master",
+      "birthplace_as_recorded": "Skeblinge",
+      "residence_as_recorded": "Skeblinge",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2665"
+      ],
+      "age_as_recorded": 53,
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2666",
+      "source_record_id": "sr_imlm_crew_2666",
+      "ship_occurrence_id": "occ_ship_imlm_1050",
+      "first_name": "Klaas",
+      "last_name": "Flurison",
+      "rank_as_recorded": "mariner",
+      "birthplace_as_recorded": "Delfes",
+      "residence_as_recorded": "Delfes",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2666"
+      ],
+      "age_as_recorded": 20,
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2667",
+      "source_record_id": "sr_imlm_crew_2667",
+      "ship_occurrence_id": "occ_ship_imlm_1050",
+      "first_name": "Cornelius",
+      "last_name": "Younger",
+      "rank_as_recorded": "Steurmariner",
+      "birthplace_as_recorded": "Maseland",
+      "residence_as_recorded": "Maseland",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2667"
+      ],
+      "age_as_recorded": 26,
+      "signature_recorded": "Mark"
+    },
+    {
+      "id": "occ_crew_2668",
+      "source_record_id": "sr_imlm_crew_2668",
+      "ship_occurrence_id": "occ_ship_imlm_1050",
+      "first_name": "Hendrick",
+      "last_name": "Janse",
+      "rank_as_recorded": "mariner",
+      "birthplace_as_recorded": "Skeblinge",
+      "residence_as_recorded": "Skeblinge",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2668"
+      ],
+      "age_as_recorded": 24,
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2635",
+      "source_record_id": "sr_imlm_crew_2635",
+      "ship_occurrence_id": "occ_ship_imlm_1040",
+      "first_name": "Joannye",
+      "last_name": "D'Yos",
+      "rank_as_recorded": "master",
+      "birthplace_as_recorded": "Ostend",
+      "residence_as_recorded": "Dunkirk",
+      "subject_of_as_recorded": "French king",
+      "assertion_ids": [
+        "ast_crew_2635"
+      ],
+      "age_as_recorded": 49,
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2636",
+      "source_record_id": "sr_imlm_crew_2636",
+      "ship_occurrence_id": "occ_ship_imlm_1040",
+      "first_name": "Stephen",
+      "last_name": "Van Strate",
+      "rank_as_recorded": "Lieftenanat",
+      "birthplace_as_recorded": "Dunkirk",
+      "residence_as_recorded": "Dunkirk",
+      "subject_of_as_recorded": "French king",
+      "assertion_ids": [
+        "ast_crew_2636"
+      ],
+      "age_as_recorded": 44,
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2637",
+      "source_record_id": "sr_imlm_crew_2637",
+      "ship_occurrence_id": "occ_ship_imlm_1040",
+      "first_name": "Piter",
+      "last_name": "Suverere",
+      "rank_as_recorded": "Gunner",
+      "birthplace_as_recorded": "Woodwall in Luedeu",
+      "residence_as_recorded": "Dunkirk",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2637"
+      ],
+      "age_as_recorded": 29
+    },
+    {
+      "id": "occ_crew_2871",
+      "source_record_id": "sr_imlm_crew_2871",
+      "ship_occurrence_id": "occ_ship_imlm_1126",
+      "first_name": "Henry",
+      "last_name": "de Flair",
+      "rank_as_recorded": "Captain",
+      "birthplace_as_recorded": "France",
+      "residence_as_recorded": "France",
+      "subject_of_as_recorded": "king of France",
+      "assertion_ids": [
+        "ast_crew_2871"
+      ],
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2872",
+      "source_record_id": "sr_imlm_crew_2872",
+      "ship_occurrence_id": "occ_ship_imlm_1126",
+      "first_name": "Nicolas",
+      "last_name": "Franciene",
+      "rank_as_recorded": "Second captain",
+      "birthplace_as_recorded": "France",
+      "residence_as_recorded": "France",
+      "subject_of_as_recorded": "King of France",
+      "assertion_ids": [
+        "ast_crew_2872"
+      ],
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2873",
+      "source_record_id": "sr_imlm_crew_2873",
+      "ship_occurrence_id": "occ_ship_imlm_1126",
+      "first_name": "Jean",
+      "last_name": "Baptiste",
+      "rank_as_recorded": "first Lieutenant",
+      "birthplace_as_recorded": "France",
+      "residence_as_recorded": "France",
+      "subject_of_as_recorded": "King of France",
+      "assertion_ids": [
+        "ast_crew_2873"
+      ],
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2861",
+      "source_record_id": "sr_imlm_crew_2861",
+      "ship_occurrence_id": "occ_ship_imlm_1121",
+      "first_name": "Ovsen",
+      "last_name": "Davidson",
+      "rank_as_recorded": "mariner",
+      "birthplace_as_recorded": "Christiansand",
+      "residence_as_recorded": "Christiansand",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2861"
+      ],
+      "age_as_recorded": 20,
+      "signature_recorded": "Cross"
+    },
+    {
+      "id": "occ_crew_2862",
+      "source_record_id": "sr_imlm_crew_2862",
+      "ship_occurrence_id": "occ_ship_imlm_1121",
+      "first_name": "Christian",
+      "last_name": "Davidson",
+      "rank_as_recorded": "mariner",
+      "birthplace_as_recorded": "Christiansand",
+      "residence_as_recorded": "Christiansand",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2862"
+      ],
+      "age_as_recorded": 23,
+      "signature_recorded": "Signed"
+    },
+    {
+      "id": "occ_crew_2863",
+      "source_record_id": "sr_imlm_crew_2863",
+      "ship_occurrence_id": "occ_ship_imlm_1121",
+      "first_name": "Hendrick",
+      "last_name": "Ovesen",
+      "rank_as_recorded": "master",
+      "birthplace_as_recorded": "Holsten",
+      "residence_as_recorded": "Frederickshall",
+      "subject_of_as_recorded": null,
+      "assertion_ids": [
+        "ast_crew_2863"
+      ],
+      "age_as_recorded": 50,
+      "signature_recorded": "Signed"
     }
   ],
   "person_occurrences": [
@@ -17149,6 +18140,188 @@
       "arrival_place_raw": "London",
       "assertion_ids": [
         "ast_crew_2895"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_1568_master",
+      "source_record_id": "sr_crespo_navio_1568",
+      "raw_name": "Antonio Pérez",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_1568",
+      "vessel_name_raw": "Nuestra Señora de la Consolación",
+      "year_as_recorded": 1712,
+      "departure_place_raw": "Santoña",
+      "arrival_place_raw": "Exeter",
+      "assertion_ids": [
+        "ast_crespo_1568_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_1569_master",
+      "source_record_id": "sr_crespo_navio_1569",
+      "raw_name": "José del Camino",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_1569",
+      "vessel_name_raw": "N.S. de ?",
+      "year_as_recorded": 1712,
+      "departure_place_raw": "Santoña",
+      "arrival_place_raw": "Exeter",
+      "assertion_ids": [
+        "ast_crespo_1569_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_1570_master",
+      "source_record_id": "sr_crespo_navio_1570",
+      "raw_name": "Ignacio Fanegra",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_1570",
+      "vessel_name_raw": "Nuestra Señora del Puerto",
+      "year_as_recorded": 1712,
+      "departure_place_raw": "Santoña",
+      "arrival_place_raw": "Exeter",
+      "assertion_ids": [
+        "ast_crespo_1570_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_6180_master",
+      "source_record_id": "sr_crespo_navio_6180",
+      "raw_name": "Manuel José de León",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_6180",
+      "vessel_name_raw": "Jesús Nazareno",
+      "year_as_recorded": 1689,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "La Habana",
+      "assertion_ids": [
+        "ast_crespo_6180_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_6197_master",
+      "source_record_id": "sr_crespo_navio_6197",
+      "raw_name": "Juan Luis García de Villalobos",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_6197",
+      "vessel_name_raw": "Santo Cristo de San Agustín",
+      "year_as_recorded": 1690,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Maracaibo",
+      "assertion_ids": [
+        "ast_crespo_6197_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_6493_master",
+      "source_record_id": "sr_crespo_navio_6493",
+      "raw_name": "José González de Godoy",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_6493",
+      "vessel_name_raw": "Nuestra Señora de los Remedios, San Francisco de Paula y San Antonio",
+      "year_as_recorded": 1682,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Maracaibo",
+      "assertion_ids": [
+        "ast_crespo_6493_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_6497_master",
+      "source_record_id": "sr_crespo_navio_6497",
+      "raw_name": "Antonio de Barrenechea",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_6497",
+      "vessel_name_raw": "San Ignacio de Loyola",
+      "year_as_recorded": 1682,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Maracaibo",
+      "assertion_ids": [
+        "ast_crespo_6497_master"
+      ]
+    },
+    {
+      "id": "occ_person_crespo_6498_master",
+      "source_record_id": "sr_crespo_navio_6498",
+      "raw_name": "Salvador Varela",
+      "role": "master",
+      "ship_occurrence_id": "occ_crespo_6498",
+      "vessel_name_raw": "San Ignacio y San Francisco Javier",
+      "year_as_recorded": 1682,
+      "departure_place_raw": "Cádiz",
+      "arrival_place_raw": "Santo Domingo",
+      "assertion_ids": [
+        "ast_crespo_6498_master"
+      ]
+    },
+    {
+      "id": "occ_person_imlm_2294_master",
+      "source_record_id": "sr_imlm_crew_2294",
+      "raw_name": "Antonio Ferro",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_imlm_907",
+      "vessel_name_raw": "St Antonio di Padua",
+      "year_as_recorded": 1703,
+      "departure_place_raw": "Marseilles",
+      "arrival_place_raw": "Hamburg",
+      "assertion_ids": [
+        "ast_crew_2294"
+      ]
+    },
+    {
+      "id": "occ_person_imlm_2665_master",
+      "source_record_id": "sr_imlm_crew_2665",
+      "raw_name": "Flore Marce",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_imlm_1050",
+      "vessel_name_raw": "Boote of Rotterdam",
+      "year_as_recorded": 1705,
+      "departure_place_raw": "Rotterdam",
+      "arrival_place_raw": "Nantes",
+      "assertion_ids": [
+        "ast_crew_2665"
+      ]
+    },
+    {
+      "id": "occ_person_imlm_2635_master",
+      "source_record_id": "sr_imlm_crew_2635",
+      "raw_name": "Joannye D'Yos",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_imlm_1040",
+      "vessel_name_raw": "Bien Veillant",
+      "year_as_recorded": 1709,
+      "departure_place_raw": "Dunkirk",
+      "arrival_place_raw": "Cadiz",
+      "assertion_ids": [
+        "ast_crew_2635"
+      ]
+    },
+    {
+      "id": "occ_person_imlm_2871_master",
+      "source_record_id": "sr_imlm_crew_2871",
+      "raw_name": "Henry de Flair",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_imlm_1126",
+      "vessel_name_raw": "Count de Montaigu",
+      "year_as_recorded": 1710,
+      "departure_place_raw": "St Malo",
+      "arrival_place_raw": "Marseille",
+      "assertion_ids": [
+        "ast_crew_2871"
+      ]
+    },
+    {
+      "id": "occ_person_imlm_2863_master",
+      "source_record_id": "sr_imlm_crew_2863",
+      "raw_name": "Hendrick Ovesen",
+      "role": "master",
+      "ship_occurrence_id": "occ_ship_imlm_1121",
+      "vessel_name_raw": "Charity",
+      "year_as_recorded": 1709,
+      "departure_place_raw": "Dunkirk",
+      "arrival_place_raw": "Nantes",
+      "assertion_ids": [
+        "ast_crew_2863"
       ]
     }
   ],
@@ -27701,6 +28874,130 @@
         "ast_crespo_merc_3931_commodity",
         "ast_crespo_merc_3931_measure"
       ]
+    },
+    {
+      "id": "occ_goods_crespo_3764",
+      "source_record_id": "sr_crespo_merc_3764",
+      "ship_occurrence_id": "occ_crespo_3369",
+      "commodity_ref_key": 312,
+      "recorded_commodity_label": "Pieles",
+      "commodity_facet": null,
+      "raw_quantity": 10000,
+      "parsed_quantity": 10000,
+      "measure_ref_key": 96,
+      "recorded_measure_label": "Unidades",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3764_fk",
+        "ast_crespo_merc_3764_qty",
+        "ast_crespo_merc_3764_meas",
+        "ast_crespo_merc_3764_commodity",
+        "ast_crespo_merc_3764_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3765",
+      "source_record_id": "sr_crespo_merc_3765",
+      "ship_occurrence_id": "occ_crespo_3369",
+      "commodity_ref_key": 328,
+      "recorded_commodity_label": "Plata",
+      "commodity_facet": "specie",
+      "raw_quantity": 0,
+      "parsed_quantity": null,
+      "measure_ref_key": 0,
+      "recorded_measure_label": null,
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3765_fk",
+        "ast_crespo_merc_3765_qty",
+        "ast_crespo_merc_3765_meas",
+        "ast_crespo_merc_3765_commodity"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3766",
+      "source_record_id": "sr_crespo_merc_3766",
+      "ship_occurrence_id": "occ_crespo_3369",
+      "commodity_ref_key": 278,
+      "recorded_commodity_label": "Palo de Brasil ",
+      "commodity_facet": null,
+      "raw_quantity": 0,
+      "parsed_quantity": null,
+      "measure_ref_key": 0,
+      "recorded_measure_label": null,
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_3766_fk",
+        "ast_crespo_merc_3766_qty",
+        "ast_crespo_merc_3766_meas",
+        "ast_crespo_merc_3766_commodity"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_1457",
+      "source_record_id": "sr_crespo_merc_1457",
+      "ship_occurrence_id": "occ_crespo_1568",
+      "commodity_ref_key": 106,
+      "recorded_commodity_label": "Cítricos",
+      "commodity_facet": null,
+      "raw_quantity": 62000,
+      "parsed_quantity": 62000,
+      "measure_ref_key": 54,
+      "recorded_measure_label": "Pieza",
+      "recorded_consignee": null,
+      "raw_notes": "(Naranjas y limones)",
+      "assertion_ids": [
+        "ast_crespo_merc_1457_fk",
+        "ast_crespo_merc_1457_qty",
+        "ast_crespo_merc_1457_meas",
+        "ast_crespo_merc_1457_commodity",
+        "ast_crespo_merc_1457_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_3794",
+      "source_record_id": "sr_crespo_merc_3794",
+      "ship_occurrence_id": "occ_crespo_1569",
+      "commodity_ref_key": 106,
+      "recorded_commodity_label": "Cítricos",
+      "commodity_facet": null,
+      "raw_quantity": 103000,
+      "parsed_quantity": 103000,
+      "measure_ref_key": 96,
+      "recorded_measure_label": "Unidades",
+      "recorded_consignee": null,
+      "raw_notes": "Naranjas y Limones",
+      "assertion_ids": [
+        "ast_crespo_merc_3794_fk",
+        "ast_crespo_merc_3794_qty",
+        "ast_crespo_merc_3794_meas",
+        "ast_crespo_merc_3794_commodity",
+        "ast_crespo_merc_3794_measure"
+      ]
+    },
+    {
+      "id": "occ_goods_crespo_2715",
+      "source_record_id": "sr_crespo_merc_2715",
+      "ship_occurrence_id": "occ_crespo_1570",
+      "commodity_ref_key": 270,
+      "recorded_commodity_label": "Naranjas",
+      "commodity_facet": null,
+      "raw_quantity": 30000,
+      "parsed_quantity": 30000,
+      "measure_ref_key": 96,
+      "recorded_measure_label": "Unidades",
+      "recorded_consignee": null,
+      "raw_notes": null,
+      "assertion_ids": [
+        "ast_crespo_merc_2715_fk",
+        "ast_crespo_merc_2715_qty",
+        "ast_crespo_merc_2715_meas",
+        "ast_crespo_merc_2715_commodity",
+        "ast_crespo_merc_2715_measure"
+      ]
     }
   ],
   "ships": [
@@ -31870,6 +33167,266 @@
       "capture_display": "Examined February 1709 (capture place unrecorded)",
       "register_display": "Examined in February 1709 (TNA HCA 32/56)",
       "notes": "UKDA 852135 IdShip 1137 (HCA 32/56): voyage Lisbon -> London (February 1709)."
+    },
+    {
+      "id": "ship_el_pabo_1664",
+      "canonical_name": "El Pabo (1664)",
+      "evidence_state": "probable_match",
+      "occurrence_ids": [
+        "occ_crespo_3370",
+        "occ_crespo_7074"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Texel → Orinoco · Orinoco → Margarita (1664)",
+      "master_display": "Master unrecorded in Crespo register",
+      "capture_display": null,
+      "register_display": "Registered in A.G.I.: INDIFERENTE GENERAL,1668 (Klooster, W.W.)",
+      "goods_summary_display": null,
+      "goods_value_display": null,
+      "fleet_display": null,
+      "notes": "Two 1664 Crespo TODOSNAVIOS rows from AGI Indiferente General 1668 (Klooster) (ID 3370 Texel → Orinoco; ID 7074 Orinoco → Margarita) linked as probable_match sharing IDENTIFICADOR 1 '66' and raw compound RUTA 'Texel-Orinoco-Margarota' (preserved verbatim)."
+    },
+    {
+      "id": "ship_el_rey_david_1664",
+      "canonical_name": "El Rey David ? (1664)",
+      "evidence_state": "probable_match",
+      "occurrence_ids": [
+        "occ_crespo_3371",
+        "occ_crespo_7914"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Amsterdam → Orinoco · Orinoco → Bayamo (1664)",
+      "master_display": "Master unrecorded in Crespo register",
+      "capture_display": null,
+      "register_display": "Registered in A.G.S.: Estado 8395, fol. 26 (Klooster, W.W.)",
+      "goods_summary_display": null,
+      "goods_value_display": null,
+      "fleet_display": null,
+      "notes": "Two 1664 Crespo TODOSNAVIOS rows from AGS Estado 8395, fol. 26 (Klooster) (ID 3371 Amsterdam → Orinoco; ID 7914 Orinoco → Bayamo) linked as probable_match sharing uncertain raw name 'El Rey David ?', IDENTIFICADOR 1 '668', and compound RUTA 'Amsterdam-Orinoco/Trinidad-Bayamo'."
+    },
+    {
+      "id": "ship_el_pavon_1664",
+      "canonical_name": "El Pavon (1664)",
+      "evidence_state": "probable_match",
+      "occurrence_ids": [
+        "occ_crespo_3369",
+        "occ_crespo_7533"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Amsterdam → Bayamo · Bayamo → Puerto del Principe (1664)",
+      "master_display": "Master unrecorded in Crespo register",
+      "capture_display": "Capturado por los ingleses en 1665.",
+      "register_display": "Registered in A.G.S.: Estado 8394, fol. 361 ; 8395, fol. 26 (Klooster, W.W.)",
+      "goods_summary_display": "10000 pieles ; Plata ; Palo de Brasil (Viaje de vuelta?)",
+      "goods_value_display": null,
+      "fleet_display": null,
+      "notes": "Two 1664 Crespo TODOSNAVIOS rows from AGS Estado 8394/8395 (Klooster) (ID 3369 Amsterdam → Bayamo; ID 7533 Bayamo → Puerto del Principe [unmapped 1328, no schematic route line]) linked as probable_match sharing IDENTIFICADOR 1 '411', compound RUTA 'Amsterdam-Bayamo-Puerto del Principe-Santiago', TIPO DE INCIDENCIA 2 ('APRESADO POR EXTRANJEROS': 'Capturado por los ingleses en 1665.'), and 3 itemized MERCANCIAS rows (3764–3766)."
+    },
+    {
+      "id": "ship_crespo_1568",
+      "canonical_name": "Nuestra Señora de la Consolación (1712)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_1568"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Santoña → Exeter (1712)",
+      "master_display": "Antonio Pérez",
+      "capture_display": null,
+      "register_display": "Registered in Comerciando con el enemigo…/García Fernández, Mª.N. p. 296",
+      "goods_summary_display": "62000 naranjas y limones.",
+      "goods_value_display": null,
+      "fleet_display": null,
+      "notes": "Crespo TODOSNAVIOS 1568 (1712, master Antonio Pérez): Santoña → Exeter carrying 62000 Pieza Cítricos (MERCANCIAS 1457, NOTAS '(Naranjas y limones)')."
+    },
+    {
+      "id": "ship_crespo_1569",
+      "canonical_name": "N.S. de ? (1712)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_1569"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Santoña → Exeter (1712)",
+      "master_display": "José del Camino",
+      "capture_display": null,
+      "register_display": "Registered in Comerciando con el enemigo…/García Fernández, Mª.N. p. 296",
+      "goods_summary_display": "103000 naranjas y limones.",
+      "goods_value_display": null,
+      "fleet_display": null,
+      "notes": "Crespo TODOSNAVIOS 1569 (1712, raw vessel name 'N.S. de ?' preserved verbatim, master José del Camino): Santoña → Exeter carrying 103000 Unidades Cítricos (MERCANCIAS 3794, NOTAS 'Naranjas y Limones')."
+    },
+    {
+      "id": "ship_crespo_1570",
+      "canonical_name": "Nuestra Señora del Puerto (1712)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_1570"
+      ],
+      "reported_burden_display": "Tonnage unrecorded",
+      "voyage_display": "Santoña → Exeter (1712)",
+      "master_display": "Ignacio Fanegra",
+      "capture_display": null,
+      "register_display": "Registered in Comerciando con el enemigo…/García Fernández, Mª.N. p. 297",
+      "goods_summary_display": "30000 naranjas.",
+      "goods_value_display": null,
+      "fleet_display": null,
+      "notes": "Crespo TODOSNAVIOS 1570 (1712, master Ignacio Fanegra): Santoña → Exeter carrying 30000 Unidades Naranjas (MERCANCIAS 2715)."
+    },
+    {
+      "id": "ship_crespo_6180",
+      "canonical_name": "Jesús Nazareno (1689)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6180"
+      ],
+      "reported_burden_display": "391 tons reported burden",
+      "voyage_display": "Cádiz → Havana (1689)",
+      "master_display": "Manuel José de León",
+      "capture_display": null,
+      "register_display": "Registered in A.G.I.: CONTRATACION, 1246, N. 1",
+      "goods_summary_display": null,
+      "goods_value_display": null,
+      "fleet_display": "Galeones de 1690",
+      "notes": "Crespo TODOSNAVIOS 6180 (Galeones de 1690 / FLOTAS 142, 391 tons, Española flag, master Manuel José de León): Cádiz → Havana (AGI Contratación 1246, N.1). Kept distinct from ship_jesus_nazareno_guadalupe_1706 and ship_crespo_1690 (1730)."
+    },
+    {
+      "id": "ship_crespo_6197",
+      "canonical_name": "Santo Cristo de San Agustín (1690)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6197"
+      ],
+      "reported_burden_display": "99 tons reported burden",
+      "voyage_display": "Cádiz → Maracaibo (1690)",
+      "master_display": "Juan Luis García de Villalobos",
+      "capture_display": null,
+      "register_display": "Registered in A.G.I.: CONTRATACION, 1247, N. 6",
+      "goods_summary_display": null,
+      "goods_value_display": null,
+      "fleet_display": "Galeones de 1690",
+      "notes": "Crespo TODOSNAVIOS 6197 (Galeones de 1690 / FLOTAS 142, 99 tons, Española flag, master Juan Luis García de Villalobos): Cádiz → Maracaibo (AGI Contratación 1247, N.6). Master kept distinct from person_juan_garcia_de_villalobos_1695."
+    },
+    {
+      "id": "ship_crespo_6493",
+      "canonical_name": "Nuestra Señora de los Remedios, San Francisco de Paula y San Antonio (1682)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6493"
+      ],
+      "reported_burden_display": "135 tons reported burden",
+      "voyage_display": "Cádiz → Maracaibo (1682)",
+      "master_display": "José González de Godoy",
+      "capture_display": null,
+      "register_display": "Registered in A.G.I.: CONTRATACION,1238,N.2",
+      "goods_summary_display": null,
+      "goods_value_display": null,
+      "fleet_display": "Flota de 1683",
+      "notes": "Crespo TODOSNAVIOS 6493 (Flota de 1683 / FLOTAS 163, 135 tons, Española flag, master José González de Godoy): Cádiz → Maracaibo (AGI Contratación 1238, N.2)."
+    },
+    {
+      "id": "ship_crespo_6497",
+      "canonical_name": "San Ignacio de Loyola (1682)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6497"
+      ],
+      "reported_burden_display": "113 tons reported burden",
+      "voyage_display": "Cádiz → Maracaibo (1682)",
+      "master_display": "Antonio de Barrenechea",
+      "capture_display": null,
+      "register_display": "Registered in A.G.I.: CONTRATACION,1238,N.4",
+      "goods_summary_display": null,
+      "goods_value_display": null,
+      "fleet_display": "Flota de 1683",
+      "notes": "Crespo TODOSNAVIOS 6497 (Flota de 1683 / FLOTAS 163, 113 tons, Española flag, master Antonio de Barrenechea): Cádiz → Maracaibo (AGI Contratación 1238, N.4)."
+    },
+    {
+      "id": "ship_crespo_6498",
+      "canonical_name": "San Ignacio y San Francisco Javier (1682)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_crespo_6498"
+      ],
+      "reported_burden_display": "375 tons reported burden",
+      "voyage_display": "Cádiz → Santo Domingo (1682)",
+      "master_display": "Salvador Varela",
+      "capture_display": null,
+      "register_display": "Registered in A.G.I.: CONTRATACION,1238,N.5",
+      "goods_summary_display": null,
+      "goods_value_display": null,
+      "fleet_display": "Flota de 1683",
+      "notes": "Crespo TODOSNAVIOS 6498 (Flota de 1683 / FLOTAS 163, 375 tons, Española flag, master Salvador Varela): Cádiz → Santo Domingo (AGI Contratación 1238, N.5). Kept distinct from ship_san_ignacio_y_san_francisco_javier_1729."
+    },
+    {
+      "id": "ship_imlm_907",
+      "canonical_name": "St Antonio di Padua (1703)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_907"
+      ],
+      "reported_burden_display": "150 tons (Marseille)",
+      "voyage_display": "Marseilles → Hamburg (1703)",
+      "master_display": "Antonio Ferro",
+      "capture_display": "Examined July 1703 (capture place unrecorded)",
+      "register_display": "Examined in July 1703 (TNA HCA 32/48)",
+      "notes": "UKDA 852135 IdShip 907 (HCA 32/48): voyage Marseilles -> Hamburg (July 1703)."
+    },
+    {
+      "id": "ship_imlm_1050",
+      "canonical_name": "Boote of Rotterdam (1705)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1050"
+      ],
+      "reported_burden_display": "40 tons (Edam in Holland)",
+      "voyage_display": "Rotterdam → Nantes (1705)",
+      "master_display": "Flore Marce",
+      "capture_display": "Examined July 1705 (capture place unrecorded)",
+      "register_display": "Examined in July 1705 (TNA HCA 32/52)",
+      "notes": "UKDA 852135 IdShip 1050 (HCA 32/52): voyage Rotterdam -> Nantes (July 1705)."
+    },
+    {
+      "id": "ship_imlm_1040",
+      "canonical_name": "Bien Veillant (1709)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1040"
+      ],
+      "reported_burden_display": "120 tons (Ostend)",
+      "voyage_display": "Dunkirk → Cadiz (1709)",
+      "master_display": "Joannye D'Yos",
+      "capture_display": "Examined February 1709 (capture place unrecorded)",
+      "register_display": "Examined in February 1709 (TNA HCA 32/52)",
+      "notes": "UKDA 852135 IdShip 1040 (HCA 32/52): voyage Dunkirk -> Cadiz (February 1709)."
+    },
+    {
+      "id": "ship_imlm_1126",
+      "canonical_name": "Count de Montaigu (1710)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1126"
+      ],
+      "reported_burden_display": "250 tons (french built)",
+      "voyage_display": "St Malo → Marseille (1710)",
+      "master_display": "Henry de Flair",
+      "capture_display": "Examined February 1710 (capture place unrecorded)",
+      "register_display": "Examined in February 1710 (TNA HCA 32/55)",
+      "notes": "UKDA 852135 IdShip 1126 (HCA 32/55): voyage St Malo -> Marseille (February 1710)."
+    },
+    {
+      "id": "ship_imlm_1121",
+      "canonical_name": "Charity (1709)",
+      "evidence_state": "documented",
+      "occurrence_ids": [
+        "occ_ship_imlm_1121"
+      ],
+      "reported_burden_display": "45 tons (English built)",
+      "voyage_display": "Dunkirk → Nantes (1709)",
+      "master_display": "Hendrick Ovesen",
+      "capture_display": "Examined July 1709 (capture place unrecorded)",
+      "register_display": "Examined in July 1709 (TNA HCA 32/55)",
+      "notes": "UKDA 852135 IdShip 1121 (HCA 32/55): voyage Dunkirk -> Nantes (July 1709)."
     }
   ],
   "persons": [
@@ -38661,6 +40218,487 @@
         }
       ],
       "notes": "Recorded as 'magister navis' (CrewRelSkip='Is Master') aboard Dispatch of London (Lisbon -> London, 1709) in UKDA 852135 IdCrew 2895 (HCA 32/56)."
+    },
+    {
+      "id": "person_antonio_perez_1712",
+      "canonical_name": "Antonio Pérez",
+      "raw_source_name": "Antonio Pérez",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1712,
+        1712
+      ],
+      "member_occurrence_years": [
+        1712
+      ],
+      "active_year_range": [
+        1712,
+        1712
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_1568_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_1568"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Antonio Pérez",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1568",
+          "normalized_search_key": "antonio perez"
+        }
+      ],
+      "notes": "Recorded as master of Nuestra Señora de la Consolación in CrespoDynCoopNet TODOSNAVIOS ID 1568."
+    },
+    {
+      "id": "person_jose_del_camino_1712",
+      "canonical_name": "José del Camino",
+      "raw_source_name": "José del Camino",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1712,
+        1712
+      ],
+      "member_occurrence_years": [
+        1712
+      ],
+      "active_year_range": [
+        1712,
+        1712
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_1569_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_1569"
+      ],
+      "attestations": [
+        {
+          "raw_name": "José del Camino",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1569",
+          "normalized_search_key": "jose del camino"
+        }
+      ],
+      "notes": "Recorded as master of N.S. de ? in CrespoDynCoopNet TODOSNAVIOS ID 1569."
+    },
+    {
+      "id": "person_ignacio_fanegra_1712",
+      "canonical_name": "Ignacio Fanegra",
+      "raw_source_name": "Ignacio Fanegra",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1712,
+        1712
+      ],
+      "member_occurrence_years": [
+        1712
+      ],
+      "active_year_range": [
+        1712,
+        1712
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_1570_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_1570"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Ignacio Fanegra",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1570",
+          "normalized_search_key": "ignacio fanegra"
+        }
+      ],
+      "notes": "Recorded as master of Nuestra Señora del Puerto in CrespoDynCoopNet TODOSNAVIOS ID 1570."
+    },
+    {
+      "id": "person_manuel_jose_de_leon_1689",
+      "canonical_name": "Manuel José de León",
+      "raw_source_name": "Manuel José de León",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1689,
+        1689
+      ],
+      "member_occurrence_years": [
+        1689
+      ],
+      "active_year_range": [
+        1689,
+        1689
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_6180_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_6180"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Manuel José de León",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6180",
+          "normalized_search_key": "manuel jose de leon"
+        }
+      ],
+      "notes": "Recorded as master of Jesús Nazareno in CrespoDynCoopNet TODOSNAVIOS ID 6180."
+    },
+    {
+      "id": "person_juan_luis_garcia_de_villalobos_1690",
+      "canonical_name": "Juan Luis García de Villalobos",
+      "raw_source_name": "Juan Luis García de Villalobos",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1690,
+        1690
+      ],
+      "member_occurrence_years": [
+        1690
+      ],
+      "active_year_range": [
+        1690,
+        1690
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_6197_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_6197"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Juan Luis García de Villalobos",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6197",
+          "normalized_search_key": "juan luis garcia de villalobos"
+        }
+      ],
+      "notes": "Recorded as master of Santo Cristo de San Agustín in CrespoDynCoopNet TODOSNAVIOS ID 6197. Kept distinct from person_juan_garcia_de_villalobos_1695."
+    },
+    {
+      "id": "person_jose_gonzalez_de_godoy_1682",
+      "canonical_name": "José González de Godoy",
+      "raw_source_name": "José González de Godoy",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1682,
+        1682
+      ],
+      "member_occurrence_years": [
+        1682
+      ],
+      "active_year_range": [
+        1682,
+        1682
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_6493_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_6493"
+      ],
+      "attestations": [
+        {
+          "raw_name": "José González de Godoy",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6493",
+          "normalized_search_key": "jose gonzalez de godoy"
+        }
+      ],
+      "notes": "Recorded as master of Nuestra Señora de los Remedios, San Francisco de Paula y San Antonio in CrespoDynCoopNet TODOSNAVIOS ID 6493."
+    },
+    {
+      "id": "person_antonio_de_barrenechea_1682",
+      "canonical_name": "Antonio de Barrenechea",
+      "raw_source_name": "Antonio de Barrenechea",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1682,
+        1682
+      ],
+      "member_occurrence_years": [
+        1682
+      ],
+      "active_year_range": [
+        1682,
+        1682
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_6497_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_6497"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Antonio de Barrenechea",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6497",
+          "normalized_search_key": "antonio de barrenechea"
+        }
+      ],
+      "notes": "Recorded as master of San Ignacio de Loyola in CrespoDynCoopNet TODOSNAVIOS ID 6497."
+    },
+    {
+      "id": "person_salvador_varela_1682",
+      "canonical_name": "Salvador Varela",
+      "raw_source_name": "Salvador Varela",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1682,
+        1682
+      ],
+      "member_occurrence_years": [
+        1682
+      ],
+      "active_year_range": [
+        1682,
+        1682
+      ],
+      "occurrence_ids": [
+        "occ_person_crespo_6498_master"
+      ],
+      "source_record_ids": [
+        "sr_crespo_navio_6498"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Salvador Varela",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_6498",
+          "normalized_search_key": "salvador varela"
+        }
+      ],
+      "notes": "Recorded as master of San Ignacio y San Francisco Javier in CrespoDynCoopNet TODOSNAVIOS ID 6498."
+    },
+    {
+      "id": "person_antonio_ferro_1703",
+      "canonical_name": "Antonio Ferro",
+      "raw_source_name": "Antonio Ferro",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1703,
+        1703
+      ],
+      "member_occurrence_years": [
+        1703
+      ],
+      "active_year_range": [
+        1703,
+        1703
+      ],
+      "occurrence_ids": [
+        "occ_person_imlm_2294_master"
+      ],
+      "source_record_ids": [
+        "sr_imlm_crew_2294"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Antonio Ferro",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_crew_2294",
+          "normalized_search_key": "antonio ferro"
+        }
+      ],
+      "notes": "Recorded as 'commander' (CrewRelSkip='Is Master') aboard St Antonio di Padua (Marseilles -> Hamburg, 1703) in UKDA 852135 IdCrew 2294 (HCA 32/48)."
+    },
+    {
+      "id": "person_flore_marce_1705",
+      "canonical_name": "Flore Marce",
+      "raw_source_name": "Flore Marce",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1705,
+        1705
+      ],
+      "member_occurrence_years": [
+        1705
+      ],
+      "active_year_range": [
+        1705,
+        1705
+      ],
+      "occurrence_ids": [
+        "occ_person_imlm_2665_master"
+      ],
+      "source_record_ids": [
+        "sr_imlm_crew_2665"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Flore Marce",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_crew_2665",
+          "normalized_search_key": "flore marce"
+        }
+      ],
+      "notes": "Recorded as 'master' (CrewRelSkip='Is Master') aboard Boote of Rotterdam (Rotterdam -> Nantes, 1705) in UKDA 852135 IdCrew 2665 (HCA 32/52)."
+    },
+    {
+      "id": "person_joannye_d_yos_1709",
+      "canonical_name": "Joannye D'Yos",
+      "raw_source_name": "Joannye D'Yos",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1709,
+        1709
+      ],
+      "member_occurrence_years": [
+        1709
+      ],
+      "active_year_range": [
+        1709,
+        1709
+      ],
+      "occurrence_ids": [
+        "occ_person_imlm_2635_master"
+      ],
+      "source_record_ids": [
+        "sr_imlm_crew_2635"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Joannye D'Yos",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_crew_2635",
+          "normalized_search_key": "joannye d yos"
+        }
+      ],
+      "notes": "Recorded as 'master' (CrewRelSkip='Is Master') aboard Bien Veillant (Dunkirk -> Cadiz, 1709) in UKDA 852135 IdCrew 2635 (HCA 32/52)."
+    },
+    {
+      "id": "person_henry_de_flair_1710",
+      "canonical_name": "Henry de Flair",
+      "raw_source_name": "Henry de Flair",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1710,
+        1710
+      ],
+      "member_occurrence_years": [
+        1710
+      ],
+      "active_year_range": [
+        1710,
+        1710
+      ],
+      "occurrence_ids": [
+        "occ_person_imlm_2871_master"
+      ],
+      "source_record_ids": [
+        "sr_imlm_crew_2871"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Henry de Flair",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_crew_2871",
+          "normalized_search_key": "henry de flair"
+        }
+      ],
+      "notes": "Recorded as 'Captain' (CrewRelSkip='Is Master') aboard Count de Montaigu (St Malo -> Marseille, 1710) in UKDA 852135 IdCrew 2871 (HCA 32/55)."
+    },
+    {
+      "id": "person_hendrick_ovesen_1709",
+      "canonical_name": "Hendrick Ovesen",
+      "raw_source_name": "Hendrick Ovesen",
+      "roles": [
+        "master"
+      ],
+      "evidence_state": "documented",
+      "recorded_year_range": [
+        1709,
+        1709
+      ],
+      "member_occurrence_years": [
+        1709
+      ],
+      "active_year_range": [
+        1709,
+        1709
+      ],
+      "occurrence_ids": [
+        "occ_person_imlm_2863_master"
+      ],
+      "source_record_ids": [
+        "sr_imlm_crew_2863"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Hendrick Ovesen",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "en",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_imlm_crew_2863",
+          "normalized_search_key": "hendrick ovesen"
+        }
+      ],
+      "notes": "Recorded as 'master' (CrewRelSkip='Is Master') aboard Charity (Dunkirk -> Nantes, 1709) in UKDA 852135 IdCrew 2863 (HCA 32/55)."
     }
   ],
   "convoys": [
@@ -40041,6 +42079,104 @@
       ],
       "display_edge_ids": [
         "display_edge_place_cadiz_place_cartagena"
+      ],
+      "commodity_facets": []
+    },
+    {
+      "id": "convoy_crespo_flota_142",
+      "native_fleet_id": 142,
+      "canonical_title": "Galeones de 1690",
+      "raw_fleet_title": "Galeones de 1690",
+      "raw_compound_description": "Galeones a Tierra Firme (Diego Córdoba Laso de la Vega)",
+      "commander_display": "Diego Córdoba Laso de la Vega",
+      "fleet_origin": "Cádiz",
+      "fleet_destination": "Tierra Firme",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": null,
+      "recorded_date_display": "1689",
+      "year": 1689,
+      "start_year": 1689,
+      "end_year": 1690,
+      "evidence_state": "documented",
+      "source_id": "src_crespo_dyncoopnet",
+      "source_record_id": "sr_crespo_flota_142",
+      "source_citation": "A.G.I.: Contratación, 1246, 1247 ; Incroyables gazettes et fabuleux…/Morineau, M. p. 282",
+      "notes_raw": null,
+      "dataset_linked_navio_row_count": 19,
+      "assertion_ids": [
+        "ast_crespo_flota_142_title",
+        "ast_crespo_flota_142_compound",
+        "ast_crespo_flota_142_commander",
+        "ast_crespo_flota_142_origin",
+        "ast_crespo_flota_142_destination",
+        "ast_crespo_flota_142_year"
+      ],
+      "ship_occurrence_ids": [
+        "occ_crespo_6180",
+        "occ_crespo_6197"
+      ],
+      "vessel_ids": [
+        "ship_crespo_6180",
+        "ship_crespo_6197"
+      ],
+      "route_ids": [
+        "route_crespo_6180",
+        "route_crespo_6197"
+      ],
+      "display_edge_ids": [
+        "display_edge_place_cadiz_place_havana",
+        "display_edge_place_cadiz_place_maracaibo"
+      ],
+      "commodity_facets": []
+    },
+    {
+      "id": "convoy_crespo_flota_163",
+      "native_fleet_id": 163,
+      "canonical_title": "Flota de 1683",
+      "raw_fleet_title": "Flota de 1683",
+      "raw_compound_description": "Flota a Nueva España (Fernández de Zaldivar)",
+      "commander_display": "Fernández de Zaldivar",
+      "fleet_origin": "Cádiz",
+      "fleet_destination": "Nueva España",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": null,
+      "recorded_date_display": "1682",
+      "year": 1682,
+      "start_year": 1682,
+      "end_year": 1683,
+      "evidence_state": "documented",
+      "source_id": "src_crespo_dyncoopnet",
+      "source_record_id": "sr_crespo_flota_163",
+      "source_citation": "A.G.I.: Contratación, 1238 ; Memorias históricas…/Antúnez y Acevedo, R. Apéndice VII ; Incroyables gazettes et fabuleux…/Morineau, M. p.281",
+      "notes_raw": "Raw DESTINO2='195' (Cádiz return).",
+      "dataset_linked_navio_row_count": 14,
+      "assertion_ids": [
+        "ast_crespo_flota_163_title",
+        "ast_crespo_flota_163_compound",
+        "ast_crespo_flota_163_commander",
+        "ast_crespo_flota_163_origin",
+        "ast_crespo_flota_163_destination",
+        "ast_crespo_flota_163_year",
+        "ast_crespo_flota_163_destino2"
+      ],
+      "ship_occurrence_ids": [
+        "occ_crespo_6493",
+        "occ_crespo_6497",
+        "occ_crespo_6498"
+      ],
+      "vessel_ids": [
+        "ship_crespo_6493",
+        "ship_crespo_6497",
+        "ship_crespo_6498"
+      ],
+      "route_ids": [
+        "route_crespo_6493",
+        "route_crespo_6497",
+        "route_crespo_6498"
+      ],
+      "display_edge_ids": [
+        "display_edge_place_cadiz_place_maracaibo",
+        "display_edge_place_cadiz_place_santo_domingo"
       ],
       "commodity_facets": []
     }
@@ -45158,6 +47294,325 @@
         "ast_1137_name",
         "ast_1137_voyage"
       ]
+    },
+    {
+      "occurrence_id": "occ_crespo_3370",
+      "target_entity_id": "ship_el_pabo_1664",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_packet49_multi_leg",
+      "evidence_assertions": [
+        "ast_crespo_3370_name",
+        "ast_crespo_3370_year",
+        "ast_crespo_3370_ruta",
+        "ast_crespo_3370_ident1"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_7074",
+      "target_entity_id": "ship_el_pabo_1664",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_packet49_multi_leg",
+      "evidence_assertions": [
+        "ast_crespo_7074_name",
+        "ast_crespo_7074_year",
+        "ast_crespo_7074_ruta",
+        "ast_crespo_7074_ident1"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_3371",
+      "target_entity_id": "ship_el_rey_david_1664",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_packet49_multi_leg",
+      "evidence_assertions": [
+        "ast_crespo_3371_name",
+        "ast_crespo_3371_year",
+        "ast_crespo_3371_ruta",
+        "ast_crespo_3371_ident1"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_7914",
+      "target_entity_id": "ship_el_rey_david_1664",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_packet49_multi_leg",
+      "evidence_assertions": [
+        "ast_crespo_7914_name",
+        "ast_crespo_7914_year",
+        "ast_crespo_7914_ruta",
+        "ast_crespo_7914_ident1"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_3369",
+      "target_entity_id": "ship_el_pavon_1664",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_packet49_multi_leg",
+      "evidence_assertions": [
+        "ast_crespo_3369_name",
+        "ast_crespo_3369_year",
+        "ast_crespo_3369_ruta",
+        "ast_crespo_3369_ident1"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_7533",
+      "target_entity_id": "ship_el_pavon_1664",
+      "resolution_state": "probable_match",
+      "resolver": "project_phase3_packet49_multi_leg",
+      "evidence_assertions": [
+        "ast_crespo_7533_name",
+        "ast_crespo_7533_year",
+        "ast_crespo_7533_ruta",
+        "ast_crespo_7533_ident1"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_1568",
+      "target_entity_id": "ship_crespo_1568",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_1568_name",
+        "ast_crespo_1568_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_1568_master",
+      "target_entity_id": "person_antonio_perez_1712",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_1568_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_1569",
+      "target_entity_id": "ship_crespo_1569",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_1569_name",
+        "ast_crespo_1569_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_1569_master",
+      "target_entity_id": "person_jose_del_camino_1712",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_1569_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_1570",
+      "target_entity_id": "ship_crespo_1570",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_1570_name",
+        "ast_crespo_1570_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_1570_master",
+      "target_entity_id": "person_ignacio_fanegra_1712",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_1570_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6180",
+      "target_entity_id": "ship_crespo_6180",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6180_name",
+        "ast_crespo_6180_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_6180_master",
+      "target_entity_id": "person_manuel_jose_de_leon_1689",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6180_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6197",
+      "target_entity_id": "ship_crespo_6197",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6197_name",
+        "ast_crespo_6197_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_6197_master",
+      "target_entity_id": "person_juan_luis_garcia_de_villalobos_1690",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6197_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6493",
+      "target_entity_id": "ship_crespo_6493",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6493_name",
+        "ast_crespo_6493_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_6493_master",
+      "target_entity_id": "person_jose_gonzalez_de_godoy_1682",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6493_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6497",
+      "target_entity_id": "ship_crespo_6497",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6497_name",
+        "ast_crespo_6497_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_6497_master",
+      "target_entity_id": "person_antonio_de_barrenechea_1682",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6497_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_crespo_6498",
+      "target_entity_id": "ship_crespo_6498",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6498_name",
+        "ast_crespo_6498_year"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_crespo_6498_master",
+      "target_entity_id": "person_salvador_varela_1682",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_crespo",
+      "evidence_assertions": [
+        "ast_crespo_6498_master"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_imlm_2294_master",
+      "target_entity_id": "person_antonio_ferro_1703",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_crew_2294"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_907",
+      "target_entity_id": "ship_imlm_907",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_907_name",
+        "ast_907_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_imlm_2665_master",
+      "target_entity_id": "person_flore_marce_1705",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_crew_2665"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1050",
+      "target_entity_id": "ship_imlm_1050",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_1050_name",
+        "ast_1050_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_imlm_2635_master",
+      "target_entity_id": "person_joannye_d_yos_1709",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_crew_2635"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1040",
+      "target_entity_id": "ship_imlm_1040",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_1040_name",
+        "ast_1040_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_imlm_2871_master",
+      "target_entity_id": "person_henry_de_flair_1710",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_crew_2871"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1126",
+      "target_entity_id": "ship_imlm_1126",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_1126_name",
+        "ast_1126_voyage"
+      ]
+    },
+    {
+      "occurrence_id": "occ_person_imlm_2863_master",
+      "target_entity_id": "person_hendrick_ovesen_1709",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_crew_2863"
+      ]
+    },
+    {
+      "occurrence_id": "occ_ship_imlm_1121",
+      "target_entity_id": "ship_imlm_1121",
+      "resolution_state": "documented_identity",
+      "resolver": "project_phase3_packet49_imlm",
+      "evidence_assertions": [
+        "ast_1121_name",
+        "ast_1121_voyage"
+      ]
     }
   ],
   "places": [
@@ -46942,6 +49397,90 @@
           "attestation_relationship": "source_transcription",
           "source_record_id": "sr_crespo_navio_4999",
           "normalized_search_key": "tolu"
+        }
+      ]
+    },
+    {
+      "id": "place_orinoco",
+      "canonical_name": "Orinoco",
+      "raw_source_name": "Orinoco",
+      "endonym": "Orinoco",
+      "region": "South American Coast / Tierra Firme",
+      "geographic_precision": "province_or_region",
+      "coordinates": [
+        -60.65,
+        8.65
+      ],
+      "geometry_provenance": "modern_navigation_reference_coordinate",
+      "notes": "Orinoco River delta / Boca Grande regional reference coordinate mapped to Crespo LUGARES ID 698 ('Orinoco'; 4 integer-year 1650–1730 Crespo baseline records: 2 origin, 2 destination; 0 both, 0 enslaved), anchoring 1664 Dutch–Caribbean circuits (3370, 7074, 3371, 7914).",
+      "source_assertion_ids": [
+        "ast_crespo_3370_arr",
+        "ast_crespo_7074_dep"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Orinoco",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_3370",
+          "normalized_search_key": "orinoco"
+        }
+      ]
+    },
+    {
+      "id": "place_bayamo",
+      "canonical_name": "Bayamo",
+      "raw_source_name": "Bayamo",
+      "endonym": "Bayamo",
+      "region": "Cuba",
+      "geographic_precision": "populated_place",
+      "coordinates": [
+        -77.12,
+        20.34
+      ],
+      "geometry_provenance": "modern_navigation_reference_coordinate",
+      "notes": "Gulf of Guacanayabo / Cauto River maritime outlet serving inland Bayamo, mapped to Crespo LUGARES ID 121 ('Bayamo'; 3 integer-year 1650–1730 Crespo baseline records: 1 origin, 2 destination; 0 both, 0 enslaved), anchoring 1664 Dutch–Cuban circuits (3369, 7533, 7914).",
+      "source_assertion_ids": [
+        "ast_crespo_3369_arr",
+        "ast_crespo_7533_dep"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Bayamo",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_3369",
+          "normalized_search_key": "bayamo"
+        }
+      ]
+    },
+    {
+      "id": "place_santona",
+      "canonical_name": "Santoña",
+      "raw_source_name": "Santoña (Cantabria)",
+      "endonym": "Santoña",
+      "region": "Spain",
+      "geographic_precision": "port_town",
+      "coordinates": [
+        -3.457,
+        43.444
+      ],
+      "geometry_provenance": "modern_navigation_reference_coordinate",
+      "notes": "Cantabrian coast port mapped to Crespo LUGARES ID 860 ('Santoña (Cantabria)'; 3 integer-year 1650–1730 Crespo baseline records: 3 origin, 0 destination; 0 both, 0 enslaved), capturing 1712 citrus shipments to Exeter (1568, 1569, 1570).",
+      "source_assertion_ids": [
+        "ast_crespo_1568_dep",
+        "ast_crespo_1569_dep"
+      ],
+      "attestations": [
+        {
+          "raw_name": "Santoña (Cantabria)",
+          "evidence_layer": "scholarly_dataset_value",
+          "language": "es",
+          "attestation_relationship": "source_transcription",
+          "source_record_id": "sr_crespo_navio_1568",
+          "normalized_search_key": "santona cantabria"
         }
       ]
     }
@@ -52906,6 +55445,466 @@
         "src_imlm_ukda_852135"
       ],
       "notes": "Documented Lisbon -> London voyage relationship from IMLM 1137 (HCA 32/56); rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_3370",
+      "vessel_id": "ship_el_pabo_1664",
+      "origin_place_id": "place_texel",
+      "destination_place_id": "place_orinoco",
+      "date_display": "1664 voyage register (Texel → Orinoco)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3370_dep",
+        "ast_crespo_3370_arr",
+        "ast_crespo_3370_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Texel -> Orinoco voyage in Crespo 3370. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7074",
+      "vessel_id": "ship_el_pabo_1664",
+      "origin_place_id": "place_orinoco",
+      "destination_place_id": "place_margarita",
+      "date_display": "1664 voyage register (Orinoco → Margarita)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7074_dep",
+        "ast_crespo_7074_arr",
+        "ast_crespo_7074_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Orinoco -> Margarita voyage in Crespo 7074. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_3371",
+      "vessel_id": "ship_el_rey_david_1664",
+      "origin_place_id": "place_amsterdam",
+      "destination_place_id": "place_orinoco",
+      "date_display": "1664 voyage register (Amsterdam → Orinoco)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3371_dep",
+        "ast_crespo_3371_arr",
+        "ast_crespo_3371_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Amsterdam -> Orinoco voyage in Crespo 3371. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_7914",
+      "vessel_id": "ship_el_rey_david_1664",
+      "origin_place_id": "place_orinoco",
+      "destination_place_id": "place_bayamo",
+      "date_display": "1664 voyage register (Orinoco → Bayamo)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_7914_dep",
+        "ast_crespo_7914_arr",
+        "ast_crespo_7914_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Orinoco -> Bayamo voyage in Crespo 7914. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_3369",
+      "vessel_id": "ship_el_pavon_1664",
+      "origin_place_id": "place_amsterdam",
+      "destination_place_id": "place_bayamo",
+      "date_display": "1664 voyage register (Amsterdam → Bayamo)",
+      "associated_record_year": 1664,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [
+        "specie"
+      ],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_3369_dep",
+        "ast_crespo_3369_arr",
+        "ast_crespo_3369_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Amsterdam -> Bayamo voyage in Crespo 3369. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1568",
+      "vessel_id": "ship_crespo_1568",
+      "origin_place_id": "place_santona",
+      "destination_place_id": "place_exeter",
+      "date_display": "1712 voyage register (Santoña → Exeter)",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1568_dep",
+        "ast_crespo_1568_arr",
+        "ast_crespo_1568_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Santoña -> Exeter voyage in Crespo 1568. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1569",
+      "vessel_id": "ship_crespo_1569",
+      "origin_place_id": "place_santona",
+      "destination_place_id": "place_exeter",
+      "date_display": "1712 voyage register (Santoña → Exeter)",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1569_dep",
+        "ast_crespo_1569_arr",
+        "ast_crespo_1569_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Santoña -> Exeter voyage in Crespo 1569. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_1570",
+      "vessel_id": "ship_crespo_1570",
+      "origin_place_id": "place_santona",
+      "destination_place_id": "place_exeter",
+      "date_display": "1712 voyage register (Santoña → Exeter)",
+      "associated_record_year": 1712,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_1570_dep",
+        "ast_crespo_1570_arr",
+        "ast_crespo_1570_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Santoña -> Exeter voyage in Crespo 1570. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6180",
+      "vessel_id": "ship_crespo_6180",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_havana",
+      "date_display": "1689 voyage register (Cádiz → Havana)",
+      "associated_record_year": 1689,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6180_dep",
+        "ast_crespo_6180_arr",
+        "ast_crespo_6180_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Havana voyage in Crespo 6180. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6197",
+      "vessel_id": "ship_crespo_6197",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1690 voyage register (Cádiz → Maracaibo)",
+      "associated_record_year": 1690,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6197_dep",
+        "ast_crespo_6197_arr",
+        "ast_crespo_6197_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Maracaibo voyage in Crespo 6197. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6493",
+      "vessel_id": "ship_crespo_6493",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1682 voyage register (Cádiz → Maracaibo)",
+      "associated_record_year": 1682,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6493_dep",
+        "ast_crespo_6493_arr",
+        "ast_crespo_6493_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Maracaibo voyage in Crespo 6493. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6497",
+      "vessel_id": "ship_crespo_6497",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_maracaibo",
+      "date_display": "1682 voyage register (Cádiz → Maracaibo)",
+      "associated_record_year": 1682,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6497_dep",
+        "ast_crespo_6497_arr",
+        "ast_crespo_6497_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Maracaibo voyage in Crespo 6497. Rendered line is schematic."
+    },
+    {
+      "id": "route_crespo_6498",
+      "vessel_id": "ship_crespo_6498",
+      "origin_place_id": "place_cadiz",
+      "destination_place_id": "place_santo_domingo",
+      "date_display": "1682 voyage register (Cádiz → Santo Domingo)",
+      "associated_record_year": 1682,
+      "associated_record_year_end": null,
+      "associated_record_month": null,
+      "temporal_basis": "archival_record_year",
+      "date_precision": "year",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_crespo_6498_dep",
+        "ast_crespo_6498_arr",
+        "ast_crespo_6498_year"
+      ],
+      "source_ids": [
+        "src_crespo_dyncoopnet"
+      ],
+      "notes": "Documented Cádiz -> Santo Domingo voyage in Crespo 6498. Rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_907_1703",
+      "vessel_id": "ship_imlm_907",
+      "origin_place_id": "place_marseille",
+      "destination_place_id": "place_hamburg",
+      "date_display": "Associated with July 1703 examination record",
+      "associated_record_year": 1703,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_907_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Marseilles -> Hamburg voyage relationship from IMLM 907 (HCA 32/48); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1050_1705",
+      "vessel_id": "ship_imlm_1050",
+      "origin_place_id": "place_rotterdam",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with July 1705 examination record",
+      "associated_record_year": 1705,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1050_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Rotterdam -> Nantes voyage relationship from IMLM 1050 (HCA 32/52); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1040_1709",
+      "vessel_id": "ship_imlm_1040",
+      "origin_place_id": "place_dunkirk",
+      "destination_place_id": "place_cadiz",
+      "date_display": "Associated with February 1709 examination record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 2,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1040_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Dunkirk -> Cadiz voyage relationship from IMLM 1040 (HCA 32/52); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1126_1710",
+      "vessel_id": "ship_imlm_1126",
+      "origin_place_id": "place_st_malo",
+      "destination_place_id": "place_marseille",
+      "date_display": "Associated with February 1710 examination record",
+      "associated_record_year": 1710,
+      "associated_record_year_end": null,
+      "associated_record_month": 2,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1126_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented St Malo -> Marseille voyage relationship from IMLM 1126 (HCA 32/55); rendered line is schematic."
+    },
+    {
+      "id": "route_imlm_1121_1709",
+      "vessel_id": "ship_imlm_1121",
+      "origin_place_id": "place_dunkirk",
+      "destination_place_id": "place_nantes",
+      "date_display": "Associated with July 1709 examination record",
+      "associated_record_year": 1709,
+      "associated_record_year_end": null,
+      "associated_record_month": 7,
+      "temporal_basis": "capture_record",
+      "date_precision": "year_month",
+      "commodity_facets": [],
+      "geometry_kind": "endpoints_only",
+      "evidence_state": "documented",
+      "is_track_observed": false,
+      "geometry_provenance": "project visualization between resolved endpoint references",
+      "source_assertion_ids": [
+        "ast_1121_voyage"
+      ],
+      "source_ids": [
+        "src_imlm_ukda_852135"
+      ],
+      "notes": "Documented Dunkirk -> Nantes voyage relationship from IMLM 1121 (HCA 32/55); rendered line is schematic."
     }
   ],
   "visuals": [
@@ -53009,8 +56008,8 @@
         "start_year": 1702,
         "end_year": 1712,
         "sample_type": "continuous_chronological_sample",
-        "record_count": 104,
-        "caveat": "Reviewed Queen Anne’s War prize sample (104 vessels spanning every year 1702–1712 continuously) from English High Court of Admiralty examinations (TNA HCA 32)."
+        "record_count": 109,
+        "caveat": "Reviewed Queen Anne’s War prize sample (109 vessels spanning every year 1702–1712 continuously) from English High Court of Admiralty examinations (TNA HCA 32)."
       }
     },
     {
@@ -53053,11 +56052,14 @@
           1678,
           1680,
           1681,
+          1682,
           1683,
           1684,
           1686,
           1687,
           1688,
+          1689,
+          1690,
           1692,
           1694,
           1695,
@@ -53091,8 +56093,8 @@
           1729,
           1730
         ],
-        "record_count": 161,
-        "caveat": "Discrete reviewed CrespoDynCoopNet vessel occurrences across Spanish Atlantic, Western Atlantic, and Caribbean ports (1650–1730, 161 reviewed ship occurrences plus 30 Carrera convoys); non-continuous sample."
+        "record_count": 175,
+        "caveat": "Discrete reviewed CrespoDynCoopNet vessel occurrences across Spanish Atlantic, Western Atlantic, and Caribbean ports (1650–1730, 175 reviewed ship occurrences plus 32 Carrera convoys); non-continuous sample."
       }
     },
     {

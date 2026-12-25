@@ -671,3 +671,30 @@ mappings:
     geographic_precision: "port_city"
     rationale: "Direct reviewed toponym resolution: canonical 'Tolú' ↔ Crespo 'Tolú' LUGARES 1327 (4 integer-year 1650–1730 TODOSNAVIOS baseline records: 2 origin, 2 destination; 0 both, 0 enslaved), connecting 1721 Portobelo–Tolú–Spain contraband circuits (4999, 5000, 7414, 7415)."
     editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_orinoco"
+    canonical_name: "Orinoco"
+    status: "mapped"
+    crespo_lugar_id: 698
+    crespo_source_label: "Orinoco"
+    geographic_precision: "province_or_region"
+    rationale: "Direct reviewed toponym resolution: canonical 'Orinoco' ↔ Crespo 'Orinoco' LUGARES 698 (4 integer-year 1650–1730 TODOSNAVIOS baseline records: 2 origin, 2 destination; 0 both, 0 enslaved), anchored to Boca Grande / Orinoco Delta mouth reference coordinate for 1664 Dutch–Caribbean circuits (3370, 7074, 3371, 7914)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_bayamo"
+    canonical_name: "Bayamo"
+    status: "mapped"
+    crespo_lugar_id: 121
+    crespo_source_label: "Bayamo"
+    geographic_precision: "populated_place"
+    rationale: "Direct reviewed toponym resolution: canonical 'Bayamo' ↔ Crespo 'Bayamo' LUGARES 121 (3 integer-year 1650–1730 TODOSNAVIOS baseline records: 1 origin, 2 destination; 0 both, 0 enslaved), positioned at the Gulf of Guacanayabo / Cauto River maritime outlet serving inland Bayamo for 1664 Dutch–Cuban circuits (3369, 7533, 7914)."
+    editorial_review: "pending_external_review"
+
+  - canonical_place_id: "place_santona"
+    canonical_name: "Santoña"
+    status: "mapped"
+    crespo_lugar_id: 860
+    crespo_source_label: "Santoña (Cantabria)"
+    geographic_precision: "port_town"
+    rationale: "Direct reviewed toponym resolution: canonical 'Santoña' ↔ Crespo 'Santoña (Cantabria)' LUGARES 860 (3 integer-year 1650–1730 TODOSNAVIOS baseline records: 3 origin, 0 destination; 0 both, 0 enslaved), capturing 1712 Cantabrian citrus shipments to Exeter (1568, 1569, 1570)."
+    editorial_review: "pending_external_review"

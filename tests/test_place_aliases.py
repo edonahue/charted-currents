@@ -70,7 +70,7 @@ class TestPlaceAliasAuthority(unittest.TestCase):
         )
 
     def test_unmapped_place_returns_none_not_fabricated_id(self):
-        place_id, status = self.resolver.resolve("Bayamo", 121)
+        place_id, status = self.resolver.resolve("Puerto del Principe", 1328)
         self.assertIsNone(place_id)
         self.assertEqual(status, "unresolved_candidate")
 
