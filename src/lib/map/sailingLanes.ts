@@ -52,8 +52,11 @@ const SEA_NODES: WaypointNode[] = [
   { id: "cantabrian_nw", coord: [-7.4, 44.45] },
   { id: "biscay_w", coord: [-5.85, 46.6] },
   { id: "finisterre_off", coord: [-9.95, 43.15] },
+  { id: "cascais_sw", coord: [-9.52, 38.65] },
+  { id: "tagus_mouth", coord: [-9.30, 38.68] },
   { id: "lisbon_off", coord: [-10.25, 38.65] },
   { id: "st_vincent_off", coord: [-9.75, 36.65] },
+  { id: "guadalquivir_off", coord: [-6.55, 36.74] },
   { id: "cadiz_off", coord: [-6.85, 36.32] },
   { id: "gibraltar_bay_s", coord: [-5.39, 36.03] },
   { id: "gibraltar_strait", coord: [-5.55, 35.95] },
@@ -128,6 +131,7 @@ const SEA_NODES: WaypointNode[] = [
   { id: "rio_hacha_nw", coord: [-73.05, 12.05] },
   { id: "santa_marta_off", coord: [-74.35, 11.42] },
   { id: "cartagena_off", coord: [-75.75, 11.15] },
+  { id: "morrosquillo_w", coord: [-75.85, 9.65] },
   { id: "panama_off", coord: [-79.1, 10.35] },
 ];
 
@@ -158,7 +162,9 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_bilbao: ["biscay_se"],
   place_san_sebastian: ["biscay_se"],
   place_seville: ["cadiz_off"],
+  place_sanlucar_de_barrameda: ["guadalquivir_off"],
   place_cadiz: ["cadiz_off"],
+  place_lisbon: ["tagus_mouth"],
   place_gibraltar: ["gibraltar_bay_s"],
   place_malaga: ["malaga_s"],
   place_port_mahon: ["menorca_e"],
@@ -201,6 +207,7 @@ const PLACE_GATEWAYS: Record<string, string[]> = {
   place_rio_hacha: ["rio_hacha_nw"],
   place_santa_marta: ["santa_marta_off"],
   place_cartagena: ["cartagena_off"],
+  place_tolu: ["morrosquillo_w"],
   place_portobelo: ["panama_off"],
 };
 
@@ -261,8 +268,11 @@ linkBidirectional("nantes_off", "rochelle_off");
 linkBidirectional("rochelle_off", "bordeaux_off");
 linkBidirectional("biscay_w", "finisterre_off");
 linkBidirectional("finisterre_off", "lisbon_off");
+linkBidirectional("tagus_mouth", "cascais_sw", 0.92);
+linkBidirectional("cascais_sw", "lisbon_off", 0.92);
 linkBidirectional("lisbon_off", "st_vincent_off");
 linkBidirectional("st_vincent_off", "cadiz_off");
+linkBidirectional("guadalquivir_off", "cadiz_off", 0.92);
 linkBidirectional("cadiz_off", "gibraltar_strait");
 linkBidirectional("gibraltar_bay_s", "gibraltar_strait", 0.92);
 linkBidirectional("gibraltar_strait", "malaga_s", 0.94);
@@ -414,6 +424,8 @@ linkBidirectional("santa_marta_off", "jamaica_se", 0.96);
 linkBidirectional("cartagena_off", "carib_central", 0.96);
 linkBidirectional("cartagena_off", "jamaica_se", 0.98);
 linkBidirectional("cartagena_off", "jamaica_w", 0.98);
+linkBidirectional("cartagena_off", "morrosquillo_w", 0.92);
+linkBidirectional("morrosquillo_w", "panama_off", 0.92);
 linkBidirectional("cartagena_off", "panama_off", 0.94);
 linkBidirectional("panama_off", "jamaica_w", 0.98);
 
@@ -527,6 +539,12 @@ const COASTAL_EXCLUSION_ZONES: Array<[number, number, number, number]> = [
   [8.95, 53.92, 10.20, 54.40],    // Dithmarschen / Schleswig-Holstein mainland north of Elbe
   [-2.23, 49.19, -2.02, 49.26],   // Jersey island interior
   [-1.95, 49.15, -1.20, 49.72],   // Cotentin / Cherbourg Peninsula
+  [-6.55, 36.82, -6.32, 37.10],   // Doñana north of Guadalquivir mouth
+  [-6.42, 36.60, -6.28, 36.74],   // Chipiona / Rota south of Guadalquivir mouth
+  [-9.46, 38.74, -9.12, 38.98],   // Lisbon / Sintra peninsula north of Tagus mouth
+  [-9.24, 38.45, -8.90, 38.62],   // Almada / Setúbal peninsula south of Tagus mouth
+  [-76.10, 9.10, -75.62, 9.48],   // Sinú delta south of Gulf of Morrosquillo
+  [-75.60, 9.80, -75.40, 10.30],  // Isla Barú / Cartagena coast north of Morrosquillo
 ];
 
 function isInCoastalExclusionZone([lon, lat]: LonLat): boolean {

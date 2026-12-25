@@ -1,0 +1,32 @@
+{
+  "packet": "packet48-sanlucar-lisbon-tolu-and-atlantic-convoys",
+  "title": "Packet 48: Sanlúcar de Barrameda, Lisbon, Tolú & Atlantic Convoys",
+  "phase": "Phase 3 — Broader Greater Caribbean & Material Afterlife",
+  "status": "REVIEW_PENDING",
+  "historical_audit": "PASS (subagent 9f84ea64-3e9f-46fc-8303-bae5f8d8b26a)",
+  "branch": "packet48-sanlucar-lisbon-tolu-and-atlantic-convoys",
+  "corpus_version": "2.17.0",
+  "deliverables": [
+    "Map canonical place_sanlucar_de_barrameda (LUGARES 845, 8 integer-year 1650–1730 baseline records: 8 origin, 0 destination, 0 enslaved), place_lisbon (LUGARES 550, 3 baseline records: 1 origin, 2 destination, 0 enslaved), and place_tolu (LUGARES 1327, 4 baseline records: 2 origin, 2 destination, 0 enslaved) in crespo_places.yml and place_aliases.yml (v1.14.0).",
+    "Add coastal-clearing sea lanes (guadalquivir_off, tagus_mouth, cascais_sw, morrosquillo_w) in sailingLanes.ts and Doñana/Chipiona/Sintra/Almada/Sinú/Barú coastal-clearance assertions in tests/test_sailing_lanes.mjs.",
+    "Promote Corpus 2.17.0 with Galeones de 1662 (convoy_crespo_flota_133) and Galeones de 1730 (convoy_crespo_flota_25); 17 Crespo TODOSNAVIOS voyages across 14 net-new ships (5989, 5991, 5995, 5997, 5998, 6000, 6006, 2149 Reyna del Cielo preserving 1712 (Febrero), 32+7259 Juan y Francisco, 5895 Margarita, 4999+7414 Victoria*, 5000+7415 Enboquende*, 1687 San Luís, 1690 Jesús Nazareno); and 5 net-new UKDA 852135 Prize Papers ships (1373, 1446, 1540, 1668, 1137) with 14 verbatim Crew.csv rows.",
+    "Verify live 2.16.0 deployment from PR #49 on charted-currents.com and complete Packet 47 closeout metadata."
+  ],
+  "required_checks": [
+    "npm run data:audit-places",
+    "npm run data:build",
+    "npm run preflight",
+    "npm run data:validate",
+    "npm run data:test",
+    "npm run data:test-negative",
+    "npm run test:interaction",
+    "npm run test:cartographic",
+    "npm run verify",
+    "npm run review:behavioral",
+    "npm run review:navigation",
+    "npm run review:spatial",
+    "npm run review:quality:full",
+    "npm run data:resolution-workbench",
+    "npm run packet:report"
+  ]
+}
