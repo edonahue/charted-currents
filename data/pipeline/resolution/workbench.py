@@ -58,6 +58,16 @@ def run_workbench(corpus: Dict[str, Any]) -> Dict[str, Any]:
             edge_integrity_errors.append(f"Resolution edge references unknown occurrence: {oid}")
         if tid not in ship_by_id and tid not in person_by_id:
             edge_integrity_errors.append(f"Resolution edge references unknown target entity: {tid}")
+        if (oid in ship_occ_by_id and tid in person_by_id) or (
+            oid in person_occ_by_id and tid in ship_by_id
+        ):
+            edge_integrity_errors.append(
+                f"Resolution edge ties {oid} to the other kind of entity: {tid}"
+            )
+        if oid in occ_to_target:
+            edge_integrity_errors.append(
+                f"Occurrence {oid} has more than one resolution edge: {occ_to_target[oid]}, {tid}"
+            )
         if oid and tid:
             occ_to_target[oid] = tid
 
@@ -131,7 +141,7 @@ def run_workbench(corpus: Dict[str, Any]) -> Dict[str, Any]:
                     dossier["canonical_targets"] = [s["id"], s["id"]]
                     dossier["currently_merged"] = True
                     if not any(
-                        m["occurrences_compared"] == dossier["occurrences_compared"]
+                        sorted(m["occurrences_compared"]) == sorted(dossier["occurrences_compared"])
                         for m in merged_contradictions
                     ):
                         merged_contradictions.append(dossier)
